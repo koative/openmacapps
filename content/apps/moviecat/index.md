@@ -11,7 +11,7 @@ repository: "https://github.com/FredrikBorgstrom/moviecat"
 website: "https://moviecat.org"
 license: "MIT"
 licenseUrl: "https://github.com/FredrikBorgstrom/moviecat/blob/main/LICENSE"
-download: "https://github.com/FredrikBorgstrom/moviecat/releases/latest/download/MovieCat-macos.zip"
+download: "https://github.com/FredrikBorgstrom/moviecat/releases/latest"
 notarized: false
 freeDownload: true
 featured: false

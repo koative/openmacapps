@@ -13,7 +13,7 @@ repository: "https://github.com/piedol/tamka"
 website: "https://www.piedol.top/tamka/"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/piedol/tamka/blob/main/LICENSE"
-download: "https://github.com/piedol/tamka/releases/download/v0.1.4/Tamka-macOS-arm64.zip"
+download: "https://github.com/piedol/tamka/releases/latest"
 macos: "26"
 arch: apple-silicon
 notarized: true

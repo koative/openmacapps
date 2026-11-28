@@ -11,7 +11,7 @@ repository: "https://github.com/huyanxius/Cove"
 website: "https://huyanxius.github.io/Cove/"
 license: "MIT"
 licenseUrl: "https://github.com/huyanxius/Cove/blob/main/LICENSE"
-download: "https://github.com/huyanxius/Cove/releases/latest/download/Cove-macOS-arm64.dmg"
+download: "https://github.com/huyanxius/Cove/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

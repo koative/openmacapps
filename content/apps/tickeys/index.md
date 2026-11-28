@@ -10,7 +10,7 @@ repository: "https://github.com/yingDev/Tickeys"
 website: "https://yingdev.com/projects/tickeys"
 license: "MIT"
 licenseUrl: "https://github.com/yingDev/Tickeys/blob/master/LICENSE"
-download: "https://github.com/yingDev/Tickeys/releases/download/0.5.0/Tickeys-0.5.0-yosemite.dmg"
+download: "https://github.com/yingDev/Tickeys/releases/latest"
 notarized: true
 freeDownload: true
 maintenance: unmaintained

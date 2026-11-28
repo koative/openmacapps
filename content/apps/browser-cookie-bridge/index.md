@@ -10,7 +10,7 @@ repository: "https://github.com/apoorvdarshan/browser-cookie-bridge"
 website: "https://cookiebridge.apoorvdarshan.com"
 license: "MIT"
 licenseUrl: "https://github.com/apoorvdarshan/browser-cookie-bridge/blob/main/LICENSE"
-download: "https://github.com/apoorvdarshan/browser-cookie-bridge/releases/download/v1.5.10/Browser-Cookie-Bridge-arm64.dmg"
+download: "https://github.com/apoorvdarshan/browser-cookie-bridge/releases/latest"
 macos: "13.5"
 arch: both
 notarized: true

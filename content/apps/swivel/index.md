@@ -10,7 +10,7 @@ repository: "https://github.com/jonathanlotan/Swivel"
 website: "https://jonathanlotan.github.io/Swivel/"
 license: "MIT"
 licenseUrl: "https://github.com/jonathanlotan/Swivel/blob/main/LICENSE"
-download: "https://github.com/jonathanlotan/Swivel/releases/latest/download/Swivel.dmg"
+download: "https://github.com/jonathanlotan/Swivel/releases/latest"
 arch: apple-silicon
 notarized: true
 freeDownload: true

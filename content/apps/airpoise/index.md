@@ -11,7 +11,7 @@ repository: "https://github.com/jaskirat1616/AirPoise"
 website: "https://github.com/jaskirat1616/AirPoise"
 license: "MIT"
 licenseUrl: "https://github.com/jaskirat1616/AirPoise/blob/main/LICENSE"
-download: "https://github.com/jaskirat1616/AirPoise/releases/download/v1.0.0/AirPoise-1.0.0.dmg"
+download: "https://github.com/jaskirat1616/AirPoise/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

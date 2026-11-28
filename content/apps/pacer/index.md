@@ -11,7 +11,7 @@ repository: "https://github.com/HMDRAMS-DEV/pacer"
 website: "https://pacer.ramihmd.com"
 license: "MIT"
 licenseUrl: "https://github.com/HMDRAMS-DEV/pacer/blob/main/LICENSE"
-download: "https://github.com/HMDRAMS-DEV/pacer/releases/latest/download/Pacer.dmg"
+download: "https://github.com/HMDRAMS-DEV/pacer/releases/latest"
 macos: "15"
 notarized: true
 freeDownload: true

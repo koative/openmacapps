@@ -11,7 +11,7 @@ repository: "https://github.com/maddylaneeee/ShengJi"
 website: "https://lixinchen.ca/docs/localscribe/"
 license: "MIT"
 licenseUrl: "https://github.com/maddylaneeee/ShengJi/blob/main/LICENSE"
-download: "https://github.com/maddylaneeee/ShengJi/releases/latest/download/LocalScribe-macOS-arm64.dmg"
+download: "https://github.com/maddylaneeee/ShengJi/releases/latest"
 macos: "15.5"
 arch: both
 notarized: false

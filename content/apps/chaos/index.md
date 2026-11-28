@@ -11,7 +11,7 @@ repository: "https://github.com/michaelmjhhhh/Chaos"
 website: "https://github.com/michaelmjhhhh/Chaos"
 license: "MIT"
 licenseUrl: "https://github.com/michaelmjhhhh/Chaos/blob/main/LICENSE"
-download: "https://github.com/michaelmjhhhh/Chaos/releases/latest/download/Chaos.dmg"
+download: "https://github.com/michaelmjhhhh/Chaos/releases/latest"
 macos: "15"
 arch: apple-silicon
 notarized: false

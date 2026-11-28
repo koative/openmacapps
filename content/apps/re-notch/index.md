@@ -10,7 +10,7 @@ repository: "https://github.com/yosaiy/renotch"
 website: "https://github.com/yosaiy/renotch"
 license: "MIT"
 licenseUrl: "https://github.com/yosaiy/renotch/blob/main/LICENSE.md"
-download: "https://github.com/yosaiy/renotch/releases/download/v1.8.0/Re-notch-1.8.0.dmg"
+download: "https://github.com/yosaiy/renotch/releases/latest"
 macos: "13"
 freeDownload: true
 featured: false

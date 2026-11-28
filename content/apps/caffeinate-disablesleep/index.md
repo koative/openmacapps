@@ -12,7 +12,7 @@ repository: "https://github.com/demiaochen/caffeinate-disablesleep"
 website: "https://cnd.demiao.cc"
 license: "MIT"
 licenseUrl: "https://github.com/demiaochen/caffeinate-disablesleep/blob/main/LICENSE"
-download: "https://github.com/demiaochen/caffeinate-disablesleep/releases/download/v1.1.0/caffeinate-disablesleep-1.1.dmg"
+download: "https://github.com/demiaochen/caffeinate-disablesleep/releases/latest"
 macos: "14"
 arch: both
 notarized: true

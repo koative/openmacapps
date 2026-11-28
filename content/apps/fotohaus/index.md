@@ -11,7 +11,7 @@ repository: "https://github.com/aelnagish/Fotohaus"
 website: "https://aelnagish.github.io/Fotohaus/"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/aelnagish/Fotohaus/blob/main/LICENSE"
-download: "https://github.com/aelnagish/Fotohaus/releases/download/v1.0.1/Fotohaus-1.0.1-arm64.dmg"
+download: "https://github.com/aelnagish/Fotohaus/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

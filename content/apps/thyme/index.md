@@ -10,7 +10,7 @@ repository: "https://github.com/joaomoreno/thyme"
 website: "https://joaomoreno.github.io/thyme/"
 license: "MIT"
 licenseUrl: "https://github.com/joaomoreno/thyme/blob/master/LICENSE"
-download: "https://github.com/joaomoreno/thyme/releases/download/0.5.1/Thyme.0.5.1.dmg"
+download: "https://github.com/joaomoreno/thyme/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"

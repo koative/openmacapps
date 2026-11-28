@@ -10,7 +10,7 @@ repository: "https://github.com/halo/LinkLiar"
 website: "https://halo.github.io/LinkLiar/"
 license: "MIT"
 licenseUrl: "https://github.com/halo/LinkLiar/blob/master/LICENSE.txt"
-download: "https://github.com/halo/LinkLiar/releases/download/3.0.3/LinkLiar.app.zip"
+download: "https://github.com/halo/LinkLiar/releases/latest"
 macos: "10.12"
 arch: both
 notarized: false

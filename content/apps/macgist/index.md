@@ -10,7 +10,7 @@ repository: "https://github.com/Bunn/macGist"
 website: "https://github.com/Bunn/macGist"
 license: "MIT"
 licenseUrl: "https://github.com/Bunn/macGist/blob/master/LICENSE"
-download: "https://github.com/Bunn/macGist/releases/download/1.5/macGist.app.zip"
+download: "https://github.com/Bunn/macGist/releases/latest"
 macos: "10.12"
 arch: intel
 notarized: false

@@ -11,7 +11,7 @@ repository: "https://github.com/ksterx/MenubarCC"
 website: "https://github.com/ksterx/MenubarCC"
 license: "MIT"
 licenseUrl: "https://github.com/ksterx/MenubarCC/blob/main/LICENSE"
-download: "https://github.com/ksterx/MenubarCC/releases/download/v2.8.0/MenubarCC-2.8.0.dmg"
+download: "https://github.com/ksterx/MenubarCC/releases/latest"
 macos: "13"
 arch: apple-silicon
 notarized: true

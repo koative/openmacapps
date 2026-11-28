@@ -10,7 +10,7 @@ repository: "https://github.com/vishaltelangre/bindPDF"
 website: "https://github.com/vishaltelangre/bindPDF"
 license: "MIT"
 licenseUrl: "https://github.com/vishaltelangre/bindPDF/blob/master/LICENSE"
-download: "https://github.com/vishaltelangre/bindPDF/releases/download/v1.0.0/bindPDF-1.0.0.dmg"
+download: "https://github.com/vishaltelangre/bindPDF/releases/latest"
 macos: "10.14"
 arch: both
 notarized: false

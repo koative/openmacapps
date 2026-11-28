@@ -11,7 +11,7 @@ repository: "https://github.com/1989v/muxbar"
 website: "https://github.com/1989v/muxbar"
 license: "MIT"
 licenseUrl: "https://github.com/1989v/muxbar/blob/main/LICENSE"
-download: "https://github.com/1989v/muxbar/releases/download/v0.4.2/muxbar-0.4.2.dmg"
+download: "https://github.com/1989v/muxbar/releases/latest"
 macos: "13"
 notarized: false
 freeDownload: true

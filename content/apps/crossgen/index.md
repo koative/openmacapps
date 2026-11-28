@@ -11,7 +11,7 @@ repository: "https://github.com/Bliveren/CrossGen"
 website: "https://www.corgnitor.com/products/crossgen"
 license: "MIT"
 licenseUrl: "https://github.com/Bliveren/CrossGen/blob/main/LICENSE"
-download: "https://github.com/Bliveren/CrossGen/releases/download/v0.3.4/CrossGen-0.3.4-mac-arm64.dmg"
+download: "https://github.com/Bliveren/CrossGen/releases/latest"
 arch: apple-silicon
 notarized: true
 freeDownload: true

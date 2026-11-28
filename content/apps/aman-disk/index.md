@@ -11,7 +11,7 @@ repository: "https://github.com/MidZai/aman_disk"
 website: "https://github.com/MidZai/aman_disk"
 license: "MIT"
 licenseUrl: "https://github.com/MidZai/aman_disk/blob/main/LICENSE"
-download: "https://github.com/MidZai/aman_disk/releases/download/v1.0.1/Aman-Disk-1.0.1.dmg"
+download: "https://github.com/MidZai/aman_disk/releases/latest"
 macos: "14"
 arch: both
 notarized: false

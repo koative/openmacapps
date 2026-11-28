@@ -10,7 +10,7 @@ repository: "https://github.com/sidneys/pb-for-desktop"
 website: "https://sidneys.github.io/pb-for-desktop"
 license: "MIT"
 licenseUrl: "https://github.com/sidneys/pb-for-desktop/blob/master/LICENSE"
-download: "https://github.com/sidneys/pb-for-desktop/releases/download/v11.0.2/pb-for-desktop-11.0.2.dmg"
+download: "https://github.com/sidneys/pb-for-desktop/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"

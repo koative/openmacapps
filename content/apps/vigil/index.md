@@ -11,7 +11,7 @@ repository: "https://github.com/butterlatte-zhang/vigil"
 website: "https://butterlatte-zhang.github.io/vigil/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/butterlatte-zhang/vigil/blob/main/LICENSE"
-download: "https://github.com/butterlatte-zhang/vigil/releases/latest/download/Vigil-macos.dmg"
+download: "https://github.com/butterlatte-zhang/vigil/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: true

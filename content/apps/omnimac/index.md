@@ -11,7 +11,7 @@ repository: "https://github.com/BySergiMM/OmniMac"
 website: "https://bysergimm.github.io/OmniMac/"
 license: "MIT"
 licenseUrl: "https://github.com/BySergiMM/OmniMac/blob/main/LICENSE"
-download: "https://github.com/BySergiMM/OmniMac/releases/download/v0.5.9/OmniMac.pkg"
+download: "https://github.com/BySergiMM/OmniMac/releases/latest"
 macos: "14.2"
 arch: both
 notarized: false

@@ -10,7 +10,7 @@ repository: "https://github.com/tiagomoraes/browbro"
 website: "https://browbro.tiagomoraes.cloud"
 license: "MIT"
 licenseUrl: "https://github.com/tiagomoraes/browbro/blob/develop/LICENSE"
-download: "https://github.com/tiagomoraes/browbro/releases/download/v0.1.7/BrowBro.dmg"
+download: "https://github.com/tiagomoraes/browbro/releases/latest"
 macos: "14"
 notarized: true
 freeDownload: true

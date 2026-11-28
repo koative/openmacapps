@@ -10,7 +10,7 @@ repository: "https://github.com/Blinks44/rebind"
 website: "https://rebind.moduix.dev"
 license: "MIT"
 licenseUrl: "https://github.com/Blinks44/rebind/blob/main/LICENSE"
-download: "https://github.com/Blinks44/rebind/releases/latest/download/Rebind.dmg"
+download: "https://github.com/Blinks44/rebind/releases/latest"
 macos: "15"
 arch: both
 notarized: false

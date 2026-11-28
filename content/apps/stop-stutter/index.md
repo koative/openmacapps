@@ -11,7 +11,7 @@ repository: "https://github.com/burakgon/stop-stutter"
 website: "https://github.com/burakgon/stop-stutter"
 license: "MIT"
 licenseUrl: "https://github.com/burakgon/stop-stutter/blob/main/LICENSE"
-download: "https://github.com/burakgon/stop-stutter/releases/download/v0.1.0/StopStutter-0.1.0-universal.zip"
+download: "https://github.com/burakgon/stop-stutter/releases/latest"
 macos: "14"
 arch: both
 notarized: true

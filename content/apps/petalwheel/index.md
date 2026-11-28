@@ -11,7 +11,7 @@ repository: "https://github.com/TheAlexRay/petalwheel"
 website: "https://github.com/TheAlexRay/petalwheel"
 license: "MIT"
 licenseUrl: "https://github.com/TheAlexRay/petalwheel/blob/main/LICENSE"
-download: "https://github.com/TheAlexRay/petalwheel/releases/download/v1.2.0/Petalwheel-1.2.0.dmg"
+download: "https://github.com/TheAlexRay/petalwheel/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

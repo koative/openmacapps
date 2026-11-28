@@ -11,7 +11,7 @@ repository: "https://github.com/mattiarossini/MinimalClock"
 website: "https://mattiarossini.github.io/MinimalClock/"
 license: "MIT"
 licenseUrl: "https://github.com/mattiarossini/MinimalClock/blob/master/LICENSE"
-download: "https://github.com/mattiarossini/MinimalClock/releases/download/v1.0/MinimalClock.saver.zip"
+download: "https://github.com/mattiarossini/MinimalClock/releases/latest"
 arch: both
 notarized: false
 freeDownload: true

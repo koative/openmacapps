@@ -10,7 +10,7 @@ repository: "https://github.com/runtime-org/runtime"
 website: "https://github.com/runtime-org/runtime"
 license: "MIT"
 licenseUrl: "https://github.com/runtime-org/runtime/blob/main/LICENSE"
-download: "https://github.com/runtime-org/runtime/releases/download/v0.1.1/runtime_latest.dmg"
+download: "https://github.com/runtime-org/runtime/releases/latest"
 macos: "10.13"
 arch: both
 notarized: true

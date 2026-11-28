@@ -13,7 +13,7 @@ repository: "https://github.com/oratis/Markup"
 website: "https://github.com/oratis/Markup"
 license: "MIT"
 licenseUrl: "https://github.com/oratis/Markup/blob/main/LICENSE"
-download: "https://github.com/oratis/Markup/releases/download/v1.1.0/Markup_1.1.0_apple-silicon.dmg"
+download: "https://github.com/oratis/Markup/releases/latest"
 arch: both
 notarized: true
 freeDownload: true

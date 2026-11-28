@@ -13,7 +13,7 @@ repository: "https://github.com/pballada/shinyMac"
 website: "https://github.com/pballada/shinyMac"
 license: "MIT"
 licenseUrl: "https://github.com/pballada/shinyMac/blob/main/LICENSE"
-download: "https://github.com/pballada/shinyMac/releases/download/v0.4.0/ShinyMac-0.4.0.zip"
+download: "https://github.com/pballada/shinyMac/releases/latest"
 macos: "15"
 arch: both
 notarized: true

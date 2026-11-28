@@ -11,7 +11,7 @@ repository: "https://github.com/msvisser/AnnePro-mac"
 website: "https://github.com/msvisser/AnnePro-mac"
 license: "MIT"
 licenseUrl: "https://github.com/msvisser/AnnePro-mac/blob/master/LICENSE"
-download: "https://github.com/msvisser/AnnePro-mac/releases/download/v0.3/AnnePro.app.zip"
+download: "https://github.com/msvisser/AnnePro-mac/releases/latest"
 macos: "10.12"
 arch: both
 notarized: false

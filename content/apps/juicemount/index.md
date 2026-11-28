@@ -11,7 +11,7 @@ repository: "https://github.com/lelanddutcher/juicemount"
 website: "https://juicemount.com"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/lelanddutcher/juicemount/blob/main/LICENSE"
-download: "https://github.com/lelanddutcher/juicemount/releases/download/v0.5.0/JuiceMount.zip"
+download: "https://github.com/lelanddutcher/juicemount/releases/latest"
 macos: "26"
 arch: both
 freeDownload: true

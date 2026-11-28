@@ -11,7 +11,7 @@ repository: "https://github.com/superhumancorp/r2drop"
 website: "https://r2drop.com"
 license: "MIT"
 licenseUrl: "https://github.com/superhumancorp/r2drop/blob/main/LICENSE"
-download: "https://github.com/superhumancorp/r2drop/releases/download/v0.1.1/R2Drop-0.1.1-aarch64.dmg"
+download: "https://github.com/superhumancorp/r2drop/releases/latest"
 macos: "13"
 arch: both
 notarized: false

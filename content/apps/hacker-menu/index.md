@@ -10,7 +10,7 @@ repository: "https://github.com/owenthereal/hacker-menu"
 website: "https://github.com/owenthereal/hacker-menu"
 license: "MIT"
 licenseUrl: "https://github.com/owenthereal/hacker-menu/blob/master/LICENSE"
-download: "https://github.com/owenthereal/hacker-menu/releases/download/v1.1.5/hacker-menu-mac.zip"
+download: "https://github.com/owenthereal/hacker-menu/releases/latest"
 arch: both
 freeDownload: true
 featured: false

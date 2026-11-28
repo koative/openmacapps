@@ -10,7 +10,7 @@ repository: "https://github.com/marsmay/UsageBoard"
 website: "https://usageboard.may.ltd/"
 license: "MIT"
 licenseUrl: "https://github.com/marsmay/UsageBoard/blob/main/LICENSE"
-download: "https://github.com/marsmay/UsageBoard/releases/download/v1.0.13/UsageBoard-1.0.13.zip"
+download: "https://github.com/marsmay/UsageBoard/releases/latest"
 macos: "13"
 freeDownload: true
 featured: false

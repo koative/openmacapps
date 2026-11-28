@@ -10,7 +10,7 @@ repository: "https://github.com/mileswd/mac2imgur"
 website: "https://github.com/mileswd/mac2imgur"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/mileswd/mac2imgur/blob/master/LICENSE"
-download: "https://github.com/mileswd/mac2imgur/releases/download/b226/mac2imgur.zip"
+download: "https://github.com/mileswd/mac2imgur/releases/latest"
 arch: intel
 notarized: true
 freeDownload: true

@@ -11,7 +11,7 @@ repository: "https://github.com/Photon94/NotchOTP"
 website: "https://github.com/Photon94/NotchOTP"
 license: "MIT"
 licenseUrl: "https://github.com/Photon94/NotchOTP/blob/main/LICENSE"
-download: "https://github.com/Photon94/NotchOTP/releases/download/v0.3.1/NotchOTP-v0.3.1-macOS-arm64.dmg"
+download: "https://github.com/Photon94/NotchOTP/releases/latest"
 macos: "13"
 arch: apple-silicon
 notarized: true

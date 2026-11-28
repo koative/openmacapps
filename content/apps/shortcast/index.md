@@ -11,7 +11,7 @@ repository: "https://github.com/mutonby/shortcast"
 website: "https://github.com/mutonby/shortcast"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/mutonby/shortcast/blob/main/LICENSE"
-download: "https://github.com/mutonby/shortcast/releases/download/v1.0.0/Shortcast.dmg"
+download: "https://github.com/mutonby/shortcast/releases/latest"
 macos: "15"
 arch: apple-silicon
 notarized: false

@@ -14,7 +14,7 @@ repository: "https://github.com/beqaabu/Snappy"
 website: "https://beqaabu.github.io/Snappy/"
 license: "MIT"
 licenseUrl: "https://github.com/beqaabu/Snappy/blob/main/LICENSE"
-download: "https://github.com/beqaabu/Snappy/releases/download/v1.4.0/Snappy-1.4.0.zip"
+download: "https://github.com/beqaabu/Snappy/releases/latest"
 macos: "14"
 arch: both
 notarized: false

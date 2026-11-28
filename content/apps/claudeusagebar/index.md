@@ -10,7 +10,7 @@ repository: "https://github.com/Artzainnn/ClaudeUsageBar"
 website: "https://claudeusagebar.com"
 license: "MIT"
 licenseUrl: "https://github.com/Artzainnn/ClaudeUsageBar/blob/main/LICENSE"
-download: "https://github.com/Artzainnn/ClaudeUsageBar/releases/download/v1.3.5/ClaudeUsageBar-Installer.dmg"
+download: "https://github.com/Artzainnn/ClaudeUsageBar/releases/latest"
 macos: "12"
 arch: both
 notarized: true

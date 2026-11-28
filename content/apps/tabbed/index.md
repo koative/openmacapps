@@ -10,7 +10,7 @@ repository: "https://github.com/ZimengXiong/tabbed"
 website: "https://github.com/ZimengXiong/tabbed"
 license: "MIT"
 licenseUrl: "https://github.com/ZimengXiong/tabbed/blob/main/LICENSE"
-download: "https://github.com/ZimengXiong/tabbed/releases/download/v0.1.2/Tabbed.app.zip"
+download: "https://github.com/ZimengXiong/tabbed/releases/latest"
 macos: "14"
 arch: apple-silicon
 freeDownload: true

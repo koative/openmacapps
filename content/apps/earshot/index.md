@@ -11,7 +11,7 @@ repository: "https://github.com/Bouliw/earshot"
 website: "https://github.com/Bouliw/earshot"
 license: "MIT"
 licenseUrl: "https://github.com/Bouliw/earshot/blob/main/LICENSE"
-download: "https://github.com/Bouliw/earshot/releases/latest/download/Earshot.dmg"
+download: "https://github.com/Bouliw/earshot/releases/latest"
 macos: "26"
 arch: apple-silicon
 notarized: false

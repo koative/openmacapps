@@ -11,7 +11,7 @@ repository: "https://github.com/asafofer/perch"
 website: "https://perchapp.dev"
 license: "MIT"
 licenseUrl: "https://github.com/asafofer/perch/blob/main/LICENSE"
-download: "https://github.com/asafofer/perch-releases/releases/latest/download/Perch.dmg"
+download: "https://github.com/asafofer/perch-releases/releases/latest"
 macos: "15"
 arch: apple-silicon
 freeDownload: true

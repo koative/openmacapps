@@ -13,7 +13,7 @@ repository: "https://github.com/chndr-prksh/evoo"
 website: "https://chndr-prksh.github.io/evoo/"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/chndr-prksh/evoo/blob/main/LICENSE"
-download: "https://github.com/chndr-prksh/evoo/releases/latest/download/Evoo.zip"
+download: "https://github.com/chndr-prksh/evoo/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

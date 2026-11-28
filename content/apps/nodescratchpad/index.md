@@ -10,7 +10,7 @@ repository: "https://github.com/vsaravind007/nodeScratchpad"
 website: "https://github.com/vsaravind007/nodeScratchpad"
 license: "MIT"
 licenseUrl: "https://github.com/vsaravind007/nodeScratchpad/blob/master/LICENSE"
-download: "https://github.com/vsaravind007/nodeScratchpad/releases/download/rel-1.1/nodeScratchpad.1.1.dmg"
+download: "https://github.com/vsaravind007/nodeScratchpad/releases/latest"
 macos: "10.11"
 arch: both
 notarized: false

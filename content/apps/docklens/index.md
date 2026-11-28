@@ -10,7 +10,7 @@ repository: "https://github.com/firstfu/DockLens-app"
 website: "https://firstfu.github.io/DockLens-app/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/firstfu/DockLens-app/blob/main/LICENSE"
-download: "https://github.com/firstfu/DockLens-app/releases/download/v1.0.12/DockLens.zip"
+download: "https://github.com/firstfu/DockLens-app/releases/latest"
 macos: "26"
 arch: both
 notarized: false

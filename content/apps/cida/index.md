@@ -10,7 +10,7 @@ repository: "https://github.com/Xuanwo/cida"
 website: "https://cida.xuanwo.io"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/Xuanwo/cida/blob/main/LICENSE"
-download: "https://cida-releases.xuanwo.io/latest/Cida.dmg"
+download: "https://cida.xuanwo.io"
 macos: "15"
 notarized: true
 freeDownload: true

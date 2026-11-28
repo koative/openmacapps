@@ -13,7 +13,7 @@ repository: "https://github.com/coreyhaines31/onhand"
 website: "https://onhandformac.com"
 license: "MIT"
 licenseUrl: "https://github.com/coreyhaines31/onhand/blob/cf/development/LICENSE"
-download: "https://github.com/coreyhaines31/onhand/releases/latest/download/OnHand.zip"
+download: "https://github.com/coreyhaines31/onhand/releases/latest"
 macos: "14"
 arch: both
 notarized: true

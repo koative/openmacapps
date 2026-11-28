@@ -10,7 +10,7 @@ repository: "https://github.com/wr/mojito"
 website: "https://mojito.wells.ee"
 license: "AGPL-3.0"
 licenseUrl: "https://github.com/wr/mojito/blob/main/LICENSE"
-download: "https://github.com/wr/mojito/releases/download/v1.10.1/Mojito.dmg"
+download: "https://github.com/wr/mojito/releases/latest"
 macos: "14"
 freeDownload: true
 featured: false

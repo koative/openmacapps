@@ -11,7 +11,7 @@ website: "https://github.com/ReffWu/softfold"
 license: "MIT"
 licenseNotes: "Copyright (c) 2026 Noveum.ai (Hinge, the project Softfold was forked from) appears in the MIT license file alongside Reff Wu's copyright."
 licenseUrl: "https://github.com/ReffWu/softfold/blob/main/LICENSE"
-download: "https://github.com/ReffWu/softfold/releases/download/v1.19/Softfold.dmg"
+download: "https://github.com/ReffWu/softfold/releases/latest"
 macos: "14"
 notarized: true
 freeDownload: true

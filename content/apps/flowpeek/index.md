@@ -11,7 +11,7 @@ repository: "https://github.com/FlowPeek/flowpeek"
 website: "https://flowpeek.github.io/flowpeek/"
 license: "MIT"
 licenseUrl: "https://github.com/FlowPeek/flowpeek/blob/main/LICENSE"
-download: "https://github.com/FlowPeek/flowpeek/releases/download/v0.27.0/FlowPeek-0.27.0.dmg"
+download: "https://github.com/FlowPeek/flowpeek/releases/latest"
 macos: "14"
 arch: both
 notarized: true

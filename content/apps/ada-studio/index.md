@@ -11,7 +11,7 @@ repository: "https://github.com/AdaEngine/Ada"
 website: "https://adaengine.org"
 license: "MIT"
 licenseUrl: "https://github.com/AdaEngine/Ada/blob/main/LICENSE"
-download: "https://github.com/AdaEngine/Ada/releases/download/editor-v1.0.0-20261013/AdaEngine-1.0.0-20261013-macOS.zip"
+download: "https://github.com/AdaEngine/Ada/releases/latest"
 notarized: true
 freeDownload: true
 featured: false

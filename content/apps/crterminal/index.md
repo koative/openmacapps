@@ -10,7 +10,7 @@ repository: "https://github.com/mbcltd/CRTerminal"
 website: "https://crterm.ai"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/mbcltd/CRTerminal/blob/main/LICENSE"
-download: "https://github.com/mbcltd/CRTerminal/releases/latest/download/CRTerminal.dmg"
+download: "https://github.com/mbcltd/CRTerminal/releases/latest"
 macos: "26"
 notarized: true
 featured: false

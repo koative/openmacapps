@@ -10,7 +10,7 @@ repository: "https://github.com/raphaelhanneken/apple-juice"
 website: "https://github.com/raphaelhanneken/apple-juice"
 license: "MIT"
 licenseUrl: "https://github.com/raphaelhanneken/apple-juice/blob/master/LICENSE"
-download: "https://github.com/raphaelhanneken/apple-juice/releases/download/2020.12.0/Apple.Juice.dmg"
+download: "https://github.com/raphaelhanneken/apple-juice/releases/latest"
 notarized: false
 freeDownload: true
 featured: false

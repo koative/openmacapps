@@ -10,7 +10,7 @@ repository: "https://github.com/Manan-Santoki/OpenShelf"
 website: "https://openshelf.space"
 license: "MIT"
 licenseUrl: "https://github.com/Manan-Santoki/OpenShelf/blob/main/LICENSE"
-download: "https://github.com/Manan-Santoki/OpenShelf/releases/download/v1.9.0/OpenShelf-1.9.0.dmg"
+download: "https://github.com/Manan-Santoki/OpenShelf/releases/latest"
 macos: "14"
 arch: both
 notarized: false

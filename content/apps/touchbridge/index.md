@@ -10,7 +10,7 @@ repository: "https://github.com/HMAKT99/UnTouchID"
 website: "https://hmakt99.github.io/UnTouchID/"
 license: "MIT"
 licenseUrl: "https://github.com/HMAKT99/UnTouchID/blob/main/LICENSE"
-download: "https://github.com/HMAKT99/UnTouchID/releases/download/v2.0.1/TouchBridge-2.0.1.dmg"
+download: "https://github.com/HMAKT99/UnTouchID/releases/latest"
 macos: "13"
 arch: apple-silicon
 notarized: false

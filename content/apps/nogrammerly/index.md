@@ -11,7 +11,7 @@ repository: "https://github.com/gaurabh-pei/nogrammerly"
 website: "https://github.com/gaurabh-pei/nogrammerly"
 license: "MIT"
 licenseUrl: "https://github.com/gaurabh-pei/nogrammerly/blob/main/LICENSE"
-download: "https://github.com/gaurabh-pei/nogrammerly/releases/latest/download/Nogrammerly-Installer.dmg"
+download: "https://github.com/gaurabh-pei/nogrammerly/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

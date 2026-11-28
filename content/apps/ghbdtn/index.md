@@ -11,7 +11,7 @@ repository: "https://github.com/achubnet/Ghbdtn"
 website: "https://github.com/achubnet/Ghbdtn"
 license: "MIT"
 licenseUrl: "https://github.com/achubnet/Ghbdtn/blob/main/LICENSE"
-download: "https://github.com/achubnet/Ghbdtn/releases/download/v1.1/Ghbdtn-1.1.dmg"
+download: "https://github.com/achubnet/Ghbdtn/releases/latest"
 macos: "13"
 notarized: false
 freeDownload: true

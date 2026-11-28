@@ -13,7 +13,7 @@ repository: "https://github.com/maxmilian/markout"
 website: "https://github.com/maxmilian/markout"
 license: "MIT"
 licenseUrl: "https://github.com/maxmilian/markout/blob/main/LICENSE"
-download: "https://github.com/maxmilian/markout/releases/download/v0.3.0/Markout-v0.3.0.dmg"
+download: "https://github.com/maxmilian/markout/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

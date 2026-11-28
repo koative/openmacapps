@@ -15,7 +15,7 @@ repository: "https://github.com/Kernel-Hunter/boost"
 website: "https://kernel-hunter.github.io/boost/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/Kernel-Hunter/boost/blob/main/LICENSE"
-download: "https://github.com/Kernel-Hunter/boost/releases/download/v1.5.0/Boost.zip"
+download: "https://github.com/Kernel-Hunter/boost/releases/latest"
 macos: "14"
 arch: both
 notarized: false

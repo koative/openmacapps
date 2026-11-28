@@ -10,7 +10,7 @@ repository: "https://github.com/aoyamashou/UUyc-companion"
 website: "https://github.com/aoyamashou/UUyc-companion"
 license: "MIT"
 licenseUrl: "https://github.com/aoyamashou/UUyc-companion/blob/master/LICENSE"
-download: "https://github.com/aoyamashou/UUyc-companion/releases/download/v1.1.3/UUyc-companion-1.1.3.zip"
+download: "https://github.com/aoyamashou/UUyc-companion/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

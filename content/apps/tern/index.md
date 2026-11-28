@@ -13,7 +13,7 @@ repository: "https://github.com/your-moon/tern"
 website: "https://tern.carrot-soft.tech"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/your-moon/tern/blob/main/LICENSE"
-download: "https://github.com/your-moon/tern/releases/download/v0.1.3/tern-0.1.3-macos-arm64.dmg"
+download: "https://github.com/your-moon/tern/releases/latest"
 macos: "11"
 arch: apple-silicon
 notarized: true

@@ -10,7 +10,7 @@ repository: "https://github.com/Feng6611/mac-command-reopen"
 website: "https://commandreopen.com"
 license: "MIT"
 licenseUrl: "https://github.com/Feng6611/mac-command-reopen/blob/main/LICENSE"
-download: "https://github.com/Feng6611/mac-command-reopen/releases/download/1.2.1/Command.Reopen.zip"
+download: "https://github.com/Feng6611/mac-command-reopen/releases/latest"
 macos: "13"
 notarized: true
 freeDownload: true

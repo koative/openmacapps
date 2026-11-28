@@ -13,7 +13,7 @@ repository: "https://github.com/joeystdio/GhostMouse"
 website: "https://joeystdio.github.io/GhostMouse/"
 license: "MIT"
 licenseUrl: "https://github.com/joeystdio/GhostMouse/blob/main/LICENSE"
-download: "https://github.com/joeystdio/GhostMouse/releases/latest/download/GhostMouse.dmg"
+download: "https://github.com/joeystdio/GhostMouse/releases/latest"
 macos: "14"
 arch: both
 notarized: false

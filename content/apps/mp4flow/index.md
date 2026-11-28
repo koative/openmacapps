@@ -11,7 +11,7 @@ repository: "https://github.com/ixiehao/MP4Flow"
 website: "https://ixiehao.github.io/MP4Flow/"
 license: "MIT"
 licenseUrl: "https://github.com/ixiehao/MP4Flow/blob/main/LICENSE"
-download: "https://github.com/ixiehao/MP4Flow/releases/download/v1.5.0/MP4Flow-1.5.0.dmg"
+download: "https://github.com/ixiehao/MP4Flow/releases/latest"
 macos: "13"
 arch: both
 notarized: false

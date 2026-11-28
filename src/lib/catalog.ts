@@ -135,7 +135,15 @@ export const appSchema = z
     maintenance: z.enum(['unmaintained']).optional(),
     maintenanceNote: z.string().trim().min(10).optional(),
     licenseUrl: httpsUrl,
-    download: httpsUrl,
+    // A page readers land on (release or download page), never a file that starts downloading on click.
+    download: httpsUrl.refine((value) => {
+      const { hostname, pathname } = new URL(value);
+      return !(
+        pathname.includes('/releases/download/') ||
+        hostname === 'raw.githubusercontent.com' ||
+        (!pathname.includes('/blob/') && /\.(?:dmg|pkg|zip|tar\.gz|tgz|tar\.xz|tar\.zst|saver|app)$/i.test(pathname))
+      );
+    }, 'Link to the release or download page, not to a file: use https://github.com/<owner>/<repo>/releases/latest for GitHub releases'),
     // Requirements of the current official download, as checked in the bundle or stated upstream; omit when unknown.
     macos: z
       .string()

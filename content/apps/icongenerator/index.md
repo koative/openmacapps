@@ -10,7 +10,7 @@ repository: "https://github.com/onmyway133/IconGenerator"
 website: "https://github.com/onmyway133/IconGenerator"
 license: "MIT"
 licenseUrl: "https://github.com/onmyway133/IconGenerator/blob/master/LICENSE.md"
-download: "https://github.com/onmyway133/IconGenerator/releases/download/1.2.0/IconGenerator.zip"
+download: "https://github.com/onmyway133/IconGenerator/releases/latest"
 macos: "10.9"
 arch: both
 freeDownload: true

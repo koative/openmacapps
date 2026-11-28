@@ -10,7 +10,7 @@ repository: "https://github.com/XInTheDark/TimeScrollApp"
 website: "https://timescroll.muzhen.org/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/XInTheDark/TimeScrollApp/blob/main/LICENSE"
-download: "https://github.com/XInTheDark/TimeScrollApp/releases/download/v2.2.1/TimeScroll-2.2.1.zip"
+download: "https://github.com/XInTheDark/TimeScrollApp/releases/latest"
 macos: "14"
 arch: both
 freeDownload: true

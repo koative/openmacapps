@@ -13,7 +13,7 @@ repository: "https://github.com/znat/parrotflow"
 website: "https://parrotflow.io"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/znat/parrotflow/blob/main/LICENSE"
-download: "https://github.com/znat/parrotflow/releases/download/v0.18.0/ParrotFlow.zip"
+download: "https://github.com/znat/parrotflow/releases/latest"
 macos: "15"
 arch: apple-silicon
 notarized: true

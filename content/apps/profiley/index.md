@@ -10,7 +10,7 @@ repository: "https://github.com/kamal0808/profiley"
 website: "https://profiley.topc.social"
 license: "MIT"
 licenseUrl: "https://github.com/kamal0808/profiley/blob/main/LICENSE"
-download: "https://github.com/kamal0808/profiley/releases/latest/download/Profiley.zip"
+download: "https://github.com/kamal0808/profiley/releases/latest"
 macos: "12"
 notarized: false
 freeDownload: true

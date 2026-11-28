@@ -11,7 +11,7 @@ repository: "https://github.com/KyrocEU/bookland"
 website: "https://kyroceu.github.io/bookland/"
 license: "MIT"
 licenseUrl: "https://github.com/KyrocEU/bookland/blob/main/LICENSE"
-download: "https://github.com/KyrocEU/bookland/releases/download/v0.1.4/Bookland-0.1.4-macOS-26.0.zip"
+download: "https://github.com/KyrocEU/bookland/releases/latest"
 freeDownload: true
 macos: "26"
 arch: apple-silicon

@@ -11,7 +11,7 @@ repository: "https://github.com/usebrb/brb"
 website: "https://usebrb.github.io"
 license: "MIT"
 licenseUrl: "https://github.com/usebrb/brb/blob/main/LICENSE"
-download: "https://github.com/usebrb/brb/releases/latest/download/brb.app.zip"
+download: "https://github.com/usebrb/brb/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

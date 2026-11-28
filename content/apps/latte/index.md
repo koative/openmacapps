@@ -13,7 +13,7 @@ repository: "https://github.com/arinltte/latte"
 website: "https://github.com/arinltte/latte"
 license: "MIT"
 licenseUrl: "https://github.com/arinltte/latte/blob/main/LICENSE"
-download: "https://github.com/arinltte/latte/releases/download/v0.3.1/latte-macOS-v031.dmg"
+download: "https://github.com/arinltte/latte/releases/latest"
 macos: "14"
 arch: both
 notarized: false

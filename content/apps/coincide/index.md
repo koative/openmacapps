@@ -10,7 +10,7 @@ repository: "https://github.com/apoorvdarshan/coincide"
 website: "https://coincide.dev"
 license: "MIT"
 licenseUrl: "https://github.com/apoorvdarshan/coincide/blob/main/LICENSE"
-download: "https://github.com/apoorvdarshan/coincide/releases/latest/download/Coincide.dmg"
+download: "https://github.com/apoorvdarshan/coincide-archived/releases/latest"
 macos: "26"
 arch: both
 notarized: true

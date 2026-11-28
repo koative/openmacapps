@@ -10,7 +10,7 @@ repository: "https://github.com/echosoar/openmac"
 website: "https://github.com/echosoar/openmac"
 license: "MIT"
 licenseUrl: "https://github.com/echosoar/openmac/blob/main/LICENSE"
-download: "https://github.com/echosoar/openmac/releases/download/v0.4/openmac-0.4.zip"
+download: "https://github.com/echosoar/openmac/releases/latest"
 macos: "15"
 freeDownload: true
 featured: false

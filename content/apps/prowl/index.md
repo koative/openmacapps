@@ -13,7 +13,7 @@ license: "FSL-1.1-ALv2"
 sourceAvailability: "source-available"
 licenseNotes: "FSL-1.1-ALv2: you may use, change and redistribute Prowl for any purpose except a Competing Use, meaning a commercial product or service that substitutes for Prowl or offers substantially similar functionality. Each release becomes available under the Apache-2.0 license two years after it is published. No trademark rights are granted."
 licenseUrl: "https://github.com/onevcat/Prowl/blob/main/LICENSE"
-download: "https://github.com/onevcat/Prowl/releases/latest/download/Prowl.dmg"
+download: "https://github.com/onevcat/Prowl/releases/latest"
 macos: "26"
 notarized: true
 featured: false

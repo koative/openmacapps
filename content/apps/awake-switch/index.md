@@ -12,7 +12,7 @@ repository: "https://github.com/xiaozi/awake-app"
 website: "https://github.com/xiaozi/awake-app"
 license: "MIT"
 licenseUrl: "https://github.com/xiaozi/awake-app/blob/master/LICENSE"
-download: "https://github.com/xiaozi/awake-app/releases/download/1.5.2/Awake.app.zip"
+download: "https://github.com/xiaozi/awake-app/releases/latest"
 macos: "10.10"
 arch: both
 notarized: false

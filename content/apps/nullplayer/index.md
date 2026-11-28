@@ -10,7 +10,7 @@ repository: "https://github.com/ad-repo/nullplayer"
 website: "https://nullplayer.fyi"
 license: "GPL-3.0-only"
 licenseUrl: "https://github.com/ad-repo/nullplayer/blob/main/LICENSE"
-download: "https://github.com/ad-repo/nullplayer/releases/latest/download/NullPlayer.dmg"
+download: "https://github.com/ad-repo/nullplayer/releases/latest"
 macos: "14"
 notarized: true
 freeDownload: true

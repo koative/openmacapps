@@ -10,7 +10,7 @@ repository: "https://github.com/jpadilla/redisapp"
 website: "https://github.com/jpadilla/redisapp"
 license: "MIT"
 licenseUrl: "https://github.com/jpadilla/redisapp/blob/master/LICENSE"
-download: "https://github.com/jpadilla/redisapp/releases/download/4.0.2-build.1/Redis.zip"
+download: "https://github.com/jpadilla/redisapp/releases/latest"
 macos: "10.10"
 arch: both
 notarized: true

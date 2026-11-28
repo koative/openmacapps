@@ -11,7 +11,7 @@ repository: "https://github.com/kykim79/Cluxo"
 website: "https://github.com/kykim79/Cluxo"
 license: "MIT"
 licenseUrl: "https://github.com/kykim79/Cluxo/blob/main/LICENSE"
-download: "https://github.com/kykim79/Cluxo/releases/download/v1.5.1/Cluxo.zip"
+download: "https://github.com/kykim79/Cluxo/releases/latest"
 macos: "13"
 arch: both
 notarized: false

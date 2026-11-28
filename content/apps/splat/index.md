@@ -13,7 +13,7 @@ repository: "https://github.com/sventmueller/splat"
 website: "https://github.com/sventmueller/splat"
 license: "Apache-2.0 OR MIT"
 licenseUrl: "https://github.com/sventmueller/splat/blob/main/LICENSE-APACHE"
-download: "https://raw.githubusercontent.com/sventmueller/splat/main/dist/Splat-1.0.8.dmg"
+download: "https://github.com/sventmueller/splat/releases/latest"
 macos: "14"
 arch: both
 notarized: true

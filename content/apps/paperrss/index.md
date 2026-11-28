@@ -13,7 +13,7 @@ repository: "https://github.com/ohmyangboy/PaperRss"
 website: "https://rss.1leaf.cc"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/ohmyangboy/PaperRss/blob/main/LICENSE"
-download: "https://github.com/ohmyangboy/PaperRss/releases/download/v1.5.2/PaperRss-v1.5.2.dmg"
+download: "https://github.com/ohmyangboy/PaperRss/releases/latest"
 macos: "14"
 arch: both
 notarized: true

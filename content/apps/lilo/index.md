@@ -12,7 +12,7 @@ repository: "https://github.com/Alexays/Lilo"
 website: "https://getlilo.app"
 license: "MIT"
 licenseUrl: "https://github.com/Alexays/Lilo/blob/main/LICENSE"
-download: "https://github.com/Alexays/Lilo/releases/download/v0.16.1/Lilo.dmg"
+download: "https://github.com/Alexays/Lilo/releases/latest"
 macos: "26"
 freeDownload: true
 featured: false

@@ -10,7 +10,7 @@ repository: "https://github.com/alterhq/openpets"
 website: "https://openpets.sh"
 license: "MIT"
 licenseUrl: "https://github.com/alterhq/openpets/blob/main/LICENSE"
-download: "https://github.com/alterhq/openpets/releases/download/v0.7.2/OpenPets-0.7.2.dmg"
+download: "https://github.com/alterhq/openpets/releases/latest"
 macos: "14"
 freeDownload: true
 featured: false

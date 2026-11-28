@@ -10,7 +10,7 @@ repository: "https://github.com/zinc75/JackMate"
 website: "https://jackmate.app"
 license: "MIT"
 licenseUrl: "https://github.com/zinc75/JackMate/blob/main/LICENSE"
-download: "https://github.com/zinc75/JackMate/releases/download/v2.1.1/JackMate-2.1.1-Installer.dmg"
+download: "https://github.com/zinc75/JackMate/releases/latest"
 macos: "15"
 arch: both
 notarized: true

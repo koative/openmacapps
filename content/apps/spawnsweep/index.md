@@ -11,7 +11,7 @@ repository: "https://github.com/samirmaikap/spawnsweep"
 website: "https://samirmaikap.github.io/spawnsweep/"
 license: "MIT"
 licenseUrl: "https://github.com/samirmaikap/spawnsweep/blob/main/LICENSE"
-download: "https://github.com/samirmaikap/spawnsweep/releases/download/v0.2.3/SpawnSweep.zip"
+download: "https://github.com/samirmaikap/spawnsweep/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

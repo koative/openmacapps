@@ -13,7 +13,7 @@ repository: "https://github.com/dufu1991/foldgit"
 website: "https://foldgit.com"
 license: "MIT"
 licenseUrl: "https://github.com/dufu1991/foldgit/blob/main/LICENSE"
-download: "https://github.com/dufu1991/foldgit/releases/download/v0.5.0/FoldGit-macOS-arm64.dmg"
+download: "https://github.com/dufu1991/foldgit/releases/latest"
 macos: "26"
 arch: apple-silicon
 notarized: false

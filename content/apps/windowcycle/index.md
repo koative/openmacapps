@@ -11,7 +11,7 @@ repository: "https://github.com/WhiteMinds/window-cycle"
 website: "https://github.com/WhiteMinds/window-cycle"
 license: "MIT"
 licenseUrl: "https://github.com/WhiteMinds/window-cycle/blob/main/LICENSE"
-download: "https://github.com/WhiteMinds/window-cycle/releases/download/v0.2.0/WindowCycle-0.2.0.dmg"
+download: "https://github.com/WhiteMinds/window-cycle/releases/latest"
 macos: "14"
 arch: apple-silicon
 notarized: false

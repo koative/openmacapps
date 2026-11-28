@@ -12,7 +12,7 @@ repository: "https://github.com/Shabang-Systems/Condution"
 website: "https://www.condution.com"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/Shabang-Systems/Condution/blob/beta-v1.2.0/LICENSE"
-download: "https://github.com/Shabang-Systems/Condution/releases/download/v1.2.1/Condution-1.2.1.dmg"
+download: "https://github.com/Shabang-Systems/Condution/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"

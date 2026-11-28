@@ -11,7 +11,7 @@ repository: "https://github.com/justadityaraj/folderglass"
 website: "https://dev.adityarajsingh.com/folderglass/"
 license: "MIT"
 licenseUrl: "https://github.com/justadityaraj/folderglass/blob/main/LICENSE"
-download: "https://github.com/justadityaraj/folderglass/releases/download/v0.3.0/Folderglass.dmg"
+download: "https://github.com/justadityaraj/folderglass/releases/latest"
 macos: "14"
 arch: both
 notarized: true

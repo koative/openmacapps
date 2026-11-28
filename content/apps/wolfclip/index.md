@@ -12,7 +12,7 @@ repository: "https://github.com/RakushkaTOP/wolfclip"
 website: "https://rakushkatop.github.io/wolfclip/"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/RakushkaTOP/wolfclip/blob/main/LICENSE"
-download: "https://github.com/RakushkaTOP/wolfclip/releases/latest/download/WolfClip-macOS.zip"
+download: "https://github.com/RakushkaTOP/wolfclip/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

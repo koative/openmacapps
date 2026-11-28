@@ -11,7 +11,7 @@ repository: "https://github.com/PerfectoWeb/Gibson"
 website: "https://perfecto-web.com"
 license: "MIT"
 licenseUrl: "https://github.com/PerfectoWeb/Gibson/blob/main/LICENSE"
-download: "https://github.com/PerfectoWeb/Gibson/releases/latest/download/Gibson.saver.zip"
+download: "https://github.com/PerfectoWeb/Gibson/releases/latest"
 macos: "14"
 arch: both
 notarized: true

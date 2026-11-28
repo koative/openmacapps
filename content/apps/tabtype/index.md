@@ -10,7 +10,7 @@ repository: "https://github.com/nilava/TabType"
 website: "https://github.com/nilava/TabType"
 license: "MIT"
 licenseUrl: "https://github.com/nilava/TabType/blob/main/LICENSE"
-download: "https://github.com/nilava/TabType/releases/download/v2.1.0/TabType-2.1.0.dmg"
+download: "https://github.com/nilava/TabType/releases/tag/v2.1.0"
 macos: "14"
 arch: apple-silicon
 notarized: false

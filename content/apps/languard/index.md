@@ -11,7 +11,7 @@ repository: "https://github.com/roypadina/LanGuard"
 website: "https://apps.roypadina.synology.me/apps/languard/"
 license: "MIT"
 licenseUrl: "https://github.com/roypadina/LanGuard/blob/main/LICENSE"
-download: "https://github.com/roypadina/LanGuard/releases/download/v1.3.2/LanGuard.zip"
+download: "https://github.com/roypadina/LanGuard/releases/latest"
 macos: "14"
 arch: both
 notarized: false

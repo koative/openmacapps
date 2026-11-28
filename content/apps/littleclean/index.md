@@ -10,7 +10,7 @@ repository: "https://github.com/leibnizli/LittleClean"
 website: "https://arayofsunshine.dev/littleclean"
 license: "MIT"
 licenseUrl: "https://github.com/leibnizli/LittleClean/blob/main/LICENSE"
-download: "https://github.com/leibnizli/LittleClean/releases/download/1.9.1/LittleClean.zip"
+download: "https://github.com/leibnizli/LittleClean/releases/latest"
 macos: "14"
 freeDownload: true
 featured: false

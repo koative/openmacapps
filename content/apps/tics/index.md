@@ -10,7 +10,7 @@ repository: "https://github.com/yestoall/tics"
 website: "https://www.yestoall.com/tics/en"
 license: "MIT"
 licenseUrl: "https://github.com/yestoall/tics/blob/main/LICENSE"
-download: "https://github.com/yestoall/tics/releases/latest/download/TICS.dmg"
+download: "https://github.com/yestoall/tics/releases/latest"
 macos: "14"
 arch: both
 freeDownload: true

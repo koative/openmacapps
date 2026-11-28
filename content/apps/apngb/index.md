@@ -10,7 +10,7 @@ repository: "https://github.com/shgodoroja/APNGb"
 website: "https://github.com/shgodoroja/APNGb"
 license: "MIT AND Zlib"
 licenseUrl: "https://github.com/shgodoroja/APNGb/blob/master/LICENSE"
-download: "https://github.com/shgodoroja/APNGb/releases/download/v2.0.1/APNGb-v2.0.1.app.zip"
+download: "https://github.com/shgodoroja/APNGb/releases/latest"
 macos: "10.11"
 arch: intel
 notarized: false

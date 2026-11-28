@@ -11,7 +11,7 @@ repository: "https://github.com/gshipman223/IconCraft"
 website: "https://iconcraft.co"
 license: "MIT"
 licenseUrl: "https://github.com/gshipman223/IconCraft/blob/main/LICENSE"
-download: "https://github.com/gshipman223/IconCraft/releases/download/v0.14.1/IconCraft-Mac-0.14.1.dmg"
+download: "https://github.com/gshipman223/IconCraft/releases/latest"
 macos: "13"
 arch: both
 notarized: true

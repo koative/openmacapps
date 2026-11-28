@@ -11,7 +11,7 @@ repository: "https://github.com/Lakr233/Sentry"
 website: "https://github.com/Lakr233/Sentry"
 license: "MIT"
 licenseUrl: "https://github.com/Lakr233/Sentry/blob/main/LICENSE"
-download: "https://github.com/Lakr233/Sentry/releases/download/1.3.13/Sentry-v1.3.13.zip"
+download: "https://github.com/Lakr233/Sentry/releases/latest"
 macos: "13"
 notarized: true
 featured: false

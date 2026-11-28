@@ -12,7 +12,7 @@ repository: "https://github.com/nandieling/OmniPlay"
 website: "https://github.com/nandieling/OmniPlay"
 license: "AGPL-3.0"
 licenseUrl: "https://github.com/nandieling/OmniPlay/blob/main/LICENSE"
-download: "https://github.com/nandieling/OmniPlay/releases/download/1.10/OmniPlay-1.10-mac-arm64.dmg"
+download: "https://github.com/nandieling/OmniPlay/releases/latest"
 macos: "14"
 arch: both
 freeDownload: true

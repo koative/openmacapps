@@ -11,7 +11,7 @@ repository: "https://github.com/MoizAhmedd/betterairdrop"
 website: "https://betterairdrop.com"
 license: "MIT"
 licenseUrl: "https://github.com/MoizAhmedd/betterairdrop/blob/main/LICENSE"
-download: "https://github.com/MoizAhmedd/betterairdrop/releases/latest/download/BetterAirdrop.zip"
+download: "https://github.com/MoizAhmedd/betterairdrop/releases/latest"
 macos: "26"
 notarized: false
 freeDownload: true

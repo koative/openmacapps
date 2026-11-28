@@ -10,7 +10,7 @@ repository: "https://github.com/cristibaluta/Imagin-Raw"
 website: "https://github.com/cristibaluta/Imagin-Raw"
 license: "MIT"
 licenseUrl: "https://github.com/cristibaluta/Imagin-Raw/blob/main/LICENSE"
-download: "https://github.com/cristibaluta/Imagin-Raw/releases/download/v1.1.1/Imagin.Raw.zip"
+download: "https://github.com/cristibaluta/Imagin-Raw/releases/latest"
 macos: "14.6"
 arch: both
 notarized: true

@@ -10,7 +10,7 @@ repository: "https://github.com/varie-ai/convoker"
 website: "https://github.com/varie-ai/convoker"
 license: "MIT"
 licenseUrl: "https://github.com/varie-ai/convoker/blob/main/LICENSE"
-download: "https://github.com/varie-ai/convoker/releases/download/v0.5.0/Convoker-0.5.0.dmg"
+download: "https://github.com/varie-ai/convoker/releases/latest"
 macos: "14"
 arch: both
 featured: false

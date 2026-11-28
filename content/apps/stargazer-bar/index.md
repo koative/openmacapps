@@ -11,7 +11,7 @@ repository: "https://github.com/jazzyalex/stargazer-bar"
 website: "https://jazzyalex.github.io/stargazer-bar/"
 license: "BSD-3-Clause"
 licenseUrl: "https://github.com/jazzyalex/stargazer-bar/blob/main/LICENSE"
-download: "https://github.com/jazzyalex/stargazer-bar/releases/download/v0.7.1/Stargazer-Bar-0.7.1.dmg"
+download: "https://github.com/jazzyalex/stargazer-bar/releases/latest"
 arch: apple-silicon
 notarized: true
 freeDownload: true

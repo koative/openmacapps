@@ -11,7 +11,7 @@ repository: "https://github.com/kotuke/lumilo"
 website: "https://github.com/kotuke/lumilo"
 license: "MIT"
 licenseUrl: "https://github.com/kotuke/lumilo/blob/main/LICENSE"
-download: "https://github.com/kotuke/lumilo/releases/download/v0.4.2/Lumilo.0.4.2.arm64.dmg"
+download: "https://github.com/kotuke/lumilo/releases/latest"
 macos: "12"
 notarized: true
 freeDownload: true

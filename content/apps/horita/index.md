@@ -10,7 +10,7 @@ repository: "https://github.com/cordwainersmith/horita"
 website: "https://horita.app"
 license: "MIT"
 licenseUrl: "https://github.com/cordwainersmith/horita/blob/main/LICENSE"
-download: "https://github.com/cordwainersmith/horita/releases/download/v0.2.0/Horita.dmg"
+download: "https://github.com/cordwainersmith/horita/releases/latest"
 macos: "14"
 notarized: true
 freeDownload: true

@@ -11,7 +11,7 @@ repository: "https://github.com/stanczykwyatt/show-desktop"
 website: "https://stanczykwyatt.github.io/show-desktop/"
 license: "MIT"
 licenseUrl: "https://github.com/stanczykwyatt/show-desktop/blob/main/LICENSE"
-download: "https://github.com/stanczykwyatt/show-desktop/releases/latest/download/Show-Desktop.zip"
+download: "https://github.com/stanczykwyatt/show-desktop/releases/latest"
 macos: "14"
 arch: both
 notarized: false

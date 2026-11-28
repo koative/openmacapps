@@ -10,7 +10,7 @@ repository: "https://github.com/jordan-edai/codex-reset-watcher"
 website: "https://github.com/jordan-edai/codex-reset-watcher"
 license: "MIT"
 licenseUrl: "https://github.com/jordan-edai/codex-reset-watcher/blob/main/LICENSE"
-download: "https://github.com/jordan-edai/codex-reset-watcher/releases/download/v0.4.4/Codex.Reset.Watcher.v0.4.4.zip"
+download: "https://github.com/jordan-edai/codex-reset-watcher/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

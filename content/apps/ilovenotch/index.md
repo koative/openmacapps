@@ -11,7 +11,7 @@ repository: "https://github.com/niyamvora/ILoveNotch"
 website: "https://niyamvora.github.io/ILoveNotch/"
 license: "MIT"
 licenseUrl: "https://github.com/niyamvora/ILoveNotch/blob/main/LICENSE"
-download: "https://github.com/niyamvora/ILoveNotch/releases/download/v1.5.0/ILoveNotch.dmg"
+download: "https://github.com/niyamvora/ILoveNotch/releases/latest"
 macos: "14.6"
 freeDownload: true
 featured: false

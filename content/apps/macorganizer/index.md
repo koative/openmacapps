@@ -10,7 +10,7 @@ repository: "https://github.com/shubhambatra3019/macOrganizer"
 website: "https://github.com/shubhambatra3019/macOrganizer"
 license: "MIT"
 licenseUrl: "https://github.com/shubhambatra3019/macOrganizer/blob/master/LICENSE.md"
-download: "https://github.com/shubhambatra3019/macOrganizer/releases/download/v1.0/macOrganizer.zip"
+download: "https://github.com/shubhambatra3019/macOrganizer/releases/latest"
 macos: "10.13"
 arch: both
 notarized: false

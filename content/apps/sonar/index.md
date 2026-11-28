@@ -11,7 +11,7 @@ repository: "https://github.com/can4hou6joeng4/Sonar"
 website: "https://github.com/can4hou6joeng4/Sonar"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/can4hou6joeng4/Sonar/blob/main/LICENSE"
-download: "https://github.com/can4hou6joeng4/Sonar/releases/download/v1.0.1/SonarMac.dmg"
+download: "https://github.com/can4hou6joeng4/Sonar/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

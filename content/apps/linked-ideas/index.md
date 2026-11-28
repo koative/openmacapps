@@ -10,7 +10,7 @@ repository: "https://github.com/fespinoza/LinkedIdeas"
 website: "https://github.com/fespinoza/LinkedIdeas"
 license: "MIT"
 licenseUrl: "https://github.com/fespinoza/LinkedIdeas/blob/master/LICENSE"
-download: "https://github.com/fespinoza/LinkedIdeas/releases/download/v0.6.6/LinkedIdeas.app.zip"
+download: "https://github.com/fespinoza/LinkedIdeas/releases/latest"
 macos: "10.11"
 arch: intel
 notarized: false

@@ -10,7 +10,7 @@ repository: "https://github.com/Aybavs/KV-Studio"
 website: "https://github.com/Aybavs/KV-Studio"
 license: "MIT"
 licenseUrl: "https://github.com/Aybavs/KV-Studio/blob/main/LICENSE"
-download: "https://github.com/Aybavs/KV-Studio/releases/latest/download/KVStudio.dmg"
+download: "https://github.com/Aybavs/KV-Studio/releases/latest"
 macos: "14"
 notarized: true
 freeDownload: true

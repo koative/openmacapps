@@ -13,7 +13,7 @@ repository: "https://github.com/CorvidLabs/MacNTop"
 website: "https://github.com/CorvidLabs/MacNTop"
 license: "MIT"
 licenseUrl: "https://github.com/CorvidLabs/MacNTop/blob/main/LICENSE"
-download: "https://github.com/CorvidLabs/MacNTop/releases/download/0.1.0/MacNTop-0.1.0.zip"
+download: "https://github.com/CorvidLabs/MacNTop/releases/latest"
 macos: "14"
 notarized: true
 freeDownload: true

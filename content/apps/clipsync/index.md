@@ -11,7 +11,7 @@ repository: "https://github.com/WinShell-Bhanu/Clipsync"
 website: "https://github.com/WinShell-Bhanu/Clipsync"
 license: "MIT"
 licenseUrl: "https://github.com/WinShell-Bhanu/Clipsync/blob/main/LICENSE"
-download: "https://github.com/WinShell-Bhanu/Clipsync/releases/download/v3.0.0/ClipSync.v3.0.0.zip"
+download: "https://github.com/WinShell-Bhanu/Clipsync/releases/latest"
 macos: "14.6"
 notarized: false
 freeDownload: true

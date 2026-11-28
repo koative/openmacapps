@@ -10,7 +10,7 @@ repository: "https://github.com/zeetabit/Hertzwise"
 website: "https://zeetabit.github.io/Hertzwise/"
 license: "MIT"
 licenseUrl: "https://github.com/zeetabit/Hertzwise/blob/main/LICENSE"
-download: "https://github.com/zeetabit/Hertzwise/releases/download/v1.0.3/Hertzwise-1.0.3.dmg"
+download: "https://github.com/zeetabit/Hertzwise/releases/latest"
 macos: "15"
 notarized: false
 freeDownload: true

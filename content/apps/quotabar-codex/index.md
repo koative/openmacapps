@@ -11,7 +11,7 @@ repository: "https://github.com/RoketrP/QuotaBar"
 website: "https://roketrp.github.io/QuotaBar/"
 license: "MIT"
 licenseUrl: "https://github.com/RoketrP/QuotaBar/blob/main/LICENSE"
-download: "https://github.com/RoketrP/QuotaBar/releases/download/v1.2.0/QuotaBar-v1.2.0-macOS-arm64.zip"
+download: "https://github.com/RoketrP/QuotaBar/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

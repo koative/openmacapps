@@ -11,7 +11,7 @@ repository: "https://github.com/awizemann/harness"
 website: "https://awizemann.github.io/harness/"
 license: "MIT"
 licenseUrl: "https://github.com/awizemann/harness/blob/main/LICENSE"
-download: "https://github.com/awizemann/harness/releases/download/v0.8.4/Harness-v0.8.4-Universal.zip"
+download: "https://github.com/awizemann/harness/releases/latest"
 macos: "14"
 arch: both
 notarized: true

@@ -11,7 +11,7 @@ repository: "https://github.com/tobymarks/esp32-ai-monitor"
 website: "https://tobymarks.github.io/esp32-ai-monitor/"
 license: "MIT"
 licenseUrl: "https://github.com/tobymarks/esp32-ai-monitor/blob/main/LICENSE"
-download: "https://github.com/tobymarks/esp32-ai-monitor/releases/download/app-v1.32.0/AIMonitor.dmg"
+download: "https://github.com/tobymarks/esp32-ai-monitor/releases/tag/app-v1.32.0"
 macos: "14"
 arch: both
 featured: false

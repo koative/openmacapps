@@ -11,7 +11,7 @@ repository: "https://github.com/heyderekj/binky"
 website: "https://binkyfiles.com"
 license: "MIT"
 licenseUrl: "https://github.com/heyderekj/binky/blob/main/LICENSE"
-download: "https://github.com/heyderekj/binky/releases/download/v1.7.0/Binky-1.7.0.dmg"
+download: "https://github.com/heyderekj/binky/releases/latest"
 macos: "14"
 arch: both
 notarized: false

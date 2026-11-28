@@ -11,7 +11,7 @@ repository: "https://github.com/phinn/KinetAios"
 website: "https://phinn.github.io/KinetAios/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/phinn/KinetAios/blob/main/LICENSE"
-download: "https://github.com/phinn/KinetAios/releases/download/v4.0.7/KinetAios-4.0.7-arm64.dmg"
+download: "https://github.com/phinn/KinetAios/releases/latest"
 arch: both
 notarized: false
 freeDownload: true

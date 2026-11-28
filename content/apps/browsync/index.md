@@ -10,7 +10,7 @@ repository: "https://github.com/chentao1006/BrowSync"
 website: "https://browsync.ct106.com/"
 license: "MIT"
 licenseUrl: "https://github.com/chentao1006/BrowSync/blob/main/LICENSE"
-download: "https://github.com/chentao1006/BrowSync/releases/download/v1.3.1/BrowSync.dmg"
+download: "https://github.com/chentao1006/BrowSync/releases/latest"
 macos: "14"
 featured: false
 added: "2026-11-06"

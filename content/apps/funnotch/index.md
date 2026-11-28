@@ -11,7 +11,7 @@ repository: "https://github.com/JoshuaT1105/FunNotch"
 website: "https://funnotch.xyz"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/JoshuaT1105/FunNotch/blob/main/LICENSE"
-download: "https://github.com/JoshuaT1105/FunNotch/releases/latest/download/FunNotch.dmg"
+download: "https://github.com/JoshuaT1105/FunNotch/releases/latest"
 macos: "14"
 arch: both
 notarized: false

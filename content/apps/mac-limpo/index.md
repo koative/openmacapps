@@ -14,7 +14,7 @@ repository: "https://github.com/alexkads/MAC-LIMPO"
 website: "https://alexkads.github.io/MAC-LIMPO/"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/alexkads/MAC-LIMPO/blob/main/LICENSE"
-download: "https://github.com/alexkads/MAC-LIMPO/releases/download/v1.3.30/MAC-LIMPO-1.3.30.pkg"
+download: "https://github.com/alexkads/MAC-LIMPO/releases/latest"
 macos: "26.6"
 notarized: false
 freeDownload: true

@@ -10,7 +10,7 @@ repository: "https://github.com/pearcenuk/Segue"
 website: "https://segue.npearce.me"
 license: "MIT"
 licenseUrl: "https://github.com/pearcenuk/Segue/blob/main/LICENSE"
-download: "https://github.com/pearcenuk/Segue/releases/download/v1.0.2/Segue-1.0.2.zip"
+download: "https://github.com/pearcenuk/Segue/releases/latest"
 macos: "26"
 notarized: false
 freeDownload: true

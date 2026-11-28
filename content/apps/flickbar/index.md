@@ -13,7 +13,7 @@ repository: "https://github.com/flickbar/flickbar"
 website: "https://flickbar.github.io/"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/flickbar/flickbar/blob/main/LICENSE"
-download: "https://github.com/flickbar/flickbar/releases/download/v1.1.0/Flickbar-1.1.0.dmg"
+download: "https://github.com/flickbar/flickbar/releases/latest"
 macos: "14"
 arch: both
 notarized: true

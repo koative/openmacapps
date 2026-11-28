@@ -10,7 +10,7 @@ repository: "https://github.com/raphaelhanneken/iconizer"
 website: "https://raphaelhanneken.com/iconizer/"
 license: "MIT"
 licenseUrl: "https://github.com/raphaelhanneken/iconizer/blob/master/LICENSE"
-download: "https://github.com/raphaelhanneken/Iconizer/releases/download/2020.11.0/Iconizer.dmg"
+download: "https://github.com/raphaelhanneken/iconizer/releases/latest"
 macos: "10.10"
 arch: both
 freeDownload: true

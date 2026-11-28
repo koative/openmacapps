@@ -10,7 +10,7 @@ repository: "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension"
 website: "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension"
 license: "MIT"
 licenseUrl: "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension/blob/main/LICENSE"
-download: "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension/releases/download/1.6.0/SwiftPlantUMLApp.zip"
+download: "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension/releases/latest"
 homebrew: "swiftplantumlapp"
 freeDownload: true
 featured: false

@@ -11,7 +11,7 @@ repository: "https://github.com/mkbula/HideMyData"
 website: "https://github.com/mkbula/HideMyData"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/mkbula/HideMyData/blob/master/LICENSE"
-download: "https://github.com/mkbula/HideMyData/releases/download/v0.2.0/HideMyData-0.2.0.dmg"
+download: "https://github.com/mkbula/HideMyData/releases/latest"
 macos: "26"
 arch: apple-silicon
 notarized: true

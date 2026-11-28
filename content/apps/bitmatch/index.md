@@ -11,7 +11,7 @@ repository: "https://github.com/BitmatchApp/Bitmatch"
 website: "https://bitmatchapp.github.io"
 license: "MIT"
 licenseUrl: "https://github.com/BitmatchApp/Bitmatch/blob/main/LICENSE"
-download: "https://github.com/BitmatchApp/Bitmatch/releases/download/v0.2.11/BitMatch-0.2.11.dmg"
+download: "https://github.com/BitmatchApp/Bitmatch/releases/latest"
 macos: "15.5"
 arch: both
 notarized: true

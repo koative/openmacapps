@@ -11,7 +11,7 @@ repository: "https://github.com/matteogilioli/porter-for-claude-desktop"
 website: "https://matteogilioli.github.io/porter-for-claude-desktop/"
 license: "MIT"
 licenseUrl: "https://github.com/matteogilioli/porter-for-claude-desktop/blob/main/LICENSE"
-download: "https://github.com/matteogilioli/porter-for-claude-desktop/releases/latest/download/Porter.dmg"
+download: "https://github.com/matteogilioli/porter-for-claude-desktop/releases/latest"
 macos: "14"
 notarized: false
 freeDownload: true

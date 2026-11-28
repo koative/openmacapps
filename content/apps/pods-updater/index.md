@@ -10,7 +10,7 @@ repository: "https://github.com/kizitonwose/PodsUpdater"
 website: "https://github.com/kizitonwose/PodsUpdater"
 license: "MIT"
 licenseUrl: "https://github.com/kizitonwose/PodsUpdater/blob/master/LICENSE.md"
-download: "https://github.com/kizitonwose/PodsUpdater/releases/download/1.0.3/Pods.Updater.app.zip"
+download: "https://github.com/kizitonwose/PodsUpdater/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"

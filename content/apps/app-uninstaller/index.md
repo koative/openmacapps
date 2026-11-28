@@ -13,7 +13,7 @@ repository: "https://github.com/kamjin3086/AppUninstaller"
 website: "https://github.com/kamjin3086/AppUninstaller"
 license: "MIT"
 licenseUrl: "https://github.com/kamjin3086/AppUninstaller/blob/main/LICENSE"
-download: "https://github.com/kamjin3086/AppUninstaller/releases/download/v1.0.2/AppUninstaller-v1.0.2-macOS.zip"
+download: "https://github.com/kamjin3086/AppUninstaller/releases/latest"
 macos: "13"
 notarized: false
 freeDownload: true

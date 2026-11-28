@@ -10,7 +10,7 @@ repository: "https://github.com/scosman/Squeegee"
 website: "https://github.com/scosman/Squeegee"
 license: "MIT"
 licenseUrl: "https://github.com/scosman/Squeegee/blob/main/LICENSE"
-download: "https://github.com/scosman/Squeegee/releases/latest/download/Squeegee.dmg"
+download: "https://github.com/scosman/Squeegee/releases/latest"
 macos: "15"
 arch: both
 notarized: true

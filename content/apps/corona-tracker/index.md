@@ -10,7 +10,7 @@ repository: "https://github.com/mhdhejazi/CoronaTracker"
 website: "https://coronatracker.samabox.com/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/mhdhejazi/CoronaTracker/blob/master/LICENSE"
-download: "https://github.com/mhdhejazi/CoronaTracker/releases/download/v1.7.2/CoronaTracker-macOS.zip"
+download: "https://github.com/mhdhejazi/CoronaTracker/releases/latest"
 arch: intel
 notarized: true
 freeDownload: true

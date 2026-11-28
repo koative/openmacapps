@@ -10,7 +10,7 @@ repository: "https://github.com/nsriram/KubeSwitch"
 website: "https://github.com/nsriram/KubeSwitch"
 license: "MIT"
 licenseUrl: "https://github.com/nsriram/KubeSwitch/blob/master/LICENSE"
-download: "https://github.com/nsriram/KubeSwitch/releases/download/v1.0.1/KubeSwitch.app.zip"
+download: "https://github.com/nsriram/KubeSwitch/releases/latest"
 macos: "10.13"
 arch: both
 freeDownload: true

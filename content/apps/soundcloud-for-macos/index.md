@@ -10,7 +10,7 @@ repository: "https://github.com/jettsba/SoundCloud-for-macOS"
 website: "https://github.com/jettsba/SoundCloud-for-macOS"
 license: "MIT"
 licenseUrl: "https://github.com/jettsba/SoundCloud-for-macOS/blob/main/LICENSE"
-download: "https://github.com/jettsba/SoundCloud-for-macOS/releases/download/v1.1.0/SoundCloud.dmg"
+download: "https://github.com/jettsba/SoundCloud-for-macOS/releases/latest"
 macos: "15.2"
 notarized: false
 freeDownload: true

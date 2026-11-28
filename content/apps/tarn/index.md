@@ -11,7 +11,7 @@ repository: "https://github.com/jakeantelis/Tarn"
 website: "https://antelislabs.com"
 license: "MIT"
 licenseUrl: "https://github.com/jakeantelis/Tarn/blob/main/LICENSE"
-download: "https://github.com/jakeantelis/Tarn/releases/latest/download/Tarn.dmg"
+download: "https://github.com/jakeantelis/Tarn/releases/latest"
 macos: "14"
 arch: both
 notarized: true

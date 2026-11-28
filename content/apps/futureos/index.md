@@ -10,7 +10,7 @@ repository: "https://github.com/futuregene/future-os"
 website: "https://future-os.cn"
 license: "MIT"
 licenseUrl: "https://github.com/futuregene/future-os/blob/main/LICENSE"
-download: "https://github.com/futuregene/future-os/releases/download/v2.0.1/FutureOS_2.0.1_aarch64.dmg"
+download: "https://github.com/futuregene/future-os/releases/latest"
 arch: apple-silicon
 freeDownload: true
 featured: false

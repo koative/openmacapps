@@ -11,7 +11,7 @@ repository: "https://github.com/Mikeli7666/DuoBar"
 website: "https://github.com/Mikeli7666/DuoBar"
 license: "MIT"
 licenseUrl: "https://github.com/Mikeli7666/DuoBar/blob/main/LICENSE"
-download: "https://github.com/Mikeli7666/DuoBar/releases/download/v1.4.0/DuoBar-1.4.0.dmg"
+download: "https://github.com/Mikeli7666/DuoBar/releases/latest"
 macos: "13"
 arch: both
 notarized: true

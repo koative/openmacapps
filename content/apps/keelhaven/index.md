@@ -11,7 +11,7 @@ repository: "https://github.com/shenxianpeng/keelhaven"
 website: "https://keelhaven.app"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/shenxianpeng/keelhaven/blob/main/LICENSE"
-download: "https://github.com/shenxianpeng/keelhaven/releases/download/v0.9.2/Keelhaven-0.9.2.dmg"
+download: "https://github.com/shenxianpeng/keelhaven/releases/latest"
 macos: "14"
 arch: both
 notarized: false

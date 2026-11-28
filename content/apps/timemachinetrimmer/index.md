@@ -11,7 +11,7 @@ repository: "https://github.com/ricardoleal/TimeMachineTrimmer"
 website: "https://github.com/ricardoleal/TimeMachineTrimmer"
 license: "MIT"
 licenseUrl: "https://github.com/ricardoleal/TimeMachineTrimmer/blob/main/LICENSE"
-download: "https://github.com/ricardoleal/TimeMachineTrimmer/releases/download/v1.0.3/TimeMachineTrimmer.dmg"
+download: "https://github.com/ricardoleal/TimeMachineTrimmer/releases/latest"
 macos: "14.4"
 notarized: false
 featured: false

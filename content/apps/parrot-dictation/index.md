@@ -13,7 +13,7 @@ repository: "https://github.com/HMDRAMS-DEV/parrot"
 website: "https://parrot.ramihmd.com"
 license: "MIT"
 licenseUrl: "https://github.com/HMDRAMS-DEV/parrot/blob/main/LICENSE"
-download: "https://github.com/HMDRAMS-DEV/parrot/releases/latest/download/Parrot.dmg"
+download: "https://github.com/HMDRAMS-DEV/parrot/releases/latest"
 macos: "26"
 freeDownload: true
 featured: false

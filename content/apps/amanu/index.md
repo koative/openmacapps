@@ -13,7 +13,7 @@ repository: "https://github.com/gsamat/amanu"
 website: "https://amanu.me"
 license: "MIT"
 licenseUrl: "https://github.com/gsamat/amanu/blob/master/LICENSE"
-download: "https://github.com/gsamat/amanu/releases/download/v0.6.5/amanu-v0.6.5-macos-universal.dmg"
+download: "https://github.com/gsamat/amanu/releases/tag/v0.6.5"
 macos: "14.2"
 arch: both
 notarized: true

@@ -10,7 +10,7 @@ repository: "https://github.com/kaunteya/MacCacheCleaner"
 website: "https://github.com/kaunteya/MacCacheCleaner"
 license: "MIT"
 licenseUrl: "https://github.com/kaunteya/MacCacheCleaner/blob/master/LICENSE"
-download: "https://github.com/kaunteya/MacCacheCleaner/releases/latest/download/Mac.Cache.Cleaner.zip"
+download: "https://github.com/kaunteya/MacCacheCleaner/releases/latest"
 macos: "10.13"
 arch: both
 freeDownload: true

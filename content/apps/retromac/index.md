@@ -10,7 +10,7 @@ repository: "https://github.com/klotzbrocken/RetroMac"
 website: "https://myretromac.app"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/klotzbrocken/RetroMac/blob/main/LICENSE"
-download: "https://github.com/klotzbrocken/RetroMac/releases/download/v3.0.2/RetroMac.dmg"
+download: "https://github.com/klotzbrocken/RetroMac/releases/latest"
 macos: "14"
 arch: both
 notarized: true

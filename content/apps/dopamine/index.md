@@ -13,7 +13,7 @@ repository: "https://github.com/UniversalSDK/Dopamine"
 website: "https://dopamine.33rd.pro"
 license: "MIT"
 licenseUrl: "https://github.com/UniversalSDK/Dopamine/blob/main/LICENSE"
-download: "https://github.com/UniversalSDK/Dopamine/releases/latest/download/Dopamine.dmg"
+download: "https://github.com/UniversalSDK/Dopamine/releases/latest"
 arch: apple-silicon
 notarized: true
 freeDownload: true

@@ -10,7 +10,7 @@ repository: "https://github.com/yarin-zhang/AI-Gist"
 website: "https://getaigist.com"
 license: "AGPL-3.0"
 licenseUrl: "https://github.com/yarin-zhang/AI-Gist/blob/main/LICENSE"
-download: "https://github.com/yarin-zhang/AI-Gist/releases/download/v3.1.5/AI-Gist-3.1.5-macOS-arm64.dmg"
+download: "https://github.com/yarin-zhang/AI-Gist/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"

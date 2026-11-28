@@ -12,7 +12,7 @@ repository: "https://github.com/renkagod/spacemap"
 website: "https://github.com/renkagod/spacemap"
 license: "MIT"
 licenseUrl: "https://github.com/renkagod/spacemap/blob/main/LICENSE"
-download: "https://github.com/renkagod/spacemap/releases/latest/download/SpaceMap-macOS.zip"
+download: "https://github.com/renkagod/spacemap/releases/latest"
 macos: "13"
 arch: both
 notarized: false

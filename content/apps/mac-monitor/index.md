@@ -13,7 +13,7 @@ repository: "https://github.com/Ahmadjondev/MacMonitor"
 website: "https://macmonitor-app.pages.dev"
 license: "MIT"
 licenseUrl: "https://github.com/Ahmadjondev/MacMonitor/blob/main/LICENSE"
-download: "https://github.com/Ahmadjondev/MacMonitor/releases/download/v1.0.0/MacMonitor.dmg"
+download: "https://github.com/Ahmadjondev/MacMonitor/releases/latest"
 macos: "13"
 arch: both
 notarized: false

@@ -12,7 +12,7 @@ repository: "https://github.com/quickwords/quickwords"
 website: "https://quickwords.co"
 license: "MIT"
 licenseUrl: "https://github.com/quickwords/quickwords/blob/master/LICENSE.md"
-download: "https://github.com/quickwords/quickwords/releases/download/v0.1.2/Quickwords-Mac.dmg"
+download: "https://github.com/quickwords/quickwords/releases/latest"
 freeDownload: true
 maintenance: unmaintained
 maintenanceNote: "The authors have abandoned the project; no commit since October 2022 (checked 2026-11-06)."

@@ -10,7 +10,7 @@ repository: "https://github.com/0xzerolight/anki_miner"
 website: "https://github.com/0xzerolight/anki_miner"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/0xzerolight/anki_miner/blob/main/LICENSE"
-download: "https://github.com/0xzerolight/anki_miner/releases/download/v3.11.0/AnkiMiner-3.11.0-macOS-arm64.dmg"
+download: "https://github.com/0xzerolight/anki_miner/releases/latest"
 arch: both
 notarized: false
 freeDownload: true

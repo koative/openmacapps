@@ -10,7 +10,7 @@ repository: "https://github.com/LeulAria/volt"
 website: "https://getvolt.dev"
 license: "MIT"
 licenseUrl: "https://github.com/LeulAria/volt/blob/main/LICENSE.txt"
-download: "https://github.com/LeulAria/volt/releases/download/v0.0.6/volt-stable-0.0.6-darwin-universal.dmg"
+download: "https://github.com/LeulAria/volt/releases/latest"
 arch: both
 notarized: true
 featured: false

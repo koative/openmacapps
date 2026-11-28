@@ -10,7 +10,7 @@ repository: "https://github.com/onmyway133/FinderGo"
 website: "https://github.com/onmyway133/FinderGo"
 license: "MIT"
 licenseUrl: "https://github.com/onmyway133/FinderGo/blob/master/LICENSE.md"
-download: "https://github.com/onmyway133/FinderGo/releases/download/1.4.0/FinderGo.zip"
+download: "https://github.com/onmyway133/FinderGo/releases/latest"
 arch: intel
 notarized: false
 freeDownload: true
