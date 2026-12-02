@@ -8,11 +8,11 @@ tags:
   - menu-bar
   - translation
   - native
-repository: https://github.com/aviwad/LyricFever
-website: https://github.com/aviwad/LyricFever
+repository: https://github.com/aviwadhwa2003/LyricFever
+website: https://github.com/aviwadhwa2003/LyricFever
 license: "MIT"
-licenseUrl: https://github.com/aviwad/LyricFever/blob/main/LICENSE
-download: https://github.com/aviwad/LyricFever/releases
+licenseUrl: https://github.com/aviwadhwa2003/LyricFever/blob/main/LICENSE
+download: https://github.com/aviwadhwa2003/LyricFever/releases
 homebrew: "lyric-fever"
 freeDownload: true
 featured: false
@@ -20,12 +20,12 @@ added: "2026-11-02"
 verified: "2026-11-02"
 icon: ./assets/icon.png
 sources:
-  - https://github.com/aviwad/LyricFever
-  - https://github.com/aviwad/LyricFever/blob/main/LICENSE
-  - https://github.com/aviwad/LyricFever/releases
+  - https://github.com/aviwadhwa2003/LyricFever
+  - https://github.com/aviwadhwa2003/LyricFever/blob/main/LICENSE
+  - https://github.com/aviwadhwa2003/LyricFever/releases
 assets:
   - path: ./assets/icon.png
-    source: https://raw.githubusercontent.com/aviwad/LyricFever/main/LyricFever/Support%20Files/Assets.xcassets/AppIcon.appiconset/Icon-1024.png
+    source: https://raw.githubusercontent.com/aviwadhwa2003/LyricFever/main/LyricFever/Support%20Files/Assets.xcassets/AppIcon.appiconset/Icon-1024.png
     credit: "Avi Wadhwa"
     license: "MIT; upstream project asset, trademarks retained"
 ---
