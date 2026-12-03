@@ -4,7 +4,7 @@ summary: "Converts MKV files to MP4 without re-encoding the video, in a queue th
 category: "Media"
 tags: ["mkv", "mp4", "video", "ffmpeg", "lossless"]
 repository: "https://github.com/starbudweiser/mKVMP4"
-website: "https://github.com/starbudweiser/mKVMP4"
+website: "https://starbudweiser.github.io/wshowcase/#mKVMP4"
 license: "MIT"
 licenseUrl: "https://github.com/starbudweiser/mKVMP4/blob/main/LICENSE"
 download: "https://github.com/starbudweiser/mKVMP4/releases/latest"

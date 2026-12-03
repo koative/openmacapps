@@ -4,7 +4,7 @@ summary: "Lists, plays and exports the voice lines stored in classic adventure g
 category: "Media"
 tags: ["game-audio", "voice", "extractor", "adventure-games", "scumm", "wav", "flac"]
 repository: "https://github.com/starbudweiser/mTALKIE"
-website: "https://github.com/starbudweiser/mTALKIE"
+website: "https://starbudweiser.github.io/wshowcase/#mTALKIE"
 license: "MIT"
 licenseUrl: "https://github.com/starbudweiser/mTALKIE/blob/main/LICENSE"
 download: "https://github.com/starbudweiser/mTALKIE/releases/latest"
