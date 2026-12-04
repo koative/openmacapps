@@ -9,6 +9,7 @@ tags:
   - local-ai
 alternativeTo:
   - granola
+  - fireflies-ai
 repository: "https://github.com/scosman/Biscotti"
 website: "https://biscottiapp.com"
 license: "PolyForm-Perimeter-1.0.1"

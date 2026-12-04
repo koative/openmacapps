@@ -9,6 +9,8 @@ tags:
   - coding-agents
   - mcp
   - cross-platform
+alternativeTo:
+  - bongo-cat
 repository: "https://github.com/qianyiai/KuroCat"
 website: "https://kurocat.org"
 license: "MIT"
@@ -29,6 +31,7 @@ sources:
   - "https://github.com/qianyiai/KuroCat/releases/tag/v5.1.9"
   - "https://github.com/qianyiai/homebrew-tap"
   - "https://kurocat.org"
+  - "https://store.steampowered.com/app/3419430/Bongo_Cat/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/qianyiai/KuroCat/releases/download/v5.1.9/KuroCat-v5.1.9-macos-universal.dmg
@@ -37,7 +40,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-KuroCat sits a small cat in front of a keyboard and mouse on top of your other windows. When you type, click or move the pointer, its paws copy you, and the on-screen keyboard can switch between 65 percent, 98-key, 108-key and MacBook layouts. Pick a 3D figurine or a flat 2D style, and pet its head to make it purr.
+KuroCat sits a small cat in front of a keyboard and mouse on top of your other windows. When you type, click or move the pointer, its paws copy you, and the on-screen keyboard can switch between 65 percent, 98-key, 108-key and MacBook layouts. Pick a 3D figurine or a flat 2D style, and pet its head to make it purr. Bongo Cat on Steam taps along in the same way, but KuroCat draws the whole keyboard on screen and runs without Steam.
 
 - A password field makes the cat cover its eyes, and those keys are not shown.
 - Coding agents such as Claude Code, Cursor and Codex can report their state through hooks. Up to four progress labels then float above the cat, and it chimes when an agent waits for approval.

@@ -8,7 +8,7 @@ tags:
   - speech-to-text
   - local-ai
   - cross-platform
-alternativeTo: ["granola"]
+alternativeTo: ["granola", "cluely"]
 repository: "https://github.com/naxhq/NexQ"
 website: "https://getnexq.com"
 license: "MIT"

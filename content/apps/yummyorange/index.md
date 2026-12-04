@@ -9,6 +9,8 @@ tags:
   - pdf
   - compression
   - yt-dlp
+alternativeTo:
+  - permute
 repository: "https://github.com/furqan4545/yummyorange"
 website: "https://yummyorange.com"
 license: "MIT"
@@ -27,6 +29,7 @@ sources:
   - "https://github.com/furqan4545/yummyorange/blob/main/AGENTS.md"
   - "https://github.com/furqan4545/yummyorange/releases/tag/v1.0.14"
   - "https://yummyorange.com"
+  - "https://software.charliemonroe.net/permute/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/furqan4545/yummyorange/blob/main/Design/app-icon/AppIcon-1024.png
@@ -35,7 +38,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-YummyOrange works in the middle of a drag. Pick up a file, press a modifier key, and a wheel of actions opens under the pointer. Shift shows conversion targets, Command shows tools and Option shows actions. Drop the file on a petal and the result appears as a new file next to the original, which stays untouched.
+YummyOrange works in the middle of a drag. Pick up a file, press a modifier key, and a wheel of actions opens under the pointer. Shift shows conversion targets, Command shows tools and Option shows actions. Drop the file on a petal and the result appears as a new file next to the original, which stays untouched. Permute takes files into its own window and queue; YummyOrange acts during the drag itself and adds PDF and screenshot tools.
 
 Conversions cover photos, audio, video and documents. A HEIC becomes a JPG, a video becomes an MP3, and a PDF becomes a Word file. Images and PDFs are read with Apple's frameworks, audio and video go through ffmpeg, and the document formats use the app's own code. The tools include:
 

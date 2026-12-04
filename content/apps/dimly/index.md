@@ -8,6 +8,8 @@ tags:
   - display
   - menu-bar
   - night-shift
+alternativeTo:
+  - betterdisplay
 repository: https://github.com/Punshnut/macos-dimly
 website: https://feuerbacher.me/projects/dimly
 license: AGPL-3.0

@@ -8,6 +8,9 @@ tags:
   - sync
   - offline
   - cross-platform
+alternativeTo:
+  - google-authenticator
+  - authy
 repository: https://github.com/ente/ente/tree/main/mobile/apps/auth
 website: https://ente.com/auth/
 license: "AGPL-3.0"

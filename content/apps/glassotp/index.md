@@ -9,6 +9,9 @@ tags:
   - menu-bar
   - privacy
   - offline
+alternativeTo:
+  - google-authenticator
+  - authy
 repository: "https://github.com/Croakieee/GlassOTP"
 website: "https://github.com/Croakieee/GlassOTP"
 license: "MIT"

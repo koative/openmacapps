@@ -8,6 +8,8 @@ tags:
   - http
   - network
   - developer-utilities
+alternativeTo:
+  - burp-suite
 repository: "https://github.com/evilboyajay/proxyaudit"
 website: "https://evilboyajay.github.io/proxyaudit/"
 license: "MIT"
@@ -23,6 +25,7 @@ sources:
   - "https://github.com/evilboyajay/proxyaudit"
   - "https://github.com/evilboyajay/proxyaudit/blob/main/LICENSE"
   - "https://github.com/evilboyajay/proxyaudit/releases/tag/v0.1.5"
+  - "https://portswigger.net/burp"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/evilboyajay/proxyaudit/blob/main/build/icon.icns
@@ -31,7 +34,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-ProxyAudit sits between a browser and a website as an intercepting proxy for penetration testing and bug bounty work. Click Start proxy, open the preconfigured browser it launches, and every request lands in a history you can inspect, edit and replay. It is meant for systems you own or have written permission to test.
+ProxyAudit sits between a browser and a website as an intercepting proxy for penetration testing and bug bounty work. Click Start proxy, open the preconfigured browser it launches, and every request lands in a history you can inspect, edit and replay. It is meant for systems you own or have written permission to test. Burp Suite users will recognise the Intercept, Repeater, Intruder and Collaborator names, though here a Claude agent takes the place of Burp's built-in vulnerability scanner.
 
 Its tool set follows the usual web testing workflow.
 

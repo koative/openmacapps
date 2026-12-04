@@ -8,6 +8,7 @@ tags:
   - cross-platform
 alternativeTo:
   - internet-download-manager
+  - free-download-manager
 repository: https://github.com/amir1376/ab-download-manager
 website: https://abdownloadmanager.com
 license: "Apache-2.0"

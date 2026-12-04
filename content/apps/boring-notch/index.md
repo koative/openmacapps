@@ -6,6 +6,8 @@ tags:
   - notch
   - media-controls
   - files
+alternativeTo:
+  - notchnook
 repository: https://github.com/TheBoredTeam/boring.notch
 website: https://theboring.name/
 license: GPL-3.0
@@ -25,6 +27,7 @@ sources:
   - https://github.com/TheBoredTeam/boring.notch/releases
   - https://raw.githubusercontent.com/TheBoredTeam/boring.notch/main/README.md
   - https://github.com/TheBoredTeam/boring.notch/releases/tag/v2.7.3
+  - https://lo.cafe/notchnook
 assets:
   - path: ./assets/icon.png
     source: https://github.com/TheBoredTeam/boring.notch/blob/64b545929cf31681e09b5c375859c1eceeb733eb/boringNotch/Assets.xcassets/logo2.imageset/BoringNotch%20icon.png
@@ -34,7 +37,7 @@ screenshots: []
 icon: ./assets/icon.png
 ---
 
-Boring Notch turns the MacBook notch into a panel that expands when you hover over it. It opens as a music control centre, with a live playback view and a visualizer, and the same space holds several smaller tools.
+Boring Notch turns the MacBook notch into a panel that expands when you hover over it. It opens as a music control centre, with a live playback view and a visualizer, and the same space holds several smaller tools. Compared with NotchNook, which also keeps clipboard history and a file converter in the notch, Boring Notch stays with music, calendar and a shelf.
 
 - Calendar and reminders.
 - A file shelf where you drop files and send them with AirDrop.

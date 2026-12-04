@@ -6,6 +6,8 @@ tags:
   - android
   - screen-mirroring
   - cross-platform
+alternativeTo:
+  - vysor
 repository: https://github.com/viarotel-org/escrcpy
 website: https://viarotel.eu.org/
 license: "Apache-2.0"
@@ -24,6 +26,7 @@ sources:
   - https://raw.githubusercontent.com/viarotel-org/escrcpy/main/README.md
   - https://github.com/viarotel-org/escrcpy/releases/tag/v3.3.1
   - https://viarotel.eu.org/reference/gnirehtet/
+  - https://www.vysor.io/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/viarotel-org/escrcpy/main/desktop/electron/resources/build/logo.png
@@ -31,7 +34,7 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Escrcpy puts scrcpy behind a desktop window, so you can watch and drive an Android phone or tablet from the Mac. The device's screen sits in an embedded mirror that follows its resolution and rotation, with a sidebar of controls beside it.
+Escrcpy puts scrcpy behind a desktop window, so you can watch and drive an Android phone or tablet from the Mac. The device's screen sits in an embedded mirror that follows its resolution and rotation, with a sidebar of controls beside it. Unlike Vysor, a closed-source mirroring app that also handles iPhones, Escrcpy builds on the open scrcpy engine and works with Android devices only.
 
 - Several devices can share one window, with input broadcast to all of them and screenshots or APK installs run as a batch.
 - The sidebar holds rotation, screenshots, an app list, a file browser, a terminal and automation; it can be dragged and its controls reordered.

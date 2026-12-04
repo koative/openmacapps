@@ -3,6 +3,7 @@ name: "MonitorControl"
 summary: "Changes the brightness, contrast and volume of external displays from the keyboard or a menu bar slider."
 category: "Utilities"
 tags: ["displays", "brightness", "native"]
+alternativeTo: ["betterdisplay"]
 repository: "https://github.com/MonitorControl/MonitorControl"
 website: "https://monitorcontrol.app"
 license: "MIT"
@@ -16,7 +17,7 @@ homebrew: "monitorcontrol"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/MonitorControl/MonitorControl", "https://github.com/MonitorControl/MonitorControl/blob/main/License.txt", "https://monitorcontrol.app", "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/README.md", "https://github.com/MonitorControl/MonitorControl/releases/tag/v4.4.0"]
+sources: ["https://github.com/MonitorControl/MonitorControl", "https://github.com/MonitorControl/MonitorControl/blob/main/License.txt", "https://monitorcontrol.app", "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/README.md", "https://github.com/MonitorControl/MonitorControl/releases/tag/v4.4.0", "https://betterdisplay.pro/"]
 icon: "./assets/icon.png"
 screenshots: [{"src": "./assets/screenshot.png", "alt": "MonitorControl menu showing controls for connected displays.", "source": "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/.github/screenshot.png", "credit": "MonitorControl contributors"}]
 assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/.github/Icon-cropped.png", "credit": "MonitorControl contributors", "license": "MIT; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.png", "source": "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/.github/screenshot.png", "credit": "MonitorControl contributors", "license": "MIT; upstream project asset, trademarks retained"}]
@@ -31,7 +32,7 @@ How it changes the picture depends on the screen:
 - Televisions, which rarely support DDC, get dimmed in software through the gamma table.
 - AirPlay, Sidecar and DisplayLink screens are dimmed with an overlay shade.
 
-Software dimming can carry on below a monitor's lowest backlight setting, down to full black. One slider or shortcut can move every display together. The app can also copy changes on a built-in or Apple screen, such as those from the ambient light sensor, to a non-Apple monitor.
+Software dimming can carry on below a monitor's lowest backlight setting, down to full black. One slider or shortcut can move every display together. The app can also copy changes on a built-in or Apple screen, such as those from the ambient light sensor, to a non-Apple monitor. BetterDisplay adds resolutions, HiDPI scaling and virtual screens to these controls, while MonitorControl keeps to brightness, contrast and volume.
 
 Some connections only get software dimming. Over HDMI, DDC fails on the 2018 Intel Mac mini, on M1 Macs and on the entry-level M2 Mac mini, so those Macs need a USB-C connection for hardware control. DisplayLink docks and EIZO monitors that use their own protocol are limited the same way.
 

@@ -6,6 +6,8 @@ tags:
   - notch
   - media-controls
   - widgets
+alternativeTo:
+  - notchnook
 repository: https://github.com/Ebullioscopic/Atoll
 website: https://getatoll.app
 license: GPL-3.0
@@ -27,6 +29,7 @@ sources:
   - https://raw.githubusercontent.com/Ebullioscopic/Atoll/dev/ReadMe.md
   - https://getatoll.app
   - https://github.com/Ebullioscopic/Atoll/releases/tag/v2.3.3
+  - https://lo.cafe/notchnook
 icon: ./assets/icon.png
 assets:
   - path: ./assets/icon.png
@@ -36,7 +39,7 @@ assets:
 screenshots: []
 ---
 
-Atoll turns the space around a MacBook's notch into a panel that stays small until you hover near it, then expands; click in and tabs lead to media, stats, timers, clipboard history and more. With hover-to-open turned off, a two-finger swipe down opens it and a swipe up closes it.
+Atoll turns the space around a MacBook's notch into a panel that stays small until you hover near it, then expands; click in and tabs lead to media, stats, timers, clipboard history and more. With hover-to-open turned off, a two-finger swipe down opens it and a swipe up closes it. Where NotchNook centres on media, a file tray and the calendar, Atoll adds a Stats tab for system load.
 
 - Media controls work with Apple Music, Spotify, Cider and other players. Once you turn on media gestures in Settings, horizontal swipes on the music pane skip tracks or seek 10 seconds.
 - Live Activities cover playback, Focus, screen recording, privacy indicators, battery charging and, in beta, downloads.

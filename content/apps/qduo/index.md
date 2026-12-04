@@ -8,6 +8,8 @@ tags:
   - text-to-speech
   - ocr
   - shortcuts
+alternativeTo:
+  - popclip
 repository: https://github.com/XueshiQiao/qduo
 website: https://xueshi.dev/qduo/
 license: GPL-3.0

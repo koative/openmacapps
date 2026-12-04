@@ -10,6 +10,7 @@ tags:
   - cross-platform
 alternativeTo:
   - internet-download-manager
+  - free-download-manager
 repository: "https://github.com/Multron-Community/Multron-Download-Manager"
 website: "https://github.com/Multron-Community/Multron-Download-Manager"
 license: "GPL-3.0"

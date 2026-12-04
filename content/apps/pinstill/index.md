@@ -10,6 +10,7 @@ tags:
   - menu-bar
 alternativeTo:
   - cleanshot
+  - snipaste
 repository: "https://github.com/echoVic/Pinstill"
 website: "https://pinstill.echovic.com"
 license: "MIT"

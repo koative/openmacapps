@@ -6,6 +6,8 @@ tags:
   - photography
   - photo-library
   - search
+alternativeTo:
+  - photo-mechanic
 repository: "https://github.com/cristibaluta/Imagin-Raw"
 website: "https://github.com/cristibaluta/Imagin-Raw"
 license: "MIT"

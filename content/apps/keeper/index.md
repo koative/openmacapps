@@ -7,6 +7,8 @@ tags:
   - photo-culling
   - keyboard-shortcuts
   - photos
+alternativeTo:
+  - photo-mechanic
 repository: "https://github.com/HMDRAMS-DEV/keeper"
 website: "https://keeper.ramihmd.com"
 license: "MIT"

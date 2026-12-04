@@ -7,6 +7,8 @@ tags:
   - widgets
   - clipboard
   - menu-bar
+alternativeTo:
+  - notchnook
 repository: "https://github.com/JoshuaT1105/FunNotch"
 website: "https://funnotch.xyz"
 license: "GPL-3.0"

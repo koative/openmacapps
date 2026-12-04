@@ -9,7 +9,7 @@ tags:
   - local-ai
   - privacy
   - cross-platform
-alternativeTo: ["granola", "otter-ai"]
+alternativeTo: ["granola", "otter-ai", "fireflies-ai"]
 repository: "https://github.com/FrigadeHQ/yogurt"
 website: "https://yogurt.so"
 license: "MIT"

@@ -7,6 +7,8 @@ tags:
   - menu-bar
   - brightness
   - monitors
+alternativeTo:
+  - betterdisplay
 repository: https://github.com/didriksg/Crisp
 website: https://crispmac.app/
 license: "MIT"

@@ -7,6 +7,8 @@ tags:
   - menu-bar
   - conversion
   - drag-and-drop
+alternativeTo:
+  - permute
 repository: "https://github.com/tran-minh-khoi/SATF"
 website: "https://mktechvn.com/en/satf"
 license: "MIT"

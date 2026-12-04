@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - granola
   - otter-ai
+  - fireflies-ai
 repository: https://github.com/Zackriya-Solutions/meetily
 website: https://meetily.ai
 license: "MIT"

@@ -8,6 +8,7 @@ tags:
   - download-manager
 alternativeTo:
   - internet-download-manager
+  - free-download-manager
 repository: https://github.com/agalwood/Motrix
 website: https://motrix.app
 license: MIT

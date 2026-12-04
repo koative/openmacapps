@@ -7,6 +7,8 @@ tags:
   - extensions
   - scripting
   - keyboard-shortcuts
+alternativeTo:
+  - popclip
 repository: "https://github.com/ganeshmshetty/openclip"
 website: "https://github.com/ganeshmshetty/openclip"
 license: "AGPL-3.0"
@@ -26,6 +28,7 @@ sources:
   - "https://github.com/ganeshmshetty/openclip/blob/main/LICENSE"
   - "https://github.com/ganeshmshetty/openclip/releases"
   - "https://github.com/ganeshmshetty/openclip/releases/tag/v1.9.2"
+  - "https://www.popclip.app/"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/ganeshmshetty/openclip/main/Sources/OpenClip/Assets.xcassets/AppIcon.appiconset/AppIcon-512.png"
@@ -33,7 +36,7 @@ assets:
     license: "AGPL-3.0; upstream project asset, trademarks retained"
 ---
 
-OpenClip puts a small bar of actions next to whatever text you select, in any app. From that bar you can change the case of the selection, search for it, copy or cut it, work out a math expression, or hand it to a script. When you would rather type than click, Option-Command-C opens a palette where you fuzzy-search every action you have installed.
+OpenClip puts a small bar of actions next to whatever text you select, in any app. From that bar you can change the case of the selection, search for it, copy or cut it, work out a math expression, or hand it to a script. When you would rather type than click, Option-Command-C opens a palette where you fuzzy-search every action you have installed. The bar follows the PopClip model, while the source is AGPL-3.0 and AI actions can stay on local Ollama models.
 
 You can add your own actions as extensions. Each one is a folder in `~/.openclip/extensions/`, and the simplest kind, a URL lookup, needs nothing more than an `openclip.json` file. Extensions can also run JavaScript, shell scripts or AppleScript, and community extensions install from an Extension Store in the preferences.
 

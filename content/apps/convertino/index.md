@@ -7,6 +7,8 @@ tags:
   - images
   - keyboard-shortcuts
   - cross-platform
+alternativeTo:
+  - permute
 repository: "https://github.com/hasanzadee/convertino"
 website: "https://github.com/hasanzadee/convertino"
 license: "MIT"

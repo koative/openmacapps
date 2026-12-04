@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - granola
   - otter-ai
+  - fireflies-ai
 repository: "https://github.com/Digisensus/digisensus-recorder"
 website: "https://digisensus.com/call-recorder-mac/"
 license: "GPL-3.0"

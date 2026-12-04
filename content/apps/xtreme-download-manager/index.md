@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - internet-download-manager
+  - free-download-manager
 repository: "https://github.com/subhra74/xdm"
 website: "https://xtremedownloadmanager.com/"
 license: "GPL-3.0"

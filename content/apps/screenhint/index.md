@@ -6,6 +6,8 @@ tags:
   - screenshots
   - reference
   - desktop
+alternativeTo:
+  - snipaste
 repository: https://github.com/salemhilal/ScreenHint
 website: https://screenhint.com
 license: GPL-3.0
@@ -27,6 +29,7 @@ sources:
   - https://screenhint.com
   - https://screenhint.com/privacy
   - https://apps.apple.com/us/app/screenhint/id1566621533
+  - https://www.snipaste.com/
 assets:
   - path: ./assets/icon.png
     source: https://github.com/salemhilal/ScreenHint/blob/a298621fac869129e3811357664068024cec4deb/ScreenHint/Assets.xcassets/AppIcon.appiconset/Icon-256.png
@@ -36,7 +39,7 @@ screenshots: []
 icon: ./assets/icon.png
 ---
 
-ScreenHint turns part of your screen into a floating picture that stays above other windows. Press your shortcut, select a region, and the capture becomes a hint you can keep next to your work: notes you refer to, two versions of your work to compare, or a reminder you want in sight.
+ScreenHint turns part of your screen into a floating picture that stays above other windows. Press your shortcut, select a region, and the capture becomes a hint you can keep next to your work: notes you refer to, two versions of your work to compare, or a reminder you want in sight. Snipaste pairs the same pinning with a full screenshot and markup tool, while ScreenHint keeps to pinning and leaves annotation out.
 
 - Hints can be resized, thrown around the desktop and pinned to desktops.
 - Copying a hint puts the image on the clipboard, so it pastes anywhere images go.

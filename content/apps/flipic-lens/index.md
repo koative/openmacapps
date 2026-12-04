@@ -10,6 +10,7 @@ tags:
   - raw
 alternativeTo:
   - acdsee
+  - photo-mechanic
 repository: "https://github.com/xmasdong/flipic"
 website: "https://flipic.app"
 license: "MIT"

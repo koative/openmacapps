@@ -7,6 +7,8 @@ tags:
   - productivity
   - customization
   - menu-bar
+alternativeTo:
+  - popclip
 repository: "https://github.com/Wooden-Robot/ActionHalo"
 website: "https://github.com/Wooden-Robot/ActionHalo"
 license: "MIT"

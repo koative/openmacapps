@@ -7,6 +7,8 @@ tags:
   - menu-bar
   - images
   - video
+alternativeTo:
+  - permute
 repository: "https://github.com/TheAlexRay/petalwheel"
 website: "https://github.com/TheAlexRay/petalwheel"
 license: "MIT"

@@ -9,6 +9,8 @@ tags:
   - testing
   - cross-platform
   - api-client
+alternativeTo:
+  - burp-suite
 repository: https://github.com/httptoolkit/httptoolkit-desktop
 website: https://httptoolkit.com
 license: "AGPL-3.0"

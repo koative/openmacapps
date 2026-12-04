@@ -7,6 +7,8 @@ tags:
   - video
   - images
   - menu-bar
+alternativeTo:
+  - permute
 repository: "https://github.com/aansonsa/swamp-converter"
 website: "https://github.com/aansonsa/swamp-converter"
 license: "MIT"

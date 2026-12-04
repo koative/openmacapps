@@ -8,6 +8,8 @@ tags:
   - keyboard
   - mouse
   - fun
+alternativeTo:
+  - bongo-cat
 repository: "https://github.com/shaozhengmao/TapBuddy"
 website: "https://github.com/shaozhengmao/TapBuddy"
 license: "MIT"

@@ -6,6 +6,8 @@ tags:
   - display
   - brightness
   - monitors
+alternativeTo:
+  - betterdisplay
 repository: https://github.com/alin23/Lunar
 website: https://lunar.fyi
 license: MIT
@@ -27,6 +29,7 @@ sources:
   - https://raw.githubusercontent.com/alin23/Lunar/master/README.md
   - https://lunar.fyi
   - https://github.com/alin23/Lunar/releases/tag/v6.11.3
+  - https://betterdisplay.pro/
 assets:
   - path: ./assets/icon.png
     source: https://github.com/alin23/Lunar/blob/491ec140bf3f11d55fe5d6e72ae72cc4bcee25cf/Lunar/Assets.xcassets/AppIcon.appiconset/256.png
@@ -36,7 +39,7 @@ screenshots: []
 icon: ./assets/icon.png
 ---
 
-Lunar makes your Mac's brightness and volume keys work on external monitors. On a monitor that supports DDC/CI, it changes the panel's real backlight, contrast and volume through the cable. Monitors that refuse those commands can still be dimmed by adjusting the colour output instead.
+Lunar makes your Mac's brightness and volume keys work on external monitors. On a monitor that supports DDC/CI, it changes the panel's real backlight, contrast and volume through the cable. Monitors that refuse those commands can still be dimmed by adjusting the colour output instead. Where BetterDisplay centres on resolutions, HiDPI scaling and virtual screens, Lunar is built around brightness, which it can adapt from a sensor, a synced display or the sun's position.
 
 The free version covers key control, hotkeys that respect a minimum and maximum per monitor, dimming below 0% for late nights, input switching from a dropdown or hotkeys, and a command-line tool. It has no time limit, but its manual mode allows 100 adjustments a day. Other features need Lunar Pro, which has a 14-day trial:
 

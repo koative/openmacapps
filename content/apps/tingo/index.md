@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - granola
   - otter-ai
+  - fireflies-ai
 repository: "https://github.com/tancheng33/tingo"
 website: "https://tancheng33.github.io/tingo/en.html"
 license: "MIT"

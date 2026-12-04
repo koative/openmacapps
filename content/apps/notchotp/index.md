@@ -7,6 +7,9 @@ tags:
   - menu-bar
   - keyboard-shortcuts
   - passwords
+alternativeTo:
+  - google-authenticator
+  - authy
 repository: "https://github.com/Photon94/NotchOTP"
 website: "https://github.com/Photon94/NotchOTP"
 license: "MIT"

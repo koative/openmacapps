@@ -8,6 +8,8 @@ tags:
   - images
   - pdf
   - menu-bar
+alternativeTo:
+  - permute
 repository: "https://github.com/iandifilippo/Kumquat"
 website: "https://iandifilippo.github.io/Kumquat/"
 license: "MIT"
@@ -25,6 +27,7 @@ sources:
   - "https://github.com/iandifilippo/Kumquat/blob/main/LICENSE"
   - "https://github.com/iandifilippo/Kumquat/releases/tag/v1.0.4"
   - "https://iandifilippo.github.io/Kumquat/"
+  - "https://software.charliemonroe.net/permute/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/iandifilippo/Kumquat/releases/download/v1.0.4/Kumquat-1.0.4.dmg
@@ -33,7 +36,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Kumquat turns a file drag into a conversion. Start dragging a file in Finder, tap Shift without letting go, and a ring of target formats opens under the pointer. Drop the file on a slice and the converted copy appears next to the original, which stays untouched. A notification reports the result, with Show in Finder, Open and Undo.
+Kumquat turns a file drag into a conversion. Start dragging a file in Finder, tap Shift without letting go, and a ring of target formats opens under the pointer. Drop the file on a slice and the converted copy appears next to the original, which stays untouched. A notification reports the result, with Show in Finder, Open and Undo. Permute converts files you drop into a queue in its window, whereas Kumquat works mid-drag and never opens one.
 
 Tap Shift again mid-drag to swap the formats for tools. Images can be compressed, resized, cropped or given a background, and an on-device model removes backgrounds from photos. PDFs can be merged, split, rotated, password-protected or run through OCR.
 

@@ -9,6 +9,8 @@ tags:
   - translation
   - breaks
   - mcp
+alternativeTo:
+  - popclip
 repository: "https://github.com/depthsky2016/zapthen"
 website: "https://zapthen.com"
 license: "MIT"
@@ -29,6 +31,7 @@ sources:
   - "https://github.com/depthsky2016/zapthen/releases/tag/v0.70.7"
   - "https://zapthen.com"
   - "https://github.com/gatheon-apps/homebrew-tap/blob/main/Casks/zapthen.rb"
+  - "https://www.popclip.app/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/depthsky2016/zapthen/blob/main/App/Assets.xcassets/AppIcon.appiconset/icon_256x256@1x.png
@@ -37,7 +40,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Zapthen puts small tools where your pointer already is. Select text in any app and a bar appears above it, with the action it judges most likely first: Translate for foreign text, for example. Hold the right mouse button for a third of a second, or press Option-Space, and a panel opens next to the pointer to find apps, do arithmetic or jump to a System Settings pane.
+Zapthen puts small tools where your pointer already is. Select text in any app and a bar appears above it, with the action it judges most likely first: Translate for foreign text, for example. Hold the right mouse button for a third of a second, or press Option-Space, and a panel opens next to the pointer to find apps, do arithmetic or jump to a System Settings pane. Like PopClip, it puts a bar of actions above selected text, and Zapthen also folds a clipboard history, a launcher and break reminders into the same app.
 
 Other parts cover jobs that usually take separate apps:
 

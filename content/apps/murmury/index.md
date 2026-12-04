@@ -9,6 +9,8 @@ tags:
   - local-ai
   - language-models
   - documents
+alternativeTo:
+  - cluely
 repository: "https://github.com/GianlucaBave/murmury"
 website: "https://murmury.pages.dev"
 license: "GPL-3.0"
@@ -26,6 +28,7 @@ sources:
   - "https://github.com/GianlucaBave/murmury/blob/main/LICENSE"
   - "https://github.com/GianlucaBave/murmury/releases/tag/v0.1.5"
   - "https://murmury.pages.dev"
+  - "https://cluely.com/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/GianlucaBave/murmury/blob/main/packaging/murmury.icns
@@ -36,7 +39,7 @@ icon: ./assets/icon.png
 
 Murmury listens to the other side of a Zoom, Meet or Teams call and answers their questions from documents you load beforehand. Add PDFs, Excel sheets, Word files, PowerPoint decks or notes, pick an AI service, and press Start Listening. When someone asks something, bullet points appear in a small window, each naming its source down to the page, sheet or cell.
 
-If the documents do not cover the question, the window says so rather than guessing. Clicking a source opens the PDF at that page, or the notes at that line, in a viewer that is also hidden from sharing.
+If the documents do not cover the question, the window says so rather than guessing. Clicking a source opens the PDF at that page, or the notes at that line, in a viewer that is also hidden from sharing. Like Cluely, Murmury shows answers in a window hidden from screen sharing, but it answers only from documents you load and cites a source for each point.
 
 - Call audio is read inside macOS with ScreenCaptureKit, so no bot joins and no recording badge appears.
 - Only the other side's speech triggers answers; your microphone never does.

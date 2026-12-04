@@ -6,6 +6,9 @@ tags:
   - two-factor
   - encryption
   - security
+alternativeTo:
+  - google-authenticator
+  - authy
 repository: "https://github.com/dalirnet/mactokio"
 website: "https://github.com/dalirnet/mactokio"
 license: "MIT"

@@ -10,6 +10,7 @@ tags:
   - cross-platform
 alternativeTo:
   - internet-download-manager
+  - free-download-manager
 repository: https://github.com/FortoGraphy/prism-download-manager
 website: https://prismdl.site/
 license: "MIT"

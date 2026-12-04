@@ -6,6 +6,8 @@ tags:
   - android
   - screen-mirroring
   - cross-platform
+alternativeTo:
+  - vysor
 repository: https://github.com/barry-ran/QtScrcpy
 website: https://github.com/barry-ran/QtScrcpy
 license: Apache-2.0
@@ -24,6 +26,7 @@ sources:
   - https://github.com/barry-ran/QtScrcpy/releases
   - https://raw.githubusercontent.com/barry-ran/QtScrcpy/dev/README.md
   - https://github.com/barry-ran/QtScrcpy/releases/tag/v4.2.1
+  - https://www.vysor.io/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/barry-ran/QtScrcpy/dev/QtScrcpy/res/QtScrcpy.icns
@@ -43,6 +46,6 @@ For a cable-free session, the main window reads the phone's IP address, starts a
 
 Key-mapping scripts turn keys and mouse moves into touches. Scripts for TikTok and some games ship with the app, and pressing the tilde key toggles mapping mode.
 
-QtScrcpy is built on Genymobile's scrcpy, and swaps its SDL interface for a Qt window with a button for each connection step.
+QtScrcpy is built on Genymobile's scrcpy, and swaps its SDL interface for a Qt window with a button for each connection step. Compared with Vysor, which also mirrors iPhones, QtScrcpy is limited to Android but adds group control and key mapping for games.
 
 The release page offers separate disk images for Apple silicon and Intel, each with ADB and its other dependencies bundled. The Apple silicon app is ad hoc signed and not notarized, so Gatekeeper rejects it on first open.

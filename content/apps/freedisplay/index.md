@@ -7,6 +7,8 @@ tags:
   - monitors
   - brightness
   - menu-bar
+alternativeTo:
+  - betterdisplay
 repository: "https://github.com/hakanotal/FreeDisplay"
 website: "https://github.com/hakanotal/FreeDisplay"
 license: "MIT"
@@ -25,6 +27,7 @@ sources:
   - "https://github.com/hakanotal/FreeDisplay/releases/tag/v2.4"
   - "https://github.com/hakanotal/FreeDisplay/blob/main/CHANGELOG.md"
   - "https://github.com/huberdf/FreeDisplay"
+  - "https://betterdisplay.pro/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/hakanotal/FreeDisplay/releases/download/v2.4/FreeDisplay-2.4.zip
@@ -43,6 +46,6 @@ When a monitor does not answer DDC, brightness falls back to software dimming th
 - A night mode that warms every display, always or on a schedule.
 - Auto brightness that follows the built-in display.
 
-Enabling HiDPI writes display override files and asks for your password once per monitor. Screen streaming, EDID overrides and extra XDR brightness are left out.
+Enabling HiDPI writes display override files and asks for your password once per monitor. Screen streaming, EDID overrides and extra XDR brightness, all found in BetterDisplay, are left out.
 
 This repository is a fork of huberdf's FreeDisplay that publishes the releases, adds macOS 27 and crash fixes, and offers the interface in English and Turkish. Version 2.4 needs macOS 14 or later and is a universal build. It is not notarized, so the first launch has to be allowed in Privacy & Security.

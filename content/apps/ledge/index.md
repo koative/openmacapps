@@ -6,6 +6,8 @@ tags:
   - notch
   - menu-bar
   - widgets
+alternativeTo:
+  - notchnook
 repository: "https://github.com/egemertbalcik/Ledge"
 website: "https://ledgeapp.dev"
 license: "GPL-3.0"

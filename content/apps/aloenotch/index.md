@@ -8,6 +8,8 @@ tags:
   - music
   - clipboard
   - timer
+alternativeTo:
+  - notchnook
 repository: "https://github.com/xnucade/AloeNotch"
 website: "https://aloenotch.com"
 license: "MIT"
@@ -26,6 +28,7 @@ sources:
   - "https://github.com/xnucade/AloeNotch/releases/tag/v0.16.0"
   - "https://aloenotch.com"
   - "https://aloenotch.com/privacy"
+  - "https://lo.cafe/notchnook"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/xnucade/AloeNotch/releases/download/v0.16.0/AloeNotch-0.16.0.dmg
@@ -42,6 +45,6 @@ AloeNotch stays pure black around the camera until you hover the notch or press 
 - The next 24 hours of your calendar, local weather and a clock sit side by side.
 - Optional replacements for the volume and brightness overlays, an output device switcher and a keep-awake switch.
 
-Small notes appear for Caps Lock, a muted microphone, low battery and headphones connecting. While an app is full screen, the pointer cannot open the panel. On displays without a notch, AloeNotch draws its own strip in the same place.
+Small notes appear for Caps Lock, a muted microphone, low battery and headphones connecting. While an app is full screen, the pointer cannot open the panel. On displays without a notch, AloeNotch draws its own strip in the same place. Its shelf, clipboard history and calendar cover much of what NotchNook offers, but current versions need macOS 26 on Apple silicon.
 
 Version 0.16.0 needs macOS 26 on Apple silicon. Version 0.6.0 remains the last build for Intel Macs and macOS 15, without further fixes. The app is signed with the developer's own certificate and not notarized, so the first launch needs Open Anyway in Privacy & Security. Calendar, location, Bluetooth and audio recording access are only requested when you switch on the feature that needs them.

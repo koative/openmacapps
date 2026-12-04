@@ -6,6 +6,8 @@ tags:
   - android
   - screen-mirroring
   - cross-platform
+alternativeTo:
+  - vysor
 repository: https://github.com/GeorgeEnglezos/Scrcpy-GUI
 website: https://github.com/GeorgeEnglezos/Scrcpy-GUI
 license: AGPL-3.0
@@ -24,6 +26,7 @@ sources:
   - https://github.com/GeorgeEnglezos/Scrcpy-GUI/releases
   - https://raw.githubusercontent.com/GeorgeEnglezos/Scrcpy-GUI/main/README.md
   - https://github.com/GeorgeEnglezos/Scrcpy-GUI/releases/tag/v1.7.5
+  - https://www.vysor.io/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/GeorgeEnglezos/Scrcpy-GUI/main/ScrcpyGui/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
@@ -31,7 +34,7 @@ assets:
     license: AGPL-3.0 repository asset; project name and icon retained by the project
 ---
 
-Scrcpy GUI puts the command-line options of scrcpy, the Android mirroring tool, into a window of switches and fields. You pick settings, watch the matching scrcpy command build as you go, and press Run to mirror and control the phone.
+Scrcpy GUI puts the command-line options of scrcpy, the Android mirroring tool, into a window of switches and fields. You pick settings, watch the matching scrcpy command build as you go, and press Run to mirror and control the phone. Vysor hides its mirroring engine behind a single window, while Scrcpy GUI shows every scrcpy option and the command it produces.
 
 The options are grouped into panels:
 
