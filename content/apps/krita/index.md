@@ -9,6 +9,7 @@ tags:
   - image-editor
 alternativeTo:
   - photoshop
+  - clip-studio-paint
 repository: https://github.com/KDE/krita
 website: https://krita.org/
 license: GPL-3.0

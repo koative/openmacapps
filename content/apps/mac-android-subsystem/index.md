@@ -7,6 +7,7 @@ tags:
   - virtualization
   - menu-bar
   - apple-silicon
+alternativeTo: ["bluestacks"]
 repository: https://github.com/harkhowalia-1/MacSubsystemForAndroid
 website: https://harkhowalia-1.github.io/MacSubsystemForAndroid/
 license: "GPL-3.0-or-later"

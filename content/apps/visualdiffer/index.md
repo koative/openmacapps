@@ -7,6 +7,7 @@ tags:
   - files
   - folders
   - native
+alternativeTo: ["beyond-compare", "winmerge"]
 repository: https://github.com/visualdiffer/visualdiffer
 website: https://visualdiffer.com
 license: "GPL-3.0"

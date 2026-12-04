@@ -3,7 +3,7 @@ name: "AppFlowy"
 summary: "Combines documents and databases with grid, board and calendar views in one workspace you can also self-host."
 category: "Productivity"
 tags: ["notes", "workspace", "databases", "note-taking"]
-alternativeTo: ["notion"]
+alternativeTo: ["notion", "trello"]
 repository: "https://github.com/AppFlowy-IO/AppFlowy"
 website: "https://appflowy.com/"
 license: "AGPL-3.0"

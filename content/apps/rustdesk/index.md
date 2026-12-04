@@ -3,6 +3,7 @@ name: "RustDesk"
 summary: "A remote desktop application with an option to use your own connection infrastructure."
 category: "Utilities"
 tags: ["remote-desktop", "screen-sharing", "cross-platform"]
+alternativeTo: ["teamviewer", "anydesk"]
 repository: "https://github.com/rustdesk/rustdesk"
 website: "https://rustdesk.com"
 license: "AGPL-3.0"
@@ -16,12 +17,12 @@ homebrew: "rustdesk"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/rustdesk/rustdesk", "https://github.com/rustdesk/rustdesk/blob/master/LICENCE", "https://github.com/rustdesk/rustdesk/releases", "https://raw.githubusercontent.com/rustdesk/rustdesk/master/README.md", "https://rustdesk.com", "https://rustdesk.com/docs/en/client/mac/", "https://rustdesk.com/docs/en/self-host/", "https://rustdesk.com/pricing", "https://github.com/rustdesk/rustdesk/releases/tag/1.5.1"]
+sources: ["https://github.com/rustdesk/rustdesk", "https://github.com/rustdesk/rustdesk/blob/master/LICENCE", "https://github.com/rustdesk/rustdesk/releases", "https://raw.githubusercontent.com/rustdesk/rustdesk/master/README.md", "https://rustdesk.com", "https://rustdesk.com/docs/en/client/mac/", "https://rustdesk.com/docs/en/self-host/", "https://rustdesk.com/pricing", "https://github.com/rustdesk/rustdesk/releases/tag/1.5.1", "https://www.teamviewer.com/en-us/products/remote/"]
 assets: [{"path": "./assets/icon.svg", "source": "https://github.com/rustdesk/rustdesk/blob/master/flutter/assets/icon.svg", "credit": "RustDesk contributors", "license": "AGPL-3.0; project trademarks retained"}]
 icon: "./assets/icon.svg"
 ---
 
-RustDesk shows another computer's screen and passes your keyboard and mouse to it, so you can work on a machine in another room or help someone on theirs. Each running copy registers with an ID server. When you connect to another machine's ID, that server tries to link the two computers directly, and a relay server carries the session only when the direct link fails.
+RustDesk shows another computer's screen and passes your keyboard and mouse to it, so you can work on a machine in another room or help someone on theirs. Unlike TeamViewer, it lets you run the servers that broker each connection yourself. Each running copy registers with an ID server. When you connect to another machine's ID, that server tries to link the two computers directly, and a relay server carries the session only when the direct link fails.
 
 The client works with the project's public ID and relay servers without any setup. You can also run those two servers yourself and point the client at them, which keeps deployment data on machines you manage. The self-hosted server comes in a free open-source edition and a paid Server Pro edition. Pro adds a web console, OIDC and LDAP sign-in, two-factor authentication, access control and management of several relays.
 

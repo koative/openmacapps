@@ -3,7 +3,7 @@ name: "Scribus"
 summary: "Lays out brochures, magazines and other print documents, and exports them as print-ready PDF files."
 category: "Design"
 tags: ["publishing", "page-layout", "print"]
-alternativeTo: ["affinity"]
+alternativeTo: ["affinity", "adobe-indesign"]
 repository: "https://github.com/scribusproject/scribus"
 website: "https://www.scribus.net/"
 license: "GPL-2.0-or-later"
