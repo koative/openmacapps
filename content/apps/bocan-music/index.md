@@ -6,6 +6,8 @@ tags:
   - music-player
   - audio-player
   - podcasts
+alternativeTo:
+  - musicbee
 repository: "https://github.com/bocan/bocan-music"
 website: "https://bocan.app/"
 license: "Apache-2.0"

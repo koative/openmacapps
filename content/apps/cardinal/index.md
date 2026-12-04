@@ -7,6 +7,7 @@ tags:
   - files
   - finder
   - quick-look
+alternativeTo: ["everything"]
 repository: https://github.com/cardisoft/cardinal
 website: https://github.com/cardisoft/cardinal
 license: "MIT"

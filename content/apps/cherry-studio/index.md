@@ -3,6 +3,7 @@ name: "Cherry Studio"
 summary: "A desktop AI client for organizing conversations across multiple model providers."
 category: "AI"
 tags: ["ai-client", "chat", "model-providers"]
+alternativeTo: ["chatgpt"]
 repository: "https://github.com/CherryHQ/cherry-studio"
 website: "https://cherryai.com"
 license: "AGPL-3.0"
@@ -14,12 +15,12 @@ homebrew: "cherry-studio"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/CherryHQ/cherry-studio", "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE", "https://github.com/CherryHQ/cherry-studio/releases", "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/README.md", "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.1.10"]
+sources: ["https://github.com/CherryHQ/cherry-studio", "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE", "https://github.com/CherryHQ/cherry-studio/releases", "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/README.md", "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.1.10", "https://chatgpt.com/"]
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/CherryHQ/cherry-studio/blob/main/build/icons/256x256.png", "credit": "Cherry Studio contributors", "license": "AGPL-3.0; project trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 
-Cherry Studio puts chats with several AI models in one window. You add providers such as OpenAI, Anthropic or Gemini with your API keys, or point it at local models in Ollama or LM Studio. One question can then go to several models, with the answers compared in the same conversation.
+Cherry Studio puts chats with several AI models in one window. You add providers such as OpenAI, Anthropic or Gemini with your API keys, or point it at local models in Ollama or LM Studio. One question can then go to several models, with the answers compared in the same conversation. Unlike the ChatGPT app, which is tied to OpenAI's own models and account, Cherry Studio puts several providers and local models side by side in one window.
 
 - Agents get their own instructions, models and tool permissions, and can work with files, run commands and use MCP servers.
 - Knowledge bases built from files, folders and web pages feed answers in chats and agents.

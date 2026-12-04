@@ -10,6 +10,9 @@ tags:
   - cross-platform
 alternativeTo:
   - daisydisk
+  - windirstat
+  - wiztree
+  - treesize
 repository: https://github.com/shundhammer/qdirstat
 website: https://github.com/jesusha123/qdirstat-macos
 license: "GPL-2.0"

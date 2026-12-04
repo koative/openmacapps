@@ -6,6 +6,9 @@ tags:
   - screen-sharing
   - display
   - cross-platform
+alternativeTo:
+  - duet-display
+  - spacedesk
 repository: https://github.com/pavlobu/deskreen
 website: https://deskreen.com
 license: "AGPL-3.0"

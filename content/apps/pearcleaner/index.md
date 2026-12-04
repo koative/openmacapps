@@ -8,6 +8,7 @@ tags:
   - storage
 alternativeTo:
   - appcleaner
+  - revo-uninstaller
 repository: https://github.com/alienator88/Pearcleaner
 website: https://itsalin.com
 license: Apache-2.0 WITH Commons-Clause

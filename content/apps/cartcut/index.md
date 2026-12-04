@@ -11,6 +11,7 @@ alternativeTo:
   - final-cut-pro
   - adobe-premiere-pro
   - davinci-resolve
+  - capcut
 repository: "https://github.com/cartesiancs/cartcut"
 website: "https://cartesiancs.com/cartcut"
 license: "MIT"

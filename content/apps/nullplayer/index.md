@@ -6,6 +6,8 @@ tags:
   - music-player
   - audio-player
   - streaming
+alternativeTo:
+  - winamp
 repository: "https://github.com/ad-repo/nullplayer"
 website: "https://nullplayer.fyi"
 license: "GPL-3.0-only"

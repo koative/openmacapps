@@ -11,6 +11,7 @@ tags:
 alternativeTo:
 - 1password
 - lastpass
+- keepass
 repository: https://github.com/strongbox-password-safe/Strongbox
 website: https://strongboxsafe.com
 license: AGPL-3.0

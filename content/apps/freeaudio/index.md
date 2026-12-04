@@ -6,6 +6,8 @@ tags:
   - audio
   - menu-bar
   - volume
+alternativeTo:
+  - soundsource
 repository: "https://github.com/hakanotal/FreeAudio"
 website: "https://github.com/hakanotal/FreeAudio"
 license: "MIT"

@@ -7,6 +7,9 @@ tags:
   - monitors
   - android
   - menu-bar
+alternativeTo:
+  - duet-display
+  - spacedesk
 repository: "https://github.com/tranvuongquocdat/SideScreen"
 website: "https://www.sidescreen.dev/"
 license: "MIT"

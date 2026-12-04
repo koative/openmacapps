@@ -3,6 +3,7 @@ name: "DiffusionBee"
 summary: "Generates images from text prompts on your Mac with Stable Diffusion models that run locally."
 category: "AI"
 tags: ["image-generation", "local-ai", "stable-diffusion"]
+alternativeTo: ["midjourney"]
 repository: "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui"
 website: "https://diffusionbee.com"
 license: "AGPL-3.0"
@@ -16,12 +17,12 @@ homebrew: "diffusionbee"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/divamgupta/diffusionbee-stable-diffusion-ui", "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE", "https://diffusionbee.com/download", "https://raw.githubusercontent.com/divamgupta/diffusionbee-stable-diffusion-ui/master/README.md", "https://diffusionbee.com", "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3"]
+sources: ["https://github.com/divamgupta/diffusionbee-stable-diffusion-ui", "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE", "https://diffusionbee.com/download", "https://raw.githubusercontent.com/divamgupta/diffusionbee-stable-diffusion-ui/master/README.md", "https://diffusionbee.com", "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3", "https://www.midjourney.com/"]
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/electron_app/build/Icon-256.png", "credit": "DiffusionBee contributors", "license": "AGPL-3.0; project trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 
-DiffusionBee turns a text prompt into an image on your own Mac. You type what you want to see, click Generate, and the image is computed locally by a Stable Diffusion model rather than on a remote server.
+DiffusionBee turns a text prompt into an image on your own Mac. You type what you want to see, click Generate, and the image is computed locally by a Stable Diffusion model rather than on a remote server. Midjourney, by contrast, runs its models on the company's servers and is used through a website.
 
 - Image to image starts from a picture you supply and reworks it according to the prompt, optionally inside a mask.
 - Inpainting and outpainting change a selected region or extend the picture past its edges.

@@ -8,6 +8,8 @@ tags:
   - clipboard
   - sharing
   - network
+alternativeTo:
+  - synergy
 repository: https://github.com/johndbritton/teleport
 website: https://github.com/johndbritton/teleport
 license: GPL-2.0

@@ -6,6 +6,8 @@ tags:
   - coding-agents
   - code-editor
   - cross-platform
+alternativeTo:
+  - cursor
 repository: "https://github.com/LeulAria/volt"
 website: "https://getvolt.dev"
 license: "MIT"

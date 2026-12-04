@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - daisydisk
+  - windirstat
 repository: "https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"
 website: "https://tree-map-landing-page.vercel.app/"
 license: "MIT"

@@ -12,6 +12,7 @@ tags:
   - cross-platform
 alternativeTo:
   - notion
+  - onenote
 repository: https://github.com/toeverything/AFFiNE
 website: https://affine.pro
 license: "MIT AND MPL-2.0"

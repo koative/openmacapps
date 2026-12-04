@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - appcleaner
   - cleanmymac
+  - revo-uninstaller
 repository: https://github.com/TuguiDragos/Peel
 website: https://peel.tuguidragos.com
 license: "GPL-3.0-or-later"

@@ -9,6 +9,7 @@ tags:
   - feeds
 alternativeTo:
   - reeder
+  - feedly
 repository: https://github.com/Ranchero-Software/NetNewsWire
 website: https://netnewswire.com/
 license: MIT

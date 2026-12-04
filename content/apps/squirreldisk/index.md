@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - daisydisk
+  - wiztree
 repository: https://github.com/adileo/squirreldisk
 website: https://www.squirreldisk.com
 license: "AGPL-3.0"

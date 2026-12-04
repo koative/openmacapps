@@ -8,6 +8,8 @@ tags:
   - files
 alternativeTo:
   - the-unarchiver
+  - winrar
+  - winzip
 repository: https://github.com/sarensw/MacPacker
 website: https://macpacker.app
 license: GPL-3.0

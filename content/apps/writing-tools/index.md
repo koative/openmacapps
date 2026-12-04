@@ -8,6 +8,8 @@ tags:
   - language-models
   - keyboard-shortcuts
   - cross-platform
+alternativeTo:
+  - grammarly
 repository: "https://github.com/theJayTea/WritingTools"
 website: "https://github.com/theJayTea/WritingTools"
 license: "GPL-3.0"

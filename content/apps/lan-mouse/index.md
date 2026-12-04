@@ -7,6 +7,8 @@ tags:
   - keyboard
   - network
   - cross-platform
+alternativeTo:
+  - synergy
 repository: https://github.com/feschber/lan-mouse
 website: https://github.com/feschber/lan-mouse
 license: "GPL-3.0-or-later"

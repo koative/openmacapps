@@ -7,6 +7,8 @@ tags:
   - chat
   - native
   - local-ai
+alternativeTo:
+  - chatgpt
 repository: https://github.com/Renset/macai
 website: https://macai.chat
 license: "Apache-2.0"

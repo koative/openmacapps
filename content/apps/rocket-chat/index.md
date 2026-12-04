@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - slack
+  - microsoft-teams
 repository: https://github.com/RocketChat/Rocket.Chat.Electron
 website: https://rocket.chat
 license: "MIT"

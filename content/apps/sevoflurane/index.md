@@ -7,6 +7,8 @@ tags:
   - steam
   - wine
   - emulation
+alternativeTo:
+  - crossover
 repository: "https://github.com/kageroumado/sevoflurane"
 website: "https://kagerou.glass/sevoflurane/"
 license: "MIT"

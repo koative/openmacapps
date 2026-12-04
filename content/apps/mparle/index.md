@@ -3,6 +3,7 @@ name: "mPARLE"
 summary: "Menu bar translator for text selected in any Mac app, with one shortcut and Apple on-device translation by default."
 category: "Productivity"
 tags: ["translation", "menu-bar", "shortcut", "offline", "text-selection", "services"]
+alternativeTo: ["deepl"]
 repository: "https://github.com/starbudweiser/mPARLE"
 website: "https://starbudweiser.github.io/wshowcase/#mPARLE"
 license: "MIT"

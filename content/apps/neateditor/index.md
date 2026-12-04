@@ -7,6 +7,8 @@ tags:
   - notes
   - writing
   - native
+alternativeTo:
+  - notepad
 repository: "https://github.com/NeatMacApps/NeatEditor"
 website: "https://github.com/NeatMacApps/NeatEditor"
 license: "MIT"

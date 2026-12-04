@@ -7,6 +7,8 @@ tags:
   - game-library
   - wine
   - compatibility
+alternativeTo:
+  - crossover
 repository: https://github.com/gauthierpiarrette/highball
 website: https://gethighball.com/
 license: GPL-3.0

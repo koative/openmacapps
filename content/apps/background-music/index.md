@@ -8,6 +8,7 @@ tags:
   - volume
 alternativeTo:
   - voicemeeter
+  - soundsource
 repository: https://github.com/kyleneideck/BackgroundMusic
 website: https://github.com/kyleneideck/BackgroundMusic
 license: "GPL-2.0-or-later"

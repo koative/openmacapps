@@ -7,6 +7,8 @@ tags:
   - stable-diffusion
   - local-ai
   - offline
+alternativeTo:
+  - midjourney
 repository: https://github.com/MochiDiffusion/MochiDiffusion
 website: https://github.com/MochiDiffusion/MochiDiffusion
 license: "GPL-3.0"
@@ -28,6 +30,7 @@ sources:
   - https://formulae.brew.sh/cask/mochi-diffusion
   - https://raw.githubusercontent.com/MochiDiffusion/MochiDiffusion/main/README.md
   - https://github.com/MochiDiffusion/MochiDiffusion/releases/tag/v6.3
+  - https://www.midjourney.com/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/MochiDiffusion/MochiDiffusion/main/Mochi%20Diffusion/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon256.png
@@ -35,7 +38,7 @@ assets:
     license: "GPL-3.0 (repository license); upstream project asset"
 ---
 
-Mochi Diffusion turns a text prompt into images on your Mac, with the models stored by default in a folder in your home directory. You pick a model, type a prompt, and the result appears in the app's gallery without anything going to a server.
+Mochi Diffusion turns a text prompt into images on your Mac, with the models stored by default in a folder in your home directory. You pick a model, type a prompt, and the result appears in the app's gallery without anything going to a server. Where Midjourney renders prompts on its own servers and shows the results on a website, Mochi Diffusion works with no internet connection once a model is downloaded.
 
 Three model families work, each set up differently:
 

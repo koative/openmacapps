@@ -9,6 +9,7 @@ tags:
 alternativeTo:
   - tower
   - fork
+  - gitkraken
 repository: "https://github.com/gitahead/gitahead"
 website: "https://gitahead.com"
 license: "MIT"

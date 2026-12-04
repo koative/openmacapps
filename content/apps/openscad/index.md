@@ -6,6 +6,7 @@ tags:
   - cad
   - 3d-modeling
   - parametric
+alternativeTo: ["solidworks"]
 repository: https://github.com/openscad/openscad
 website: https://openscad.org/
 license: GPL-2.0-or-later
@@ -27,13 +28,14 @@ sources:
   - https://openscad.org/
   - https://raw.githubusercontent.com/openscad/openscad/master/src/openscad.cc
   - https://files.openscad.org/snapshots/.snapshots.js
+  - https://www.solidworks.com/
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/openscad/openscad/master/resources/icons/openscad-macos.png", "credit": "OpenSCAD contributors", "license": "GPL-2.0; upstream project asset, trademarks retained"}]
 ---
 
 OpenSCAD builds 3D models from code. You type a script in the editor on the left, press F5, and the rendered object appears in the viewer on the right. Change a number in the script, render again, and the part takes the new size.
 
-That makes it a fit for machine parts and other designs defined by measurements, where you want to tweak any step or produce variants from configurable parameters. There is no dragging or sculpting of geometry by hand; the script is the model.
+That makes it a fit for machine parts and other designs defined by measurements, where you want to tweak any step or produce variants from configurable parameters. There is no dragging or sculpting of geometry by hand; the script is the model. SOLIDWORKS, which runs only on Windows, builds parts from sketches you draw and constrain with the mouse, while OpenSCAD keeps the whole part as a text file you can compare and version.
 
 The language and file support cover:
 

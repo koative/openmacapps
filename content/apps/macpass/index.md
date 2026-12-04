@@ -10,6 +10,7 @@ tags:
 alternativeTo:
   - 1password
   - lastpass
+  - keepass
 repository: https://github.com/MacPass/MacPass
 website: https://macpass.app
 license: GPL-3.0-or-later

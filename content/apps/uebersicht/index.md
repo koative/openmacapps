@@ -6,6 +6,8 @@ tags:
   - widgets
   - desktop
   - customization
+alternativeTo:
+  - rainmeter
 repository: https://github.com/felixhageloh/uebersicht
 website: https://tracesof.net/uebersicht/
 license: GPL-3.0-or-later
@@ -23,6 +25,7 @@ sources:
   - https://github.com/felixhageloh/uebersicht/blob/master/README.md
   - https://tracesof.net/uebersicht/
   - https://raw.githubusercontent.com/felixhageloh/uebersicht/master/README.md
+  - https://www.rainmeter.net/
 assets:
   - path: ./assets/icon.png
     source: https://github.com/felixhageloh/uebersicht/blob/859a7d70525949b8bdeec19d69a4766678ca3527/Uebersicht/Images.xcassets/AppIcon.appiconset/256.png
@@ -32,7 +35,7 @@ screenshots: []
 icon: ./assets/icon.png
 ---
 
-Übersicht runs shell commands on a timer and draws their output on your desktop as small widgets. A widget can list the three processes using the most memory, or show anything else a command prints, in tables, charts or plain text.
+Übersicht runs shell commands on a timer and draws their output on your desktop as small widgets. A widget can list the three processes using the most memory, or show anything else a command prints, in tables, charts or plain text. Rainmeter fills the same spot on Windows only, with skins written in its own scripting format rather than JavaScript and CSS.
 
 Each widget is a single `.jsx` file in the widgets folder. It exports a `command` to run and a `refreshFrequency` in milliseconds, one second by default. A `className` holds the CSS that positions and styles it, and a `render` function draws it with React's JSX. Übersicht watches the folder, so saving a file redraws the widget at once and keeps its state.
 

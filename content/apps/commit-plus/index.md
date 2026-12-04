@@ -9,6 +9,7 @@ tags:
 alternativeTo:
   - fork
   - tower
+  - sourcetree
 repository: "https://github.com/Commit-Plus/commit-plus"
 website: "https://commitplus.app"
 license: "AGPL-3.0"

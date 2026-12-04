@@ -7,6 +7,8 @@ tags:
   - equalizer
   - menu-bar
   - headphones
+alternativeTo:
+  - equalizer-apo
 repository: https://github.com/lsjoberg/lurar
 website: https://lurar.app
 license: "MIT"

@@ -12,6 +12,9 @@ tags:
 alternativeTo:
   - cleanshot
   - snagit
+  - snipping-tool
+  - sharex
+  - lightshot
 repository: "https://github.com/sw33tLie/macshot"
 website: "https://macshot.io"
 license: "GPL-3.0"

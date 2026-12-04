@@ -9,6 +9,8 @@ tags:
   - encryption
   - self-hosted
   - cross-platform
+alternativeTo:
+  - zoom
 repository: https://github.com/jitsi/jitsi-meet-electron
 website: https://jitsi.org/downloads/
 license: "Apache-2.0"

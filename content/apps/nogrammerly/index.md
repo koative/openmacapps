@@ -7,6 +7,8 @@ tags:
   - ai-writing
   - privacy
   - language-models
+alternativeTo:
+  - grammarly
 repository: "https://github.com/gaurabh-pei/nogrammerly"
 website: "https://github.com/gaurabh-pei/nogrammerly"
 license: "MIT"

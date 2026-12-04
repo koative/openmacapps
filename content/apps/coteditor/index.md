@@ -3,7 +3,7 @@ name: "CotEditor"
 summary: "Edits plain-text files and scripts on the Mac, with syntax highlighting, regular-expression search and encoding tools."
 category: "Writing"
 tags: ["text-editor", "plain-text", "native"]
-alternativeTo: ["notepad-plus-plus"]
+alternativeTo: ["notepad-plus-plus", "notepad"]
 repository: "https://github.com/coteditor/CotEditor"
 website: "https://coteditor.com"
 license: "Apache-2.0"

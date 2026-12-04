@@ -10,6 +10,7 @@ tags:
 alternativeTo:
   - 1password
   - lastpass
+  - keepass
 repository: "https://github.com/keeweb/keeweb"
 website: "https://keeweb.info"
 license: "MIT"

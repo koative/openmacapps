@@ -3,7 +3,7 @@ name: "Inkscape"
 summary: "Draws vector illustrations, diagrams and logos and saves them as SVG files that scale to any size."
 category: "Design"
 tags: ["vector", "illustration", "svg"]
-alternativeTo: ["affinity"]
+alternativeTo: ["affinity", "adobe-illustrator"]
 repository: "https://gitlab.com/inkscape/inkscape"
 website: "https://inkscape.org/"
 license: "GPL-2.0-or-later"

@@ -7,6 +7,8 @@ tags:
   - mouse
   - hardware
   - bluetooth
+alternativeTo:
+  - razer-synapse
 repository: "https://github.com/gh123man/OpenSnek"
 website: "https://github.com/gh123man/OpenSnek"
 license: "Apache-2.0"

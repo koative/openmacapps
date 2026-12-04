@@ -6,6 +6,8 @@ tags:
   - widgets
   - desktop
   - customization
+alternativeTo:
+  - rainmeter
 repository: "https://github.com/jokyme/Deskset"
 website: "https://ideskset.com"
 license: "GPL-3.0"

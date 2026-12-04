@@ -7,6 +7,7 @@ tags:
   - compression
   - files
   - the-unarchiver
+  - winzip
 alternativeTo:
   - the-unarchiver
 repository: "https://github.com/kshah00/zipper"

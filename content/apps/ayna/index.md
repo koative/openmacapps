@@ -7,6 +7,8 @@ tags:
   - language-models
   - native
   - cross-platform
+alternativeTo:
+  - chatgpt
 repository: "https://github.com/sozercan/ayna"
 website: "https://github.com/sozercan/ayna"
 license: "MIT"

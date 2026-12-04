@@ -7,6 +7,8 @@ tags:
   - notes
   - local-first
   - pinboards
+alternativeTo:
+  - onenote
 repository: "https://github.com/timurverevkin/Vasa"
 website: "https://github.com/timurverevkin/Vasa"
 license: "Apache-2.0"

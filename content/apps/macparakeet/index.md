@@ -8,6 +8,8 @@ tags:
   - speech-to-text
   - local-ai
   - voice-typing
+alternativeTo:
+  - otter-ai
 repository: https://github.com/moona3k/macparakeet
 website: https://macparakeet.com
 license: "GPL-3.0"

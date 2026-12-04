@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - reeder
+  - feedly
 repository: https://github.com/RSSNext/Folo
 website: https://folo.is
 license: "AGPL-3.0"

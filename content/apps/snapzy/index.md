@@ -3,7 +3,7 @@ name: "Snapzy"
 summary: "Takes screenshots and screen recordings from the menu bar, then opens them in annotation and video editors."
 category: "Media"
 tags: ["screenshots", "screen-recording", "annotation", "menu-bar", "screenshot-tool", "screen-recorder"]
-alternativeTo: ["cleanshot", "snagit"]
+alternativeTo: ["cleanshot", "snagit", "snipping-tool", "sharex"]
 repository: "https://github.com/duongductrong/Snapzy"
 website: "https://snapzy.app"
 license: "BSD-3-Clause"

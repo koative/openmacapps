@@ -7,6 +7,8 @@ tags:
   - ai-client
   - local-ai
   - menu-bar
+alternativeTo:
+  - chatgpt
 repository: https://github.com/SidhuK/WardenApp
 website: https://github.com/SidhuK/WardenApp
 license: "Apache-2.0"

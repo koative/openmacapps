@@ -3,7 +3,7 @@ name: "Kdenlive"
 summary: "Cuts and assembles video on a multitrack timeline, with proxy clips, color scopes, subtitles and keyframed effects."
 category: "Media"
 tags: ["video", "video-editor", "timeline"]
-alternativeTo: ["final-cut-pro", "adobe-premiere-pro", "davinci-resolve"]
+alternativeTo: ["final-cut-pro", "adobe-premiere-pro", "davinci-resolve", "capcut"]
 repository: "https://github.com/KDE/kdenlive"
 website: "https://kdenlive.org/"
 license: "GPL-3.0"

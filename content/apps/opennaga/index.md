@@ -7,6 +7,8 @@ tags:
   - remapping
   - hardware
   - keyboard-shortcuts
+alternativeTo:
+  - razer-synapse
 repository: "https://github.com/Zer0codestuff/OpenNaga"
 website: "https://github.com/Zer0codestuff/OpenNaga"
 license: "MIT"

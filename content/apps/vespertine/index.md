@@ -6,6 +6,8 @@ tags:
   - music-player
   - audio
   - audio-player
+alternativeTo:
+  - foobar2000
 repository: "https://github.com/szeremeta1/Vespertine"
 website: "https://vespertineapp.com"
 license: "GPL-3.0-or-later"

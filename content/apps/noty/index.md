@@ -8,6 +8,8 @@ tags:
   - keyboard-shortcuts
   - automation
   - note-taking
+alternativeTo:
+  - sticky-notes
 repository: https://github.com/aimen08/noty
 website: https://noty-sepia.vercel.app
 license: "MIT"

@@ -11,6 +11,7 @@ tags:
   - native
 alternativeTo:
   - the-unarchiver
+  - winrar
 repository: https://github.com/idawnlight/ShichiZip
 website: https://github.com/idawnlight/ShichiZip
 license: "LGPL-2.1"

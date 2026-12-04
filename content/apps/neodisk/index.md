@@ -8,6 +8,8 @@ tags:
   - visualization
 alternativeTo:
   - daisydisk
+  - wiztree
+  - treesize
 repository: https://github.com/tkslucas/Neodisk
 website: https://neodisk.app
 license: "GPL-3.0-or-later"

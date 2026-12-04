@@ -9,6 +9,7 @@ tags:
 alternativeTo:
   - tower
   - fork
+  - sourcetree
 repository: https://github.com/Uncommon/Xit
 website: https://github.com/Uncommon/Xit
 license: 'Apache-2.0'

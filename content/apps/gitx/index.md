@@ -9,6 +9,7 @@ tags:
 alternativeTo:
   - tower
   - fork
+  - sourcetree
 repository: "https://github.com/gitx/gitx"
 website: "https://github.com/gitx/gitx"
 license: "GPL-2.0-only"

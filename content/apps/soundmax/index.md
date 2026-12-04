@@ -7,6 +7,8 @@ tags:
   - audio
   - menu-bar
   - volume
+alternativeTo:
+  - equalizer-apo
 repository: "https://github.com/snap-sites/SoundMax"
 website: "https://github.com/snap-sites/SoundMax"
 license: "MIT"

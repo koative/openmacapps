@@ -7,6 +7,9 @@ tags:
   - music
   - audio
   - music-player
+alternativeTo:
+  - winamp
+  - foobar2000
 repository: https://github.com/losnoco/Cog
 website: https://cog.losno.co
 license: "GPL-2.0"
@@ -27,6 +30,7 @@ sources:
   - https://cog.losno.co
   - https://apps.apple.com/us/app/cog-kode54/id1630499622
   - https://github.com/losnoco/Cog/blob/main/README.md
+  - https://www.foobar2000.org/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/losnoco/Cog/main/CogAssets.xcassets/AppIcon.appiconset/icon_512x512.png
@@ -34,7 +38,7 @@ assets:
     license: "GPL-2.0; upstream project asset, trademarks retained"
 ---
 
-Cog plays your music from a playlist window, and its plugins open far more than MP3 and FLAC. Tracker modules, video game rips and MIDI files play in the same list as AAC, Opus, WavPack and anything Core Audio or FFmpeg can decode.
+Cog plays your music from a playlist window, and its plugins open far more than MP3 and FLAC. Tracker modules, video game rips and MIDI files play in the same list as AAC, Opus, WavPack and anything Core Audio or FFmpeg can decode. Its single playlist window and long list of decoders recall foobar2000, but Cog is made for the Mac alone.
 
 - Game music comes through Game_Music_Emu, vgmstream and libvgm, along with C64 SID files, AdLib tunes and the PSF family.
 - MIDI plays through built-in SoundFont, OPL3 FM or Roland SC-55 synthesizers, the last using a ROM set you supply, or through Audio Unit instruments.

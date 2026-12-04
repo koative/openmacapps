@@ -6,6 +6,8 @@ tags:
   - audio
   - menu-bar
   - native
+alternativeTo:
+  - equalizer-apo
 repository: "https://github.com/Tekkiech/jdsp4mac"
 website: "https://github.com/Tekkiech/jdsp4mac"
 license: "GPL-3.0-or-later"

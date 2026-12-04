@@ -6,6 +6,8 @@ tags:
   - dictionary
   - translation
   - ocr
+alternativeTo:
+  - deepl
 repository: https://github.com/tisfeng/Easydict
 website: https://github.com/tisfeng/Easydict
 license: "GPL-3.0"

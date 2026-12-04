@@ -9,6 +9,8 @@ tags:
   - file-manager
 alternativeTo:
   - the-unarchiver
+  - winrar
+  - winzip
 repository: "https://github.com/gentpan/LiteZip"
 website: "https://litezip.app"
 license: "MIT"

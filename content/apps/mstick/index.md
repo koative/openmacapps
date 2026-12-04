@@ -8,6 +8,8 @@ tags:
   - markdown
   - encryption
   - desktop-mac-toolkit
+alternativeTo:
+  - sticky-notes
 repository: https://github.com/starbudweiser/mSTICK
 website: "https://starbudweiser.github.io/wshowcase/#mSTICK"
 license: MIT
@@ -25,6 +27,7 @@ sources:
   - https://github.com/starbudweiser/mSTICK/blob/main/LICENSE
   - https://github.com/starbudweiser/mSTICK/releases
   - https://raw.githubusercontent.com/starbudweiser/mSTICK/main/README.md
+  - https://support.microsoft.com/topic/86b36182-fdf5-4f9b-af7a-2846f83263f5
 assets:
   - path: ./assets/screenshot.png
     source: https://github.com/starbudweiser/mSTICK/blob/main/docs/screenshot.png
@@ -50,5 +53,7 @@ Inside a note you find:
 - Smart Calc, which names values and shows results inline;
 - slash commands;
 - reminders written in plain language, such as a day and time.
+
+Microsoft Sticky Notes, which runs only on Windows, syncs its notes through a Microsoft account. mSTICK needs no account at all.
 
 Notes are encrypted on disk with AES-GCM, and the key stays in the Keychain. There is no account or server. Sync between Macs is optional and goes through a folder such as iCloud Drive. Export works to Markdown, plain text or an archive you can import again. Notes cannot hold images, and reminders do not repeat. The app is inspired by Hold My Notes and not affiliated with it. Releases are arm64 builds for macOS 14 or later, notarized, in four languages.

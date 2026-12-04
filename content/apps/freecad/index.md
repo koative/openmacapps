@@ -10,6 +10,7 @@ alternativeTo:
   - autodesk-fusion
   - autocad
   - sketchup
+  - solidworks
 repository: https://github.com/FreeCAD/FreeCAD
 website: https://www.freecad.org/
 license: "LGPL-2.1-or-later"

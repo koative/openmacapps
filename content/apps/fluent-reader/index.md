@@ -3,7 +3,7 @@ name: "Fluent Reader"
 summary: "Follow RSS subscriptions in a desktop reader that syncs with feed services and filters articles with regex rules."
 category: "Internet"
 tags: ["rss", "feeds", "reading"]
-alternativeTo: ["reeder"]
+alternativeTo: ["reeder", "feedly"]
 repository: "https://github.com/yang991178/fluent-reader"
 website: "https://hyliu.me/fluent-reader/"
 license: "BSD-3-Clause"

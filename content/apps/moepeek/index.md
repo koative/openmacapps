@@ -3,6 +3,7 @@ name: "MoePeek"
 summary: "A menu bar translator that turns selected text, screenshots or the clipboard into a floating translation panel."
 category: "Productivity"
 tags: ["translation", "ocr", "menu-bar", "keyboard-shortcuts"]
+alternativeTo: ["deepl"]
 repository: "https://github.com/cosZone/MoePeek"
 website: "https://github.com/cosZone/MoePeek"
 license: "AGPL-3.0"

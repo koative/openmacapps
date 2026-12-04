@@ -7,6 +7,7 @@ tags:
   - files
   - terminal
   - cross-platform
+alternativeTo: ["total-commander"]
 repository: https://github.com/elfmz/far2l
 website: https://github.com/elfmz/far2l
 license: "GPL-2.0"
@@ -27,6 +28,7 @@ sources:
   - https://github.com/elfmz/far2l/blob/master/README.md
   - https://github.com/elfmz/far2l/releases/tag/v_2.9.1
   - https://formulae.brew.sh/formula/far2l-tty
+  - https://www.ghisler.com/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/elfmz/far2l/master/far2l/DE/Far.icns
@@ -34,7 +36,7 @@ assets:
     license: "GPL-2.0 repository asset; name and logo retained by the project"
 ---
 
-far2l gives you a keyboard-driven, two-panel file manager on Unix systems. It is a fork of FAR Manager v2 for Windows, made for Linux and also working on macOS. You see two folders side by side, copy and move files between them, and open files in the built-in viewer and editor without leaving the panels.
+far2l gives you a keyboard-driven, two-panel file manager on Unix systems. It is a fork of FAR Manager v2 for Windows, made for Linux and also working on macOS. You see two folders side by side, copy and move files between them, and open files in the built-in viewer and editor without leaving the panels. Total Commander follows the same two-panel model, but it runs only on Windows and needs a graphical desktop.
 
 Much of the work happens in plugins, which the README lists among the working ones:
 

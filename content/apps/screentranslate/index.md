@@ -7,6 +7,8 @@ tags:
   - ocr
   - languages
   - keyboard-shortcuts
+alternativeTo:
+  - deepl
 repository: https://github.com/hcmhcs/screenTranslate
 website: https://screentranslate.filient.ai/
 license: "GPL-3.0"

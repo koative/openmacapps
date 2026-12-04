@@ -7,6 +7,7 @@ tags:
   - diagrams
   - flowcharts
   - offline
+alternativeTo: ["visio"]
 repository: https://github.com/jgraph/drawio-desktop
 website: https://www.drawio.com/
 license: GPL-3.0
@@ -27,6 +28,7 @@ sources:
   - https://github.com/jgraph/drawio-desktop/releases
   - https://github.com/jgraph/drawio-desktop/releases/tag/v32.6.10
   - https://www.drawio.com/
+  - https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software
 assets:
   - path: ./assets/icon.png
     source: https://github.com/jgraph/drawio-desktop/blob/dev/build/icon.png
@@ -35,7 +37,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-draw.io Desktop opens and saves diagram files on your Mac, so you can drag shapes onto a canvas, join them with connectors and keep the result as a local file. The editor inside is the same one that runs at draw.io in a browser, wrapped in an Electron app.
+draw.io Desktop opens and saves diagram files on your Mac, so you can drag shapes onto a canvas, join them with connectors and keep the result as a local file. The editor inside is the same one that runs at draw.io in a browser, wrapped in an Electron app. Unlike Microsoft Visio, whose desktop app runs only on Windows, draw.io Desktop works on a Mac without a browser or an account.
 
 The developers say no diagram content or usage analytics is ever sent out. The Content Security Policy blocks remotely loaded JavaScript and limits the app's network connections to itself. The one exception is the update check: each day the app looks on GitHub for a new release and fetches it in the background. You can switch that off under draw.io > Check for Updates Automatically, or set `DRAWIO_DISABLE_UPDATE=true` for managed installs.
 

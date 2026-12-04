@@ -7,6 +7,7 @@ tags:
   - files
   - finder
   - file-manager
+alternativeTo: ["everything"]
 repository: "https://github.com/zeusinsight/FinderSearch"
 website: "https://github.com/zeusinsight/FinderSearch"
 license: "MIT"

@@ -6,6 +6,8 @@ tags:
   - audio
   - volume
   - menu-bar
+alternativeTo:
+  - soundsource
 repository: "https://github.com/pantafive/fader"
 website: "https://fader.pantafive.dev"
 license: "MIT"
@@ -25,6 +27,7 @@ sources:
   - "https://github.com/pantafive/fader/releases"
   - "https://fader.pantafive.dev"
   - "https://github.com/pantafive/fader/releases/tag/v0.22.1"
+  - "https://rogueamoeba.com/soundsource/"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/pantafive/fader/main/Fader/Resources/Fader.icns"
@@ -32,7 +35,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Fader puts your Mac's audio outputs and a volume slider for each app into one menu bar popover. Click headphones, speakers, a display or an AirPlay target to send sound there. Paired Bluetooth headphones stay in the list while disconnected, and clicking one connects it.
+Fader puts your Mac's audio outputs and a volume slider for each app into one menu bar popover. Click headphones, speakers, a display or an AirPlay target to send sound there. Paired Bluetooth headphones stay in the list while disconnected, and clicking one connects it. Compared with SoundSource, Fader puts more weight on outputs: reconnecting Bluetooth headphones, ranking devices and playing to two at once.
 
 - Each app that is playing audio gets a slider and mute button, and the levels are kept between launches.
 - You can pin one or more devices to an app, each at its own level, while everything else stays on the main output.

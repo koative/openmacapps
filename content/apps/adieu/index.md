@@ -8,6 +8,7 @@ tags:
   - storage
 alternativeTo:
   - appcleaner
+  - revo-uninstaller
 repository: "https://github.com/lijunyu726/adieu"
 website: "https://adieu.lijunyu.com.cn"
 license: "MIT"

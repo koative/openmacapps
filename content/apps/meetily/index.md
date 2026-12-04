@@ -10,6 +10,7 @@ tags:
   - privacy
 alternativeTo:
   - granola
+  - otter-ai
 repository: https://github.com/Zackriya-Solutions/meetily
 website: https://meetily.ai
 license: "MIT"

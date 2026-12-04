@@ -6,6 +6,9 @@ tags:
   - display
   - ipad
   - iphone
+alternativeTo:
+  - duet-display
+  - spacedesk
 repository: https://github.com/peetzweg/opendisplay
 website: https://opendisplay.app/
 license: "GPL-3.0"
@@ -26,6 +29,7 @@ sources:
   - "https://raw.githubusercontent.com/peetzweg/opendisplay/main/README.md"
   - "https://opendisplay.app/"
   - "https://github.com/peetzweg/opendisplay/releases/latest"
+  - "https://www.duetdisplay.com/"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/peetzweg/opendisplay/main/Mac/Assets.xcassets/AppIcon.appiconset/icon_256.png
@@ -33,7 +37,7 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-OpenDisplay turns an iPhone, iPad or spare Mac into a second monitor for your Mac. The sending Mac creates a virtual display, which you arrange in System Settings and drag windows onto, and streams it to the receiving device. A mirroring mode is there when you want a copy of the main screen instead.
+OpenDisplay turns an iPhone, iPad or spare Mac into a second monitor for your Mac. The sending Mac creates a virtual display, which you arrange in System Settings and drag windows onto, and streams it to the receiving device. A mirroring mode is there when you want a copy of the main screen instead. Unlike Duet Display, which also extends Windows PCs and accepts Android devices as screens, OpenDisplay works only between a Mac and Apple hardware.
 
 - Over USB, the stream runs through the Lightning or USB-C cable with no network involved. The cable must carry data; a charge-only cable does not work.
 - On Wi-Fi, the iPhone or iPad announces itself over Bonjour and you pick it from a menu on the Mac. Both sides need the Local Network permission.

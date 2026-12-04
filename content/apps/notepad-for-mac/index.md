@@ -7,6 +7,8 @@ tags:
   - plain-text
   - tabs
   - swiftui
+alternativeTo:
+  - notepad
 repository: "https://github.com/SimonSmb30/notepad_for_mac"
 website: "https://github.com/SimonSmb30/notepad_for_mac"
 license: "MIT"

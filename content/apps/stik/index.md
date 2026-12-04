@@ -7,6 +7,8 @@ tags:
   - markdown
   - keyboard-shortcuts
   - note-taking
+alternativeTo:
+  - sticky-notes
 repository: https://github.com/0xMassi/stik_app
 website: https://www.stik.ink/
 license: "MIT"
@@ -27,6 +29,7 @@ sources:
   - https://github.com/0xMassi/stik_app/releases
   - https://raw.githubusercontent.com/0xMassi/stik_app/main/README.md
   - https://github.com/0xMassi/stik_app/releases/tag/v0.9.0
+  - https://support.microsoft.com/topic/86b36182-fdf5-4f9b-af7a-2846f83263f5
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/0xMassi/stik_app/main/src-tauri/icons/128x128%402x.png
@@ -35,6 +38,8 @@ assets:
 ---
 
 Stik opens a floating post-it over your work when you press Command-Shift-S in any app. You type, close it, and Stik writes the note to `~/Documents/Stik/` as an ordinary Markdown file. There is no onboarding and no account, and every shortcut can be changed in settings.
+
+Microsoft Sticky Notes runs only on Windows and syncs through a Microsoft account, while Stik leaves each note as a Markdown file any editor can open.
 
 - Command-Shift-D dictates into the open note, and Command-Shift-V opens a new post-it that is already listening. WhisperKit runs the speech model on the Mac's Neural Engine.
 - Command-Shift-C appends text selected in another app, such as Safari or Terminal, to a Clips note.

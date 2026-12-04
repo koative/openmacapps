@@ -8,6 +8,7 @@ tags:
   - visualization
 alternativeTo:
   - daisydisk
+  - windirstat
 repository: https://github.com/phalladar/MacDirStat
 website: https://github.com/phalladar/MacDirStat
 license: "MIT"

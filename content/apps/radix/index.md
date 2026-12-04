@@ -10,6 +10,8 @@ tags:
   - native
 alternativeTo:
   - daisydisk
+  - wiztree
+  - treesize
 repository: https://github.com/colinvkim/Radix
 website: https://tryradix.app
 license: "MIT"

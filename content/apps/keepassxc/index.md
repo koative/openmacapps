@@ -3,7 +3,7 @@ name: "KeePassXC"
 summary: "Keeps passwords, passkeys and one-time codes in an encrypted KeePass file that you store wherever you like."
 category: "Privacy & security"
 tags: ["passwords", "offline", "cross-platform", "password-manager"]
-alternativeTo: ["1password", "lastpass"]
+alternativeTo: ["1password", "lastpass", "keepass"]
 repository: "https://github.com/keepassxreboot/keepassxc"
 website: "https://keepassxc.org/"
 license: "GPL-2.0-only OR GPL-3.0-only"

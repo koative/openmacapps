@@ -3,7 +3,7 @@ name: "OpenShot"
 summary: "Edits video on a multi-track timeline with transitions, titles, keyframe animation and audio mixing."
 category: "Media"
 tags: ["video", "video-editor", "animation"]
-alternativeTo: ["final-cut-pro", "adobe-premiere-pro", "davinci-resolve"]
+alternativeTo: ["final-cut-pro", "adobe-premiere-pro", "davinci-resolve", "capcut"]
 repository: "https://github.com/OpenShot/openshot-qt"
 website: "https://www.openshot.org/"
 license: "GPL-3.0-or-later"

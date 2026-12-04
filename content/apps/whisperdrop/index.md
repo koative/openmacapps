@@ -7,6 +7,8 @@ tags:
   - speech-to-text
   - dictation
   - local-ai
+alternativeTo:
+  - otter-ai
 repository: "https://github.com/Zer0codestuff/whisperdrop-2"
 website: "https://github.com/Zer0codestuff/whisperdrop-2"
 license: "MIT"

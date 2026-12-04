@@ -7,6 +7,8 @@ tags:
   - proofreading
   - text-rewriter
   - local-ai
+alternativeTo:
+  - grammarly
 repository: "https://github.com/kabrapratik28/Everest"
 website: "https://kabrapratik28.github.io/Everest/"
 license: "MIT"

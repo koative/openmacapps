@@ -7,6 +7,7 @@ tags:
   - vector
   - animation
   - drawing
+alternativeTo: ["adobe-illustrator"]
 repository: "https://github.com/dsward2/macSVG"
 website: "https://macsvg.org"
 license: "MIT"
@@ -31,6 +32,7 @@ sources:
   - "https://github.com/dsward2/macSVG"
   - "https://github.com/dsward2/macSVG/blob/master/LICENSE"
   - "https://github.com/dsward2/macSVG/releases"
+  - "https://www.adobe.com/products/illustrator.html"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/dsward2/macSVG/master/macSVG/en.lproj/AppIcons.iconset/icon_512x512.png"
@@ -38,7 +40,7 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-macSVG edits SVG documents through their structure. The document appears as an outline of its XML elements, which you reorder or import by drag and drop, while a WebKit view renders the result and the Web Inspector is at hand.
+macSVG edits SVG documents through their structure. The document appears as an outline of its XML elements, which you reorder or import by drag and drop, while a WebKit view renders the result and the Web Inspector is at hand. Adobe Illustrator has you draw freely on an artboard, while macSVG keeps you close to the markup, editing each element and attribute of the file.
 
 - Paths with several segments can be edited, including text on a path and path shape animation.
 - Plug-in editors help set colours, gradients, patterns, transforms and animation attributes.

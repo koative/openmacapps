@@ -3,6 +3,7 @@ name: "Comfy Desktop"
 summary: "A desktop package for building and running node-based ComfyUI workflows."
 category: "AI"
 tags: ["image-generation", "node-editor", "local-ai"]
+alternativeTo: ["midjourney"]
 repository: "https://github.com/Comfy-Org/Comfy-Desktop"
 website: "https://www.comfy.org"
 license: "AGPL-3.0-or-later"
@@ -14,12 +15,12 @@ homebrew: "comfy"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/Comfy-Org/Comfy-Desktop", "https://github.com/Comfy-Org/Comfy-Desktop/blob/main/LICENSE", "https://github.com/Comfy-Org/desktop", "https://www.comfy.org/download", "https://raw.githubusercontent.com/Comfy-Org/Comfy-Desktop/main/README.md"]
+sources: ["https://github.com/Comfy-Org/Comfy-Desktop", "https://github.com/Comfy-Org/Comfy-Desktop/blob/main/LICENSE", "https://github.com/Comfy-Org/desktop", "https://www.comfy.org/download", "https://raw.githubusercontent.com/Comfy-Org/Comfy-Desktop/main/README.md", "https://www.midjourney.com/"]
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/Comfy-Org/desktop/blob/main/assets/UI/Comfy_Logo_x256.png", "credit": "ComfyUI Desktop contributors", "license": "GPL-3.0; project trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 
-Comfy Desktop sets up ComfyUI on your Mac and starts it for you, so you can build node-based image and video workflows without installing Python, PyTorch or Git by hand. On first launch it walks you through creating an install, downloads a ready environment, and opens ComfyUI when you press launch.
+Comfy Desktop sets up ComfyUI on your Mac and starts it for you, so you can build node-based image and video workflows without installing Python, PyTorch or Git by hand. On first launch it walks you through creating an install, downloads a ready environment, and opens ComfyUI when you press launch. Midjourney keeps its models behind a prompt box on a website; ComfyUI exposes each step of generation as a node you can rewire, and the models run on your Mac.
 
 Each install is separate, with its own ComfyUI version, models and custom nodes, and you can keep as many as you like side by side.
 

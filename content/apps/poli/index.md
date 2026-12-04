@@ -7,6 +7,8 @@ tags:
   - menu-bar
   - local-ai
   - keyboard-shortcuts
+alternativeTo:
+  - grammarly
 repository: "https://github.com/luchi0208/Poli"
 website: "https://luchi0208.github.io/Poli/"
 license: "MIT"

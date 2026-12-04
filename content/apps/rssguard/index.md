@@ -3,7 +3,7 @@ name: "RSS Guard"
 summary: "A feed reader and podcast player that reads RSS, Atom and JSON feeds or syncs with services such as Feedly and FreshRSS."
 category: "Internet"
 tags: ["rss", "feeds", "reading"]
-alternativeTo: ["reeder"]
+alternativeTo: ["reeder", "feedly"]
 repository: "https://github.com/martinrotter/rssguard"
 website: "https://github.com/martinrotter/rssguard"
 license: "GPL-3.0"

@@ -6,6 +6,7 @@ tags:
   - diagrams
   - modeling
   - cross-platform
+alternativeTo: ["visio"]
 repository: https://github.com/gaphor/gaphor
 website: https://gaphor.org
 license: "Apache-2.0"
@@ -33,6 +34,7 @@ sources:
   - https://raw.githubusercontent.com/gaphor/gaphor/3.3.2/docs/exporting.md
   - https://docs.gaphor.org/en/latest/scripting.html
   - https://docs.gaphor.org/en/latest/merge_conflicts.html
+  - https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software
   - https://docs.gaphor.org/en/latest/sphinx.html
 assets:
   - path: ./assets/icon.png
@@ -41,7 +43,7 @@ assets:
     license: "Apache-2.0; upstream project icon, trademarks retained"
 ---
 
-Gaphor draws UML, SysML, RAAML and C4 diagrams on top of a real UML 2 model. When you click a Class in the toolbox and then on the canvas, the class lands on the diagram and in the Model Browser tree at once. Everything you model shows up in a diagram; there are no hidden property pages.
+Gaphor draws UML, SysML, RAAML and C4 diagrams on top of a real UML 2 model. When you click a Class in the toolbox and then on the canvas, the class lands on the diagram and in the Model Browser tree at once. Everything you model shows up in a diagram; there are no hidden property pages. Microsoft Visio, whose desktop app runs only on Windows, draws UML from stencils of shapes, while Gaphor ties each shape to an element in the model.
 
 A new file starts from one of five templates: Generic, UML, SysML, RAAML or C4. The template picks a matching profile, and a button next to the Profile menu at the top of the window lets you pick another.
 

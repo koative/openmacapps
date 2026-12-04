@@ -9,6 +9,7 @@ tags:
   - files
 alternativeTo:
   - appcleaner
+  - revo-uninstaller
 repository: "https://github.com/gostonx/uninstally"
 website: "https://github.com/gostonx/uninstally"
 license: "MIT"

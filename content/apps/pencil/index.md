@@ -6,6 +6,9 @@ tags:
 - prototyping
 - diagrams
 - cross-platform
+alternativeTo:
+- figma
+- visio
 repository: https://github.com/evolus/pencil
 website: https://pencil.evolus.vn/
 license: GPL-2.0
@@ -27,6 +30,7 @@ sources:
 - https://raw.githubusercontent.com/evolus/pencil/master/README.md
 - https://raw.githubusercontent.com/evolus/pencil/master/version.json
 - https://github.com/evolus/pencil/releases/tag/v4.0.0
+- https://www.figma.com/design/
 assets:
 - path: ./assets/icon.png
   source: https://raw.githubusercontent.com/evolus/pencil/master/app/build/icon.icns
@@ -34,7 +38,7 @@ assets:
   license: GPL-2.0 repository asset; no separate icon terms stated
 ---
 
-You build wireframes in Pencil by dragging shapes from its stencil collections onto a page, then arranging and styling them on a vector canvas. A mockup can run to many pages, and any element can link to another page.
+You build wireframes in Pencil by dragging shapes from its stencil collections onto a page, then arranging and styling them on a vector canvas. A mockup can run to many pages, and any element can link to another page. Figma aims at polished interface designs shared with a team, while Pencil keeps to quick wireframes built from stencils and saved as local files.
 
 - Built-in collections cover desktop and web controls, Android and iOS screens, general shapes and flowchart elements.
 - Connectors wire shapes together, so the same canvas works for flowcharts and other diagrams.

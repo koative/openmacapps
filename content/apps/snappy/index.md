@@ -10,6 +10,7 @@ tags:
 alternativeTo:
   - cleanshot
   - snagit
+  - snipping-tool
 repository: "https://github.com/beqaabu/Snappy"
 website: "https://beqaabu.github.io/Snappy/"
 license: "MIT"

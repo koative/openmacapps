@@ -3,6 +3,7 @@ name: "Whisky"
 summary: "A SwiftUI front end for Wine that creates bottles and runs Windows apps and games on Apple silicon Macs."
 category: "Games"
 tags: ["gaming", "emulation", "native"]
+alternativeTo: ["crossover"]
 repository: "https://github.com/frankea/Whisky"
 website: "https://frankea.github.io/Whisky/"
 license: "GPL-3.0"
@@ -15,12 +16,12 @@ freeDownload: true
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/frankea/Whisky", "https://github.com/frankea/Whisky/blob/main/LICENSE", "https://github.com/frankea/Whisky/releases", "https://frankea.github.io/Whisky/", "https://github.com/whisky-app/whisky", "https://raw.githubusercontent.com/frankea/Whisky/main/README.md", "https://github.com/frankea/Whisky/releases/tag/app-v3.7.0"]
+sources: ["https://github.com/frankea/Whisky", "https://github.com/frankea/Whisky/blob/main/LICENSE", "https://github.com/frankea/Whisky/releases", "https://frankea.github.io/Whisky/", "https://github.com/whisky-app/whisky", "https://raw.githubusercontent.com/frankea/Whisky/main/README.md", "https://github.com/frankea/Whisky/releases/tag/app-v3.7.0", "https://www.codeweavers.com/crossover"]
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/frankea/Whisky/main/Whisky/Assets.xcassets/AppIcon.appiconset/256R256x1.png", "credit": "Whisky contributors", "license": "GPL-3.0 repository asset; trademarks retained"}]
 ---
 
-Whisky runs Windows installers, launchers and games on an Apple silicon Mac through Wine. You create a bottle in one click, run an installer or .exe inside it, and start what it installed from a library showing the games and pinned programs of all your bottles.
+Whisky runs Windows installers, launchers and games on an Apple silicon Mac through Wine. You create a bottle in one click, run an installer or .exe inside it, and start what it installed from a library showing the games and pinned programs of all your bottles. CrossOver from CodeWeavers also runs Windows software in Wine bottles, but it is a commercial product that also runs on Linux, while Whisky is a community project for Apple silicon Macs only.
 
 - Wine 11.0 comes with DXMT, which translates DirectX 11 to Metal, and DXVK over MoltenVK as the fallback.
 - Built-in launcher support covers Steam, Epic, the EA App, Rockstar and Battle.net.

@@ -6,6 +6,8 @@ tags:
   - local-ai
   - images
   - image-generation
+alternativeTo:
+  - midjourney
 repository: "https://github.com/gwenn-ha-dev/Siliconed"
 website: "https://gwenn-ha-dev.github.io/Siliconed/"
 license: "Apache-2.0"

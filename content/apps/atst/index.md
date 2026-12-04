@@ -6,6 +6,8 @@ tags:
   - translation
   - menu-bar
   - text-selection
+alternativeTo:
+  - deepl
 repository: "https://github.com/itaober/atst"
 website: "https://github.com/itaober/atst"
 license: "Apache-2.0"

@@ -6,6 +6,7 @@ tags:
   - file-manager
   - files
   - keyboard
+alternativeTo: ["total-commander", "directory-opus", "forklift"]
 repository: https://github.com/mikekazakov/nimble-commander
 website: https://magnumbytes.com
 license: "GPL-3.0"
@@ -21,7 +22,7 @@ featured: false
 added: '2026-10-17'
 verified: "2026-11-08"
 icon: ./assets/icon.png
-sources: ["https://github.com/mikekazakov/nimble-commander", "https://github.com/mikekazakov/nimble-commander/blob/main/LICENSE.md", "https://raw.githubusercontent.com/mikekazakov/nimble-commander/main/README.md", "https://magnumbytes.com", "https://github.com/mikekazakov/nimble-commander/releases/tag/v1.9.0", "https://github.com/mikekazakov/nimble-commander/discussions/756"]
+sources: ["https://github.com/mikekazakov/nimble-commander", "https://github.com/mikekazakov/nimble-commander/blob/main/LICENSE.md", "https://raw.githubusercontent.com/mikekazakov/nimble-commander/main/README.md", "https://magnumbytes.com", "https://github.com/mikekazakov/nimble-commander/releases/tag/v1.9.0", "https://github.com/mikekazakov/nimble-commander/discussions/756", "https://www.ghisler.com/"]
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/mikekazakov/nimble-commander/main/Source/NimbleCommander/NimbleCommander/Resources/Icon.icns
@@ -38,6 +39,6 @@ Nimble Commander shows two file panels side by side, and you copy or move items 
 - Archives open like folders, and FTP, SFTP and WebDAV servers work like local disks.
 - Admin mode gives you root access inside the same panels once you enter administrator credentials.
 
-You can change colors, fonts, hotkeys and most of the layout. A Classic presentation brings back a monospaced, text-mode look.
+Total Commander users will recognise the two-panel model, but Total Commander runs only on Windows, while Nimble Commander is built for macOS alone. You can change colors, fonts, hotkeys and most of the layout. A Classic presentation brings back a monospaced, text-mode look.
 
 Version 1.9.0 needs macOS 12 or later. It is a universal app, signed with a Developer ID and notarized. The README marks Nimble Commander as no longer actively maintained, so later macOS changes may go unfixed. A Mac App Store edition also exists, and the website compares the two editions feature by feature.

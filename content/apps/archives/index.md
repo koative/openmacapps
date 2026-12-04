@@ -10,6 +10,8 @@ tags:
   - desktop-mac-toolkit
 alternativeTo:
   - the-unarchiver
+  - winrar
+  - winzip
 repository: https://github.com/starbudweiser/ARCHiVES
 website: "https://starbudweiser.github.io/wshowcase/#ARCHiVES"
 license: MIT

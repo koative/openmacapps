@@ -3,7 +3,7 @@ name: "GitComet"
 summary: "A fast Git client built for very large repositories, with history, staging, diffs and built-in merge tools."
 category: "Developer tools"
 tags: ["git", "git-client", "version-control", "diff", "cross-platform"]
-alternativeTo: ["fork", "tower"]
+alternativeTo: ["fork", "tower", "gitkraken"]
 repository: "https://github.com/Auto-Explore/GitComet"
 website: "https://gitcomet.dev"
 license: "AGPL-3.0-only"

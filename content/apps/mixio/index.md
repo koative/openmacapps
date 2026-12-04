@@ -7,6 +7,8 @@ tags:
   - volume
   - menu-bar
   - equalizer
+alternativeTo:
+  - soundsource
 repository: https://github.com/RadixIV/Mixio
 website: https://github.com/RadixIV/Mixio
 license: "GPL-3.0-or-later"
@@ -26,6 +28,7 @@ sources:
   - https://github.com/RadixIV/Mixio/releases
   - https://raw.githubusercontent.com/RadixIV/Mixio/main/README.md
   - https://github.com/RadixIV/Mixio/releases/tag/v1.2.1
+  - https://rogueamoeba.com/soundsource/
 assets:
   - path: ./assets/icon.png
     source: https://github.com/RadixIV/Mixio/releases/download/v1.2.1/Mixio-1.2.1.dmg
@@ -35,7 +38,7 @@ assets:
 
 Mixio gives every app that is playing sound its own volume slider, so you can lower a video call without touching your music. Click the speaker icon in the menu bar and a window lists the current output device, its overall volume and one row per app. Dragging a row's slider changes only that app, clicking its speaker icon mutes it, and clicking its icon brings the app to the front. Mixio remembers the levels you set and applies them again the next time an app makes sound.
 
-In Safari and Chrome it can split audio by tab, so one noisy tab can be turned down while the others keep playing. This is switched on in Settings and needs automation permission for the browser.
+In Safari and Chrome it can split audio by tab, so one noisy tab can be turned down while the others keep playing. This is switched on in Settings and needs automation permission for the browser. SoundSource stops at the app level, so tab-by-tab volume is where Mixio goes further.
 
 - A 10-band equalizer from 32 Hz to 16 kHz, with built-in presets such as Bass Boost and Vocal and room for your own
 - A picker for switching the output device from the same window

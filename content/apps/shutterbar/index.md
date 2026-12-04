@@ -9,6 +9,7 @@ tags:
   - native
 alternativeTo:
   - cleanshot
+  - sharex
 repository: "https://github.com/mucahitimre/Shutterbar"
 website: "https://github.com/mucahitimre/Shutterbar"
 license: "MIT"

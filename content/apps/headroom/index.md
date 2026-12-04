@@ -8,6 +8,8 @@ tags:
   - storage
 alternativeTo:
   - daisydisk
+  - windirstat
+  - treesize
 repository: "https://github.com/Ryware/Headroom"
 website: "https://ryware.github.io/Headroom/"
 license: "MIT"

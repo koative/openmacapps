@@ -8,6 +8,7 @@ tags:
   - tabs
   - keyboard-shortcuts
   - file-manager
+alternativeTo: ["directory-opus"]
 repository: "https://github.com/WizenPainter/shuffle"
 website: "https://shuffleapp.co"
 license: "MIT"
@@ -29,6 +30,7 @@ sources:
   - "https://shuffleapp.co"
   - "https://github.com/WizenPainter/shuffle/releases/tag/v0.5.0"
   - "https://github.com/WizenPainter/shuffle/releases/tag/v0.5.2"
+  - "https://www.gpsoft.com.au/"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/WizenPainter/shuffle/master/AppIcon.icns"
@@ -36,7 +38,7 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Shuffle browses and moves files in tabs and side-by-side panes, with most actions on the keyboard. Press Command-P and type a few letters of a path to find any file or folder in your home directory, or press the slash key to filter the folder you are in.
+Shuffle browses and moves files in tabs and side-by-side panes, with most actions on the keyboard. Press Command-P and type a few letters of a path to find any file or folder in your home directory, or press the slash key to filter the folder you are in. Directory Opus offers tabs, dual panes and a viewer as an Explorer replacement on Windows only; Shuffle takes the same place next to the Finder.
 
 - Dragging a tab to the edge of the window splits it in two, and every pane keeps separate tabs, back history and filter.
 - Space opens a preview pane that highlights code, renders Markdown and CSV tables, lists archive contents, scrolls through PDFs and plays video and audio.

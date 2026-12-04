@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - slack
+  - microsoft-teams
 repository: https://github.com/mattermost/desktop
 website: https://mattermost.com
 license: "Apache-2.0"

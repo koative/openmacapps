@@ -9,6 +9,7 @@ tags:
   - native
 alternativeTo:
   - cleanshot
+  - snipping-tool
 repository: "https://github.com/ciro-maciel/screenshots"
 website: "https://ciromaciel.click/tools/screenshots"
 license: "MIT"
