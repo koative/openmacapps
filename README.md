@@ -38,21 +38,21 @@ Inclusion is not a security audit or an endorsement. The [research notes](docs/R
 
 <!-- catalog:start -->
 
-2,095 macOS apps: **2,059 open source** and **36 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
+2,267 macOS apps: **2,229 open source** and **38 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
 
 | Category | Apps |
 | --- | ---: |
-| [Productivity](catalog/productivity.md) | 320 |
-| [Developer tools](catalog/developer-tools.md) | 360 |
-| [Utilities](catalog/utilities.md) | 620 |
-| [Media](catalog/media.md) | 198 |
-| [Privacy & security](catalog/privacy-security.md) | 67 |
-| [Writing](catalog/writing.md) | 64 |
-| [Design](catalog/design.md) | 76 |
-| [Internet](catalog/internet.md) | 113 |
+| [Productivity](catalog/productivity.md) | 359 |
+| [Developer tools](catalog/developer-tools.md) | 389 |
+| [Utilities](catalog/utilities.md) | 661 |
+| [Media](catalog/media.md) | 218 |
+| [Privacy & security](catalog/privacy-security.md) | 76 |
+| [Writing](catalog/writing.md) | 69 |
+| [Design](catalog/design.md) | 77 |
+| [Internet](catalog/internet.md) | 126 |
 | [Education](catalog/education.md) | 30 |
-| [Games](catalog/games.md) | 50 |
-| [AI](catalog/ai.md) | 197 |
+| [Games](catalog/games.md) | 52 |
+| [AI](catalog/ai.md) | 210 |
 
 <!-- catalog:end -->
 

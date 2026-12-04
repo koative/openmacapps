@@ -458,5 +458,140 @@
     "repository": "https://github.com/FileMintApp/FileMint",
     "date": "2026-12-04",
     "reason": "FileMint Non-Commercial Source License, not OSI and not on the reviewed list."
+  },
+  {
+    "repository": "https://github.com/arslanbasharat-o-o/NearByDrop",
+    "date": "2026-12-04",
+    "reason": "The LICENSE file is a proprietary all-rights-reserved agreement."
+  },
+  {
+    "repository": "https://github.com/zheltukheen/lanfi",
+    "date": "2026-12-04",
+    "reason": "FSL-1.1-ALv2, not on the reviewed license list."
+  },
+  {
+    "repository": "https://github.com/bruiselea/MAcordion",
+    "date": "2026-12-04",
+    "reason": "Custom license that is not OSI-approved."
+  },
+  {
+    "repository": "https://github.com/zhitongblog/solopdf",
+    "date": "2026-12-04",
+    "reason": "Releases have no macOS build, only Android packages."
+  },
+  {
+    "repository": "https://github.com/Bouliw/vigie",
+    "date": "2026-12-04",
+    "reason": "Opens in the browser; no Mac window of its own."
+  },
+  {
+    "repository": "https://github.com/saawant12/orbit-play-ps5",
+    "date": "2026-12-04",
+    "reason": "The repository has docs and binaries but no source code."
+  },
+  {
+    "repository": "https://github.com/ivg-design/web-watcher",
+    "date": "2026-12-04",
+    "reason": "MIT with an added attribution requirement, not OSI."
+  },
+  {
+    "repository": "https://github.com/gokturkgocen/EqLume",
+    "date": "2026-12-04",
+    "reason": "The shipped app bundles a CC BY-NC-SA model, so it cannot be used commercially."
+  },
+  {
+    "repository": "https://github.com/maralski/drama-studio",
+    "date": "2026-12-04",
+    "reason": "Ships a text-to-speech model under a non-commercial community license."
+  },
+  {
+    "repository": "https://github.com/Vic3z/LazyTune",
+    "date": "2026-12-04",
+    "reason": "A fork of FineTune, which is already listed."
+  },
+  {
+    "repository": "https://github.com/macfanpro/macfanpro",
+    "date": "2026-12-04",
+    "reason": "A rebranded fork of ProducerGuy/ThermalForge."
+  },
+  {
+    "repository": "https://github.com/alexanderpuschkinberlin/Mac-Monologue",
+    "date": "2026-12-04",
+    "reason": "A fork of omacom/monologue."
+  },
+  {
+    "repository": "https://github.com/surfine/HomePlay",
+    "date": "2026-12-04",
+    "reason": "The official build bundles assets and a certificate not in the source."
+  },
+  {
+    "repository": "https://github.com/PerfectoWeb/Belay",
+    "date": "2026-12-04",
+    "reason": "Belay Source-Available License, not on the reviewed list."
+  },
+  {
+    "repository": "https://github.com/skar404/slowth",
+    "date": "2026-12-04",
+    "reason": "On the Mac it is only a Safari extension; the app features are iOS-only."
+  },
+  {
+    "repository": "https://github.com/ahmetcankacar54/relay",
+    "date": "2026-12-04",
+    "reason": "Swaps Claude Desktop sign-in data between accounts."
+  },
+  {
+    "repository": "https://github.com/jishnumahanta/clipivo",
+    "date": "2026-12-04",
+    "reason": "Its license file calls the app proprietary."
+  },
+  {
+    "repository": "https://github.com/OlixIgnacious/sectr",
+    "date": "2026-12-04",
+    "reason": "Custom non-commercial license (SNCL-1.0)."
+  },
+  {
+    "repository": "https://github.com/WicioW/inverted-cursor",
+    "date": "2026-12-04",
+    "reason": "PolyForm Noncommercial, not on the source-available allowlist."
+  },
+  {
+    "repository": "https://github.com/systemAdmin-ai/NotchDeck",
+    "date": "2026-12-04",
+    "reason": "Install steps get around Gatekeeper quarantine (curl | bash, --no-quarantine)."
+  },
+  {
+    "repository": "https://github.com/pragyaangaur/Minecraft-Bedrock-macOS",
+    "date": "2026-12-04",
+    "reason": "Needs a memory dump of the running Windows game."
+  },
+  {
+    "repository": "https://github.com/AllenReder/not-boring-notch",
+    "date": "2026-12-04",
+    "reason": "A fork of Boring Notch, which is already listed."
+  },
+  {
+    "repository": "https://github.com/jinglings/MacClean",
+    "date": "2026-12-04",
+    "reason": "Custom community license, not OSI; commercial distribution needs a paid licence."
+  },
+  {
+    "repository": "https://github.com/eslamalii/pix",
+    "date": "2026-12-04",
+    "reason": "Character art and icon are all rights reserved; Touch Bar only."
+  },
+  {
+    "repository": "https://github.com/SamarthY06/OpenValet",
+    "date": "2026-12-04",
+    "reason": "The macOS asset is a bridge binary, not an app."
+  },
+  {
+    "repository": "https://github.com/kwd421/macOS_Cursie",
+    "date": "2026-12-04",
+    "reason": "Custom non-commercial license."
+  },
+  {
+    "repository": "https://github.com/Miri-Labs/MoMo-Agent",
+    "date": "2026-12-04",
+    "reason": "The Mac app is only a hub for iPhone and Watch apps users must build themselves."
   }
 ]
