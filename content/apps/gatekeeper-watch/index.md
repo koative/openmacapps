@@ -42,6 +42,6 @@ For any installed app or archive, a drag-and-drop inspector window parses signin
 - `/usr/bin/xattr -p com.apple.quarantine` for download quarantine flags;
 - `/usr/bin/lipo -archs` for Apple silicon and Intel binary slices.
 
-The release also includes a standalone command-line tool, `mai-gatekeeper-check`. It prints the same checks in plain text or structured JSON via `--json` for scripts and CI checks. The developer says inspections run locally with no telemetry and no network requests.
+The release also includes a standalone command-line tool, `mai-gatekeeper-check`. It prints the same checks in plain text or structured JSON via `--json` for scripts and CI checks. The developer says inspections run locally with no telemetry and no network requests. Each result has a lookup button that opens a search for the app on Mac App Index, the developer's own app directory, in your browser.
 
 GatekeeperWatch requires macOS 13 Ventura or later and ships as a universal build for Apple silicon and Intel. Release v1.0.0 is ad-hoc signed and not notarized. On first launch, right-click the app and choose Open, or build from source with Swift.
