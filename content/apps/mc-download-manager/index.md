@@ -6,6 +6,8 @@ tags:
   - download-manager
   - browser
   - video
+alternativeTo:
+  - internet-download-manager
 repository: "https://github.com/mstcvk/mc-download-manager"
 website: "https://github.com/mstcvk/mc-download-manager"
 license: "MIT"

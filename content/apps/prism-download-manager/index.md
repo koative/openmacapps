@@ -8,6 +8,8 @@ tags:
   - bittorrent
   - video
   - cross-platform
+alternativeTo:
+  - internet-download-manager
 repository: https://github.com/FortoGraphy/prism-download-manager
 website: https://prismdl.site/
 license: "MIT"

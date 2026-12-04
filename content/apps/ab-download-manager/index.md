@@ -6,6 +6,8 @@ tags:
   - download-manager
   - downloads
   - cross-platform
+alternativeTo:
+  - internet-download-manager
 repository: https://github.com/amir1376/ab-download-manager
 website: https://abdownloadmanager.com
 license: "Apache-2.0"
@@ -18,7 +20,7 @@ featured: false
 added: '2026-10-17'
 verified: "2026-11-08"
 icon: ./assets/icon.png
-sources: ["https://github.com/amir1376/ab-download-manager", "https://github.com/amir1376/ab-download-manager/blob/master/LICENSE", "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/README.md", "https://raw.githubusercontent.com/amir1376/ab-download-manager-browser-integration/master/README.md", "https://github.com/amir1376/ab-download-manager/releases", "https://github.com/amir1376/ab-download-manager/releases/tag/v1.11.4", "https://abdownloadmanager.com"]
+sources: ["https://www.internetdownloadmanager.com/", "https://github.com/amir1376/ab-download-manager", "https://github.com/amir1376/ab-download-manager/blob/master/LICENSE", "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/README.md", "https://raw.githubusercontent.com/amir1376/ab-download-manager-browser-integration/master/README.md", "https://github.com/amir1376/ab-download-manager/releases", "https://github.com/amir1376/ab-download-manager/releases/tag/v1.11.4", "https://abdownloadmanager.com"]
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/amir1376/ab-download-manager/master/desktop/app/icons/icon.icns
@@ -37,3 +39,5 @@ AB Download Manager takes file downloads out of the browser and runs them in its
 For the Mac, each GitHub release has separate disk images and tar archives for Apple silicon and Intel. The 1.11.4 Apple silicon image is about 88 MB and declares macOS 10.13 or later. You can also install it with Homebrew from the developer's own tap.
 
 The same app runs on Windows, Linux and Android, with translations handled on Crowdin. The project warns that copies in Google Play or other app stores it does not list are not its own, and it treats them as unsafe.
+
+People moving from Internet Download Manager on Windows will find the same split downloads, queues and browser capture here, in an app that also runs on the Mac.

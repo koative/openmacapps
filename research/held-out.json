@@ -272,7 +272,7 @@
   {
     "repository": "https://github.com/chattymin/PokeTokenBar",
     "date": "2026-11-06",
-    "reason": "Unofficial Pok\u00e9mon fan project; trademark risk."
+    "reason": "Unofficial Pokémon fan project; trademark risk."
   },
   {
     "repository": "https://github.com/sylearn/AIUsage",
@@ -308,5 +308,155 @@
     "repository": "https://github.com/macmade/Notarize",
     "date": "2026-11-08",
     "reason": "Every call to Apple goes through altool, which Apple's notary service stopped accepting on 2023-11-01 (TN3147)."
+  },
+  {
+    "repository": "https://github.com/bitgapp/eqMac",
+    "date": "2026-12-04",
+    "reason": "Current releases are built from a private fork; the public repository holds only the v1.3.2 code."
+  },
+  {
+    "repository": "https://github.com/bottomless/agent-duel",
+    "date": "2026-12-04",
+    "reason": "The official build needs the project's closed cloud service for sign-in and every model call."
+  },
+  {
+    "repository": "https://github.com/gmpetrov/brigade",
+    "date": "2026-12-04",
+    "reason": "The Mac app is a menu bar runner for a web dashboard and rotates accounts when a plan hits its limit."
+  },
+  {
+    "repository": "https://github.com/Enzoo404/gravitybox",
+    "date": "2026-12-04",
+    "reason": "Captures and switches account session tokens to get around per-account quotas."
+  },
+  {
+    "repository": "https://github.com/macnev2013/macSCP",
+    "date": "2026-12-04",
+    "reason": "Deprecated in favour of macnev2013/anySCP."
+  },
+  {
+    "repository": "https://github.com/Tenney95/AI-Canvas-tauri",
+    "date": "2026-12-04",
+    "reason": "Custom source-available license not on the reviewed list."
+  },
+  {
+    "repository": "https://github.com/Astrofrogger/pluck",
+    "date": "2026-12-04",
+    "reason": "All rights reserved: the source is visible but no license is granted."
+  },
+  {
+    "repository": "https://github.com/BarryBarrywu/tutti",
+    "date": "2026-12-04",
+    "reason": "Proprietary; the source is no longer published."
+  },
+  {
+    "repository": "https://github.com/ClashX-Pro/ClashX",
+    "date": "2026-12-04",
+    "reason": "No longer maintained; the README points to ClashFX."
+  },
+  {
+    "repository": "https://github.com/dortania/OpenCore-Legacy-Patcher",
+    "date": "2026-12-04",
+    "reason": "BSD-style license with an advertising clause, not OSI-approved or on the reviewed list."
+  },
+  {
+    "repository": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "date": "2026-12-04",
+    "reason": "Open core: the desktop app code is under the proprietary Stirling PDF User License."
+  },
+  {
+    "repository": "https://github.com/palmier-io/palmier-pro",
+    "date": "2026-12-04",
+    "reason": "Binaries after v0.7.6 are proprietary and their source is not published."
+  },
+  {
+    "repository": "https://github.com/hon6/kiteline",
+    "date": "2026-12-04",
+    "reason": "The official build includes a closed remote-access component and relay servers not in the repository."
+  },
+  {
+    "repository": "https://github.com/Re13orn/IPA-Decrypt",
+    "date": "2026-12-04",
+    "reason": "The official build bundles inputs left out of the public source; it also removes FairPlay DRM."
+  },
+  {
+    "repository": "https://github.com/lyswhut/lx-music-desktop",
+    "date": "2026-12-04",
+    "reason": "Apache-2.0 is overridden by a supplementary user agreement, which is not a reviewed license."
+  },
+  {
+    "repository": "https://github.com/One-Clip/OneClip",
+    "date": "2026-12-04",
+    "reason": "Only early code is open; the shipped app is not built from the published source."
+  },
+  {
+    "repository": "https://github.com/AlexTkDev/MacOSCleaner",
+    "date": "2026-12-04",
+    "reason": "GPL-3.0 with Commons Clause, a combination not on either license list."
+  },
+  {
+    "repository": "https://github.com/Anze/KeyCluCask",
+    "date": "2026-12-04",
+    "reason": "Distributes binaries only; the KeyClu app source is not published."
+  },
+  {
+    "repository": "https://github.com/tw93/Mole",
+    "date": "2026-12-04",
+    "reason": "The repository is the command-line tool; the Mole Mac app is a separate closed download."
+  },
+  {
+    "repository": "https://github.com/hiddify/hiddify-app",
+    "date": "2026-12-04",
+    "reason": "GPL-3.0 with added non-commercial and naming conditions, so not an OSI license."
+  },
+  {
+    "repository": "https://github.com/666OS/ClashMac",
+    "date": "2026-12-04",
+    "reason": "Proprietary license."
+  },
+  {
+    "repository": "https://github.com/section83/MacYTDL",
+    "date": "2026-12-04",
+    "reason": "Custom non-commercial license."
+  },
+  {
+    "repository": "https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation",
+    "date": "2026-12-04",
+    "reason": "CC-BY-ND-4.0, not on either license list."
+  },
+  {
+    "repository": "https://github.com/PostgresGUI/postgresgui",
+    "date": "2026-12-04",
+    "reason": "O'Saasy license, not on either license list."
+  },
+  {
+    "repository": "https://github.com/ljmng7/MacMix",
+    "date": "2026-12-04",
+    "reason": "The official build adds private licence activation, purchase and updater code."
+  },
+  {
+    "repository": "https://github.com/sinhong2011/triwarden",
+    "date": "2026-12-04",
+    "reason": "The official build needs a paid key for work use; only self-built copies are plain GPL."
+  },
+  {
+    "repository": "https://github.com/jackotom/hongguo-drama",
+    "date": "2026-12-04",
+    "reason": "Maintenance paused, and it depends on a third-party app's signed private API."
+  },
+  {
+    "repository": "https://github.com/qybaihe/botark",
+    "date": "2026-12-04",
+    "reason": "Bulk account import with automatic one-time codes and session-cookie logins for third-party AI services."
+  },
+  {
+    "repository": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
+    "date": "2026-12-04",
+    "reason": "The LICENSE is a proprietary company EULA."
+  },
+  {
+    "repository": "https://github.com/FileMintApp/FileMint",
+    "date": "2026-12-04",
+    "reason": "FileMint Non-Commercial Source License, not OSI and not on the reviewed list."
   }
 ]

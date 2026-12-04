@@ -6,6 +6,8 @@ tags:
   - downloads
   - bittorrent
   - download-manager
+alternativeTo:
+  - internet-download-manager
 repository: https://github.com/agalwood/Motrix
 website: https://motrix.app
 license: MIT
@@ -19,7 +21,7 @@ homebrew: "motrix"
 featured: false
 added: 2026-10-17
 verified: "2026-11-08"
-sources: ["https://github.com/agalwood/Motrix", "https://github.com/agalwood/Motrix/blob/main/LICENSE", "https://github.com/agalwood/Motrix/blob/master/README.md", "https://github.com/agalwood/Motrix/releases", "https://github.com/agalwood/Motrix/releases/tag/v2.4.0", "https://motrix.app"]
+sources: ["https://www.internetdownloadmanager.com/", "https://github.com/agalwood/Motrix", "https://github.com/agalwood/Motrix/blob/main/LICENSE", "https://github.com/agalwood/Motrix/blob/master/README.md", "https://github.com/agalwood/Motrix/releases", "https://github.com/agalwood/Motrix/releases/tag/v2.4.0", "https://motrix.app"]
 assets:
   - path: ./assets/icon.png
     source: https://github.com/agalwood/Motrix/blob/main/public/app-icon.png
@@ -41,3 +43,5 @@ The work is done by the aria2 download engine, and Motrix wraps it in an Electro
 A notification arrives when a download finishes. Removing a task can also delete its files if you choose. Dark mode is included, and the interface is translated into several languages.
 
 Motrix 2.4.0 has separate DMG and ZIP builds for Apple silicon and Intel. The Apple silicon build needs macOS 13 or later and is signed with a Developer ID and notarized. Motrix is free under the MIT license.
+
+Internet Download Manager, a common choice on Windows, has no Mac version; Motrix covers its multi-connection downloads and adds torrents, though it has no video grabber of its own.

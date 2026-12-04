@@ -6,6 +6,8 @@ tags:
   - download-manager
   - downloads
   - browser
+alternativeTo:
+  - internet-download-manager
 repository: "https://github.com/TheDynamicPunk/Convoy"
 website: "https://thedynamicpunk.github.io"
 license: "GPL-3.0-or-later"
