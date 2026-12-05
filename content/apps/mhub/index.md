@@ -21,7 +21,7 @@ assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starb
 icon: ./assets/icon.png
 ---
 
-mHUB gathers the apps of the DESKTOP MAC TOOLKIT, the author's collection of Mac utilities, behind one menu bar icon and one window. The catalogue lists 28 apps in version 1.1.2. The library shows each one with a short description, the installed and latest versions, and buttons to open it or bring up its settings. A red dot on the menu bar icon means updates are waiting.
+mHUB gathers the apps of the DESKTOP MAC TOOLKIT, the author's collection of Mac utilities, behind one menu bar icon and one window. New apps are added to its catalogue as the collection grows. The library shows each one with a short description, the installed and latest versions, and buttons to open it or bring up its settings. A red dot on the menu bar icon means updates are waiting.
 
 Installing or updating an app downloads its release from the app's public GitHub repository. Before anything is replaced, mHUB verifies the code signature, requires the expected Developer ID team and runs a Gatekeeper check. It never replaces an app that is open. Apps are installed in the folder you choose in mHUB's Settings.
 
