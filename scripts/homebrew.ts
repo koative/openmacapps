@@ -44,7 +44,15 @@ export function matchingCasks(
   app: Pick<CatalogApp, 'repository' | 'website'>,
   casks: Cask[],
 ): CaskMatch[] {
-  const repository = githubRepository(app.repository) ?? page(app.repository);
+  // A folder inside a shared repository (`/tree/...`) names one app of many:
+  // only that folder, not the repository root, identifies the app.
+  const inFolder =
+    /^https?:\/\/(?:www\.)?github\.com\/[^/]+\/[^/]+\/tree\//i.test(
+      app.repository ?? '',
+    );
+  const repository = inFolder
+    ? page(app.repository)
+    : (githubRepository(app.repository) ?? page(app.repository));
   const website = page(app.website);
   return casks.flatMap((cask) => {
     // Versioned variants (`@beta`) and casks Homebrew is retiring are never offered.
@@ -52,11 +60,14 @@ export function matchingCasks(
     const homepage = page(cask.homepage);
     const fromRepository =
       !!repository &&
-      [
-        githubRepository(cask.url),
-        githubRepository(cask.homepage),
-        homepage,
-      ].includes(repository);
+      (inFolder
+        ? [homepage]
+        : [
+            githubRepository(cask.url),
+            githubRepository(cask.homepage),
+            homepage,
+          ]
+      ).includes(repository);
     return fromRepository || (!!website && homepage === website)
       ? [{ cask, fromRepository }]
       : [];

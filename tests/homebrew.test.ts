@@ -61,4 +61,24 @@ describe('Homebrew casks', () => {
       pick('tool', [cask('tool-app', appBundle), cask('tool-cli', site)]),
     ).toBe('tool-app');
   });
+  test("an app in a shared repository folder does not take its siblings' casks", () => {
+    const photos = {
+      repository: 'https://github.com/ente/ente/tree/main/desktop',
+      website: 'https://ente.com',
+    };
+    const auth = cask('ente-auth', {
+      homepage: 'https://ente.com/auth/',
+      url: 'https://github.com/ente/ente/releases/download/auth-v4/ente-auth.dmg',
+    });
+    expect(matchingCasks(photos, [auth])).toEqual([]);
+    expect(
+      matchingCasks(
+        {
+          repository: 'https://github.com/ente/ente/tree/main/mobile/apps/auth',
+          website: 'https://ente.com/auth/',
+        },
+        [auth],
+      ).map((match) => match.cask.token),
+    ).toEqual(['ente-auth']);
+  });
 });
