@@ -8,7 +8,7 @@ tags:
   - notion
   - menu-bar
 repository: "https://github.com/Yvsleyen00941/Cockpit"
-website: "https://yorben.me"
+website: "https://yorben.me/cockpit/"
 license: "MIT"
 licenseUrl: "https://github.com/Yvsleyen00941/Cockpit/blob/main/LICENSE"
 download: "https://github.com/Yvsleyen00941/Cockpit/releases/latest"
@@ -23,7 +23,7 @@ sources:
   - "https://github.com/Yvsleyen00941/Cockpit"
   - "https://github.com/Yvsleyen00941/Cockpit/blob/main/LICENSE"
   - "https://github.com/Yvsleyen00941/Cockpit/releases"
-  - "https://yorben.me"
+  - "https://yorben.me/cockpit/"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/Yvsleyen00941/Cockpit/main/Apps/Helper/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png"

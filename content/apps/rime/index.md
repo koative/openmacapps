@@ -7,12 +7,14 @@ tags:
   - pdf
   - native
 repository: "https://github.com/Yvsleyen00941/Rime"
-website: "https://yorben.me/#rime"
+website: "https://yorben.me/rime/"
 license: "MIT"
 licenseUrl: "https://github.com/Yvsleyen00941/Rime/blob/main/LICENSE"
 download: "https://github.com/Yvsleyen00941/Rime/releases/latest"
 macos: "27"
+arch: apple-silicon
 notarized: false
+homebrew: "yvsleyen00941/tap/rime"
 featured: false
 added: "2026-11-06"
 verified: "2026-11-06"
@@ -21,7 +23,8 @@ sources:
   - "https://github.com/Yvsleyen00941/Rime"
   - "https://github.com/Yvsleyen00941/Rime/blob/main/LICENSE"
   - "https://github.com/Yvsleyen00941/Rime/releases/latest"
-  - "https://yorben.me/#rime"
+  - "https://yorben.me/rime/"
+  - "https://github.com/Yvsleyen00941/homebrew-tap/blob/main/Casks/rime.rb"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/Yvsleyen00941/Rime/main/Rime/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png"
