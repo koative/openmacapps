@@ -38,13 +38,13 @@ Inclusion is not a security audit or an endorsement. The [research notes](docs/R
 
 <!-- catalog:start -->
 
-2,268 macOS apps: **2,230 open source** and **38 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
+2,269 macOS apps: **2,231 open source** and **38 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
 
 | Category | Apps |
 | --- | ---: |
 | [Productivity](catalog/productivity.md) | 359 |
 | [Developer tools](catalog/developer-tools.md) | 389 |
-| [Utilities](catalog/utilities.md) | 661 |
+| [Utilities](catalog/utilities.md) | 662 |
 | [Media](catalog/media.md) | 218 |
 | [Privacy & security](catalog/privacy-security.md) | 76 |
 | [Writing](catalog/writing.md) | 69 |

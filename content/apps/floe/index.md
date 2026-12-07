@@ -15,6 +15,7 @@ website: "https://www.getthaw.app/floe"
 license: "AGPL-3.0"
 licenseUrl: "https://github.com/thaw-app/Floe/blob/development/LICENSE"
 download: "https://github.com/thaw-app/Floe/releases/latest"
+homebrew: "floe"
 macos: "26"
 arch: both
 notarized: true
