@@ -25,6 +25,16 @@ sources:
   - "https://github.com/cmccomb/line-by-line/blob/main/SAVER-README.md"
   - "https://github.com/cmccomb/line-by-line/releases/tag/v0.1.0"
   - "https://github.com/koative/openmacapps/issues/107"
+screenshots:
+  - src: "./assets/screenshot.png"
+    alt: "Line by Line showing a Robert Louis Stevenson couplet, with stress marks above the words, part-of-speech labels below and a dictionary note for one word."
+    source: "https://github.com/cmccomb/line-by-line/blob/main/docs/reading-still.png"
+    credit: "Chris McComb"
+assets:
+  - path: "./assets/screenshot.png"
+    source: "https://github.com/cmccomb/line-by-line/blob/main/docs/reading-still.png"
+    credit: "Chris McComb"
+    license: "MIT; upstream project documentation asset"
 ---
 
 Line by Line shows a poem one line at a time while your Mac sits idle. The current line glides into focus with stress marks above each word and grammar labels below, and a short definition or translation settles beside it. The lines before and after stay dimmed, with the title and poet in the upper right.

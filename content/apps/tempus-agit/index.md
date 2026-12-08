@@ -24,6 +24,16 @@ sources:
   - "https://github.com/cmccomb/tempus-agit/blob/main/CHANGELOG.md"
   - "https://github.com/cmccomb/tempus-agit/releases/tag/v0.9.0"
   - "https://github.com/koative/openmacapps/issues/108"
+screenshots:
+  - src: "./assets/screenshot.png"
+    alt: "A grid of Tempus Agit experiments, each showing the time 14:48 shaped by a different simulation such as thermal diffusion, pipe flow or fracture."
+    source: "https://github.com/cmccomb/tempus-agit/blob/main/docs/media/tempus-agit-overview.png"
+    credit: "Chris McComb"
+assets:
+  - path: "./assets/screenshot.png"
+    source: "https://github.com/cmccomb/tempus-agit/blob/main/docs/media/tempus-agit-overview.png"
+    credit: "Chris McComb"
+    license: "MIT; upstream project documentation asset"
 ---
 
 Tempus Agit fills the screen with the current time and runs a physics experiment inside or around the digits. Waves scatter off the numerals, heat spreads through their strokes, fluid flows through them as if they were pipes, and loaded digits crack. A legend names the active experiment and the quantity its colours show.
