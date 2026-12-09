@@ -15,6 +15,7 @@ sourceAvailability: "source-available"
 licenseNotes: "PolyForm Noncommercial 1.0.0 lets anyone use, change and share Snowhush for noncommercial purposes, keeping the copyright notice. Selling it, or anything built on its code, is not allowed. Versions up to 0.6.1 were released under the MIT License. This is not an open-source licence."
 licenseUrl: "https://github.com/mbezruchko/Snowhush/blob/main/LICENSE"
 download: "https://github.com/mbezruchko/Snowhush/releases/latest"
+homebrew: "snowhush"
 macos: "14"
 arch: both
 notarized: true

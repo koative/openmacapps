@@ -15,6 +15,7 @@ website: "https://www.ohmyshot.org/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/MMFoundation/OhMyShot/blob/main/LICENSE"
 download: "https://github.com/MMFoundation/OhMyShot/releases/latest"
+homebrew: "ohmyshot"
 macos: "26"
 arch: apple-silicon
 notarized: true

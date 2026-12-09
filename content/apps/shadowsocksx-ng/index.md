@@ -11,6 +11,7 @@ website: "https://github.com/shadowsocks/ShadowsocksX-NG"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/shadowsocks/ShadowsocksX-NG/blob/develop/LICENSE"
 download: "https://github.com/shadowsocks/ShadowsocksX-NG/releases"
+homebrew: "shadowsocksx-ng"
 macos: "15"
 arch: apple-silicon
 notarized: true
