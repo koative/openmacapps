@@ -1729,6 +1729,20 @@ main {
 .footer p {
   max-width: 80ch;
 }
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+.footer-main {
+  flex: 1 1 320px;
+}
+.footer-badge {
+  flex: none;
+  line-height: 0;
+}
 
 /* Signature: the clicked icon lifts into the product page header. */
 
