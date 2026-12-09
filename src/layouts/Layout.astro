@@ -327,23 +327,42 @@ const collectionGlyphs = {
         <slot />
       </main>
       <footer class="footer">
-        <nav aria-label="Footer">
-          <a href={`${base}about/`}>About {site.name}</a>
-          <a href={`${base}how-we-verify/`}>How We Verify</a>
-          <a href={contributeUrl}>Contribute</a>
-          <a href={`${site.repository}/issues/new?template=app.yml`}>
-            Suggest an App
-          </a>
-          <a href={site.repository}>Source Code</a>
-          <a href={`${base}catalog.json`}>Catalog JSON</a>
-        </nav>
-        <p>
-          {site.name} is an independent directory. Made by{' '}
-          <a href="https://koative.com/">koative</a>. Downloads come from each
-          project’s official source. App names, icons, and screenshots belong to
-          their owners. Mac and macOS are trademarks of Apple Inc.; {site.name}{' '}
-          is not affiliated with Apple.
-        </p>
+        <div class="footer-main">
+          <nav aria-label="Footer">
+            <a href={`${base}about/`}>About {site.name}</a>
+            <a href={`${base}how-we-verify/`}>How We Verify</a>
+            <a href={contributeUrl}>Contribute</a>
+            <a href={`${site.repository}/issues/new?template=app.yml`}>
+              Suggest an App
+            </a>
+            <a href={site.repository}>Source Code</a>
+            <a href={`${base}catalog.json`}>Catalog JSON</a>
+          </nav>
+          <p>
+            {site.name} is an independent directory. Made by{' '}
+            <a href="https://koative.com/">koative</a>. Downloads come from each
+            project’s official source. App names, icons, and screenshots belong
+            to their owners. Mac and macOS are trademarks of Apple Inc.;{' '}
+            {site.name} is not affiliated with Apple.
+          </p>
+        </div>
+        <a
+          class="footer-badge"
+          href="https://www.simpleanalytics.com?referral=ragug&utm_source=openmacapps.com&utm_content=badge"
+          referrerpolicy="origin"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <img
+            src="https://simpleanalyticsbadges.com/openmacapps.com?background=ff4f64&text=ffffff&logo=ffffff&radius=10"
+            width="168"
+            height="40"
+            alt="Simple Analytics"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            crossorigin="anonymous"
+          />
+        </a>
       </footer>
       <nav class="tabbar" aria-label="Tabs">
         <a {...link('')}>
