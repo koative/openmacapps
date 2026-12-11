@@ -21,7 +21,7 @@ verified: "2026-12-04"
 sources:
   - "https://github.com/qwq-qwq/Chronoface"
   - "https://github.com/qwq-qwq/Chronoface/blob/main/LICENSE"
-  - "https://github.com/qwq-qwq/Chronoface/releases/tag/v1.1.13"
+  - "https://github.com/qwq-qwq/Chronoface/releases/latest"
   - "https://chronoface.perek.rest"
 assets:
   - path: ./assets/icon.png
