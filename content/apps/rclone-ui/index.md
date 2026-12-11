@@ -12,6 +12,7 @@ website: https://rcloneui.com
 license: "Apache-2.0"
 licenseUrl: https://github.com/rclone/rclone-ui/blob/main/LICENSE
 download: https://github.com/rclone/rclone-ui/releases
+homebrew: "rclone-ui"
 arch: both
 freeDownload: true
 featured: false
