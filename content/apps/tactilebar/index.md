@@ -22,6 +22,12 @@ sources:
   - "https://github.com/tr0drigues/TactileBar"
   - "https://github.com/tr0drigues/TactileBar/blob/main/LICENSE"
   - "https://github.com/tr0drigues/TactileBar/releases"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/tr0drigues/TactileBar/blob/HEAD/app-icon.png
+    credit: TactileBar contributors
+    license: GPL-3.0; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 TactileBar puts common macOS settings in one menu bar panel: keep the Mac awake, toggle Dark Mode, hide desktop icons, mute the microphone, lock the screen, empty the Trash, or purge Xcode's DerivedData. Live gauges show CPU load, memory pressure and disk fill, and Bluetooth audio devices can be connected or disconnected in one click. An experimental radial ring opens your pinned switches at the cursor. It suits developers and power users who change these settings many times a day.

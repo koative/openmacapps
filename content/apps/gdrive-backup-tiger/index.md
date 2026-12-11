@@ -27,6 +27,12 @@ sources:
   - "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/releases/latest"
   - "https://github.com/AlexanderSmyslowski/homebrew-tap"
   - "https://rclone.org"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/blob/HEAD/docs/images/app-icon.png
+    credit: GDrive Backup Tiger contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 GDrive Backup Tiger keeps a separate copy of your Google Drive on a disk or NAS that you own. Google Drive for desktop syncs both ways, so a folder deleted by mistake or files encrypted by ransomware reach the cloud copy too. This app reads Drive only and writes the backup elsewhere, where those changes cannot follow.

@@ -20,6 +20,12 @@ sources:
   - "https://github.com/ffittschen/IsItPrivate"
   - "https://github.com/ffittschen/IsItPrivate/blob/master/LICENSE"
   - "https://github.com/ffittschen/IsItPrivate/releases"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/ffittschen/IsItPrivate/releases/download/v1.0/IsItPrivate.app.zip
+    credit: Is It Private contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Is It Private is a Safari App Extension. Its toolbar icon changes appearance when the current Safari window is in Private Browsing, which helps most in Dark Mode. The GitHub release is a zipped app that bundles the extension; unzip it and move it into Applications. The README also lists the app on the Mac App Store. It is for Safari users who want a clear visual cue for private windows.

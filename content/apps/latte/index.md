@@ -24,6 +24,12 @@ sources:
   - "https://github.com/arinltte/latte"
   - "https://github.com/arinltte/latte/blob/main/LICENSE"
   - "https://github.com/arinltte/latte/releases"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/arinltte/latte/releases/download/v0.3.1/latte-macOS-v031.dmg
+    credit: latte contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 latte lives in the menu bar. Paste one or more links and it downloads the video or audio from sites such as YouTube, Vimeo, TikTok, Reddit and many news outlets, using a yt-dlp engine it installs itself. It can embed thumbnails and metadata, burn in subtitles, and read cookies from Chrome, Firefox, Brave or Edge to fetch private or login-only media. It suits people who want a quick one-off download without a browser extension or a terminal.

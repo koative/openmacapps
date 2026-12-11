@@ -24,6 +24,12 @@ sources:
   - "https://github.com/Posnic/POS/blob/develop/THIRD-PARTY-NOTICES.md"
   - "https://github.com/Posnic/POS/releases"
   - "https://www.posnic.com/"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/Posnic/POS/blob/HEAD/builds/icon-256.png
+    credit: Posnic contributors
+    license: AGPL-3.0-only; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Posnic runs a shop's sales, returns, held bills, stock, customers and reports on the till computer, with a local database and API so checkout keeps working without an internet connection. Card payments and cloud features still need a network. It includes GST invoicing and reports, restaurant kitchen tickets and table management, and documented paths for printers, barcode scanners, cash drawers and scales. The README says the local edition needs no account and sends no analytics. It suits shops and restaurants that want their till data on their own computer.

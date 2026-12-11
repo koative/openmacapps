@@ -25,6 +25,12 @@ sources:
   - "https://github.com/kalabhaftu/MacMTP/blob/main/LICENSE"
   - "https://github.com/kalabhaftu/MacMTP/releases"
   - "https://mac-mtp.vercel.app"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/kalabhaftu/MacMTP/releases/download/v1.7.11/macMTP-1.7.11-mac-arm64.dmg
+    credit: macMTP contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 macMTP shows your Mac's folders beside an Android phone's storage, connected over USB in File Transfer (MTP) mode. You can drag files in either direction, cut, copy and paste between the panes, choose internal storage or an SD card, and decide how conflicts are handled, for example by skipping files of the same size. It suits people who want a native replacement for Google's Android File Transfer.

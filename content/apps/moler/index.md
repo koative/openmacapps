@@ -25,6 +25,12 @@ sources:
   - "https://github.com/niyongsheng/moler/blob/main/LICENSE"
   - "https://github.com/niyongsheng/moler/releases/latest"
   - "https://moler.looplooptech.com/"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/niyongsheng/moler/releases/download/v0.3.0/Moler-0.3.0.dmg
+    credit: Moler contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Moler is a disk cleaner for macOS with a native Swift interface. It shows system health and disk use, scans for caches and leftovers to clear, purges build artifacts from Xcode, Gradle and CocoaPods, and refreshes system caches with a dry-run preview. It also draws a colour-coded disk treemap and uninstalls apps with their sizes shown. It is for developers and anyone whose disk fills up with build output and caches.

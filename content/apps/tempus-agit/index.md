@@ -34,6 +34,11 @@ assets:
     source: "https://github.com/cmccomb/tempus-agit/blob/main/docs/media/tempus-agit-overview.png"
     credit: "Chris McComb"
     license: "MIT; upstream project documentation asset"
+  - path: ./assets/icon.png
+    source: https://github.com/cmccomb/tempus-agit/releases/download/v0.9.1/Tempus-Agit-0.9.1-macOS-universal.zip
+    credit: Chris McComb
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Tempus Agit fills the screen with the current time and runs a physics experiment inside or around the digits. Waves scatter off the numerals, heat spreads through their strokes, fluid flows through them as if they were pipes, and loaded digits crack. A legend names the active experiment and the quantity its colours show.

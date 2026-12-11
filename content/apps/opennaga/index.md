@@ -25,6 +25,12 @@ sources:
   - "https://github.com/Zer0codestuff/OpenNaga"
   - "https://github.com/Zer0codestuff/OpenNaga/blob/main/LICENSE"
   - "https://github.com/Zer0codestuff/OpenNaga/releases"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/Zer0codestuff/OpenNaga/releases/download/v2.8.0/OpenNaga-v2.8.0.dmg
+    credit: OpenNaga contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 OpenNaga remaps the 12 side buttons and extra controls of the Razer Naga V2 HyperSpeed, a mouse that Razer Synapse does not support on the Mac. It also sets DPI and polling rate, offers a Hypershift layer for a second set of actions, and switches button assignments when a different app comes to the front. Profiles can be written into the mouse itself so they keep working without the app running. It is for people who want to keep using this mouse on a Mac without Razer's software.

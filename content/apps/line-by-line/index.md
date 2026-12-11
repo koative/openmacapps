@@ -35,6 +35,11 @@ assets:
     source: "https://github.com/cmccomb/line-by-line/blob/main/docs/reading-still.png"
     credit: "Chris McComb"
     license: "MIT; upstream project documentation asset"
+  - path: ./assets/icon.png
+    source: https://github.com/cmccomb/line-by-line/blob/HEAD/assets/icon.png
+    credit: Chris McComb
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Line by Line shows a poem one line at a time while your Mac sits idle. The current line glides into focus with stress marks above each word and grammar labels below, and a short definition or translation settles beside it. The lines before and after stay dimmed, with the title and poet in the upper right.

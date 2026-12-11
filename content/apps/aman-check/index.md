@@ -24,6 +24,12 @@ sources:
   - "https://github.com/MidZai/aman_check/blob/main/LICENSE"
   - "https://github.com/MidZai/aman_check/releases"
   - "https://midzai.github.io/aman_check/"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/MidZai/aman_check/releases/download/v1.1.3/Aman-Check-1.1.3.dmg
+    credit: Aman Check contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Aman Check is a macOS app for checking a used Mac before buying or selling it. It runs on the machine being sold and reads what can be measured: Activation Lock and other locks, battery cycles and capacity, SSD health, configuration and fan sensors. It then guides the person through tests of the display, keyboard, trackpad, speakers, camera and ports, and records each result as good, to watch, a problem or not tested. The output is a dated PDF or JSON report, written in plain language for people who are not technical.

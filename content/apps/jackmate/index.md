@@ -23,6 +23,12 @@ sources:
   - "https://github.com/zinc75/JackMate/blob/main/LICENSE"
   - "https://github.com/zinc75/JackMate/releases"
   - "https://jackmate.app"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/zinc75/JackMate/releases/download/v2.1.1/JackMate-2.1.1-Installer.dmg
+    credit: JackMate contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 JackMate is a front end for the JACK audio server. It starts and stops the server with the sample rate, buffer size and devices you choose, shows the exact command it runs, and provides a visual patchbay for client connections, plus transport controls. Studio presets save and restore the whole session, including clients and connections. It suits musicians and audio engineers who already use JACK and prefer a window or menu bar item to the command line.

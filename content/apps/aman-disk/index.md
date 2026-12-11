@@ -23,6 +23,12 @@ sources:
   - "https://github.com/MidZai/aman_disk"
   - "https://github.com/MidZai/aman_disk/blob/main/LICENSE"
   - "https://github.com/MidZai/aman_disk/releases"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/MidZai/aman_disk/releases/download/v1.0.2/Aman-Disk-1.0.2.dmg
+    credit: Aman Disk contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 Aman Disk reads S.M.A.R.T. data from internal NVMe and SATA drives and from external Thunderbolt, USB4 and USB enclosures. It shows a plain status (healthy, needs attention, likely failing, or health unknown), the remaining life when the drive reports it, and a temperature history. It also has a sequential and random read and write benchmark, a menu bar readout, and PDF, text or JSON reports. The interface is available in 18 languages. The README says the app makes no network connections, sends no telemetry and never asks for an administrator password.
