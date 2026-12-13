@@ -23,6 +23,12 @@ sources:
   - "https://github.com/HMAKT99/UnTouchID/blob/main/LICENSE"
   - "https://github.com/HMAKT99/UnTouchID/releases"
   - "https://hmakt99.github.io/UnTouchID/"
+assets:
+  - path: ./assets/icon.png
+    source: https://github.com/HMAKT99/UnTouchID/blob/main/assets/icon.png
+    credit: TouchBridge contributors
+    license: MIT; upstream app icon, trademarks retained
+icon: ./assets/icon.png
 ---
 
 TouchBridge lets an iPhone approve authentication for sudo on your Mac. A menu bar app and a background daemon handle pairing and transport, while a PAM module on the Mac checks the phone's signature over each request. You pair by scanning a QR code with the iPhone app. Version 2 is a breaking security release: upgrading from 1.x means rebuilding the iPhone app, re-pairing and enrolling again.
