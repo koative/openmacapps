@@ -8,18 +8,18 @@ repository: "https://github.com/ben-milanko/dart-pdf"
 website: "https://dart-pdf.com"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/ben-milanko/dart-pdf/blob/main/LICENSE"
-download: "https://github.com/ben-milanko/dart-pdf/releases/latest"
+download: "https://apps.apple.com/app/dartpdf/id6780083686?platform=mac"
 macos: "12"
-arch: both
-notarized: false
 freeDownload: true
 featured: false
 added: "2026-12-04"
-verified: "2026-12-04"
+verified: "2026-12-13"
 sources:
   - "https://github.com/ben-milanko/dart-pdf"
   - "https://github.com/ben-milanko/dart-pdf/blob/main/LICENSE"
-  - "https://github.com/ben-milanko/dart-pdf/releases/tag/app-v16.1.1"
+  - "https://github.com/ben-milanko/dart-pdf/releases/tag/app-v16.4.0"
+  - "https://apps.apple.com/app/dartpdf/id6780083686?platform=mac"
+  - "https://github.com/koative/openmacapps/issues/121"
   - "https://dart-pdf.com"
   - "https://www.adobe.com/acrobat.html"
 assets:
@@ -45,4 +45,4 @@ Everything sits on the project's own PDF engine, written entirely in Dart withou
 
 Adobe Acrobat covers the same editing, signing and redaction jobs, but it is closed source. DartPDF publishes its code and works offline.
 
-The Mac download is a Universal disk image for Apple silicon and Intel and needs macOS 12 or later. It is ad-hoc signed and not notarized, so Gatekeeper asks you to allow it on first launch.
+The Mac version is a free download from the Mac App Store and needs macOS 12 or later. The GitHub releases carry builds for Windows, Linux and Android, but no Mac installer.
