@@ -4,14 +4,13 @@ summary: "Browses the web in a Liquid Glass window tinted by the page, with ad b
 category: "Internet"
 tags:
   - browser
-  - webkit
   - privacy
-  - ad-blocking
   - local-ai
-  - liquid-glass
+  - vertical-tabs
+  - workspaces
 alternativeTo: ["google-chrome", "arc"]
 repository: "https://github.com/cam-browser/cam-browser"
-website: "https://github.com/cam-browser/cam-browser"
+website: "https://cam-browser.github.io"
 license: "MPL-2.0"
 licenseUrl: "https://github.com/cam-browser/cam-browser/blob/main/LICENSE"
 download: "https://github.com/cam-browser/cam-browser/releases/latest"
@@ -21,11 +20,12 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-12-16"
-verified: "2026-12-16"
+verified: "2026-12-17"
 sources:
   - "https://github.com/cam-browser/cam-browser"
   - "https://github.com/cam-browser/cam-browser/blob/main/LICENSE"
-  - "https://github.com/cam-browser/cam-browser/releases/latest"
+  - "https://github.com/cam-browser/cam-browser/releases/tag/v0.2.3"
+  - "https://cam-browser.github.io"
   - "https://github.com/cam-browser/cam-browser/blob/main/PRIVACY.md"
 screenshots:
   - src: ./assets/start-page.png
@@ -69,11 +69,11 @@ Privacy features are on from the start:
 - A content blocker stops common ad and tracker hosts.
 - Cookie banners are rejected automatically, never accepted.
 - Tracking parameters are removed from links, and pages receive the Global Privacy Control signal.
-- Saved passwords sit in an encrypted vault that opens with Touch ID.
+- Saved passwords sit in an encrypted vault, and Cam asks for Touch ID before it fills one.
 - Tabs you have not looked at for a while go to sleep and release their memory.
 
 Spark, the built-in AI helper, is optional and free. By default it uses Apple Intelligence on the Mac, so questions about the page stay on the device. You can point it at Claude, an OpenAI-compatible service or a local model instead. Bookmarks and history import from Safari, Chrome, Arc, Brave, Edge, Vivaldi and Firefox.
 
-Unlike Chrome, Cam has no account sync, and the developer says it sends no telemetry. Since 0.2 it has spaces, pinned tabs and folders, Split View and Peek.
+Unlike Chrome, Cam has no account sync, and the developer says it sends no telemetry. Like Arc, it keeps tabs in spaces with pinned tabs and folders, and it adds Split View and Peek.
 
-Cam needs macOS 26 or later on an Apple silicon Mac. The download is not notarized, so the first launch is blocked: open System Settings, go to Privacy & Security and choose Open Anyway. Some Chrome extensions do not work, and there is no tab sync with iPhone. It is an early release, version 0.1.1.
+Cam needs macOS 26 or later on an Apple silicon Mac. The download is not notarized, so the first launch is blocked: open System Settings, go to Privacy & Security and choose Open Anyway. Some Chrome extensions do not work, and there is no tab sync with iPhone. It is an early release: version 0.2.3 has no warning list for phishing sites and no independent security audit. An optional agent-control port on 127.0.0.1, off by default, lets local programs that read its token drive your tabs. Updates are manual; the in-app route runs an install script that checks a checksum from the same release but not a signature.

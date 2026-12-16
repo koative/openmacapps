@@ -10,11 +10,11 @@ tags:
   - apple-silicon
 alternativeTo:
   - lm-studio
-repository: "https://github.com/0xZKnw/mlxl3"
-website: "https://mlxl3.0xzknw.tech/"
+repository: "https://github.com/0xZKnw/trellis"
+website: "https://trellis.0xzknw.tech/"
 license: "GPL-3.0"
-licenseUrl: "https://github.com/0xZKnw/mlxl3/blob/main/LICENSE"
-download: "https://github.com/0xZKnw/mlxl3/releases/latest"
+licenseUrl: "https://github.com/0xZKnw/trellis/blob/main/LICENSE"
+download: "https://github.com/0xZKnw/trellis/releases/latest"
 macos: "26.2"
 arch: apple-silicon
 notarized: false
@@ -24,14 +24,14 @@ featured: false
 added: "2026-12-04"
 verified: "2026-12-04"
 sources:
-  - "https://github.com/0xZKnw/mlxl3"
-  - "https://github.com/0xZKnw/mlxl3/blob/main/LICENSE"
-  - "https://github.com/0xZKnw/mlxl3/releases/tag/v2.5.6"
-  - "https://mlxl3.0xzknw.tech/"
+  - "https://github.com/0xZKnw/trellis"
+  - "https://github.com/0xZKnw/trellis/blob/main/LICENSE"
+  - "https://github.com/0xZKnw/trellis/releases/tag/v2.5.6"
+  - "https://trellis.0xzknw.tech/"
   - "https://github.com/0xZKnw/homebrew-mlxl3/blob/main/Casks/mlxl3-desktop.rb"
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/0xZKnw/mlxl3/blob/main/apps/MLXL3Studio/Resources/AppDockIcon.png
+    source: https://github.com/0xZKnw/trellis/blob/main/apps/MLXL3Studio/Resources/AppDockIcon.png
     credit: MLXL3 Desktop contributors
     license: GPL-3.0; upstream app icon, trademarks retained
 icon: ./assets/icon.png

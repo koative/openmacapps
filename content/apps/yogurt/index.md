@@ -18,7 +18,7 @@ download: "https://github.com/FrigadeHQ/yogurt/releases/latest"
 macos: "14.4"
 arch: apple-silicon
 notarized: true
-homebrew: "frigadehq/yogurt/yogurt"
+homebrew: "yogurt"
 freeDownload: true
 featured: false
 added: "2026-12-04"
@@ -28,7 +28,6 @@ sources:
   - "https://github.com/FrigadeHQ/yogurt/blob/main/LICENSE"
   - "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.109"
   - "https://yogurt.so"
-  - "https://github.com/FrigadeHQ/homebrew-yogurt/blob/main/Casks/yogurt.rb"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/FrigadeHQ/yogurt/blob/main/app/build/icon.icns
