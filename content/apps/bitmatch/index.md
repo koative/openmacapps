@@ -28,10 +28,10 @@ sources:
   - "https://testflight.apple.com/join/eYvCADyn"
   - "https://github.com/koative/openmacapps/issues/115"
 assets:
-  - path: "./assets/icon.png"
-    source: "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/BitMatch/Assets.xcassets/AppIcon.appiconset/icon_1024.png"
-    credit: "BitMatch contributors"
-    license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/icon.png
+    source: https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/App/BitMatch/Assets.xcassets/AppIcon.appiconset/icon_1024.png
+    credit: BitMatch contributors
+    license: MIT; upstream app icon, trademarks retained
 ---
 
 BitMatch offloads camera cards for video and photo work. It copies a card to several drives in one pass, reads each destination back and checks it with SHA-256, and tells you when the card is safe to erase. It recognises common camera folder layouts, can check a folder or a backup against saved checksums, and writes ASC MHL manifests with PDF, CSV or JSON reports. It suits filmmakers and photographers who need proof that footage was copied correctly.
