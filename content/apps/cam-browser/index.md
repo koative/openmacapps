@@ -62,7 +62,7 @@ icon: ./assets/icon.png
 
 Open a page in Cam and the window around it turns to Liquid Glass, tinted by the colour of the page you are reading. A slider moves the glass from frosted to fully clear. Tabs sit in a sidebar or in a bar across the top.
 
-Cam is written in Swift and draws pages with the WebKit engine that ships with macOS. It does not bundle Chromium or Electron, and the app is about 3.4 MB. The name is Turkish for glass.
+Cam is written in Swift and draws pages with the WebKit engine that ships with macOS. It does not bundle Chromium or Electron, and the app is about 3.8 MB. The name is Turkish for glass.
 
 Privacy features are on from the start:
 
@@ -74,6 +74,6 @@ Privacy features are on from the start:
 
 Spark, the built-in AI helper, is optional and free. By default it uses Apple Intelligence on the Mac, so questions about the page stay on the device. You can point it at Claude, an OpenAI-compatible service or a local model instead. Bookmarks and history import from Safari, Chrome, Arc, Brave, Edge, Vivaldi and Firefox.
 
-Unlike Chrome, Cam has no account sync, and the developer says it sends no telemetry. Unlike Arc, it has no Spaces or pinned tabs yet.
+Unlike Chrome, Cam has no account sync, and the developer says it sends no telemetry. Since 0.2 it has spaces, pinned tabs and folders, Split View and Peek.
 
 Cam needs macOS 26 or later on an Apple silicon Mac. The download is not notarized, so the first launch is blocked: open System Settings, go to Privacy & Security and choose Open Anyway. Some Chrome extensions do not work, and there is no tab sync with iPhone. It is an early release, version 0.1.1.
