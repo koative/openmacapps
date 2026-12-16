@@ -13,6 +13,7 @@ website: https://enviouswispr.com
 license: "GPL-3.0"
 licenseUrl: https://github.com/saurabhav88/EnviousWispr/blob/main/LICENSE
 download: https://github.com/saurabhav88/EnviousWispr/releases
+homebrew: "enviouswispr"
 arch: apple-silicon
 freeDownload: true
 featured: false
