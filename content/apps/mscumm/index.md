@@ -15,9 +15,9 @@ freeDownload: true
 featured: false
 added: "2026-12-17"
 verified: "2026-12-17"
-sources: ["https://github.com/starbudweiser/mSCUMM", "https://github.com/starbudweiser/mSCUMM/blob/main/LICENSE", "https://github.com/starbudweiser/mSCUMM/releases/tag/v1.0.11", "https://github.com/starbudweiser/mSCUMM/blob/main/README.md"]
+sources: ["https://github.com/starbudweiser/mSCUMM", "https://github.com/starbudweiser/mSCUMM/blob/main/LICENSE", "https://github.com/starbudweiser/mSCUMM/releases/tag/v1.0.13", "https://github.com/starbudweiser/mSCUMM/blob/main/README.md"]
 screenshots: [{"src": "./assets/screenshot.png", "alt": "The mSCUMM library in dark mode, with a list of six adventure games, engine filters on the left and a detail panel for Beneath a Steel Sky with a Resume button, three saves and the game's display, audio and folder settings.", "source": "https://github.com/starbudweiser/mSCUMM/blob/openmacapps/docs/screenshot.png", "credit": "mSCUMM authors"}]
-assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starbudweiser/mSCUMM/blob/openmacapps/docs/screenshot.png", "credit": "mSCUMM authors", "license": "GPL-3.0-or-later (mSCUMM repository); game titles and trademarks belong to their owners"}, {"path": "./assets/icon.png", "source": "https://github.com/starbudweiser/mSCUMM/releases/download/v1.0.11/mSCUMM-1.0.11.zip", "credit": "mSCUMM authors", "license": "GPL-3.0-or-later; upstream app icon, trademarks retained"}]
+assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starbudweiser/mSCUMM/blob/openmacapps/docs/screenshot.png", "credit": "mSCUMM authors", "license": "GPL-3.0-or-later (mSCUMM repository); game titles and trademarks belong to their owners"}, {"path": "./assets/icon.png", "source": "https://github.com/starbudweiser/mSCUMM/releases/download/v1.0.13/mSCUMM-1.0.13.zip", "credit": "mSCUMM authors", "license": "GPL-3.0-or-later; upstream app icon, trademarks retained"}]
 icon: ./assets/icon.png
 ---
 
