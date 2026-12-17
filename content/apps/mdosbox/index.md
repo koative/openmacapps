@@ -15,9 +15,9 @@ freeDownload: true
 featured: false
 added: "2026-12-17"
 verified: "2026-12-17"
-sources: ["https://github.com/starbudweiser/mDOSBOX", "https://github.com/starbudweiser/mDOSBOX/blob/main/LICENSE", "https://github.com/starbudweiser/mDOSBOX/releases/tag/v1.1.2", "https://github.com/starbudweiser/mDOSBOX/blob/main/README.md"]
+sources: ["https://github.com/starbudweiser/mDOSBOX", "https://github.com/starbudweiser/mDOSBOX/blob/main/LICENSE", "https://github.com/starbudweiser/mDOSBOX/releases/tag/v1.1.3", "https://github.com/starbudweiser/mDOSBOX/blob/main/README.md"]
 screenshots: [{"src": "./assets/screenshot.png", "alt": "The mDOSBOX main window in dark mode, with a library of 12 classic DOS games on the left and the DOOM shareware profile showing its video, audio, processor and drive settings, with Launch, Auto Config and Edit .conf buttons.", "source": "https://github.com/starbudweiser/mDOSBOX/blob/openmacapps/docs/screenshot.png", "credit": "mDOSBOX authors"}]
-assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starbudweiser/mDOSBOX/blob/openmacapps/docs/screenshot.png", "credit": "mDOSBOX authors", "license": "MIT (mDOSBOX repository)"}, {"path": "./assets/icon.png", "source": "https://github.com/starbudweiser/mDOSBOX/releases/download/v1.1.2/mDOSBOX-1.1.2.zip", "credit": "mDOSBOX authors", "license": "MIT; upstream app icon, trademarks retained"}]
+assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starbudweiser/mDOSBOX/blob/openmacapps/docs/screenshot.png", "credit": "mDOSBOX authors", "license": "MIT (mDOSBOX repository)"}, {"path": "./assets/icon.png", "source": "https://github.com/starbudweiser/mDOSBOX/releases/download/v1.1.3/mDOSBOX-1.1.3.zip", "credit": "mDOSBOX authors", "license": "MIT; upstream app icon, trademarks retained"}]
 icon: ./assets/icon.png
 ---
 
