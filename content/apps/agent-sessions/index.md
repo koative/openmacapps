@@ -30,8 +30,8 @@ screenshots:
     source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/session-search-dark.png"
     credit: "Alexander Malakhov"
   - src: "./assets/quota-meter.png"
-    alt: "The Quota Meter showing the 5-hour and weekly limits for a Codex and a Claude session, with the burn rate of two running sessions."
-    source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/quota-meter-light.png"
+    alt: "The Quota Meter in dark mode, with 5-hour and weekly limits for Codex, Claude and two Antigravity model groups, and the burn rate of each running session."
+    source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/antigravity-quota-meter-v8.png"
     credit: "Alexander Malakhov"
 sources:
   - "https://github.com/jazzyalex/agent-sessions"
@@ -48,13 +48,13 @@ assets:
     credit: "Alexander Malakhov"
     license: "MIT"
   - path: "./assets/quota-meter.png"
-    source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/quota-meter-light.png"
+    source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/antigravity-quota-meter-v8.png"
     credit: "Alexander Malakhov"
     license: "MIT"
 ---
 
 Agent Sessions reads the history files that coding agents leave on your Mac and builds a local search index over prompts, replies, tool calls, command output, errors and file paths. It understands 16 agent formats, including Codex, Claude Code, Cursor, GitHub Copilot CLI, OpenCode and Antigravity, and for most of them it can copy a resume command or reopen the session in Terminal, iTerm2, Warp or Ghostty. A Session Info panel shows the model, token counts and an estimated API-rate price when the source records them.
 
-Its Quota Meter shows which running Codex or Claude session is using up the 5-hour and weekly limits, and the token or cost rate of OpenCode sessions, in the MacBook notch or on the desktop. It is for developers who work with several agents and want to find earlier conversations or keep an eye on subscription limits. Dollar figures are estimates at API prices, not your actual bill.
+Its Quota Meter shows the 5-hour and weekly limits for Codex, Claude, Antigravity and OpenCode, and which running session is using them up, in the MacBook notch or on the desktop. It is for developers who work with several agents and want to find earlier conversations or keep an eye on subscription limits. Dollar figures are estimates at API prices, not your actual bill.
 
 The app bundle targets macOS 14 or later as a universal build; it is signed and notarized, and updates arrive through Sparkle. Agent folders are read, not modified, and transcripts are not uploaded; optional network access covers update checks and a public model-price list, and the project states there is no telemetry.
