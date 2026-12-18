@@ -33,6 +33,10 @@ screenshots:
     alt: "The Quota Meter in dark mode, with 5-hour and weekly limits for Codex, Claude and two Antigravity model groups, and the burn rate of each running session."
     source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/antigravity-quota-meter-v8.png"
     credit: "Alexander Malakhov"
+  - src: "./assets/quota-meter-light.png"
+    alt: "The Quota Meter in light mode, with 5-hour and weekly limits for Codex, Claude and two Antigravity model groups, and the burn rate of two Codex sessions."
+    source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/quota-meter-light-v8.png"
+    credit: "Alexander Malakhov"
 sources:
   - "https://github.com/jazzyalex/agent-sessions"
   - "https://github.com/jazzyalex/agent-sessions/blob/main/LICENSE"
@@ -49,6 +53,10 @@ assets:
     license: "MIT"
   - path: "./assets/quota-meter.png"
     source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/antigravity-quota-meter-v8.png"
+    credit: "Alexander Malakhov"
+    license: "MIT"
+  - path: "./assets/quota-meter-light.png"
+    source: "https://github.com/jazzyalex/agent-sessions/blob/main/docs/assets/quota-meter-light-v8.png"
     credit: "Alexander Malakhov"
     license: "MIT"
 ---
