@@ -1,6 +1,6 @@
 ---
 name: "NullPlayer"
-summary: "Open-source music and video player with skinnable classic windows, local and server libraries, radio and stream support."
+summary: "Plays local files, media servers, YouTube and radio in Audion, Winamp 5, Windows Media Player, Sonique and AIMP skins."
 category: "Media"
 tags:
   - music-player
@@ -18,12 +18,13 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-19"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/ad-repo/nullplayer"
   - "https://github.com/ad-repo/nullplayer/blob/main/LICENSE"
-  - "https://github.com/ad-repo/nullplayer/releases/tag/0.34.2"
+  - "https://github.com/ad-repo/nullplayer/releases/tag/0.36.0"
+  - "https://nullplayer.fyi/skins/museum/"
   - "https://nullplayer.fyi"
 assets:
   - path: "./assets/icon.png"
@@ -32,8 +33,44 @@ assets:
     license: "GPL-3.0-only with NullPlayer trademark terms; upstream app icon, trademarks retained"
 ---
 
-NullPlayer is a macOS media player that plays local files and libraries from Plex, Jellyfin, Emby, Navidrome or Subsonic, YouTube, and internet radio. It has a 21-band and a 10-band equalizer, EQ profiles for tracks, albums or artists, gapless playback, and casting to Sonos, Chromecast, DLNA and AirPlay. Its interface can be skinned: it renders classic `.wsz` and Winamp Modern `.wal` skins, Windows Media Player `.wmz` skins, Sonique skins and its own JSON skins, and it includes several visualizers. The README says the code was written clean-room and does not contain Winamp source code.
+NullPlayer plays music and video from local folders, YouTube, internet radio and Plex, Jellyfin, Emby, Navidrome or Subsonic servers in one library. It wears skins from Winamp and other classic players. The README says the code was written clean-room and contains no Winamp source code. It needs macOS 14 or later, and the DMG is signed with a Developer ID and notarized. The code is GPL-3.0-only with an added trademark term: the NullPlayer name, logo and icon are not licensed, so modified versions must use their own name and branding.
 
-It suits people who want a skinnable player for a self-hosted music library and online sources. Command-line tools for YouTube downloads and stream ripping, yt-dlp and ffmpeg, are optional and are not bundled; install them with Homebrew if you need those features.
+## Skins
 
-NullPlayer needs macOS 14 or later. The DMG is signed with a Developer ID and notarized, though macOS may still ask you to confirm the first launch. The code is GPL-3.0-only, and the license adds a trademark term: the NullPlayer name, logo and icon are not licensed, so modified versions must use a different name and branding.
+NullPlayer runs classic Winamp `.wsz` skins. It also runs these formats and can switch skins during playback:
+
+- Winamp 5 and ClassicPro `.wal`. ClassicPro needs its installer, which you supply.
+- Windows Media Player 7 to 12 `.wmz`, with JScript sandboxed.
+- Audion faces, from Panic's discontinued Mac MP3 player.
+- Sonique `.sgf` in all three modes.
+- AIMP 2 to 5.
+
+Only one default skin ships. The [NullPlayer Skin Museum](https://nullplayer.fyi/skins/museum/) lists about 2,500 more that the developer has tested in the app.
+
+## Library
+
+- List, Cover Flow and Tiles views, and scrobbling to servers.
+- Playlists mixing local files, servers, YouTube, radio and video.
+- Track Radio, which queues songs like one you pick.
+- Cue sheets as separate tracks, or split into tagged files.
+- YouTube channels, with audio or 4K video downloads, and a stream ripper. Both need yt-dlp and ffmpeg from Homebrew.
+
+## Sound and casting
+
+- EQ profiles: 31-band curves per track, album or artist, kept when casting.
+- Gapless, crossfades, normalization, 0.25x to 4x speed and 432 Hz tuning.
+- WOW stereo widening and TruBass.
+- Casting to Sonos with per-room volume, Chromecast, DLNA and AirPlay.
+
+## Data, AI and CLI
+
+- A Data tab charts every play across sources: a yearly heatmap, top artists, genres, shows, stations and speakers.
+- An MCP server lets an AI client such as Claude query your library and answer questions about it, or play and change skins. It is off by default.
+- A headless CLI searches, plays and casts, with album art in the terminal.
+
+## Visuals and more
+
+- MilkDrop, Geiss, Goom, AVS with a live preset editor, Corona and Tripex, castable to a TV in 4K on macOS 14.2 or later.
+- A VU meter, a spectrogram and beat-reactive album art.
+- MKV, MP4, MOV, AVI and WebM video.
+- A menu-bar mini player and Discord status.
