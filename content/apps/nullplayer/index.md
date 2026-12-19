@@ -33,19 +33,19 @@ assets:
     license: "GPL-3.0-only with NullPlayer trademark terms; upstream app icon, trademarks retained"
 ---
 
-Point NullPlayer at a music folder, YouTube, or a Plex, Jellyfin, Emby or Navidrome server, and it plays everything from one library. Then dress it in skins from players you thought were gone. It needs macOS 14 or later, and the DMG is notarized.
+NullPlayer plays music and video from local folders, YouTube, internet radio and Plex, Jellyfin, Emby, Navidrome or Subsonic servers in one library. It wears skins from Winamp and other classic players. The README says the code was written clean-room and contains no Winamp source code. It needs macOS 14 or later, and the DMG is signed with a Developer ID and notarized. The code is GPL-3.0-only with an added trademark term: the NullPlayer name, logo and icon are not licensed, so modified versions must use their own name and branding.
 
 ## Skins
 
-Plenty of players draw classic Winamp skins. NullPlayer also runs the scripted formats they skip, and switches skins mid-song:
+NullPlayer runs classic Winamp `.wsz` skins. It also runs these formats and can switch skins during playback:
 
 - Winamp 5 and ClassicPro `.wal`. ClassicPro needs its installer, which you supply.
 - Windows Media Player 7 to 12 `.wmz`, with JScript sandboxed.
-- Panic's Audion faces, from the lost Mac MP3 player.
+- Audion faces, from Panic's discontinued Mac MP3 player.
 - Sonique `.sgf` in all three modes.
 - AIMP 2 to 5.
 
-Only one default skin ships. The [NullPlayer Skin Museum](https://nullplayer.fyi/skins/museum/) shows over 2,400 more, each tested in the app.
+Only one default skin ships. The [NullPlayer Skin Museum](https://nullplayer.fyi/skins/museum/) lists about 2,500 more that the developer has tested in the app.
 
 ## Library
 
