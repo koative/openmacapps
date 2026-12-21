@@ -101,6 +101,15 @@
     --glass-blur: none;
     --glass-field-blur: none;
   }
+
+  /* As Glisse turns its own glass solid. Over the rules below, hover included:
+     --fill keeps the label at 4.5:1, a darker hover fill would not. */
+  body .get,
+  body .get:is(:hover, :active) {
+    background-color: var(--fill);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
 }
 
 @media (prefers-contrast: more) {
@@ -603,7 +612,54 @@ a.lg-button:hover {
   min-width: 72px;
 }
 
-.lg-button.get {
+/* The Get pill is Glisse's small glass Button, drawn here from Glisse's own
+   field tokens rather than its classes and attributes: Search lists all 2,291
+   apps, and those 44 bytes a pill would put its HTML over the page limit. */
+.get {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 14px;
+  background-color: var(--lg-field-glass);
+  backdrop-filter: blur(3px) brightness(var(--lg-field-gain, 1))
+    saturate(var(--lg-field-saturate, 1.5));
+  -webkit-backdrop-filter: blur(3px) brightness(var(--lg-field-gain, 1))
+    saturate(var(--lg-field-saturate, 1.5));
+  box-shadow:
+    inset 0 0 0 0.5px var(--lg-edge),
+    0 1px 3px var(--lg-drop);
+  color: var(--get-ink);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    scale 0.2s var(--ease-glass);
+}
+
+.get:hover {
+  text-decoration: none;
+}
+
+.get:is(:hover, :active) {
+  background-color: var(--lg-field-glass-active);
+}
+
+.get:active {
+  scale: 0.96;
+  transition-duration: 0s;
+}
+
+.get:focus-visible {
+  outline: 2px solid var(--lg-ring);
+  outline-offset: 2px;
+}
+
+.lg-button.get-on-stage {
   --lg-control-font: 14px;
   min-width: 68px;
   font-weight: 700;

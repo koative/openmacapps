@@ -509,7 +509,7 @@ Glisse's Button, written as its markup on links and buttons (`.lg-glass.lg-butto
 
 ### Get Pill and Fine Print
 
-The store's signature action. Glisse's small Button: a 28px capsule of field glass, 68px minimum, with a 14px/700 Get Blue label (`data-tint`). It always links to the project's official download page and names the app in its accessible label. Beneath it, centred fine print (caption-2, 96px max) states the license short form (`-only` dropped, `-or-later` as `+`) or "Source available" in 600-weight orange. On spotlight stages it is Glisse's clear variant (`get-on-stage`) with white text and a lit rim; hover lights the rim, not the glass, so the label keeps 4.5:1.
+The store's signature action. Glisse's small Button, drawn by our `.get` rule from Glisse's own field tokens (`--lg-field-glass`, `--lg-edge`, `--lg-drop`) rather than its classes, because Search lists every app and the longer markup would push that page past the 1.9 MB HTML limit: a 28px capsule of field glass, 68px minimum, with a 14px/700 Get Blue label. It turns solid `--fill` under reduced transparency or more contrast, as Glisse's glass does. It always links to the project's official download page and names the app in its accessible label. Beneath it, centred fine print (caption-2, 96px max) states the license short form (`-only` dropped, `-or-later` as `+`) or "Source available" in 600-weight orange. On spotlight stages it is Glisse's clear variant (`get-on-stage`) with white text and a lit rim; hover lights the rim, not the glass, so the label keeps 4.5:1.
 
 ### Homebrew Command
 
