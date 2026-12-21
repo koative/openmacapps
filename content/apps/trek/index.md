@@ -16,16 +16,17 @@ licenseUrl: "https://github.com/dokyit/Trek/blob/main/LICENSE"
 download: "https://github.com/dokyit/Trek/releases/latest"
 macos: "13"
 arch: both
-notarized: false
+notarized: true
 freeDownload: true
 homebrew: "dokyit/trek/trek"
 featured: false
 added: "2026-12-04"
-verified: "2026-12-04"
+verified: "2026-12-21"
 sources:
   - "https://github.com/dokyit/Trek"
   - "https://github.com/dokyit/Trek/blob/main/LICENSE"
-  - "https://github.com/dokyit/Trek/releases/tag/v0.4.76"
+  - "https://github.com/dokyit/Trek/releases/tag/v0.4.82"
+  - "https://github.com/koative/openmacapps/issues/142"
   - "https://trekdesktop.com"
   - "https://github.com/dokyit/homebrew-trek/blob/main/Casks/trek.rb"
 assets:
@@ -42,4 +43,4 @@ Trek drives each vendor's own command-line tool, so Claude Code, Codex, OpenCode
 
 Next to a thread you get a terminal, a browser with element picking, a built-in editor for keeping or undoing the agent's changes, and on a Mac a live iOS Simulator mirror. A thread can get its own git worktree, and pull request cards show checks and conflicts. An iPhone companion pairs over your network or Tailscale for approvals away from the desk.
 
-The interface is written in Rust with the GPUI framework. Trek needs macOS 13 or later, with separate builds for Apple silicon and Intel. Version 0.4.76 is signed but not notarized, so the first launch needs Open Anyway in Privacy & Security.
+The interface is written in Rust with the GPUI framework. Trek needs macOS 13 or later, with separate builds for Apple silicon and Intel. Version 0.4.82 is signed with a Developer ID and notarized.
