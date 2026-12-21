@@ -173,14 +173,22 @@ const badgeMarkdown = `[![Listed on ${site.name}](${absoluteUrl('badge.svg')})](
       <p>{app.summary}</p>
       <div class="product-actions">
         <a
-          class="button get-large"
+          class="lg-glass lg-button get-large"
+          data-variant="filled"
+          data-size="lg"
           href={app.download}
           aria-label={`Get ${app.name} from the official download page`}
         >
           Get
         </a>
-        <a class="button button-secondary" href={app.repository}>
-          <Github size={16} />
+        <a
+          class="lg-glass lg-button button-secondary"
+          data-size="lg"
+          data-icon
+          data-tint
+          href={app.repository}
+        >
+          <Github size={18} />
           View Source
         </a>
         {brewCommand && (
@@ -295,20 +303,33 @@ const badgeMarkdown = `[![Listed on ${site.name}](${absoluteUrl('badge.svg')})](
   {shots.length > 0 && (
     <dialog class="lightbox" aria-label="Screenshot">
       <img alt="" />
-      <button class="lightbox-button close" type="button" aria-label="Close">
+      <button
+        class="lg-glass lg-button lightbox-button close"
+        data-variant="clear"
+        data-icon="only"
+        data-size="lg"
+        type="button"
+        aria-label="Close"
+      >
         <X size={20} stroke-width={2.4} />
       </button>
       {shots.length > 1 && (
         <>
           <button
-            class="lightbox-button prev"
+            class="lg-glass lg-button lightbox-button prev"
+            data-variant="clear"
+            data-icon="only"
+            data-size="lg"
             type="button"
             aria-label="Previous screenshot"
           >
             <ChevronLeft size={22} stroke-width={2.4} />
           </button>
           <button
-            class="lightbox-button next"
+            class="lg-glass lg-button lightbox-button next"
+            data-variant="clear"
+            data-icon="only"
+            data-size="lg"
             type="button"
             aria-label="Next screenshot"
           >

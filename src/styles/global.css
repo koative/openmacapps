@@ -4,12 +4,6 @@
 :root {
   color-scheme: light dark;
   --bg: light-dark(#ffffff, #1c1c1e);
-  /* The window behind the floating sidebar and bars: a faint wash gives the glass
-     something to frost. Kept under 8% so text contrast is that of --bg. */
-  --bg-window: light-dark(#f5f5f7, #161618);
-  --wash-1: light-dark(rgb(0 113 227 / 0.07), rgb(10 132 255 / 0.1));
-  --wash-2: light-dark(rgb(175 82 222 / 0.06), rgb(191 90 242 / 0.08));
-  --wash-3: light-dark(rgb(52 199 89 / 0.045), rgb(48 209 88 / 0.05));
   --bg-sidebar: light-dark(#f2f2f5, #262628);
   --bg-elevated: light-dark(#f5f5f7, #2c2c2e);
   --bg-bar: light-dark(rgb(250 250 252 / 0.8), rgb(30 30 30 / 0.78));
@@ -61,10 +55,17 @@
   --radius-card: 18px;
   --radius-panel: 22px;
 
-  /* Glisse's own controls (the mobile tab bar) share our accent: #0071e3 keeps
-     white labels at 4.6:1, where Glisse's #08f gives 3.3:1. */
+  /* Glisse's components in our colours, each checked at 4.5:1 for text:
+     #0071e3 keeps white labels at 4.7:1, where Glisse's #08f gives 3.3:1.
+     Its controls stay round (capsules and circles); our cards are squircles. */
   --lg-fill: var(--accent-fill);
-  --lg-corner-shape: squircle;
+  --lg-foreground: var(--label);
+  --lg-muted: var(--label-2);
+  --lg-placeholder: var(--label-2);
+  --lg-separator: var(--separator);
+  --lg-ring: var(--link);
+  --lg-sidebar-icon: var(--link);
+  --lg-segment-label: var(--label);
 
   --cat-productivity: #007aff;
   --cat-developer-tools: #5e5ce6;
@@ -99,9 +100,6 @@
     --glass-clear-hover: rgb(0 0 0 / 0.85);
     --glass-blur: none;
     --glass-field-blur: none;
-    --wash-1: transparent;
-    --wash-2: transparent;
-    --wash-3: transparent;
   }
 }
 
@@ -117,8 +115,6 @@
    (Chrome 139+, Safari 27.3+); elsewhere they stay round. */
 :where(
   .sidebar,
-  .sidebar-nav a,
-  .sidebar-foot a,
   .spotlight,
   .category-tile,
   .collection-links a,
@@ -127,8 +123,6 @@
   .screenshot > a,
   .license-note,
   .maintenance-note,
-  .search-field,
-  .tabbar-search,
   .lightbox img
 ) {
   corner-shape: squircle;
@@ -147,12 +141,7 @@ html {
 
 body {
   margin: 0;
-  background:
-    radial-gradient(60vmax 50vmax at 0% 0%, var(--wash-1), transparent 70%),
-    radial-gradient(50vmax 45vmax at 100% 10%, var(--wash-2), transparent 70%),
-    radial-gradient(50vmax 40vmax at 30% 100%, var(--wash-3), transparent 70%),
-    var(--bg-window);
-  background-attachment: fixed;
+  background: var(--bg);
   color: var(--label);
   font: 400 15px/1.47 var(--font);
   letter-spacing: -0.003em;
@@ -253,17 +242,6 @@ main:focus {
   min-height: 100dvh;
 }
 
-/* The content is a sheet of its own beside the floating sidebar, as a macOS 26
-   window's content is beside its glass sidebar. */
-.shell::before {
-  content: '';
-  position: fixed;
-  z-index: -1;
-  inset: 0 0 0 var(--sidebar-width);
-  background: var(--bg);
-  box-shadow: -0.5px 0 0 var(--separator);
-}
-
 /* Scroll edge: what scrolls up under the window's top softens and fades, as
    under a macOS 26 toolbar (Glisse's Scroll Area). */
 .shell::after {
@@ -279,23 +257,19 @@ main:focus {
   pointer-events: none;
 }
 
-.sidebar {
+/* Glisse's Sidebar panel, floating 10px in from the window's edges over the
+   same page as the content. Its header and footer stay; its groups scroll. */
+.sidebar.lg-sidebar-panel {
+  --lg-sidebar-inset: 10px;
+  --lg-sidebar-width: calc(var(--sidebar-width) - 10px);
+  --lg-sidebar-radius: var(--radius-panel);
   grid-row: span 2;
-  position: sticky;
-  top: 10px;
-  display: flex;
-  flex-direction: column;
+  align-self: start;
+  z-index: 16;
   height: calc(100dvh - 20px);
+  max-height: none;
   margin: 10px 0 10px 10px;
-  padding: 16px 10px 12px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  border-radius: var(--radius-panel);
-  background: var(--glass);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
   box-shadow: var(--glass-float);
-  scrollbar-width: none;
 }
 
 .brand {
@@ -312,64 +286,37 @@ main:focus {
   text-decoration: none;
 }
 
+/* Rows soften into the footer's edge as they scroll past (Glisse's Scroll
+   Area). Only there: at the top the first row starts flush, and a fade would
+   dim it. */
+.sidebar .lg-sidebar-content {
+  mask-image: linear-gradient(#000 calc(100% - 18px), transparent);
+}
+
+/* A shade darker than --label-2 in light: on the sidebar's grey glass, 4.5:1. */
+.sidebar .lg-sidebar-group-label {
+  color: light-dark(#636368, var(--label-2));
+}
+
 .sidebar .brand {
-  padding: 0 8px 14px;
+  padding: 6px 6px 4px;
+  font-size: 18px;
 }
 
-.sidebar-search {
-  position: relative;
-  margin: 0 2px 10px;
-}
-
-.sidebar-search svg {
-  position: absolute;
-  left: 11px;
-  top: 50%;
-  translate: 0 -50%;
-  color: var(--label-2);
-  pointer-events: none;
-}
-
-.sidebar-search input {
-  width: 100%;
-  height: 32px;
-  padding: 0 34px 0 31px;
-  border: 0;
-  border-radius: 16px;
-  background: var(--glass-field);
-  backdrop-filter: var(--glass-field-blur);
-  -webkit-backdrop-filter: var(--glass-field-blur);
-  box-shadow: var(--glass-control);
-  font-size: 14px;
-  transition: background-color 0.2s;
-}
-
-.sidebar-search input:hover,
-.sidebar-search input:focus {
-  background: var(--glass-field-hover);
-}
-
-/* The key that brings the caret, until there's text (Glisse's Search Field). */
-.sidebar-search kbd {
-  position: absolute;
-  right: 8px;
-  top: 50%;
-  translate: 0 -50%;
-  display: grid;
-  place-items: center;
-  min-width: 18px;
-  height: 18px;
-  padding: 0 4px;
-  border-radius: 5px;
-  box-shadow: inset 0 0 0 1px var(--separator);
-  color: var(--label-2);
-  font: 500 11px/1 var(--font);
-  pointer-events: none;
-}
-
-.sidebar-search input:not(:placeholder-shown) + kbd,
-.sidebar-search input:focus + kbd {
+/* A search field's shortcut, until the caret is in it or it has text. */
+.lg-input
+  input:is(:focus, :not(:placeholder-shown))
+  + .lg-input-trailing:has(> kbd) {
   display: none;
+}
+
+.lg-input:has(input:focus-visible) {
+  outline: 2px solid var(--lg-ring);
+  outline-offset: 2px;
+}
+
+.sidebar-search .lg-input {
+  max-width: none;
 }
 
 input::placeholder {
@@ -381,82 +328,8 @@ input[type='search']::-webkit-search-decoration {
   appearance: none;
 }
 
-.sidebar-search input:focus-visible,
-.search-field:focus-within {
-  outline: 2px solid var(--link);
-  outline-offset: 1px;
-}
-
-.search-field input:focus-visible {
-  outline: none;
-}
-
-.sidebar-nav {
-  flex: 1;
-}
-
-.sidebar-nav ul {
-  display: grid;
-  gap: 1px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.sidebar-nav a,
-.sidebar-foot a {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 32px;
-  padding: 4px 10px;
-  border-radius: 10px;
-  color: var(--label);
-  font-size: 14px;
-  line-height: 1.25;
-  transition: background-color 0.16s;
-}
-
-.sidebar-nav a > svg,
-.sidebar-foot a > svg:first-child {
-  flex: none;
-  width: 20px;
-  color: var(--link);
-}
-
-.sidebar-nav a:hover,
-.sidebar-foot a:hover {
-  background: var(--selected);
-  text-decoration: none;
-}
-
-.sidebar-nav a[aria-current='page'],
-.sidebar-nav a.selected,
-.sidebar-foot a[aria-current='page'] {
-  background: light-dark(rgb(0 0 0 / 0.08), rgb(255 255 255 / 0.13));
-  font-weight: 600;
-}
-
-.nav-group {
-  display: block;
-  padding: 18px 10px 6px;
-  color: var(--label-2);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
-.sidebar-foot {
-  display: grid;
-  gap: 1px;
-  margin-top: 16px;
-  padding-top: 10px;
-  border-top: 1px solid var(--separator);
-}
-
-.sidebar-foot .external {
-  margin-left: auto;
-  color: var(--label-2);
+.lg-sidebar-menu-button {
+  cursor: pointer;
 }
 
 .topbar,
@@ -572,61 +445,52 @@ main {
   font-size: 15px;
 }
 
-/* Glass controls (Glisse's Button: the field's glass, a hairline edge and a rim
-   lit along the top). A press lights them at once and they settle back. */
-.pager,
-.get,
-.button-secondary,
-.brew,
-.information .tag,
-.select select,
-.text-button.glass {
-  background: var(--glass-field);
-  backdrop-filter: var(--glass-field-blur);
-  -webkit-backdrop-filter: var(--glass-field-blur);
-  box-shadow: var(--glass-control);
+/* Glisse's controls, as links and static markup: no underline, a press that
+   gives a little, and gone when hidden. */
+a.lg-button,
+a.lg-button:hover {
+  text-decoration: none;
 }
 
-.pager,
-.get,
-.button,
-.brew-copy,
-.lightbox-button,
-.tabbar-search {
+.lg-glass[hidden] {
+  display: none;
+}
+
+.lg-button {
+  font-weight: 600;
+  white-space: nowrap;
   transition:
     background-color 0.2s,
     scale 0.2s var(--ease-glass);
 }
 
-:is(.pager, .get, .button, .lightbox-button, .tabbar-search):active:not(
-    :disabled
-  ) {
+.lg-button:active:not(:disabled) {
   scale: 0.96;
   transition-duration: 0s;
 }
 
-.pager {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  color: var(--label);
+/* A filled button darkens under the pointer: lightened, its white label
+   would drop under 4.5:1. */
+@media (hover: hover) and (pointer: fine) {
+  .lg-button[data-variant='filled']:hover {
+    background-color: color-mix(in srgb, var(--lg-button-fill) 90%, #000);
+  }
 }
 
-.pager[hidden] {
-  display: none;
+/* A glass button's label in the link colour (Glisse's tint). */
+.lg-button[data-tint] {
+  --lg-tint: var(--get-ink);
 }
 
-.pager:hover:not(:disabled) {
-  background: var(--glass-field-hover);
+.lg-toolbar-item {
+  cursor: pointer;
 }
 
-.pager:disabled {
-  cursor: default;
-  opacity: 0.35;
+.information .tag {
+  background: var(--glass-field);
+  backdrop-filter: var(--glass-field-blur);
+  -webkit-backdrop-filter: var(--glass-field-blur);
+  box-shadow: var(--glass-control);
 }
 
 .shelf-track {
@@ -739,22 +603,11 @@ main {
   min-width: 72px;
 }
 
-.get {
-  display: inline-grid;
-  place-items: center;
+.lg-button.get {
+  --lg-control-font: 14px;
   min-width: 68px;
-  height: 28px;
-  padding: 0 16px;
-  border-radius: 999px;
-  color: var(--get-ink);
-  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.01em;
-}
-
-.get:hover {
-  background: var(--glass-field-hover);
-  text-decoration: none;
 }
 
 .fine-print {
@@ -802,7 +655,7 @@ main {
   color: #fff;
 }
 
-.sidebar-nav .category-glyph svg {
+.lg-sidebar-menu-button .category-glyph svg {
   color: #fff;
 }
 
@@ -894,14 +747,15 @@ main {
   outline-offset: 2px;
 }
 
-/* Clear glass over the picture: it lets the stage through and keeps a lit rim. */
-.get-on-stage {
+/* Clear glass over the picture (Glisse's clear variant): it lets the stage
+   through and keeps a lit rim; the pointer lights the rim, not the glass,
+   so the white label keeps 4.5:1. */
+.lg-button.get-on-stage {
+  --lg-glass-clear: var(--glass-clear);
+  --lg-glass-active: var(--glass-clear);
   position: absolute;
   right: 20px;
   bottom: 24px;
-  background: var(--glass-clear);
-  backdrop-filter: blur(2px) saturate(1.5);
-  -webkit-backdrop-filter: blur(2px) saturate(1.5);
   box-shadow:
     inset 0 0 0 0.5px rgb(255 255 255 / 0.3),
     inset 0 1px 0 rgb(255 255 255 / 0.45),
@@ -909,8 +763,7 @@ main {
   color: #fff;
 }
 
-.get-on-stage:hover {
-  background: var(--glass-clear);
+.lg-button.get-on-stage:hover {
   box-shadow:
     inset 0 0 0 1px rgb(255 255 255 / 0.5),
     inset 0 1px 0 rgb(255 255 255 / 0.6),
@@ -1012,26 +865,11 @@ main {
   object-fit: contain;
 }
 
-.lightbox-button {
+.lightbox-button.lg-button {
+  --lg-glass-clear: var(--glass-clear);
+  --lg-glass-active: var(--glass-clear-hover);
   position: fixed;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 0;
-  border-radius: 50%;
-  background: var(--glass-clear);
-  backdrop-filter: blur(12px) saturate(1.6);
-  -webkit-backdrop-filter: blur(12px) saturate(1.6);
-  box-shadow:
-    inset 0 0 0 0.5px rgb(255 255 255 / 0.25),
-    inset 0 1px 0 rgb(255 255 255 / 0.35);
   color: #fff;
-  cursor: pointer;
-}
-
-.lightbox-button:hover {
-  background: var(--glass-clear-hover);
 }
 
 .lightbox-button:focus-visible {
@@ -1165,59 +1003,9 @@ main {
 
 /* Buttons */
 
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: 36px;
-  padding: 0 18px;
-  border: 0;
-  border-radius: 999px;
-  background: var(--accent-fill);
-  /* Filled glass: the colour, with the same lit rim. */
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.25),
-    0 1px 2px rgb(0 0 0 / 0.12);
-  color: #fff;
-  font-size: 15px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.button:hover {
-  background: var(--accent-fill-hover);
-  text-decoration: none;
-}
-
-.button.button-secondary {
-  background: var(--glass-field);
-  box-shadow: var(--glass-control);
-  color: var(--get-ink);
-}
-
-.button.button-secondary:hover {
-  background: var(--glass-field-hover);
-}
-
-.get-large {
+.lg-button.get-large {
   min-width: 96px;
   font-weight: 700;
-}
-
-.text-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--link);
-  font-size: 13px;
-}
-
-.text-button[hidden] {
-  display: none;
 }
 
 .text-link {
@@ -1268,40 +1056,9 @@ main {
 
 /* Search */
 
-.search-field {
-  position: relative;
-  display: flex;
-  align-items: center;
+.lg-input.search-field {
+  --lg-control-font: 16px;
   max-width: 720px;
-  height: 44px;
-  border-radius: 22px;
-  background: var(--glass-field);
-  backdrop-filter: var(--glass-field-blur);
-  -webkit-backdrop-filter: var(--glass-field-blur);
-  box-shadow: var(--glass-control);
-  transition: background-color 0.2s;
-}
-
-.search-field:hover,
-.search-field:focus-within {
-  background: var(--glass-field-hover);
-}
-
-.search-field svg {
-  position: absolute;
-  left: 13px;
-  color: var(--label-2);
-  pointer-events: none;
-}
-
-.search-field input {
-  width: 100%;
-  height: 100%;
-  padding: 0 18px 0 42px;
-  border: 0;
-  border-radius: inherit;
-  background: none;
-  font-size: 17px;
 }
 
 .filters {
@@ -1312,110 +1069,24 @@ main {
   margin-top: 14px;
 }
 
-/* Glisse's Segmented Control: equal segments on a capsule track, under a thumb
-   that slides to the chosen one. */
-.segmented {
-  --count: 3;
-  --index: 0;
-  position: relative;
-  display: inline-grid;
-  grid-auto-columns: 1fr;
-  grid-auto-flow: column;
-  margin: 0;
-  padding: 2px;
-  border: 0;
-  border-radius: 16px;
-  background: light-dark(rgb(118 118 128 / 0.12), rgb(118 118 128 / 0.24));
+.source-filter {
+  --lg-tab-width: 128px;
 }
 
-.segmented::before {
-  content: '';
-  position: absolute;
-  top: 2px;
-  bottom: 2px;
-  left: 2px;
-  width: calc((100% - 4px) / var(--count));
-  border-radius: 14px;
-  background: light-dark(#fff, rgb(235 235 245 / 0.3));
-  box-shadow:
-    0 0 0 0.5px light-dark(rgb(0 0 0 / 0.04), transparent),
-    0 2px 6px light-dark(rgb(0 0 0 / 0.12), rgb(0 0 0 / 0.2));
-  translate: calc(100% * var(--index)) 0;
-  transition: translate 0.32s var(--ease-glass);
-}
-
-.segmented:has(label:nth-of-type(2) input:checked) {
-  --index: 1;
-}
-
-.segmented:has(label:nth-of-type(3) input:checked) {
-  --index: 2;
-}
-
-.segmented label {
-  position: relative;
-  display: grid;
-  place-items: center;
-  height: 28px;
-  padding: 0 14px;
-  border-radius: 14px;
-  font-size: 13px;
-  font-weight: 500;
-  cursor: pointer;
-  white-space: nowrap;
-}
-
-.segmented input {
-  position: absolute;
-  inset: 0;
-  margin: 0;
-  opacity: 0;
-  cursor: pointer;
-}
-
-.segmented label:has(input:checked) {
-  font-weight: 600;
-}
-
-.segmented label:has(input:focus-visible) {
-  outline: 2px solid var(--link);
-  outline-offset: 1px;
-}
-
-.select {
-  position: relative;
-  display: inline-flex;
-}
-
-.select::after {
-  content: '';
-  position: absolute;
-  right: 12px;
-  top: 50%;
-  width: 6px;
-  height: 6px;
-  border-right: 1.6px solid var(--label-2);
-  border-bottom: 1.6px solid var(--label-2);
-  rotate: 45deg;
-  translate: 0 -70%;
-  pointer-events: none;
-}
-
-.select select {
+.lg-select select {
   max-width: 240px;
-  height: 32px;
-  padding: 0 32px 0 14px;
-  border: 0;
-  border-radius: 16px;
-  font-size: 13px;
   font-weight: 500;
-  appearance: none;
-  cursor: pointer;
-  transition: background-color 0.2s;
 }
 
-.select select:hover {
-  background: var(--glass-field-hover);
+/* The filters are Glisse's Combobox: type to narrow, pick one. */
+.lg-combobox.filter-combobox {
+  width: 210px;
+  min-width: 0;
+}
+
+/* The field grows into the room it's given, not out from the input's own width. */
+.filter-combobox input {
+  width: 0;
 }
 
 .result-line {
@@ -1483,7 +1154,7 @@ main {
   color: var(--label-2);
 }
 
-.empty-state .button {
+.empty-state .lg-button {
   margin-top: 8px;
 }
 
@@ -1540,23 +1211,22 @@ main {
 
 /* Homebrew command: a secondary pill that reads as text and copies in one click.
    A long token wraps instead of hiding. */
-.brew {
-  display: inline-flex;
-  align-items: center;
-  min-width: 0;
+.lg-input.brew {
+  width: auto;
   max-width: 100%;
-  min-height: 36px;
-  padding-left: 16px;
-  border-radius: 999px;
+  height: auto;
+  min-height: var(--lg-control-size);
+  padding-inline: 16px 4px;
 }
 
-.brew:has(.brew-copy[hidden]) {
+.lg-input.brew:has(.brew-copy[hidden]) {
   padding-right: 16px;
 }
 
 .brew code {
+  flex: 1;
   min-width: 0;
-  padding-block: 8px;
+  padding-block: 9px;
   color: var(--label);
   font:
     13px/1.4 ui-monospace,
@@ -1569,21 +1239,24 @@ main {
 
 .brew-copy {
   display: grid;
-  flex: none;
   place-items: center;
-  width: 36px;
-  height: 36px;
-  margin-left: 2px;
+  width: 32px;
+  height: 32px;
   padding: 0;
   border: 0;
-  border-radius: 999px;
+  border-radius: 50%;
   background: none;
   color: var(--get-ink);
   cursor: pointer;
 }
 
 .brew-copy:hover {
-  background: var(--glass-field-hover);
+  background: var(--lg-hover);
+}
+
+.brew-copy:focus-visible {
+  outline: 2px solid var(--lg-ring);
+  outline-offset: -2px;
 }
 
 .brew-copy-done,
@@ -1932,7 +1605,7 @@ main {
 }
 
 .about-page p + p,
-.about-page p + .button {
+.about-page p + .lg-button {
   margin-top: 14px;
 }
 
@@ -2088,16 +1761,11 @@ main {
     display: block;
   }
 
-  .shell::before {
-    inset: 0;
-    box-shadow: none;
-  }
-
   .shell::after {
     display: none;
   }
 
-  .sidebar {
+  .sidebar.lg-sidebar-panel {
     display: none;
   }
 
@@ -2130,18 +1798,8 @@ main {
     font-size: 17px;
   }
 
-  .topbar-github {
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
+  .topbar-github.lg-button {
     margin-right: -4px;
-    border-radius: 50%;
-    background: var(--glass-field);
-    backdrop-filter: var(--glass-field-blur);
-    -webkit-backdrop-filter: var(--glass-field-blur);
-    box-shadow: var(--glass-control);
-    color: var(--label);
   }
 
   /* A floating capsule of glass: Glisse's Tab Bar, with Search apart on its own
@@ -2175,26 +1833,22 @@ main {
     box-shadow: 0 8px 28px var(--glass-shadow);
   }
 
-  .tabbar-search {
-    display: grid;
+  /* Search on a circle of its own: Glisse's icon-only Button, as tall as the bar. */
+  .lg-button.tabbar-search {
+    --lg-control-size: 60px;
+    --lg-glass: var(--glass-strong);
+    --lg-glass-active: var(--glass-strong);
+    --lg-blur: 12px;
     flex: none;
-    place-items: center;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    background: var(--glass-strong);
-    backdrop-filter: var(--glass-blur);
-    -webkit-backdrop-filter: var(--glass-blur);
-    box-shadow: var(--glass-float);
-    color: var(--label);
+    box-shadow: 0 8px 28px var(--glass-shadow);
   }
 
-  .tabbar-search:hover {
-    text-decoration: none;
+  .lg-button.tabbar-search > svg {
+    width: 24px;
+    height: 24px;
   }
 
-  .tabbar-search[aria-current='page'],
-  .tabbar-search.selected {
+  .tabbar-search[data-active] {
     color: var(--link);
   }
 
@@ -2213,7 +1867,7 @@ main {
     scroll-padding-inline: var(--pad);
   }
 
-  .pager {
+  .lg-glass.pager {
     display: none;
   }
 
@@ -2313,32 +1967,18 @@ main {
     gap: 8px;
   }
 
-  /* Too narrow for three equal segments: each takes its label's width and the
-     thumb sits on the checked one instead of sliding. */
-  .segmented {
-    grid-auto-columns: auto;
-    width: 100%;
+  /* Three equal segments across the column. */
+  .source-filter {
+    --lg-tab-width: calc((100vw - 2 * var(--pad)) / 3);
   }
 
-  .segmented::before {
-    display: none;
-  }
-
-  .segmented label {
-    padding-inline: 10px;
-    text-align: center;
-  }
-
-  .segmented label:has(input:checked) {
-    background: light-dark(#fff, rgb(235 235 245 / 0.3));
-    box-shadow: 0 2px 6px light-dark(rgb(0 0 0 / 0.12), rgb(0 0 0 / 0.2));
-  }
-
-  .select {
+  .lg-select,
+  .lg-combobox.filter-combobox {
     flex: 1 1 140px;
+    width: auto;
   }
 
-  .select select {
+  .lg-select select {
     width: 100%;
     max-width: none;
   }

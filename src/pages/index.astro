@@ -174,11 +174,18 @@ const base = import.meta.env.BASE_URL;
       </p>
     </div>
     <div class="contribute-actions">
-      <a class="button" href={`${site.repository}/issues/new?template=app.yml`}>
+      <a
+        class="lg-glass lg-button"
+        data-variant="filled"
+        data-size="lg"
+        href={`${site.repository}/issues/new?template=app.yml`}
+      >
         Suggest an App
       </a>
       <a
-        class="button button-secondary"
+        class="lg-glass lg-button button-secondary"
+        data-size="lg"
+        data-tint
         href={`${site.repository}/blob/main/CONTRIBUTING.md`}
       >
         Contribution Guide <ArrowUpRight size={15} />

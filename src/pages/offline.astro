@@ -13,11 +13,21 @@ import { site } from '../lib/site';
     </p>
     <div class="contribute-actions">
       {/* The service worker serves this page at the requested address, so an empty href reloads it. */}
-      <a class="button" href="">
+      <a
+        class="lg-glass lg-button"
+        data-variant="filled"
+        data-size="lg"
+        href=""
+      >
         <RotateCw size={16} />
         Try Again
       </a>
-      <a class="button button-secondary" href={import.meta.env.BASE_URL}>
+      <a
+        class="lg-glass lg-button button-secondary"
+        data-size="lg"
+        data-tint
+        href={import.meta.env.BASE_URL}
+      >
         Discover
       </a>
     </div>

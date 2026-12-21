@@ -1,4 +1,6 @@
 ---
+import FilterCombobox from '../components/FilterCombobox.tsx';
+import SourceFilter from '../components/SourceFilter.tsx';
 import Layout from '../layouts/Layout.astro';
 import AppLockup from '../components/AppLockup.astro';
 import { PackageOpen, Search, X } from '@lucide/astro';
@@ -42,11 +44,14 @@ const macosOptions = [
     <h1>Search</h1>
   </header>
   <form class="search-controls" id="search-controls" role="search">
-    <div class="search-field">
-      <Search size={18} stroke-width={2.2} aria-hidden="true" />
-      <label class="sr-only" for="search">
-        Search apps, categories, or tags
-      </label>
+    <label class="sr-only" for="search">
+      Search apps, categories, or tags
+    </label>
+    {/* Glisse's Search Field. */}
+    <div class="lg-glass lg-input search-field" data-size="lg">
+      <span class="lg-input-icon">
+        <Search size={16} stroke-width={2} aria-hidden="true" />
+      </span>
       <input
         id="search"
         name="q"
@@ -57,57 +62,58 @@ const macosOptions = [
       />
     </div>
     <div class="filters">
-      <fieldset class="segmented">
-        <legend class="sr-only">License</legend>
-        <label>
-          <input type="radio" name="source" value="" checked /> All
-        </label>
-        <label>
-          <input type="radio" name="source" value="open-source" /> Open Source
-        </label>
-        <label>
-          <input type="radio" name="source" value="source-available" /> Source
-          Available
-        </label>
-      </fieldset>
-      <label class="select">
-        <span class="sr-only">Category</span>
-        <select id="category-filter" name="category">
-          <option value="">All Categories</option>
-          {categories.map((category) => (
-            <option>{category}</option>
-          ))}
-        </select>
-      </label>
-      <label class="select">
-        <span class="sr-only">Tag</span>
-        <select id="tag-filter" name="tag">
-          <option value="">All Tags</option>
-          {tags.map((tag) => (
-            <option value={tag} data-label={tag.replaceAll('-', ' ')}>
-              {tag.replaceAll('-', ' ')} ({tagCounts.get(tag)})
-            </option>
-          ))}
-        </select>
-      </label>
-      <label class="select">
-        <span class="sr-only">Your macOS version</span>
-        <select id="macos-filter" name="macos">
-          <option value="">Any macOS</option>
-          {macosOptions.map((version) => (
-            <option value={version}>Runs on macOS {version}</option>
-          ))}
-        </select>
-      </label>
-      <label class="select">
-        <span class="sr-only">Your Mac's chip</span>
-        <select id="chip-filter" name="chip">
-          <option value="">Any Chip</option>
-          <option value="apple-silicon">Runs on Apple Silicon</option>
-          <option value="intel">Runs on Intel</option>
-        </select>
-      </label>
-      <label class="select">
+      <SourceFilter client:load />
+      <input type="hidden" id="source-filter" name="source" value="" />
+      <FilterCombobox
+        client:load
+        target="category-filter"
+        label="Category"
+        placeholder="All Categories"
+      />
+      <select hidden id="category-filter" name="category">
+        <option value="">All Categories</option>
+        {categories.map((category) => (
+          <option>{category}</option>
+        ))}
+      </select>
+      <FilterCombobox
+        client:load
+        target="tag-filter"
+        label="Tag"
+        placeholder="All Tags"
+      />
+      <select hidden id="tag-filter" name="tag">
+        <option value="">All Tags</option>
+        {tags.map((tag) => (
+          <option value={tag} data-label={tag.replaceAll('-', ' ')}>
+            {tag.replaceAll('-', ' ')} ({tagCounts.get(tag)})
+          </option>
+        ))}
+      </select>
+      <FilterCombobox
+        client:load
+        target="macos-filter"
+        label="Your macOS version"
+        placeholder="Any macOS"
+      />
+      <select hidden id="macos-filter" name="macos">
+        <option value="">Any macOS</option>
+        {macosOptions.map((version) => (
+          <option value={version}>Runs on macOS {version}</option>
+        ))}
+      </select>
+      <FilterCombobox
+        client:load
+        target="chip-filter"
+        label="Your Mac's chip"
+        placeholder="Any Chip"
+      />
+      <select hidden id="chip-filter" name="chip">
+        <option value="">Any Chip</option>
+        <option value="apple-silicon">Runs on Apple Silicon</option>
+        <option value="intel">Runs on Intel</option>
+      </select>
+      <label class="lg-glass lg-select" data-size="md">
         <span class="sr-only">Sort</span>
         <select id="sort" name="sort">
           <option value="name">Name</option>
@@ -115,13 +121,24 @@ const macosOptions = [
           <option value="newest">Recently Added</option>
           {hasStars && <option value="stars">Most GitHub Stars</option>}
         </select>
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path d="m5 6.5 3-3 3 3M5 9.5l3 3 3-3"></path>
+        </svg>
       </label>
     </div>
     <div class="result-line">
       <p id="result-count" role="status" aria-live="polite" aria-atomic="true">
         {apps.length.toLocaleString('en-US')} apps
       </p>
-      <button class="text-button" id="clear-filters" type="button" hidden>
+      <button
+        class="lg-glass lg-button clear-filters"
+        data-size="sm"
+        data-icon
+        data-tint
+        id="clear-filters"
+        type="button"
+        hidden
+      >
         <X size={14} /> Clear Filters
       </button>
     </div>
@@ -148,7 +165,13 @@ const macosOptions = [
     ))}
   </div>
   <div class="load-more" id="load-more-container" hidden>
-    <button type="button" class="button button-secondary" id="load-more">
+    <button
+      type="button"
+      class="lg-glass lg-button button-secondary"
+      data-size="lg"
+      data-tint
+      id="load-more"
+    >
       Show More
     </button>
   </div>
@@ -156,7 +179,13 @@ const macosOptions = [
     <PackageOpen size={44} stroke-width={1.5} />
     <h2>No Results</h2>
     <p>Try a different name, category, or tag.</p>
-    <button type="button" class="button button-secondary" id="reset-search">
+    <button
+      type="button"
+      class="lg-glass lg-button button-secondary"
+      data-size="lg"
+      data-tint
+      id="reset-search"
+    >
       Show All Apps
     </button>
   </div>
@@ -173,9 +202,13 @@ const macosOptions = [
   const macos = document.querySelector<HTMLSelectElement>('#macos-filter')!;
   const chip = document.querySelector<HTMLSelectElement>('#chip-filter')!;
   const sort = document.querySelector<HTMLSelectElement>('#sort')!;
-  const sources = [
-    ...form.querySelectorAll<HTMLInputElement>('input[name="source"]'),
-  ];
+  // The license filter's value; the segmented control island writes it and reads it back.
+  const sources = ['', 'open-source', 'source-available'];
+  const source = document.querySelector<HTMLInputElement>('#source-filter')!;
+  const setSource = (value: string) => {
+    source.value = sources.includes(value) ? value : '';
+    source.dispatchEvent(new Event('sync'));
+  };
   const grid = document.querySelector<HTMLElement>('#results')!;
   // The search text comes from what each card already shows (name, summary,
   // license) plus its category, tags and the products it replaces, read once.
@@ -263,9 +296,7 @@ const macosOptions = [
       select.value = params.get(select.name) || fallback;
       if (select.selectedIndex < 0) select.value = fallback;
     }
-    const source = params.get('source') || '';
-    (sources.find((input) => input.value === source) ?? sources[0]).checked =
-      true;
+    setSource(params.get('source') || '');
   }
 
   function update(
@@ -278,7 +309,7 @@ const macosOptions = [
       .toLowerCase()
       .split(/\s+/)
       .filter(Boolean);
-    const source = sources.find((input) => input.checked)!.value;
+    const licence = source.value;
     // A major version covers its point releases: "14" keeps apps that need 14.5.
     const macosLimit = macos.value
       ? rank(macos.value) + (macos.value.includes('.') ? 0 : 99)
@@ -299,7 +330,7 @@ const macosOptions = [
       const othersMatch =
         query.every((term) => card.haystack.includes(term)) &&
         (!category.value || card.category === category.value) &&
-        (!source || card.source === source) &&
+        (!licence || card.source === licence) &&
         runs(card);
       if (othersMatch)
         for (const cardTag of card.tags)
@@ -318,6 +349,9 @@ const macosOptions = [
       option.hidden = option.disabled =
         !available && option.value !== tag.value;
     }
+    // The comboboxes follow their hidden selects (see FilterCombobox.tsx).
+    for (const select of [category, tag, macos, chip])
+      select.dispatchEvent(new Event('sync'));
     const shown = Math.min(matched, visibleLimit);
     const noun =
       matched === cards.length ? 'apps' : matched === 1 ? 'result' : 'results';
@@ -335,7 +369,7 @@ const macosOptions = [
       tag.value ||
       macos.value ||
       chip.value ||
-      source
+      licence
     );
     if (writeUrl) {
       const url = new URL(location.href);
@@ -345,7 +379,7 @@ const macosOptions = [
         ['tag', tag.value],
         ['macos', macos.value],
         ['chip', chip.value],
-        ['source', source],
+        ['source', licence],
         ['sort', sort.value === 'name' ? '' : sort.value],
       ]) {
         if (value) url.searchParams.set(key, value);
@@ -381,7 +415,7 @@ const macosOptions = [
     search.value = sidebarSearch.value;
     update();
   });
-  [category, tag, macos, chip, sort, ...sources].forEach((element) =>
+  [category, tag, macos, chip, sort, source].forEach((element) =>
     element.addEventListener('change', () => update('push')),
   );
   function reset() {
@@ -391,7 +425,7 @@ const macosOptions = [
     macos.value = '';
     chip.value = '';
     sort.value = 'name';
-    sources[0].checked = true;
+    setSource('');
     update('push');
     search.focus();
   }
