@@ -23,14 +23,30 @@ const { id, title, subtitle, href, variant = 'lockups' } = Astro.props;
           See All<span class="sr-only"> {title}</span>
         </a>
       )}
-      <button class="pager" type="button" data-page="-1" hidden>
-        <ChevronLeft size={18} stroke-width={2.4} />
-        <span class="sr-only">Previous {title}</span>
-      </button>
-      <button class="pager" type="button" data-page="1" hidden>
-        <ChevronRight size={18} stroke-width={2.4} />
-        <span class="sr-only">Next {title}</span>
-      </button>
+      {/* Glisse's Toolbar: one capsule of glass holding both chevrons. */}
+      <div
+        class="lg-glass lg-toolbar-group pager"
+        role="group"
+        data-pager
+        hidden
+      >
+        <button
+          class="lg-toolbar-item"
+          type="button"
+          data-page="-1"
+          aria-label={`Previous ${title}`}
+        >
+          <ChevronLeft size={18} stroke-width={2.4} />
+        </button>
+        <button
+          class="lg-toolbar-item"
+          type="button"
+          data-page="1"
+          aria-label={`Next ${title}`}
+        >
+          <ChevronRight size={18} stroke-width={2.4} />
+        </button>
+      </div>
     </div>
   </header>
   <div class={`shelf-track track-${variant}`} data-track>

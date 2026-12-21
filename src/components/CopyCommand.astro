@@ -9,19 +9,22 @@ interface Props {
 const { text, label, title = false } = Astro.props;
 ---
 
-<div class="brew">
+{/* Glisse's Input, read-only: the command, and a copy button at its far end. */}
+<div class="lg-glass lg-input brew" data-size="lg">
   <code title={title ? text : undefined}>{text}</code>
-  <button
-    class="brew-copy"
-    type="button"
-    data-copy={text}
-    aria-label={label}
-    hidden
-  >
-    <Copy class="brew-copy-idle" size={15} />
-    <Check class="brew-copy-done" size={15} />
-  </button>
-  <span class="sr-only" role="status"></span>
+  <span class="lg-input-trailing">
+    <button
+      class="brew-copy"
+      type="button"
+      data-copy={text}
+      aria-label={label}
+      hidden
+    >
+      <Copy class="brew-copy-idle" size={16} />
+      <Check class="brew-copy-done" size={16} />
+    </button>
+    <span class="sr-only" role="status"></span>
+  </span>
 </div>
 <script>
   // Without JavaScript the command stays selectable; the copy button needs the Clipboard API.
