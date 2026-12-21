@@ -19,11 +19,12 @@ notarized: true
 freeDownload: true
 featured: false
 added: '2026-11-10'
-verified: '2026-11-10'
+verified: '2026-12-21'
 sources:
   - https://github.com/starbudweiser/mORTEX
   - https://github.com/starbudweiser/mORTEX/blob/main/LICENSE.md
   - https://github.com/starbudweiser/mORTEX/releases
+  - https://github.com/starbudweiser/mORTEX/releases/tag/v3.1.2
   - https://raw.githubusercontent.com/starbudweiser/mORTEX/main/README.md
 assets:
   - path: ./assets/icon.png
@@ -42,7 +43,7 @@ The parts of Vortex that modders rely on are kept:
 - LOOT sorts the load order, and profiles keep separate mod sets per playthrough.
 - Deployment copies the enabled mods into the bottle's Data folder and can be reverted to the last deployment.
 
-On top of that, mORTEX adds:
+mORTEX adds four things of its own.
 
 - A plugin cleaner that removes records identical to their masters and restores deleted references. It keeps the original file and Command-Z puts it back.
 - Time Machine, which takes a restore point before each deployment and can compare two points.
