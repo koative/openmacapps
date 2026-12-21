@@ -1,9 +1,28 @@
 ---
 name: OpenMacApps
-description: A Mac App Store–style directory of open-source Mac software, in light and dark.
+description: A Mac App Store–style directory of open-source Mac software in Liquid Glass (Glisse), in light and dark.
 colors:
   bg-light: "#ffffff"
-  bg-dark: "#1e1e1e"
+  bg-dark: "#1c1c1e"
+  bg-window-light: "#f5f5f7"
+  bg-window-dark: "#161618"
+  glass-light: "rgb(255 255 255 / 0.62)"
+  glass-dark: "rgb(40 40 42 / 0.62)"
+  glass-strong-light: "rgb(250 250 252 / 0.78)"
+  glass-strong-dark: "rgb(30 30 32 / 0.74)"
+  glass-field-light: "rgb(255 255 255 / 0.55)"
+  glass-field-dark: "rgb(118 118 128 / 0.24)"
+  glass-field-hover-light: "rgb(236 236 240 / 0.85)"
+  glass-field-hover-dark: "rgb(150 150 150 / 0.36)"
+  glass-clear: "rgb(255 255 255 / 0.1)"
+  glass-edge-light: "rgb(0 0 0 / 0.08)"
+  glass-edge-dark: "rgb(255 255 255 / 0.1)"
+  glass-rim-light: "rgb(255 255 255 / 0.9)"
+  glass-rim-dark: "rgb(255 255 255 / 0.14)"
+  platter-light: "#f5f5f7"
+  platter-dark: "#2a2a2d"
+  platter-hover-light: "#ececf0"
+  platter-hover-dark: "#333336"
   bg-sidebar-light: "#f2f2f5"
   bg-sidebar-dark: "#262628"
   bg-elevated-light: "#f5f5f7"
@@ -168,13 +187,14 @@ typography:
     fontSize: "0.88em"
     lineHeight: 1.4
 rounded:
-  card: "16px"
-  frame-lg: "14px"
-  tile: "12px"
-  frame: "10px"
-  segment: "9px"
-  field: "8px"
-  thumb: "7px"
+  panel: "22px"
+  card: "18px"
+  frame-lg: "18px"
+  frame: "16px"
+  tile: "14px"
+  row: "10px"
+  field: "16px"
+  thumb: "14px"
   code: "5px"
   icon: "22.5%"
   pill: "999px"
@@ -187,32 +207,34 @@ spacing:
   shelf: "40px"
 components:
   sidebar:
-    backgroundColor: "{colors.bg-sidebar-light}"
-    width: "260px"
-    padding: "18px 12px 14px"
+    backgroundColor: "{colors.glass-light}"
+    rounded: "{rounded.panel}"
+    width: "258px"
+    padding: "16px 10px 12px"
   sidebar-row:
     textColor: "{colors.label-light}"
     typography: "{typography.callout}"
-    rounded: "{rounded.field}"
+    rounded: "{rounded.row}"
     padding: "4px 10px"
     height: "32px"
   sidebar-row-selected:
     backgroundColor: "{colors.selected-light}"
   sidebar-search:
-    backgroundColor: "{colors.field-light}"
+    backgroundColor: "{colors.glass-field-light}"
     rounded: "{rounded.field}"
-    padding: "0 10px 0 29px"
+    padding: "0 34px 0 31px"
     height: "32px"
   tabbar:
-    backgroundColor: "{colors.bg-bar-light}"
-    padding: "6px 8px"
+    backgroundColor: "{colors.glass-strong-light}"
+    rounded: "{rounded.pill}"
+    height: "60px"
   tabbar-item:
-    textColor: "{colors.label-2-light}"
+    textColor: "{colors.label-light}"
     typography: "{typography.tab}"
   tabbar-item-selected:
-    textColor: "{colors.link-light}"
+    textColor: "#0058b0"
   get-pill:
-    backgroundColor: "{colors.fill-light}"
+    backgroundColor: "{colors.glass-field-light}"
     textColor: "{colors.get-ink-light}"
     typography: "{typography.get}"
     rounded: "{rounded.pill}"
@@ -220,12 +242,10 @@ components:
     height: "28px"
     width: "68px"
   get-pill-hover:
-    backgroundColor: "{colors.fill-hover-light}"
+    backgroundColor: "{colors.glass-field-hover-light}"
   get-on-stage:
-    backgroundColor: "rgb(255 255 255 / 0.2)"
+    backgroundColor: "{colors.glass-clear}"
     textColor: "{colors.on-color}"
-  get-on-stage-hover:
-    backgroundColor: "rgb(255 255 255 / 0.3)"
   button-primary:
     backgroundColor: "{colors.accent-fill}"
     textColor: "{colors.on-color}"
@@ -236,21 +256,21 @@ components:
   button-primary-hover:
     backgroundColor: "{colors.accent-fill-hover}"
   button-secondary:
-    backgroundColor: "{colors.fill-light}"
+    backgroundColor: "{colors.glass-field-light}"
     textColor: "{colors.get-ink-light}"
     typography: "{typography.button}"
     rounded: "{rounded.pill}"
     padding: "0 18px"
     height: "36px"
   button-secondary-hover:
-    backgroundColor: "{colors.fill-hover-light}"
+    backgroundColor: "{colors.glass-field-hover-light}"
   pager:
-    backgroundColor: "{colors.fill-light}"
+    backgroundColor: "{colors.glass-field-light}"
     textColor: "{colors.label-light}"
     rounded: "{rounded.circle}"
-    size: "30px"
+    size: "32px"
   pager-hover:
-    backgroundColor: "{colors.fill-hover-light}"
+    backgroundColor: "{colors.glass-field-hover-light}"
   lockup:
     textColor: "{colors.label-light}"
     typography: "{typography.lockup-name}"
@@ -272,20 +292,20 @@ components:
     textColor: "{colors.on-color}"
     padding: "14px 120px 14px 20px"
   shot-frame:
-    backgroundColor: "{colors.bg-elevated-light}"
-    rounded: "{rounded.tile}"
+    backgroundColor: "{colors.platter-light}"
+    rounded: "{rounded.frame}"
     padding: "12px"
   screenshot-frame:
-    backgroundColor: "{colors.bg-elevated-light}"
+    backgroundColor: "{colors.platter-light}"
     rounded: "{rounded.frame-lg}"
     padding: "18px"
   category-tile:
-    backgroundColor: "{colors.bg-elevated-light}"
+    backgroundColor: "{colors.platter-light}"
     textColor: "{colors.label-light}"
     rounded: "{rounded.tile}"
     padding: "11px 14px 11px 11px"
   category-tile-hover:
-    backgroundColor: "{colors.fill-light}"
+    backgroundColor: "{colors.platter-hover-light}"
   category-glyph:
     backgroundColor: "{colors.cat-productivity}"
     textColor: "{colors.on-color}"
@@ -296,9 +316,9 @@ components:
     rounded: "{rounded.icon}"
     size: "56px"
   collection-link:
-    backgroundColor: "{colors.bg-elevated-light}"
+    backgroundColor: "{colors.platter-light}"
     textColor: "{colors.label-light}"
-    rounded: "{rounded.tile}"
+    rounded: "{rounded.card}"
     padding: "16px 18px"
   info-strip:
     textColor: "{colors.label-2-light}"
@@ -307,42 +327,43 @@ components:
   license-note:
     backgroundColor: "{colors.orange-fill-light}"
     textColor: "{colors.orange-light}"
-    rounded: "{rounded.tile}"
+    rounded: "{rounded.frame}"
     padding: "16px 20px"
   tag:
-    backgroundColor: "{colors.fill-light}"
+    backgroundColor: "{colors.glass-field-light}"
     textColor: "{colors.label-light}"
     typography: "{typography.footnote}"
     rounded: "{rounded.pill}"
-    padding: "3px 11px"
+    padding: "4px 12px"
   tag-hover:
-    backgroundColor: "{colors.fill-hover-light}"
+    backgroundColor: "{colors.glass-field-hover-light}"
   search-field:
-    backgroundColor: "{colors.field-light}"
+    backgroundColor: "{colors.glass-field-light}"
     typography: "{typography.subhead}"
-    rounded: "{rounded.frame}"
-    padding: "0 14px 0 40px"
+    rounded: "{rounded.pill}"
+    padding: "0 18px 0 42px"
     height: "44px"
     width: "720px"
   segmented:
-    backgroundColor: "{colors.field-light}"
-    rounded: "{rounded.segment}"
+    backgroundColor: "rgb(118 118 128 / 0.12)"
+    rounded: "{rounded.field}"
     padding: "2px"
   segmented-selected:
     backgroundColor: "{colors.segment-thumb-light}"
     typography: "{typography.control}"
     rounded: "{rounded.thumb}"
-    padding: "5px 13px"
+    padding: "0 14px"
+    height: "28px"
   select:
-    backgroundColor: "{colors.field-light}"
+    backgroundColor: "{colors.glass-field-light}"
     typography: "{typography.control}"
     rounded: "{rounded.field}"
-    padding: "0 30px 0 12px"
+    padding: "0 32px 0 14px"
     height: "32px"
   contribute:
-    backgroundColor: "{colors.bg-elevated-light}"
+    backgroundColor: "{colors.platter-light}"
     typography: "{typography.band-title}"
-    rounded: "{rounded.card}"
+    rounded: "{rounded.panel}"
     padding: "26px 30px"
   footer:
     textColor: "{colors.label-2-light}"
@@ -353,20 +374,21 @@ components:
 
 ## Overview
 
-**Creative North Star: "The Store, Straight"**
+**Creative North Star: "The Store, in Glass"**
 
 OpenMacApps is a working Mac App Store for open-source software, and it executes that canon without irony: a sidebar shell, Discover shelves, lockups with Get pills, spotlight cards over real screenshots, product pages with an info strip. The world supplies type, palette and density; navigation and controls stay standard web controls. Appearance follows the system (`color-scheme: light dark`), so every colour role ships as a `light-dark()` pair and the page never offers its own toggle.
 
-The surface is quiet and bright in light mode, graphite in dark: white or #1e1e1e content beside an opaque sidebar, near-black or near-white labels, secondary grey labels, hairline separators. Colour comes from three places only: Apple link blue for actions, eleven system colours for category tiles and icon fallbacks, and the apps' own icons and screenshots. Orange means one thing: source-available. OpenMacApps is an independent directory by Koative and is not affiliated with, endorsed by, or connected to Apple; the store vocabulary is a familiar interface, never a claim.
+Since 2026-12-21 the store wears Apple's Liquid Glass through Glisse (glisse.kelvinzhang.com, MIT): the navigation layer and controls are glass, the content is not. A floating glass sidebar sits over a faintly washed window beside a white or #1c1c1e content sheet; Get pills, secondary buttons, pagers, fields and selects are capsules of field glass with a hairline edge and a lit top rim; on mobile a floating Glisse tab bar and a round Search button replace the bars. Labels stay near-black or near-white, secondary labels grey, separators hairline. Colour comes from three places only: Apple link blue for actions, eleven system colours for category tiles and icon fallbacks, and the apps' own icons and screenshots. Orange means one thing: source-available. OpenMacApps is an independent directory by Koative and is not affiliated with, endorsed by, or connected to Apple; the store vocabulary is a familiar interface, never a claim.
 
 **Key Characteristics:**
 
 - System light and dark, every role a `light-dark()` pair; no manual theme switch.
-- 260px opaque sidebar on desktop; compact top bar and five-tab bottom bar at 900px and below.
+- A floating 258px glass sidebar on desktop; a scroll-edge top bar and a floating glass tab bar (four tabs plus a round Search button) at 900px and below.
 - Platform system type (SF on Apple devices), bold large titles, 13–15px UI labels.
 - Horizontally paged shelves of lockups, spotlights and screenshot cards.
 - Real app icons and screenshots carry the visual interest; nothing is invented.
-- One signature motion: the clicked app icon lifts into the product page header.
+- Glass, not cards, for navigation and controls; content sits on opaque platters with a hairline edge.
+- One signature motion: the clicked app icon lifts into the product page header. Glass controls press in (scale 0.96) and settle on Glisse's curve.
 
 ## Colors
 
@@ -389,14 +411,15 @@ An Apple system palette in two appearances: neutral greys that step from canvas 
 
 ### Neutral
 
-- **Canvas** (bg-light / bg-dark): the main content column.
-- **Sidebar Grey** (bg-sidebar-light / bg-sidebar-dark): the opaque sidebar, painted down the full page height by the shell gradient.
-- **Elevated Grey** (bg-elevated-light / bg-elevated-dark): category tiles, collection links, screenshot frames, the contribute band, code.
-- **Bar Glass** (bg-bar-light / bg-bar-dark): translucent mobile top bar and tab bar, always with backdrop blur.
-- **Fill / Fill Hover** (fill-*, fill-hover-*): Get pills, secondary buttons, pagers, tags, tile hover.
-- **Field** (field-light / field-dark): search fields, selects, the segmented track.
-- **Selected** (selected-light / selected-dark): sidebar row hover and current row.
-- **Segment Thumb** (segment-thumb-light / segment-thumb-dark): the checked segment.
+- **Canvas** (bg-light / bg-dark): the content sheet beside the sidebar.
+- **Window** (bg-window-light / bg-window-dark): what lies behind the floating sidebar and bars, under three faint radial washes (blue, purple, green, at most 10% alpha) so the glass has something to frost. The washes and the window are switched off under reduced transparency.
+- **Glass** (glass-*): the sidebar's tint, frosted `blur(24px) saturate(1.8)`. **Strong Glass** (glass-strong-*) tints the mobile tab bar and Search button.
+- **Field Glass / Field Glass Hover** (glass-field-*): Get pills, secondary buttons, pagers, tags, the search fields and selects, frosted `blur(8px) saturate(1.9)`, as Glisse's buttons and fields are.
+- **Clear Glass** (glass-clear): controls over pictures (the spotlight Get, the lightbox buttons); low enough that white labels keep 4.5:1 over the spotlight band.
+- **Glass Edge and Rim** (glass-edge-*, glass-rim-*): every glass surface's 0.5px hairline and the 1px light along its top.
+- **Platter / Platter Hover** (platter-*): opaque content surfaces: category tiles, collection links, screenshot frames, notes, the contribute band. Code keeps Elevated Grey (bg-elevated-*).
+- **Selected** (selected-light / selected-dark): sidebar row hover; the current row is 8% black / 13% white.
+- **Segment Thumb** (segment-thumb-light / segment-thumb-dark): the sliding thumb of the segmented control.
 - **Label** (label-light / label-dark): primary text and headings.
 - **Secondary Label** (label-2-light / label-2-dark): summaries, subtitles, counts, captions, placeholders, footer.
 - **Separator** (separator-light / separator-dark): every hairline: shelf tops, lockup rows, info-strip borders, sidebar edge, footer.
@@ -443,55 +466,59 @@ An Apple system palette in two appearances: neutral greys that step from canvas 
 
 ## Layout
 
-A two-column shell: a 260px sticky sidebar, one viewport tall and independently scrollable, beside a main column whose content caps at 1320px. The cap is applied as growing horizontal padding (`max(pad, (100% − 1320px) / 2)`), so every child of main shares one column edge. The site footer is a sibling of main in the same column and repeats that edge as margin. Main padding is 30px top on desktop; the 40px bottom space sits on the footer.
+A two-column shell: a 268px column holding the floating glass sidebar (258px wide, 10px from the window's edges, sticky and independently scrollable), beside a main column on the content sheet whose content caps at 1320px. The cap is applied as growing horizontal padding (`max(pad, (100% − 1320px) / 2)`), so every child of main shares one column edge. The site footer is a sibling of main in the same column and repeats that edge as margin. Main padding is 30px top on desktop; the 40px bottom space sits on the footer.
 
 Shelves stack with 40px between them; each shelf after the first opens with an 18px-padded hairline above its header. A shelf or section that directly follows the page head sits flush under it, with no hairline. A shelf header holds the heading and optional subtitle on the left, See All and the paired pagers on the right. Tracks are horizontal, snap to start, and use the 24px gap; they show a thin native scrollbar until the pager script runs, then hide it. Lockup shelves show three columns of three rows; spotlight shelves show two-and-a-bit cards; screenshot shelves show four cards (or a 78% / 780px max figure on product pages). Search, category, alternatives and topic results use a three-column lockup grid. The category grid auto-fills 230px-minimum tiles (280px on the Categories page). The Information list is three columns.
 
 ### Responsive behaviour
 
 - **At or below 1180px:** lockup shelves go to two columns, spotlights to 82% width, screenshot shelves to three; lockup grids and Information to two columns; the contribute band stacks.
-- **At or below 900px:** pad and gap become 20px and 16px. The sidebar disappears; a sticky 52px top bar (brand, GitHub icon) and a fixed five-tab bar (Discover, Categories, Alternatives, Search, About) replace it, both honouring safe-area insets. Main gains bottom padding for the tab bar. Shelf tracks bleed to the screen edge with matching scroll padding; pagers hide in favour of touch scrolling. Spotlights are 360px tall; product icons are 96px; the info strip becomes a horizontally scrolling row of 118px-minimum cells.
+- **At or below 900px:** pad and gap become 20px and 16px. The sidebar disappears; a sticky 56px scroll-edge top bar (brand, GitHub button) and the floating glass tab bar with its Search button replace it, both honouring safe-area insets. Main gains bottom padding for the tab bar. Shelf tracks bleed to the screen edge with matching scroll padding; pagers hide in favour of touch scrolling. Spotlights are 360px tall; product icons are 96px; the info strip becomes a horizontally scrolling row of 118px-minimum cells.
 - **At or below 620px:** lockup grids, Information, About principles, the source list and the category grid go to one column. Product icons are 72px. The segmented control fills the row and the selects flex to share it.
 
 ## Elevation & Depth
 
-The interface itself is flat: depth comes from tonal steps (canvas, sidebar, elevated, fill) and hairline separators. Shadows belong to the software being shown. Screenshots carry a window shadow as a CSS `drop-shadow()` filter so the shadow follows the window's own alpha, at three strengths by context. The only box shadow is the 1px lift on the checked segment. Translucency appears only where real content passes beneath: the mobile bars and the spotlight lockup band.
+Two layers, as Apple's Liquid Glass sets them. The navigation and control layer is glass: tinted, frosted with `backdrop-filter`, edged with a 0.5px hairline and lit along its top (`--glass-ring`). Floating glass (the sidebar, the mobile tab bar and Search button) adds a soft drop (`--glass-float`: 0 8px 28px); controls add a 1–2px drop (`--glass-control`). The content layer is opaque: platters with a 0.5px edge (`--platter-edge`) and no shadow. Shadows otherwise belong to the software being shown: screenshots carry a window shadow as a `drop-shadow()` filter, and the product icon a soft one.
+
+The desktop content sheet starts right of the sidebar; a 30px scroll edge at its top softens and fades what scrolls under the window's top. On mobile the top bar is that scroll edge alone: no bar behind the brand, only a fade and blur, with the GitHub button on glass.
 
 ### Shadow Vocabulary
 
-- **Spotlight window** (`filter: drop-shadow(0 14px 22px rgb(0 0 0 / 0.4))`): the screenshot on a spotlight stage.
-- **Product screenshot** (`filter: drop-shadow(0 8px 16px rgb(0 0 0 / 0.2))`): screenshots in the product page shelf.
-- **Shot card** (`filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.18))`): screenshots in See It in Action cards.
-- **Segment thumb** (`box-shadow: 0 1px 3px rgb(0 0 0 / 0.14)`): the checked segment only.
+- **Floating glass** (`--glass-float`): the sidebar, the tab bar, the Search button.
+- **Glass control** (`--glass-control`): Get pills, secondary buttons, pagers, fields, selects, tags.
+- **Spotlight window** (`filter: drop-shadow(0 14px 22px rgb(0 0 0 / 0.4))`), **product screenshot** (`0 8px 16px / 0.2`), **shot card** (`0 6px 10px / 0.18`), **product icon** (`0 6px 16px / 0.18`).
+- **Segment thumb** (`0 2px 6px`): the sliding thumb only.
 
 ### Named Rules
 
-**The Shadow Belongs to the Window Rule.** Only screenshots cast shadows. Cards, tiles, buttons and bars stay flat.
+**The Glass Is for Navigation Rule.** Glass goes on the sidebar, bars, tab bar and controls, never on content. Content sits on opaque platters. Hundreds of Get pills stay CSS-only glass (no refraction script).
 
-**The Blur Over Content Rule.** Backdrop blur is used only where content actually scrolls or sits beneath: the mobile top and tab bars (`blur(20px) saturate(1.8)` over Bar Glass) and the spotlight band (`blur(20px) saturate(1.4)` over `rgb(0 0 0 / 0.6)`, a tint dense enough to keep white text at 5.7:1 or better and the summary at 4.6:1 or better even over a white screenshot). The sticky desktop sidebar is opaque because nothing passes under it.
+**The Glass Gives Way Rule.** Under `prefers-reduced-transparency: reduce` or `prefers-contrast: more` every glass role turns solid (sidebar grey, fill, canvas), blur is dropped and the window wash goes; more contrast also darkens edges, secondary labels and separators. Glisse's own tab bar does the same by its own rules.
+
+**The Blur Over Content Rule.** The spotlight band stays `blur(20px) saturate(1.4)` over `rgb(0 0 0 / 0.6)`, dense enough to keep white text at 5.7:1 or better and the summary at 4.6:1 or better even over a white screenshot.
 
 ## Shapes
 
-Soft, consistent rounding that scales with the object: large cards round most (card), tiles and screenshot cards next (tile, frame-lg for product screenshots), fields and sidebar rows least (frame for the search field and code blocks, field for compact fields and rows). Every action is a pill (pill); the pager is a circle. App icons keep their own silhouettes; the letter fallback uses the icon squircle approximation (icon, 22.5%), and category glyph tiles round at 24% of their size. Borders are almost absent: separation is a 1px separator hairline or a tonal fill, never an outlined box.
+Continuous, scaled rounding. The sidebar and contribute band round most (panel, 22px), cards and screenshot frames next (card, 18px), category tiles and notes after (tile 14px, frame 16px), sidebar rows least (row, 10px). Every control is a capsule (pill) or a circle, as Glisse's are. Where the browser supports `corner-shape` (Chrome 139+, Safari 27.3+) panels, cards, frames, rows and fields take the squircle (`corner-shape: squircle`), and Glisse's own controls follow `--lg-corner-shape: squircle`; elsewhere they stay round. App icons keep their own silhouettes; the letter fallback uses the icon squircle approximation (icon, 22.5%), and category glyph tiles round at 24% of their size. Borders are hairline edges and separators, never outlined boxes.
 
 ## Components
 
 ### Buttons
 
-Pill-shaped, filled, quiet.
+Glisse's buttons: capsules of glass, or filled with the accent.
 - **Shape:** full pill (pill), 36px tall, 18px side padding, 6px icon gap.
-- **Primary:** Action Blue fill, white 15px/600 label; hover moves to the brighter blue. Used for Suggest an App, Get on product pages (`get-large`: 96px minimum, weight 700), and Discover on the 404 page.
-- **Secondary:** grey fill with Get Blue label; hover deepens the fill. View Source, Contribution Guide, Show More, reset actions.
+- **Primary (filled):** Action Blue fill with a faint lit rim, white 15px/600 label (4.7:1); hover moves to the brighter blue. Used for Suggest an App, Get on product pages (`get-large`: 96px minimum, weight 700), and Discover on the 404 page.
+- **Secondary (glass):** Field Glass with the glass edge and rim, Get Blue label; hover brightens the glass. View Source, Contribution Guide, Show More, reset actions.
 - **Text button:** unfilled 13px Link Blue with an inline icon (Clear Filters).
-- **Hover / Focus:** background-color over 0.15s; focus is the global 2px Link Blue ring at 2px offset.
+- **Press / Hover / Focus:** a press scales to 0.96 at once and settles over 0.2s on `cubic-bezier(0.2, 0.8, 0.2, 1)`; hover changes the fill over 0.2s; focus is the global 2px Link Blue ring at 2px offset.
 
 ### Get Pill and Fine Print
 
-The store's signature action. A 28px pill, 68px minimum, 16px side padding, on grey fill with a 14px/700 Get Blue label; hover deepens the fill. It always links to the project's official download page and names the app in its accessible label. Beneath it, centred fine print (caption-2, 96px max) states the license short form (`-only` dropped, `-or-later` as `+`) or "Source available" in 600-weight orange. On spotlight stages the pill turns translucent white (`get-on-stage`) with white text.
+The store's signature action. A 28px capsule of Field Glass, 68px minimum, 16px side padding, with a 14px/700 Get Blue label; hover brightens the glass. It always links to the project's official download page and names the app in its accessible label. Beneath it, centred fine print (caption-2, 96px max) states the license short form (`-only` dropped, `-or-later` as `+`) or "Source available" in 600-weight orange. On spotlight stages the pill is Clear Glass (`get-on-stage`) with white text, a lit rim and a brighter edge on hover.
 
 ### Homebrew Command
 
-When a listing has a verified cask, a third pill follows View Source in the product actions: grey fill, 36px tall, 16px left padding, the full `brew install --cask <token>` command in 13px system monospace (selectable as one unit), and a 36px round copy button that swaps to a check for 1.6s and announces "Copied". A cask from a third-party tap is preceded by `brew trust <owner/tap> &&`, since Homebrew loads such taps only once trusted. On narrow screens the command wraps inside the pill rather than truncating. Without JavaScript or the Clipboard API the button stays hidden and the text remains selectable. The Information list adds a Homebrew row linking to the cask's formulae.brew.sh page, or to the tap repository.
+When a listing has a verified cask, a third pill follows View Source in the product actions: Field Glass, 36px tall, 16px left padding, the full `brew install --cask <token>` command in 13px system monospace (selectable as one unit), and a 36px round copy button that swaps to a check for 1.6s and announces "Copied". A cask from a third-party tap is preceded by `brew trust <owner/tap> &&`, since Homebrew loads such taps only once trusted. On narrow screens the command wraps inside the pill rather than truncating. Without JavaScript or the Clipboard API the button stays hidden and the text remains selectable. The Information list adds a Homebrew row linking to the cask's formulae.brew.sh page, or to the tap repository.
 
 ### Lockup
 
@@ -499,15 +526,15 @@ An app row: 64px icon, single-line name, two-line clamped summary in Secondary L
 
 ### Shelves and Pager
 
-A section with a hairline-topped header, heading, optional subtitle, See All link (with a screen-reader suffix naming the shelf) and two 30px circular pagers. Pagers appear only when the track overflows, disable at either end (opacity 0.35), and page by one track width, smoothly unless reduced motion is set. Hidden at 900px and below. The track is positioned so absolutely positioned children (screen-reader labels) stay clipped with their item and never widen the page.
+A section with a hairline-topped header, heading, optional subtitle, See All link (with a screen-reader suffix naming the shelf) and two 32px circular glass pagers. Pagers appear only when the track overflows, disable at either end (opacity 0.35), and page by one track width, smoothly unless reduced motion is set. Hidden at 900px and below. The track is positioned so absolutely positioned children (screen-reader labels) stay clipped with their item and never widen the page.
 
 ### Spotlight Card
 
-A 16px-radius card on a per-app tinted stage, clamp(340px, 29vw, 430px) tall (360px on mobile). The headline sits top-left in white; the real screenshot fills the stage with `object-fit: contain` anchored to the bottom, under the Spotlight window shadow. A lockup band (48px icon, name, one-line summary at 85% white) is pinned to the bottom edge over a `rgb(0 0 0 / 0.6)` tint with backdrop blur; that density keeps white text at 5.7:1 or better and the summary at 4.6:1 or better even over a white screenshot. An app made by koative adds a 12px byline under the summary at the same 85% white ("By koative, the makers of OpenMacApps"), so the catalog never features its own work without saying so. The stage pads `18px 30px 14px` on desktop, so the band overlaps the screenshot's lower edge and the blur has real pixels beneath it; at 900px and below it pads `16px 18px 40px`, so the screenshot ends just above the band and app controls never sit behind the text. The Get pill sits over the band's right end. Hover or focus lifts the screenshot 4px over 0.5s; keyboard focus rings the whole card through `:has()`.
+An 18px-radius card on a per-app tinted stage, clamp(340px, 29vw, 430px) tall (360px on mobile). The headline sits top-left in white; the real screenshot fills the stage with `object-fit: contain` anchored to the bottom, under the Spotlight window shadow. A lockup band (48px icon, name, one-line summary at 85% white) is pinned to the bottom edge over a `rgb(0 0 0 / 0.6)` tint with backdrop blur; that density keeps white text at 5.7:1 or better and the summary at 4.6:1 or better even over a white screenshot. An app made by koative adds a 12px byline under the summary at the same 85% white ("By koative, the makers of OpenMacApps"), so the catalog never features its own work without saying so. The stage pads `18px 30px 14px` on desktop, so the band overlaps the screenshot's lower edge and the blur has real pixels beneath it; at 900px and below it pads `16px 18px 40px`, so the screenshot ends just above the band and app controls never sit behind the text. The Get pill sits over the band's right end. Hover or focus lifts the screenshot 4px over 0.5s; keyboard focus rings the whole card through `:has()`.
 
 ### Shot Card
 
-A 16:10 Elevated Grey frame (tile radius, 12px padding) holding a contained screenshot, then a 40px icon with the app name and category. Hover underlines the name. On product pages the larger screenshot figure uses frame-lg, 18px padding, and an image credit caption linking to its source.
+A 16:10 Platter frame (16px radius, 12px padding) holding a contained screenshot, then a 40px icon with the app name and category. Hover underlines the name. On product pages the larger screenshot figure uses frame-lg, 18px padding, and an image credit caption linking to its source.
 
 ### Category Glyph Tile
 
@@ -515,7 +542,7 @@ A rounded square in the category's system colour with a white Lucide glyph at 58
 
 ### Category Tile and Collection Link
 
-Category tile: Elevated Grey, tile radius, glyph, 15px/600 name, right-aligned tabular count in Secondary Label; hover moves to Fill. The Categories page uses the large variant (17px, 16–18px padding). Collection links (`CollectionLink`) share the surface and add a row of 36px app icons, a 16px/600 name and a footnote description. The same link stands for every grouped page: collections, alternatives pages (product name, "N open-source alternatives") and topics (topic title, "N apps"), always showing the icons of the group's own apps.
+Category tile: Platter with its edge, tile radius, glyph, 15px/600 name, right-aligned tabular count in Secondary Label; hover moves to Platter Hover and, with a fine pointer, rises 2px. The Categories page uses the large variant (17px, 16–18px padding). Collection links (`CollectionLink`) share the surface at card radius and add a row of 36px app icons, a 16px/600 name and a footnote description. The same link stands for every grouped page: collections, alternatives pages (product name, "N open-source alternatives") and topics (topic title, "N apps"), always showing the icons of the group's own apps.
 
 ### Guide Pages: Alternatives and Topics
 
@@ -539,29 +566,29 @@ A four-cell definition list between separator hairlines: License, Category, Sour
 
 ### License Note
 
-Shown only for source-available apps: an orange-fill panel (tile radius, 16px 20px padding, 820px max) with an orange 15px/700 heading, the restriction text, and a Read the license link.
+Shown only for source-available apps: an orange-fill panel with an orange hairline edge (frame radius, 16px 20px padding, 820px max) with an orange 15px/700 heading, the restriction text, and a Read the license link.
 
 ### Information List
 
-A three-column definition list of hairline-ruled rows: footnote term in Secondary Label over a value, external values as Link Blue with an up-right arrow. Tags span the full width as grey pills (footnote, 3px 11px), hover deepening the fill, each linking to a tag search. Below it: a note on what verification means, a native disclosure for sources and image credits, and an Improve this listing link.
+A three-column definition list of hairline-ruled rows: footnote term in Secondary Label over a value, external values as Link Blue with an up-right arrow. Tags span the full width as Field Glass capsules (footnote, 4px 12px), hover brightening the glass, each linking to a tag search. Below it: a note on what verification means, a native disclosure for sources and image credits, and an Improve this listing link.
 
 ### Inputs / Fields
 
-- **Sidebar search:** 32px field, Field fill, field radius, 14px text, inset search glyph; submits to the search page.
-- **Search field:** 44px, 720px max, frame radius, 17px text, inset 18px glyph. Focus is shown on the container (`:focus-within`, 2px Link Blue ring at 0 offset), not the input.
-- **Segmented control:** a Field track (segment radius, 2px padding) of radio labels (control, 5px 13px); the checked label gets the Segment Thumb, the 1px shadow and weight 600; keyboard focus rings the label. Fills the row at 620px and below.
-- **Selects:** native selects with `appearance: none`, 32px, field radius, Field fill, control type, a CSS chevron drawn from two Secondary Label borders; 240px max, flexing to full width on mobile.
+- **Sidebar search:** Glisse's Search Field: a 32px capsule of Field Glass, 14px text, inset search glyph and a `/` key hint that hides once there's text or focus; submits to the search page.
+- **Search field:** a 44px capsule of Field Glass, 720px max, 17px text, inset 18px glyph. Focus is shown on the container (`:focus-within`, 2px Link Blue ring at 1px offset), not the input.
+- **Segmented control:** Glisse's Segmented Control in CSS: a capsule track of equal radio segments (28px, control type) under a white (dark: 30% white) thumb that slides to the checked one over 0.32s; the checked label is 600; keyboard focus rings the label. Fills the row at 620px and below.
+- **Selects:** native selects with `appearance: none`, 32px capsules of Field Glass, control type, a CSS chevron drawn from two Secondary Label borders; 240px max, flexing to full width on mobile. The pop-up list is the browser's own, as Glisse's Select is.
 - **Placeholders** use Secondary Label at full opacity. Pressing `/` focuses the visible search field.
 
 ### Navigation
 
-- **Sidebar:** brand (28px brand mark, a blue squircle holding a white 2×2 app grid with the top-right tile lifted out, inlined by `BrandMark.astro`; 19px/700 wordmark from `site.name`), search, then rows for Discover, Search, Categories and Alternatives (Lucide `ArrowRightLeft`), a Collections group and a Categories group (12px/600 Secondary Label group labels), and a hairline-topped foot with About, How We Verify (Lucide `FileCheck`), Contribute and GitHub (external rows end in a small up-right arrow). Rows are 32px, field radius, Link Blue 20px glyphs (category rows use glyph tiles); hover and current page share the Selected fill, current adds weight 600. A row stays selected for pages beneath it (an app page selects its category, an alternatives page selects Alternatives, a topic page selects its category or, without one, Categories). On mobile, How We Verify keeps the About tab selected.
-- **Top bar (≤900px):** sticky, 52px plus safe area, Bar Glass with blur, brand at 17px and a 44px GitHub target.
-- **Tab bar (≤900px):** fixed bottom, five equal tabs (Discover, Categories, Alternatives, Search, About) with 22px icons and 10px labels in Secondary Label; the current tab turns Link Blue. Five is the ceiling: Topics are reached through Categories rather than a sixth tab.
+- **Sidebar:** a floating glass panel (panel radius) 10px in from the window's edges, sticky and one viewport tall less those insets, scrolling on its own without a visible scrollbar. Inside: brand (28px brand mark, a blue squircle holding a white 2×2 app grid with the top-right tile lifted out, inlined by `BrandMark.astro`; 19px/700 wordmark from `site.name`), search, then rows for Discover, Search, Categories and Alternatives (Lucide `ArrowRightLeft`), a Collections group and a Categories group (11px/600 Secondary Label group labels), and a hairline-topped foot with About, How We Verify (Lucide `FileCheck`), Contribute and GitHub (external rows end in a small up-right arrow). Rows are 32px, row radius, Link Blue 20px glyphs (category rows use glyph tiles); hover uses the Selected fill, the current row a slightly deeper one and weight 600. A row stays selected for pages beneath it (an app page selects its category, an alternatives page selects Alternatives, a topic page selects its category or, without one, Categories). On mobile, How We Verify keeps the About tab selected.
+- **Top bar (≤900px):** sticky, 56px plus safe area, no bar: a scroll edge (canvas fading to clear, blurred under a mask) behind the 17px brand and a 40px round GitHub button of Field Glass.
+- **Tab bar (≤900px):** iOS 26's: Glisse's Tab Bar, a floating 60px capsule of Strong Glass 8px above the safe area, holding four icon tabs (Discover, Categories, Alternatives, About; 26px icons, 10px labels), and beside it a 60px round Search button of the same glass. The selection springs between tabs and lifts into a lens while held. It is a React island (`src/components/TabBar.tsx`, `client:media="(max-width: 900px)"`), so desktop loads no script for it; server-rendered, it shows the right tab before it wakes. The selected label is #0058b0 / #6cb4ff (4.5:1 or more on its well) and its focus ring Link Blue. Tabs stay lit for pages beneath them (a category or app page lights Categories). Four tabs and Search are the ceiling: Topics are reached through Categories.
 
 ### Contribute Band
 
-A 16px-radius Elevated Grey band, 48px above the footer: a row of real app icons, a band-title heading with a 56ch Secondary Label line, and primary plus secondary pill actions. Stacks at 1180px and below.
+A panel-radius Platter band, 48px above the footer: a row of real app icons, a band-title heading with a 56ch Secondary Label line, and primary plus secondary pill actions. Stacks at 1180px and below.
 
 ### Footer
 
@@ -576,25 +603,26 @@ Cross-document view transitions are on (`@view-transition { navigation: auto }`)
 ### Do:
 
 - **Do** define every new neutral as a `light-dark()` pair on `:root` and check both appearances.
-- **Do** keep the desktop sidebar opaque (bg-sidebar) with a hairline edge.
-- **Do** use Link Blue for links and focus, Action Blue fills for primary actions, and the grey-fill Get pill for every download.
+- **Do** keep glass for navigation and controls, and every glass role solid under reduced transparency and more contrast.
+- **Do** use Link Blue for links and focus, Action Blue fills for primary actions, and the Field Glass Get pill for every download.
 - **Do** point every Get at the project's official download and name the app in its accessible label.
 - **Do** mark source-available software in orange fine print and explain the restriction on its page.
 - **Do** mark unmaintained software with an "Unmaintained" label in Secondary Label grey, never orange.
 - **Do** use the app's real icon and screenshots with their credits; fall back to the letter tile when no icon exists.
-- **Do** keep shadows on screenshots only, as `drop-shadow()` filters.
+- **Do** keep shadows to floating glass, glass controls and the software shown (screenshots and the product icon, as `drop-shadow()` filters).
 - **Do** keep the icon view transition behind `prefers-reduced-motion: no-preference` and make paging instant under reduced motion.
 - **Do** keep the 2px Link Blue focus ring visible on every control.
 
 ### Don't:
 
-- **Don't** put vibrancy or backdrop blur on the sticky desktop sidebar; nothing scrolls beneath it.
+- **Don't** put glass on content (lockups, cards, prose) or add Glisse's refraction script to repeated controls; it is costly and adds nothing over a flat background.
 - **Don't** invent ratings, reviews, star counts, download counts, prices or compatibility badges; the store shows only verified facts.
 - **Don't** add eyebrows or kickers above headings.
 - **Don't** imply Apple affiliation or endorsement: no Apple logos, no "App Store" branding, no "Download on the App Store" badges. OpenMacApps is independent and not affiliated with Apple.
 - **Don't** use category colours for text, buttons or backgrounds beyond glyph tiles and icon fallbacks.
 - **Don't** use orange for anything other than source-available status.
 - **Don't** load a web font or a second type family.
-- **Don't** add box shadows or outlines to cards, tiles or buttons.
+- **Don't** add drop shadows or outlines to platters; their edge is a 0.5px inset hairline.
 - **Don't** add a manual light/dark toggle; appearance follows the system.
-- **Don't** reintroduce the replaced dark Golden Olive showcase or the earlier pastel library.
+- **Don't** reintroduce the replaced dark Golden Olive showcase, the earlier pastel library or the flat opaque-sidebar store (before 2026-12-21).
+- **Don't** set Glisse's accent back to #08f: white labels on it fall to 3.3:1. `--lg-fill` is Action Blue.

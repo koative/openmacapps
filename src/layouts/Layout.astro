@@ -18,6 +18,7 @@ import {
 import Github from '../components/GithubIcon.astro';
 import BrandMark from '../components/BrandMark.astro';
 import CategoryGlyph from '../components/CategoryGlyph.astro';
+import TabBar from '../components/TabBar.tsx';
 import { categories } from '../lib/catalog';
 import { collections, categorySlug } from '../lib/collections';
 import { site, absoluteUrl, serializeJsonLd } from '../lib/site';
@@ -116,6 +117,21 @@ const link = (href: string) => ({
   'aria-current': path === `${base}${href}` ? ('page' as const) : undefined,
   class: href === section ? 'selected' : undefined,
 });
+// Mobile tabs, Search apart; a page under a tab (a category, an app in one) keeps it lit.
+const tabs = [
+  { value: 'discover', label: 'Discover', href: '' },
+  { value: 'categories', label: 'Categories', href: 'categories/' },
+  { value: 'alternatives', label: 'Alternatives', href: 'alternatives/' },
+  { value: 'about', label: 'About', href: 'about/' },
+];
+const tab =
+  tabs.find(({ href }) =>
+    href
+      ? path.startsWith(`${base}${href}`) || section?.startsWith(href)
+      : path === base || section === '',
+  )?.value ?? null;
+const tabItems = tabs.map((t) => ({ ...t, href: `${base}${t.href}` }));
+const searchTab = link('search/');
 const collectionGlyphs = {
   everyday: Sun,
   focus: LampDesk,
@@ -231,6 +247,7 @@ const collectionGlyphs = {
             autocomplete="off"
             enterkeyhint="search"
           />
+          <kbd aria-hidden="true">/</kbd>
         </form>
         <nav class="sidebar-nav" aria-label="Store">
           <ul>
@@ -365,25 +382,14 @@ const collectionGlyphs = {
         </a>
       </footer>
       <nav class="tabbar" aria-label="Tabs">
-        <a {...link('')}>
-          <Star size={22} />
-          Discover
-        </a>
-        <a {...link('categories/')}>
-          <Shapes size={22} />
-          Categories
-        </a>
-        <a {...link('alternatives/')}>
-          <ArrowRightLeft size={22} />
-          Alternatives
-        </a>
-        <a {...link('search/')}>
-          <Search size={22} />
-          Search
-        </a>
-        <a {...link('about/')}>
-          <Info size={22} />
-          About
+        <TabBar client:media="(max-width: 900px)" tabs={tabItems} value={tab} />
+        <a
+          href={searchTab.href}
+          aria-current={searchTab['aria-current']}
+          class:list={['tabbar-search', searchTab.class]}
+        >
+          <Search size={24} />
+          <span class="sr-only">Search</span>
         </a>
       </nav>
     </div>

@@ -11,6 +11,8 @@
     "allowImportingTsExtensions": true,
     "types": [
       "bun"
-    ]
+    ],
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
   }
 }
