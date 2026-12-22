@@ -50,4 +50,4 @@ VeoStocks keeps your first ticker and its change for the day in the menu bar. Cl
 
 Any symbol on Yahoo Finance works, including funds, indices, crypto and currencies. Totals are kept per currency because the app does not convert between them. Alerts are checked at each refresh, every five minutes by default, so they can arrive late and need the Mac awake. The Yahoo endpoint is unofficial and may change or stop.
 
-Everything can be set in a Settings window or in a plain YAML file. There is no account, and the developer says the app collects nothing. Version 1.6.0 is a universal build for Apple silicon and Intel, notarized by Apple, and needs macOS 14 or later. It was called stockbar before that version.
+Everything can be set in a Settings window or in a plain YAML file. There is no account and no analytics: the app talks only to Yahoo Finance and, once a day, to GitHub to see whether a newer version exists. Open at login is off until you turn it on. Version 1.6.0 is a universal build for Apple silicon and Intel, notarized by Apple, and needs macOS 14 or later. It was called stockbar before that version.
