@@ -1,3 +1,5 @@
+// Loaded up front: an iPhone shows the keyboard only for a field focused during the tap itself.
+import { openPalette } from './palette';
 import {
   detectMac,
   fits,
@@ -143,7 +145,7 @@ const siblings = (element: HTMLElement) => [
 document.addEventListener('keydown', async (event) => {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault();
-    (await import('./palette')).openPalette();
+    openPalette();
     return;
   }
   if (event.metaKey || event.ctrlKey || event.altKey || typing(event.target))
@@ -153,7 +155,7 @@ document.addEventListener('keydown', async (event) => {
     const field =
       document.querySelector<HTMLInputElement>('[data-main-search]');
     if (field?.offsetParent) field.focus();
-    else (await import('./palette')).openPalette();
+    else openPalette();
   } else if (event.key === ' ' && !document.querySelector('dialog[open]')) {
     const focused = document.activeElement;
     if (focused?.closest('button, summary')) return;
@@ -194,7 +196,7 @@ document.addEventListener('click', async (event) => {
     return;
   }
   if (target.closest('[data-palette]')) {
-    (await import('./palette')).openPalette();
+    openPalette();
     return;
   }
   if (target.closest('[data-theme-toggle]')) {

@@ -2622,7 +2622,7 @@ dialog[open] {
   }
   .hero {
     height: calc(100svh - var(--header) - 164px);
-    min-height: 560px;
+    min-height: 460px;
   }
   .wall {
     inset: 0 6px;

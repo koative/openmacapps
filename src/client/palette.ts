@@ -12,7 +12,7 @@ export function openPalette() {
     dialog = document.createElement('dialog');
     dialog.className = 'palette';
     dialog.setAttribute('aria-label', 'Find an app');
-    dialog.innerHTML = `<div class="palette-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input type="text" placeholder="An app, a job, or something to replace" aria-label="Find an app" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="button" class="key">esc</button></div><div class="finder-list"></div>`;
+    dialog.innerHTML = `<div class="palette-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input type="text" placeholder="An app, a job, or a product" aria-label="Find an app" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="button" class="key">${matchMedia('(pointer: coarse)').matches ? 'Close' : 'esc'}</button></div><div class="finder-list"></div>`;
     document.body.append(dialog);
     const input = dialog.querySelector('input')!;
     finder = new Finder(
