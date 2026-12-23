@@ -21,7 +21,7 @@ license: "MIT"
 licenseUrl: "https://github.com/electerm/electerm/blob/master/LICENSE"
 download: "https://github.com/electerm/electerm/releases"
 macos: "13"
-arch: apple-silicon
+arch: both
 notarized: true
 freeDownload: true
 homebrew: "electerm"

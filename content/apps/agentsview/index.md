@@ -14,7 +14,7 @@ license: "MIT"
 licenseUrl: https://github.com/kenn-io/agentsview/blob/main/LICENSE
 download: https://github.com/kenn-io/agentsview/releases
 macos: "11"
-arch: apple-silicon
+arch: both
 notarized: true
 homebrew: "agentsview"
 freeDownload: true
@@ -38,4 +38,4 @@ AgentsView collects the session logs that AI coding agents leave on disk, such a
 
 The desktop app wraps the same local server and web interface that the project's command-line tool provides. Sessions stay on your Mac unless you turn on features that share them, such as syncing another machine over SSH or importing cloud chats.
 
-The macOS download is a notarized DMG for Apple silicon and needs macOS 11 or later. Release builds send limited anonymous telemetry to PostHog, including a daily activity ping and counts of screens and features used; the README says it can be turned off with the `AGENTSVIEW_TELEMETRY_ENABLED=0` or `DO_NOT_TRACK=1` environment variables.
+The macOS download comes as separate DMGs for Apple silicon and Intel and needs macOS 11 or later. The Apple silicon build was checked as notarized. Release builds send limited anonymous telemetry to PostHog, including a daily activity ping and counts of screens and features used; the README says it can be turned off with the `AGENTSVIEW_TELEMETRY_ENABLED=0` or `DO_NOT_TRACK=1` environment variables.

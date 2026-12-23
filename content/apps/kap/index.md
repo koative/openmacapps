@@ -9,7 +9,7 @@ license: "MIT"
 licenseUrl: "https://github.com/wulkano/Kap/blob/main/LICENSE.md"
 download: "https://github.com/wulkano/Kap/releases"
 macos: "12"
-arch: apple-silicon
+arch: both
 notarized: true
 freeDownload: true
 homebrew: "kap"

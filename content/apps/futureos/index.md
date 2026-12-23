@@ -11,7 +11,7 @@ website: "https://future-os.cn"
 license: "MIT"
 licenseUrl: "https://github.com/futuregene/future-os/blob/main/LICENSE"
 download: "https://github.com/futuregene/future-os/releases/latest"
-arch: apple-silicon
+arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
@@ -31,4 +31,4 @@ icon: ./assets/icon.png
 
 FutureOS runs one agent backend that several front ends share: a desktop app, a terminal UI, a CLI, mobile apps and chat bots. Sessions, memory and skills are the same whichever front end you use. You can bring your own model keys in a local auth.json file, or sign in to the FutureOS provider. Tool access (file reads and writes, shell) can be set to manual approval, sandboxed or automatic, and the README names macOS Seatbelt as the sandbox on Mac.
 
-The Mac download is an Apple silicon DMG. The README's install script installs an official signed build, but this entry does not state a minimum macOS version or whether the DMG is notarized. Remote access to other machines needs a FutureOS account on the official relay, with end-to-end encryption; a self-hosted relay avoids the account. The LICENSE file is MIT, and the project's third-party notices list an Apache-2.0 component.
+The Mac download comes as separate DMGs for Apple silicon and Intel. The README's install script installs an official signed build, but this entry does not state a minimum macOS version or whether the DMG is notarized. Remote access to other machines needs a FutureOS account on the official relay, with end-to-end encryption; a self-hosted relay avoids the account. The LICENSE file is MIT, and the project's third-party notices list an Apache-2.0 component.

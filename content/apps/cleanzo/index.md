@@ -9,8 +9,8 @@ website: "https://cleanzo.echovic.com"
 license: "MIT"
 licenseUrl: "https://github.com/echoVic/cleanzo/blob/master/LICENSE"
 download: "https://github.com/echoVic/cleanzo/releases/latest"
-macos: "12"
-arch: apple-silicon
+macos: "13"
+arch: both
 notarized: true
 freeDownload: true
 homebrew: "echovic/tap/cleanzo"
@@ -45,4 +45,4 @@ Deletion stays inside your home folder and temporary folders. The Keychain, iClo
 
 CleanMyMac covers similar ground as a closed-source app. Cleanzo is open source and adds the AI-tool view.
 
-Cleanzo needs macOS 12 or later on Apple silicon; there is no Intel build. The download is signed with a Developer ID and notarized. The interface is in Simplified Chinese and English and follows the system language.
+Cleanzo needs macOS 13 or later and has separate downloads for Apple silicon and Intel. The app is signed with a Developer ID and notarized. The interface is in Simplified Chinese and English and follows the system language.

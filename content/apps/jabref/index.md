@@ -11,7 +11,7 @@ website: https://www.jabref.org/
 license: MIT
 licenseUrl: https://github.com/JabRef/jabref/blob/main/LICENSE
 download: https://github.com/JabRef/jabref/releases
-arch: apple-silicon
+arch: both
 freeDownload: true
 homebrew: "jabref"
 featured: false
@@ -46,4 +46,4 @@ Entries can come in from outside instead of being typed. JabRef searches online 
 
 For citing, JabRef pushes keys into editors including Emacs, LyX, Texmaker, TeXstudio and Vim, and inserts formatted citations into Word and LibreOffice using built-in or custom citation styles. A team can share one library through an SQL database. A command-line tool, JabKit, is also provided.
 
-JabRef is free and runs on macOS, Windows and Linux. Version 5.15 ships for the Mac as DMG and PKG installers, with separate builds marked arm64 for Apple silicon.
+JabRef is free and runs on macOS, Windows and Linux. Mac releases come as DMG and PKG installers, with separate files for Apple silicon and Intel.
