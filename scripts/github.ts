@@ -1,5 +1,5 @@
 // Fetches stars, archive state and the latest release of every GitHub repository in the catalog.
-// Writes public/github.json for the build; a failed fetch leaves pages without these numbers.
+// Writes public/github.json for the build; repositories it cannot read have no numbers on their pages.
 import fs from 'node:fs';
 import { getApps } from '../src/lib/catalog';
 import { githubFile, type GithubStats } from '../src/lib/github';
@@ -29,20 +29,31 @@ for (let i = 0; i < repos.length; i += 100) {
         `r${n}: repository(owner: ${JSON.stringify(repo.owner)}, name: ${JSON.stringify(repo.name)}) { ${fields} }`,
     )
     .join(' ')} }`;
-  const response = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: {
-      authorization: `bearer ${token}`,
-      'content-type': 'application/json',
-      'user-agent': 'openmacapps-catalog',
-    },
-    body: JSON.stringify({ query }),
-  });
+  const ask = () =>
+    fetch('https://api.github.com/graphql', {
+      method: 'POST',
+      headers: {
+        authorization: `bearer ${token}`,
+        'content-type': 'application/json',
+        'user-agent': 'openmacapps-catalog',
+      },
+      body: JSON.stringify({ query }),
+    });
+  let response = await ask();
+  // Two deploys close together reach GitHub's secondary rate limit, which clears after a minute or so.
+  for (let tries = 0; !response.ok && tries < 3; tries++) {
+    const wait = Number(response.headers.get('retry-after')) || 60;
+    console.warn(
+      `github: request failed with ${response.status}; trying again in ${wait} s.`,
+    );
+    await Bun.sleep(Math.min(wait, 180) * 1000);
+    response = await ask();
+  }
   if (!response.ok) {
     console.warn(
-      `github: request failed with ${response.status}; skipping repository stats.`,
+      `github: request failed with ${response.status}; keeping the ${Object.keys(stats).length} repositories read so far.`,
     );
-    process.exit(0);
+    break;
   }
   // Renamed or deleted repositories come back as null with an error; the rest still count.
   const { data } = (await response.json()) as {
