@@ -5,7 +5,7 @@ export const site = {
   name,
   title: `Open-source Mac apps: a curated macOS catalog — ${name}`,
   description:
-    'Open-source Mac apps for productivity, design, development, and more. Browse screenshots, source code, and clear license details for each macOS app.',
+    'Open-source Mac apps, and open replacements for the closed ones you use. Every listing links its license, source code and official download.',
   url: 'https://openmacapps.com/',
   repository: 'https://github.com/koative/openmacapps',
   /** The page ground in each appearance: `--ground` in global.css. */

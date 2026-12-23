@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Discover open-source Mac apps and clearly labeled source-available alternatives.",
+  "description": "Open-source Mac apps, and open replacements for the closed ones you use. Every listing links its license, source code and official download.",
   "engines": {
     "bun": ">=1.4.3"
   },

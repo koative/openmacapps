@@ -5,7 +5,8 @@
 <h1 align="center">OpenMacApps</h1>
 
 <p align="center">
-  Open-source Mac apps, each with its source, license and official download in one place.
+  Open-source Mac apps, and open replacements for the closed ones you use.<br>
+  Every listing links its license, source code and official download.
 </p>
 
 <p align="center">
@@ -18,16 +19,13 @@
 
 <p align="center">
   <a href="https://openmacapps.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.webp">
-      <img src="docs/preview.webp" width="900" alt="The OpenMacApps home page: every app icon in the catalog laid out as a colour wheel around a search field">
-    </picture>
+    <img src="public/social-card.png" width="900" alt="Mac apps with nothing to hide: the headline inside a wall of app icons sorted by color">
   </a>
 </p>
 
 ## What you get
 
-- **The license from the file, not a guess.** GitHub's license detector reports `NOASSERTION` for Rectangle, Sequel Ace, CotEditor and HandBrake; their license files say MIT, MIT, Apache-2.0 and GPL-2.0. Each listing links the file it was read from and the date it was checked.
+- **The license from the file, not a guess.** GitHub's detector can't name every license, so each one is read from the project's own license file. The listing links that file and shows the date it was checked.
 - **Source available, labelled.** Apps whose code comes with extra restrictions (Commons Clause, FSL, CC BY-NC and similar) carry a separate label, explained on their page and easy to filter out. They are never counted as open source.
 - **Official downloads only.** The Download button goes to the project's own release page or website. A Homebrew command is shown only when the cask installs from that same source. Nothing is mirrored or repackaged.
 - **Status you can see.** When a project stops (no release or meaningful commit for about two years, or its README says so), the app carries an Unmaintained label instead of disappearing.
@@ -42,21 +40,9 @@ Inclusion is not a security audit or an endorsement. The [research notes](docs/R
 
 <!-- catalog:start -->
 
-2,576 macOS apps: **2,529 open source** and **47 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
+[Productivity](catalog/productivity.md) · [Developer tools](catalog/developer-tools.md) · [Utilities](catalog/utilities.md) · [Media](catalog/media.md) · [Privacy & security](catalog/privacy-security.md) · [Writing](catalog/writing.md) · [Design](catalog/design.md) · [Internet](catalog/internet.md) · [Education](catalog/education.md) · [Games](catalog/games.md) · [AI](catalog/ai.md)
 
-| Category | Apps |
-| --- | ---: |
-| [Productivity](catalog/productivity.md) | 402 |
-| [Developer tools](catalog/developer-tools.md) | 446 |
-| [Utilities](catalog/utilities.md) | 765 |
-| [Media](catalog/media.md) | 250 |
-| [Privacy & security](catalog/privacy-security.md) | 80 |
-| [Writing](catalog/writing.md) | 75 |
-| [Design](catalog/design.md) | 84 |
-| [Internet](catalog/internet.md) | 144 |
-| [Education](catalog/education.md) | 32 |
-| [Games](catalog/games.md) | 60 |
-| [AI](catalog/ai.md) | 238 |
+Source-available apps have additional restrictions and are labeled in each list. The lists are generated from [content/apps](content/apps); edit the app folders to contribute.
 
 <!-- catalog:end -->
 
