@@ -9,6 +9,7 @@ tags:
   - voice-typing
 alternativeTo:
   - wispr-flow
+  - typeless
 repository: https://github.com/zachlatta/freeflow
 website: https://freeflow.zachlatta.com
 license: "MIT"

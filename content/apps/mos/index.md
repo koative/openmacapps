@@ -6,6 +6,8 @@ tags:
   - mouse
   - scrolling
   - smooth-scrolling
+alternativeTo:
+  - logitech-options
 repository: https://github.com/Caldis/Mos
 website: https://mos.caldis.me/
 license: CC-BY-NC-4.0
@@ -35,6 +37,8 @@ Mos takes over the wheel of an ordinary mouse and turns its coarse steps into sm
 - Any mouse button, key or custom event can be recorded and bound to a system action, a shortcut, an app, a script or a file.
 - Built-in actions cover Mission Control, Spaces, screenshots, Finder and document editing.
 - Logitech buttons work through Bolt and Unifying receivers or direct Bluetooth, including Logitech-specific actions.
+
+Logi Options+ also sets up keyboards, webcams and lights. Mos deals with the mouse alone, and its smooth scrolling works with any brand.
 
 Mos sits in the menu bar. macOS may prompt for the Accessibility permission when Mos first opens; without it, Mos cannot read or rewrite scroll events.
 

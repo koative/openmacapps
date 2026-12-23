@@ -3,7 +3,9 @@ name: "Betterbird"
 summary: "A Thunderbird-based email client with an additional set of fixes and usability changes."
 category: "Internet"
 tags: ["email", "calendar", "contacts"]
-alternativeTo: ["microsoft-outlook"]
+alternativeTo:
+  - microsoft-outlook
+  - apple-mail
 repository: "https://github.com/Betterbird/thunderbird-patches"
 website: "https://www.betterbird.eu"
 license: "MPL-2.0"

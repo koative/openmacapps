@@ -3,6 +3,9 @@ name: "OBS Studio"
 summary: "Mixes window captures, cameras, images and audio into scenes you record to a file or stream live."
 category: "Media"
 tags: ["streaming", "screen-recording", "cross-platform", "screen-recorder"]
+alternativeTo:
+  - medal
+  - snap-camera
 repository: "https://github.com/obsproject/obs-studio"
 website: "https://obsproject.com"
 license: "GPL-2.0-or-later"
@@ -29,6 +32,6 @@ OBS Studio records and streams whatever you arrange in a scene. You stack source
 - Studio Mode shows the next scene in a preview so you can adjust it before viewers see it.
 - The interface is built from docks that you can rearrange or pop out into separate windows.
 
-Multiview puts eight scenes on screen at once, so you can watch them all and cue or cut to one with a click or a double click. When the built-in features run out, native plugins and Lua or Python scripts can work with your existing sources.
+Multiview puts eight scenes on screen at once, so you can watch them all and cue or cut to one with a click or a double click. When the built-in features run out, native plugins and Lua or Python scripts can work with your existing sources. Medal, a clip recorder for Windows, can save the last 30 seconds of a game as soon as it is running; in OBS Studio you enable the Replay Buffer in the output settings and start it yourself.
 
 The Mac download comes as two disk images, one for Apple silicon and one for Intel. Version 33.0.1 needs macOS 13 or later, and the app is notarized by Apple. OBS Studio is free, licensed under the GPL version 2 or any later version.

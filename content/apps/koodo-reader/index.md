@@ -8,6 +8,8 @@ tags:
   - reader
   - cross-platform
   - ebook-reader
+alternativeTo:
+  - kindle
 repository: "https://github.com/koodo-reader/koodo-reader"
 website: "https://koodoreader.com"
 license: "AGPL-3.0"
@@ -41,6 +43,8 @@ Koodo Reader keeps a library of ebooks and documents and opens them in a reader 
 - Text-to-speech, translation and dictionary lookup work inside the book, including local MDX dictionaries.
 - Notes and highlights export as CSV, Markdown, HTML, TXT or PDF, and can be sent to Readwise, Notion, Obsidian or Joplin.
 - Reading progress can sync with KOReader, and the library can be shared as an OPDS feed.
+
+Amazon's Kindle app reads books from Amazon's store. Koodo Reader opens files you already have, as long as they carry no copy protection.
 
 The site's FAQ says Koodo Reader Pro keeps books, reading progress, bookmarks, highlights and notes in step across your devices. Pro does this through a cloud storage service, Docker, WebDAV, FTP, SFTP, SMB or object storage. On the pricing page, the Free version has no book limit in the web and desktop apps, while the Android and iOS apps hold 20 books without Pro.
 

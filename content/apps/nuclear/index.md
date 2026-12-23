@@ -3,6 +3,9 @@ name: "Nuclear"
 summary: "A desktop music player that finds and streams tracks from several online sources through plugins."
 category: "Media"
 tags: ["music", "audio-player", "streaming", "music-player"]
+alternativeTo:
+  - spotify
+  - apple-music
 repository: "https://github.com/nukeop/nuclear"
 website: "https://nuclearplayer.com/"
 license: "AGPL-3.0"
@@ -30,4 +33,4 @@ Almost everything runs through plugins. They supply streaming sources, metadata,
 
 Two features reach outside the window. Nuclear Jam shows a QR code that lets a phone or tablet on your network control playback. An optional MCP server, switched on under Settings, lets an AI agent such as Claude Code drive the player. The README says the player has no ads or tracking.
 
-What you can play depends on the sources the installed plugins reach. The release page has separate DMGs for Apple silicon and Intel. The site warns that macOS may block the app from opening and gives a Terminal command that clears the quarantine flag. The app is built with Tauri and updates itself.
+What you can play depends on the sources the installed plugins reach. Spotify streams a licensed catalogue of its own, and Nuclear has no such catalogue behind it. The release page has separate DMGs for Apple silicon and Intel. The site warns that macOS may block the app from opening and gives a Terminal command that clears the quarantine flag. The app is built with Tauri and updates itself.

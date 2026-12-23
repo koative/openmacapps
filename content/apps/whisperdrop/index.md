@@ -9,6 +9,7 @@ tags:
   - local-ai
 alternativeTo:
   - otter-ai
+  - macwhisper
 repository: "https://github.com/Zer0codestuff/whisperdrop-2"
 website: "https://github.com/Zer0codestuff/whisperdrop-2"
 license: "MIT"

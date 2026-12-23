@@ -9,6 +9,9 @@ tags:
   - accessibility
   - audiobooks
   - cross-platform
+alternativeTo:
+  - speechify
+  - kindle
 repository: https://github.com/edrlab/thorium-reader
 website: https://thorium.edrlab.org
 license: "BSD-3-Clause"
@@ -34,6 +37,6 @@ assets:
 
 Thorium Reader is a desktop reading app from EDRLab, the non-profit behind the Readium toolkits. It opens EPUB 2 and 3 books in reflowable and fixed layouts, PDF files, DAISY accessible books, audiobooks and Divina comics, and can browse and sign in to OPDS catalogs such as library lending services.
 
-Reading settings cover fonts, spacing, columns, sepia and night modes. It keeps bookmarks, annotations and your place in each book, searches inside a publication, plays synchronized media overlays and reads text aloud. Accessibility is a stated priority, including use with VoiceOver on the Mac.
+Reading settings cover fonts, spacing, columns, sepia and night modes. It keeps bookmarks, annotations and your place in each book, searches inside a publication, plays synchronized media overlays and reads text aloud. Speechify is built around listening with its own AI voices; Thorium is a book reader first, with read-aloud as one of its tools. Accessibility is a stated priority, including use with VoiceOver on the Mac.
 
 Separate Apple silicon and Intel disk images are published on GitHub. The official builds can open books protected with the Readium LCP DRM using an additional component that is not part of the open-source code; a build made from the public repository only handles the basic LCP test profile.

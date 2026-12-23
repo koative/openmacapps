@@ -3,6 +3,9 @@ name: "Spotube"
 summary: "Plays music from sources that plugins add, alongside the local library, with synced lyrics and no telemetry."
 category: "Media"
 tags: ["music", "music-player", "streaming", "lyrics", "plugins", "cross-platform"]
+alternativeTo:
+  - spotify
+  - apple-music
 repository: "https://github.com/team-spotube/spotube"
 website: "https://spotube.org"
 license: "AGPL-3.0"
@@ -30,7 +33,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Spotube is a music player whose catalogue comes from plugins. You install a plugin for the service you want, and it supplies search, metadata, playlists and the audio stream, while playback itself runs on your Mac. Community plugins cover video platforms and alternative front ends, and you can write your own from the project's template.
+Spotube is a music player whose catalogue comes from plugins. You install a plugin for the service you want, and it supplies search, metadata, playlists and the audio stream, while playback itself runs on your Mac. Spotify streams its own licensed catalogue; Spotube has none and plays what the installed plugin can reach. Community plugins cover video platforms and alternative front ends, and you can write your own from the project's template.
 
 Version 6.1 adds a local library beside the plugin sources, so the music files already on your Mac play with their tags intact. A file explorer browses folders of them. Time-synced lyrics come from public lyric databases and work whichever source plugin is playing.
 

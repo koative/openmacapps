@@ -3,7 +3,11 @@ name: "Syncthing for macOS"
 summary: "Runs the Syncthing file synchronization service from the menu bar, starting it at login and showing its status."
 category: "Utilities"
 tags: ["file-sync", "menu-bar", "peer-to-peer"]
-alternativeTo: ["dropbox"]
+alternativeTo:
+  - dropbox
+  - google-drive
+  - icloud-drive
+  - onedrive
 repository: "https://github.com/syncthing/syncthing-macos"
 website: "https://github.com/syncthing/syncthing-macos"
 license: "MIT"

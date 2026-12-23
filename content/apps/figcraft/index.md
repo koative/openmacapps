@@ -9,7 +9,10 @@ tags:
   - collaboration
   - cross-platform
   - mcp
-alternativeTo: ["figma"]
+alternativeTo:
+  - figma
+  - adobe-xd
+  - sketch
 repository: "https://github.com/storytold/figcraft"
 website: "https://getartcraft.com/apps/figcraft"
 license: "MIT OR Apache-2.0"

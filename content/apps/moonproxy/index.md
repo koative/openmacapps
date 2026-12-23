@@ -6,6 +6,8 @@ tags:
   - network
   - tunneling
   - self-hosted
+alternativeTo:
+  - ngrok
 repository: https://github.com/MoonProxyHQ/moonproxy-desktop
 website: https://moonproxy.app
 license: "MIT"
@@ -34,7 +36,7 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-MoonProxy gives frp's client a window. You can publish a service on your Mac or your network, such as a NAS, a home blog or a local port for webhook callbacks, through an frps server without writing `frpc.toml` or running frpc in a terminal. You bring the server, either one you host or a public one you trust. MoonProxy handles only the client side and leaves frp's own behaviour unchanged.
+MoonProxy gives frp's client a window. You can publish a service on your Mac or your network, such as a NAS, a home blog or a local port for webhook callbacks, through an frps server without writing `frpc.toml` or running frpc in a terminal. You bring the server, either one you host or a public one you trust. MoonProxy handles only the client side and leaves frp's own behaviour unchanged. With ngrok, the public address and the server behind it come from the company.
 
 - frpc ships inside the app, so nothing else needs installing. MoonProxy can later fetch newer frpc versions from frp's GitHub releases, check them against a SHA256 hash and swap them in.
 - TCP, UDP, HTTP and HTTPS rules sit together on one tab, up to 50 of them since version 1.2.

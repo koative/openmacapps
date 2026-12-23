@@ -8,7 +8,9 @@ tags:
   - documents
   - ocr
   - cross-platform
-alternativeTo: ["adobe-acrobat"]
+alternativeTo:
+  - adobe-acrobat
+  - bluebeam
 repository: "https://github.com/rohanvijaykumar/paperwing"
 website: "https://paperwingapp.com"
 license: "AGPL-3.0"

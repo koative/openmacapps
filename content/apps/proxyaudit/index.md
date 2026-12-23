@@ -10,6 +10,8 @@ tags:
   - developer-utilities
 alternativeTo:
   - burp-suite
+  - charles-proxy
+  - fiddler
 repository: "https://github.com/evilboyajay/proxyaudit"
 website: "https://evilboyajay.github.io/proxyaudit/"
 license: "MIT"

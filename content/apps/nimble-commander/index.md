@@ -6,7 +6,11 @@ tags:
   - file-manager
   - files
   - keyboard
-alternativeTo: ["total-commander", "directory-opus", "forklift"]
+alternativeTo:
+  - total-commander
+  - directory-opus
+  - forklift
+  - finder
 repository: https://github.com/mikekazakov/nimble-commander
 website: https://magnumbytes.com
 license: "GPL-3.0"

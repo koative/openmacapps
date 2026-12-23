@@ -10,7 +10,10 @@ tags:
   - meetings
   - local-ai
   - cross-platform
-alternativeTo: ["wispr-flow"]
+alternativeTo:
+  - wispr-flow
+  - superwhisper
+  - macwhisper
 repository: "https://github.com/glimpse-hq/Glimpse"
 website: "https://sayglimpse.com"
 license: "AGPL-3.0"

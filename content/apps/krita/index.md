@@ -10,6 +10,7 @@ tags:
 alternativeTo:
   - photoshop
   - clip-studio-paint
+  - procreate
 repository: https://github.com/KDE/krita
 website: https://krita.org/
 license: GPL-3.0

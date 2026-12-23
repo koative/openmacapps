@@ -6,6 +6,8 @@ tags:
   - launcher
   - customization
   - native
+alternativeTo:
+  - launchpad
 repository: "https://github.com/netsvetaev/Old-Launchpad"
 website: "https://github.com/netsvetaev/Old-Launchpad"
 license: "BSD-3-Clause"

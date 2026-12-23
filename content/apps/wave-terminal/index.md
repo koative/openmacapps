@@ -9,6 +9,7 @@ tags:
   - terminal-emulator
 alternativeTo:
   - putty
+  - terminal
 repository: https://github.com/wavetermdev/waveterm
 website: https://www.waveterm.dev
 license: "Apache-2.0"

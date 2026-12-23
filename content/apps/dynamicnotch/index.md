@@ -7,6 +7,8 @@ tags:
   - media-controls
   - notifications
   - customization
+alternativeTo:
+  - alcove
 repository: https://github.com/jackson-storm/DynamicNotch
 website: https://github.com/jackson-storm/DynamicNotch
 license: GPL-3.0
@@ -29,6 +31,6 @@ assets:
     license: "GPL-3.0 repository asset; DynamicNotch name and icon retained by the project"
 ---
 
-DynamicNotch borrows the iPhone's Dynamic Island idea for the Mac: the black area around the camera notch expands into small live panels for the current track, download progress, AirDrop transfers, timers and screen recording, and briefly shows status changes such as charging, Bluetooth connections, Wi-Fi or VPN. Swipes and drags dismiss or restore these panels, and on Macs or external displays without a notch it draws a floating capsule instead.
+DynamicNotch borrows the iPhone's Dynamic Island idea for the Mac: the black area around the camera notch expands into small live panels for the current track, download progress, AirDrop transfers, timers and screen recording, and briefly shows status changes such as charging, Bluetooth connections, Wi-Fi or VPN. Alcove builds on the same idea as a closed-source app for macOS 15 or later. Swipes and drags dismiss or restore these panels, and on Macs or external displays without a notch it draws a floating capsule instead.
 
 Notch size, outline, background and animation style are adjustable, and individual features ask for Accessibility, Bluetooth or Screen Recording access only when they need it. The README lists macOS 14.6 or later; builds are published on the project's GitHub releases page.

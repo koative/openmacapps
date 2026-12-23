@@ -3,6 +3,8 @@ name: "Freeplane"
 summary: "Builds mind maps whose nodes carry notes, attributes, formulas and scripts."
 category: "Productivity"
 tags: ["mind-mapping", "outliner", "planning"]
+alternativeTo:
+  - xmind
 repository: "https://github.com/freeplane/freeplane"
 website: "https://www.freeplane.org/"
 license: "GPL-2.0-or-later"
@@ -31,4 +33,4 @@ When a map needs structure, Freeplane goes further:
 
 Since version 1.13.1 an AI panel can summarize, rewrite and edit map content through OpenRouter, Gemini or an Ollama server you point it at. The documentation warns that map text may leave your machine, depending on the provider. A tool setting decides whether the AI may only read the map, edit it or also run scripts, and the Model Context Protocol server is off by default.
 
-Freeplane began as a fork of FreeMind and is written in Java. The macOS downloads bundle Java 21 and need macOS 14 or later. The DMG marked `apple` is for Apple silicon, and the one marked `intel` runs on Intel Macs and on Apple silicon too.
+Freeplane began as a fork of FreeMind and is written in Java. Xmind adds live collaboration and phone apps, while Freeplane stays on the desktop and puts its effort into formulas and scripts. The macOS downloads bundle Java 21 and need macOS 14 or later. The DMG marked `apple` is for Apple silicon, and the one marked `intel` runs on Intel Macs and on Apple silicon too.

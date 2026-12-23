@@ -9,6 +9,8 @@ tags:
   - encryption
   - self-hosted
   - cross-platform
+alternativeTo:
+  - google-photos
 repository: https://github.com/ente/ente/tree/main/desktop
 website: https://ente.com
 license: "AGPL-3.0"
@@ -32,7 +34,7 @@ assets:
     license: "AGPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Ente Photos is the desktop app for Ente, a photo and video backup service with end-to-end encryption. Files are encrypted on your Mac before they are uploaded, and the app lets you browse the library by album and date, with face grouping and natural-language search that run on the device.
+Ente Photos is the desktop app for Ente, a photo and video backup service with end-to-end encryption. Files are encrypted on your Mac before they are uploaded, and the app lets you browse the library by album and date, with face grouping and natural-language search that run on the device. Google Photos keeps your library in a Google Account, while Ente also lets you run the server yourself.
 
 The desktop app adds two features the web version lacks. Watch folders upload new files from chosen folders into albums in the background, and continuous export keeps a local copy of your library up to date. Both need the app to be running.
 

@@ -9,6 +9,7 @@ tags:
   - steam
 alternativeTo:
   - crossover
+  - boot-camp
 repository: https://github.com/hollowbit-dev/dropexe
 website: https://hollowbit.dev/dropexe/
 license: "MIT"

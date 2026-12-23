@@ -8,6 +8,7 @@ tags:
   - widgets
 alternativeTo:
   - notchnook
+  - alcove
 repository: "https://github.com/egemertbalcik/Ledge"
 website: "https://ledgeapp.dev"
 license: "GPL-3.0"

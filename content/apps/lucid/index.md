@@ -14,7 +14,7 @@ licenseUrl: "https://github.com/braedonsaunders/lucid/blob/main/LICENSE"
 download: "https://github.com/braedonsaunders/lucid/releases/latest"
 macos: "26"
 arch: apple-silicon
-notarized: false
+notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"

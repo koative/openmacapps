@@ -3,7 +3,10 @@ name: "Lumio"
 summary: "Finds apps, files, browser tabs and clipboard items from Option-Space, and searches text inside images and PDFs."
 category: "Productivity"
 tags: ["launcher", "search", "keyboard-shortcuts", "ocr", "clipboard"]
-alternativeTo: ["alfred", "raycast"]
+alternativeTo:
+  - alfred
+  - raycast
+  - spotlight
 repository: "https://github.com/cavaldos/Lumio"
 website: "https://github.com/cavaldos/Lumio"
 license: "GPL-3.0"

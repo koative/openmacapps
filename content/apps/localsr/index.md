@@ -8,6 +8,8 @@ tags:
   - local-ai
   - batch-processing
   - cross-platform
+alternativeTo:
+  - topaz-gigapixel
 repository: "https://github.com/HerRei/local-upscale"
 website: "https://localsr.com"
 license: "MIT"
@@ -44,6 +46,6 @@ Before enlarging, other models can remove noise, blur and JPEG artefacts, or col
 - Prompt-based editing with FLUX.2 klein and similar models is marked experimental.
 - A benchmark reports how many megapixels per second your Mac can upscale.
 
-It reads JPEG, PNG, WebP, TIFF, AVIF, GIF, HEIC, JPEG XL and camera RAW files, and writes PNG, JPEG, TIFF, WebP or HEIC. Images never leave the computer; only the model files are downloaded.
+It reads JPEG, PNG, WebP, TIFF, AVIF, GIF, HEIC, JPEG XL and camera RAW files, and writes PNG, JPEG, TIFF, WebP or HEIC. Images never leave the computer; only the model files are downloaded. Topaz Gigapixel enlarges still images and leaves video to a separate program, while LocalSR takes both in one window.
 
 Version 0.6.4-beta needs an Apple silicon Mac with macOS 14 or later, and Intel Macs are not supported. The download is signed, notarized and updates itself. The project still labels its releases as beta.

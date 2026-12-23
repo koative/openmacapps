@@ -10,6 +10,7 @@ tags:
   - voice-typing
 alternativeTo:
   - wispr-flow
+  - superwhisper
 repository: https://github.com/EpicenterHQ/epicenter
 website: https://whispering.epicenter.so/
 license: "AGPL-3.0-or-later"

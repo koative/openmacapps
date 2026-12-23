@@ -9,6 +9,8 @@ tags:
   - pbr
   - game-development
   - cross-platform
+alternativeTo:
+  - substance-painter
 repository: "https://github.com/storytold/texturecraft"
 website: "https://getartcraft.com/apps/texturecraft"
 license: "MIT OR Apache-2.0"

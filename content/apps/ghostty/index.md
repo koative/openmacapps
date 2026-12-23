@@ -3,6 +3,8 @@ name: "Ghostty"
 summary: "Runs shells in GPU-rendered windows, tabs and splits built from standard macOS interface elements."
 category: "Developer tools"
 tags: ["terminal", "shell", "native", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/ghostty-org/ghostty"
 website: "https://ghostty.org"
 license: "MIT"
@@ -21,7 +23,7 @@ icon: "./assets/icon.png"
 
 Ghostty runs your shell in a terminal window that you can split or tab to keep several sessions in view. Tabs, splits and windows use standard macOS interface elements rather than custom-drawn ones. The screen itself is drawn on the GPU with Metal.
 
-Settings live in a plain-text configuration file. There you set fonts, colors, key bindings and one of hundreds of bundled themes, which can follow the system light or dark appearance. Other Mac features include:
+Settings live in a plain-text configuration file, where Apple's Terminal keeps them in profiles you edit in a window. In that file you set fonts, colors, key bindings and one of hundreds of bundled themes, which can follow the system light or dark appearance. Other Mac features include:
 
 - a quick terminal that slides down below the menu bar on a hotkey
 - an AppleScript dictionary for scripting windows, tabs and input

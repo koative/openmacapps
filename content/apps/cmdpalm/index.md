@@ -10,6 +10,8 @@ tags:
   - screen-mirroring
   - iphone
   - android
+alternativeTo:
+  - stream-deck
 repository: "https://github.com/rahatsagor/CmdPalm"
 website: "https://cmdpalm.app"
 license: "AGPL-3.0"
@@ -39,7 +41,7 @@ CmdPalm lives in the Mac's menu bar and shows a QR code. Scan it with an iPhone,
 
 - The trackpad handles taps, drags, scrolling with momentum, pinch, rotation and three- and four-finger gestures you assign.
 - The keyboard shows the Mac's own layout with function and media keys, and custom keyboards hold only the keys you pick, such as arrows for slides.
-- The Deck is a grid of buttons for shortcuts, snippets, apps, websites, Shortcuts automations and multi-step sequences, shared by every paired device. Shell commands work once you allow them.
+- The Deck is a grid of buttons for shortcuts, snippets, apps, websites, Shortcuts automations and multi-step sequences, shared by every paired device. Shell commands work once you allow them. Elgato's Stream Deck does the same with a pad of physical keys and has a larger choice of plugins; CmdPalm needs only the phone.
 - Voice typing sends what you say to the Mac, where it is recognized on the Mac itself.
 - Media keys, volume, display brightness and the keyboard backlight are a tap away.
 

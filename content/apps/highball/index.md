@@ -9,6 +9,7 @@ tags:
   - compatibility
 alternativeTo:
   - crossover
+  - boot-camp
 repository: https://github.com/gauthierpiarrette/highball
 website: https://gethighball.com/
 license: GPL-3.0

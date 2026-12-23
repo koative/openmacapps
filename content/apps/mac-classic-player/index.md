@@ -9,6 +9,7 @@ tags:
   - video-player
 alternativeTo:
   - potplayer
+  - quicktime-player
 repository: https://github.com/piro0919/mac-classic-player
 website: https://mcp.kkweb.io/
 license: "MIT"

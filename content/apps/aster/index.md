@@ -12,7 +12,7 @@ license: "MIT"
 licenseUrl: "https://github.com/OpenFabrica/aster/blob/master/LICENSE"
 download: "https://github.com/OpenFabrica/aster/releases"
 macos: "14"
-arch: both
+arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false

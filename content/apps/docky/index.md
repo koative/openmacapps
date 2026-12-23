@@ -8,6 +8,8 @@ tags:
   - widgets
   - app-switcher
   - customization
+alternativeTo:
+  - dock
 repository: https://github.com/josejuanqm/docky
 website: https://getdocky.com
 license: "GPL-3.0"

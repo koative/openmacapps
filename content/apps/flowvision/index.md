@@ -4,10 +4,12 @@ summary: Browses folders of images and videos in a waterfall-style grid, with mo
   gestures for moving between folders.
 category: Media
 tags:
-- images
-- photography
-- gestures
-- files
+  - images
+  - photography
+  - gestures
+  - files
+alternativeTo:
+  - irfanview
 repository: https://github.com/netdcy/FlowVision
 website: https://flowvision.app
 license: GPL-3.0
@@ -36,7 +38,7 @@ assets:
   license: GPL-3.0; upstream project asset, trademarks retained
 ---
 
-FlowVision lays out every picture in a folder as an adaptive waterfall grid, and you move through your folders without leaving it. A double click opens an image and a second one closes it. It also plays video and has a recursive mode.
+FlowVision lays out every picture in a folder as an adaptive waterfall grid, and you move through your folders without leaving it. A double click opens an image and a second one closes it. It also plays video and has a recursive mode. IrfanView has no Mac version; FlowVision covers the viewing part of its job and shows a whole folder at once, without the batch conversion.
 
 Most movement happens with the right mouse button held down:
 

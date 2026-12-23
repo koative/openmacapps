@@ -3,7 +3,9 @@ name: "DartPDF"
 summary: "Edits PDFs on the Mac: annotates, fills forms, signs, redacts, runs OCR and compares files, with nothing uploaded."
 category: "Productivity"
 tags: ["pdf", "pdf-tools", "annotation", "ocr", "cross-platform"]
-alternativeTo: ["adobe-acrobat"]
+alternativeTo:
+  - adobe-acrobat
+  - bluebeam
 repository: "https://github.com/ben-milanko/dart-pdf"
 website: "https://dart-pdf.com"
 license: "Apache-2.0"

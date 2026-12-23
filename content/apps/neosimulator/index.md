@@ -7,11 +7,11 @@ tags:
   - simulators
   - ios
   - developer-utilities
-repository: "https://github.com/lynnswap/NeoSimulator"
-website: "https://github.com/lynnswap/NeoSimulator"
+repository: "https://github.com/lynns-lab/NeoSimulator"
+website: "https://github.com/lynns-lab/NeoSimulator"
 license: "MIT"
-licenseUrl: "https://github.com/lynnswap/NeoSimulator/blob/main/LICENSE"
-download: "https://github.com/lynnswap/NeoSimulator/releases/latest"
+licenseUrl: "https://github.com/lynns-lab/NeoSimulator/blob/main/LICENSE"
+download: "https://github.com/lynns-lab/NeoSimulator/releases/latest"
 macos: "26.4"
 arch: apple-silicon
 notarized: true
@@ -20,13 +20,13 @@ featured: false
 added: "2026-12-04"
 verified: "2026-12-04"
 sources:
-  - "https://github.com/lynnswap/NeoSimulator"
-  - "https://github.com/lynnswap/NeoSimulator/blob/main/LICENSE"
-  - "https://github.com/lynnswap/NeoSimulator/releases/tag/v0.10.3"
-  - "https://github.com/lynnswap/NeoSimulator/blob/main/Documentation/NeoSimulator.docc/Architecture.md"
+  - "https://github.com/lynns-lab/NeoSimulator"
+  - "https://github.com/lynns-lab/NeoSimulator/blob/main/LICENSE"
+  - "https://github.com/lynns-lab/NeoSimulator/releases/tag/v0.10.3"
+  - "https://github.com/lynns-lab/NeoSimulator/blob/main/Documentation/NeoSimulator.docc/Architecture.md"
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/lynnswap/NeoSimulator/releases/download/v0.10.3/NeoSimulator_0.10.3.dmg
+    source: https://github.com/lynns-lab/NeoSimulator/releases/download/v0.10.3/NeoSimulator_0.10.3.dmg
     credit: NeoSimulator contributors
     license: MIT; upstream app icon, trademarks retained
 icon: ./assets/icon.png

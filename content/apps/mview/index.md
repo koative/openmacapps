@@ -3,6 +3,8 @@ name: "mVIEW"
 summary: "Opens each image in its own window, with thumbnails, per-window zoom and side-by-side comparison."
 category: "Media"
 tags: ["image-viewer", "photos", "raw", "pdf", "gif"]
+alternativeTo:
+  - irfanview
 repository: "https://github.com/starbudweiser/mVIEW"
 website: "https://starbudweiser.github.io/wshowcase/#mVIEW"
 license: "MIT"
@@ -31,7 +33,7 @@ icon: ./assets/icon.png
 
 mVIEW opens an image in its own window, so you can keep several pictures on screen and compare them. Open one file and the arrow keys or the thumbnail bar move through the rest of its folder.
 
-Each window keeps its own zoom, position and rotation. You can duplicate a window, place windows side by side or tile them, and link zoom and position across windows to compare the same detail in two files.
+Each window keeps its own zoom, position and rotation. You can duplicate a window, place windows side by side or tile them, and link zoom and position across windows to compare the same detail in two files. IrfanView, a Windows viewer, also edits and converts pictures, while mVIEW concentrates on looking at them.
 
 - Formats: JPEG, PNG, HEIC, animated GIF, WebP and APNG, TIFF, BMP, ICO, ICNS, JPEG 2000, RAW, multi-page PDF and Sketch previews. AVIF and JPEG XL depend on what macOS supports.
 - A file information panel, printing, and drag and drop.

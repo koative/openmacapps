@@ -3,6 +3,10 @@ name: "Telegram for macOS"
 summary: "Telegram's own Mac client for chats, groups, channels, voice calls, bots and file sharing."
 category: "Internet"
 tags: ["messaging", "chat", "native"]
+alternativeTo:
+  - whatsapp
+  - facebook-messenger
+  - skype
 repository: "https://github.com/TelegramMessenger/telegram-macos"
 website: "https://macos.telegram.org"
 license: "GPL-2.0"
@@ -19,7 +23,7 @@ icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/TelegramMessenger/telegram-macos/master/Telegram-Mac/Assets.xcassets/AppIcon.appiconset/Logo_256.png", "credit": "Telegram", "license": "Telegram name and logo are trademarks of Telegram; not covered by the GPL-2.0 code license"}]
 ---
 
-Telegram for macOS puts your Telegram chats, groups and channels in a Mac window, separate from the cross-platform Telegram Desktop app that this catalog lists on its own. Your messages sync with your phone and other devices. The Mac app works on its own, so the phone does not need to stay online.
+Telegram for macOS puts your Telegram chats, groups and channels in a Mac window, separate from the cross-platform Telegram Desktop app that this catalog lists on its own. Your messages sync with your phone and other devices. The Mac app works on its own, so the phone does not need to stay online. WhatsApp, by contrast, unlinks a Mac once its phone has not opened the app for 14 days.
 
 - Files of any type can be sent, up to 2 GB each.
 - Groups can hold up to 200,000 members.

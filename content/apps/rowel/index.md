@@ -11,6 +11,7 @@ tags:
 alternativeTo:
 - 1password
 - lastpass
+- dashlane
 repository: https://github.com/fwdai/rowel
 website: https://rowel.app
 license: GPL-3.0

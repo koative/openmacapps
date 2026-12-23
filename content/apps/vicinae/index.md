@@ -3,7 +3,10 @@ name: "Vicinae"
 summary: "A keyboard launcher with app and file search, clipboard history, snippets and support for Raycast extensions."
 category: "Productivity"
 tags: ["launcher", "clipboard", "snippets", "extensions", "cross-platform"]
-alternativeTo: ["raycast", "alfred"]
+alternativeTo:
+  - raycast
+  - alfred
+  - spotlight
 repository: "https://github.com/vicinaehq/vicinae"
 website: "https://vicinae.com"
 license: "GPL-3.0"

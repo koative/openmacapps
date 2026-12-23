@@ -9,6 +9,7 @@ tags:
   - keyboard
 alternativeTo:
   - total-commander
+  - finder
 repository: "https://github.com/Toys-D/TotumCommander"
 website: "https://github.com/Toys-D/TotumCommander"
 license: "GPL-3.0"

@@ -3,6 +3,8 @@ name: "iTerm2"
 summary: "A Mac terminal with split panes, search, profiles, and deep shell integration."
 category: "Developer tools"
 tags: ["terminal", "shell", "automation", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/gnachman/iTerm2"
 website: "https://iterm2.com"
 license: "GPL-2.0"
@@ -19,7 +21,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://github.com/gnachman/iT
 icon: "./assets/icon.png"
 ---
 
-You run shells in iTerm2's windows, tabs and split panes, organise them with profiles, and use it in place of the built-in Terminal app. Current releases need macOS 13 or later. iTerm2 is free, licensed under the GNU General Public License version 2.
+You run shells in iTerm2's windows, tabs and split panes, organise them with profiles, and use it in place of the built-in Terminal app. Terminal has tabs and profiles too, but no counterpart to the tmux integration and triggers below. Current releases need macOS 13 or later. iTerm2 is free, licensed under the GNU General Public License version 2.
 
 Many features depend on shell integration. It configures your shell to send special escape codes to iTerm2. With it, iTerm2 knows where each command and prompt starts and which host and directory you are in. It can then mark prompts, keep per-host history, and download files over SCP with a click. Other features include:
 

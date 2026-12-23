@@ -3,6 +3,8 @@ name: "TESSERaCT"
 summary: "Creates and runs macOS, Linux and Windows 11 Arm virtual machines, with a daily catalogue of ARM64 systems to try."
 category: "Developer tools"
 tags: ["virtual-machines", "virtualization", "linux", "menu-bar", "mcp"]
+alternativeTo:
+  - boot-camp
 repository: "https://github.com/starbudweiser/TESSERaCT"
 website: "https://starbudweiser.github.io/wshowcase/#TESSERaCT"
 license: "Apache-2.0"
@@ -21,7 +23,7 @@ assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starb
 icon: ./assets/icon.png
 ---
 
-TESSERaCT creates and runs virtual machines on an Apple silicon Mac. Its main page, Discover, lists ARM64 systems you can try with one button that downloads the image and creates the machine. The list covers BSDs, Linux distributions such as Debian, NixOS, Alpine and Gentoo, and less common systems like Haiku, Redox OS and OpenWrt. It is refreshed from a catalogue on GitHub each day. Each download resumes after an interruption and is checked against the publisher's checksum.
+TESSERaCT creates and runs virtual machines on an Apple silicon Mac. Boot Camp put Windows beside macOS on Intel Macs and needed a restart to switch; here both stay open at once. The main page, Discover, lists ARM64 systems you can try with one button that downloads the image and creates the machine. The list covers BSDs, Linux distributions such as Debian, NixOS, Alpine and Gentoo, and less common systems like Haiku, Redox OS and OpenWrt. It is refreshed from a catalogue on GitHub each day. Each download resumes after an interruption and is checked against the publisher's checksum.
 
 The app is a fork of SwiftVM, and it keeps that app's engine and features:
 

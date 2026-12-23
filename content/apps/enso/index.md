@@ -7,11 +7,11 @@ tags:
   - workspaces
   - coding-agents
   - native
-repository: "https://github.com/amanfromsolan/enso"
-website: "https://github.com/amanfromsolan/enso"
+repository: "https://github.com/enso-hq/enso"
+website: "https://github.com/enso-hq/enso"
 license: "GPL-3.0"
-licenseUrl: "https://github.com/amanfromsolan/enso/blob/main/LICENSE"
-download: "https://github.com/amanfromsolan/enso/releases"
+licenseUrl: "https://github.com/enso-hq/enso/blob/main/LICENSE"
+download: "https://github.com/enso-hq/enso/releases"
 macos: "15"
 notarized: true
 freeDownload: true
@@ -20,12 +20,12 @@ added: "2026-11-06"
 verified: "2026-11-06"
 icon: "./assets/icon.png"
 sources:
-  - "https://github.com/amanfromsolan/enso"
-  - "https://github.com/amanfromsolan/enso/blob/main/LICENSE"
-  - "https://github.com/amanfromsolan/enso/releases"
+  - "https://github.com/enso-hq/enso"
+  - "https://github.com/enso-hq/enso/blob/main/LICENSE"
+  - "https://github.com/enso-hq/enso/releases"
 assets:
   - path: "./assets/icon.png"
-    source: "https://raw.githubusercontent.com/amanfromsolan/enso/main/macos/Enso/Assets.xcassets/AppIcon.appiconset/icon_512x512%402x.png"
+    source: "https://raw.githubusercontent.com/enso-hq/enso/main/macos/Enso/Assets.xcassets/AppIcon.appiconset/icon_512x512%402x.png"
     credit: "Enso contributors; icon design by Shubhang Rajput"
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---

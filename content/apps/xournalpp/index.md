@@ -3,7 +3,10 @@ name: "Xournal++"
 summary: "Takes handwritten notes and drawings with a pen tablet and annotates PDF documents."
 category: "Writing"
 tags: ["handwriting", "pdf", "annotation", "note-taking", "pdf-tools"]
-alternativeTo: ["pdf-xchange-editor", "onenote"]
+alternativeTo:
+  - pdf-xchange-editor
+  - onenote
+  - goodnotes
 repository: "https://github.com/xournalpp/xournalpp"
 website: "https://xournalpp.github.io/"
 license: "GPL-2.0"

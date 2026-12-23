@@ -7,11 +7,14 @@ tags:
   - file-manager
   - disk-usage
   - search
+alternativeTo:
+  - finder
 repository: "https://github.com/cristipufu/strata-files"
 website: "https://stratafiles.app/"
 license: "MIT"
 licenseUrl: "https://github.com/cristipufu/strata-files/blob/main/LICENSE"
 download: "https://github.com/cristipufu/strata-files/releases"
+homebrew: "strata-files"
 macos: "26"
 arch: apple-silicon
 notarized: true
@@ -32,6 +35,6 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Strata Files is a Finder replacement built for keyboard use. It searches your files as you type and accepts plain-English queries, shows folder sizes as soon as a folder opens, and maps disk usage as a treemap. It can show two folders side by side and compare or sync them, and it previews code, Markdown, archives, CSV and SQLite files. It also shows Git status and offers project cleanup. It suits people who manage many files and want speed and insight into what takes up space.
+Strata Files is a Finder replacement built for keyboard use. It searches your files as you type and accepts plain-English queries, shows folder sizes as soon as a folder opens, and maps disk usage as a treemap. Finder shows one folder per window or tab, while Strata Files can put two side by side and compare or sync them. It previews code, Markdown, archives, CSV and SQLite files. It also shows Git status and offers project cleanup. It suits people who manage many files and want speed and insight into what takes up space.
 
 The app requires macOS 26 or later on Apple silicon. The DMG's app is signed and notarized by Apple. It goes online only to check for updates and to reach servers you connect to. Summaries and some Ask Strata requests use Apple Intelligence when it is available, and the README recommends granting Full Disk Access so that searches cover every folder.

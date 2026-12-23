@@ -9,7 +9,10 @@ tags:
   - annotation
   - ocr
   - menu-bar
-alternativeTo: ["cleanshot", "snipaste"]
+alternativeTo:
+  - cleanshot
+  - snipaste
+  - gyazo
 repository: "https://github.com/MMFoundation/OhMyShot"
 website: "https://www.ohmyshot.org/"
 license: "GPL-3.0"

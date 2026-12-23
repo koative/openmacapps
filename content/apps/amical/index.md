@@ -3,7 +3,10 @@ name: "Amical"
 summary: "A local-first AI dictation app that transcribes speech with Whisper and formats the text for the app you are typing in."
 category: "AI"
 tags: ["dictation", "speech-to-text", "voice-typing", "local-ai", "cross-platform"]
-alternativeTo: ["wispr-flow"]
+alternativeTo:
+  - wispr-flow
+  - superwhisper
+  - typeless
 repository: "https://github.com/amicalhq/amical"
 website: "https://amical.ai"
 license: "MIT"

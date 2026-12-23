@@ -3,6 +3,8 @@ name: "Calibre"
 summary: "Keeps an ebook library, edits book metadata, converts between formats and sends books to e-readers."
 category: "Productivity"
 tags: ["ebooks", "library", "conversion", "ebook-reader"]
+alternativeTo:
+  - kindle
 repository: "https://github.com/kovidgoyal/calibre"
 website: "https://calibre-ebook.com/"
 license: "GPL-3.0"
@@ -30,6 +32,6 @@ Calibre keeps your ebooks in one library and turns them into whatever format you
 
 Conversion handles dozens of file types. While converting, it can restyle the text, build a table of contents and clean up punctuation and margins.
 
-The Content server shares your library over the network. Anyone you allow can read books from it in a phone or tablet browser. A plugin browser inside the app installs community plugins in one click.
+The Content server shares your library over the network. Anyone you allow can read books from it in a phone or tablet browser. A plugin browser inside the app installs community plugins in one click. Amazon's Kindle app is tied to its own store, while Calibre manages book files from any source.
 
 Calibre needs macOS 14 Sonoma or later. Older Macs have their own final versions on the download page: 7.26 for macOS 13, 6.29 for Big Sur and Monterey, and earlier releases for older systems. The app is free under the GPL-3.0 license.

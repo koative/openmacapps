@@ -11,6 +11,7 @@ tags:
   - cross-platform
 alternativeTo:
   - screen-studio
+  - descript
 repository: https://github.com/maitrungduc1410/NativeScreen
 website: https://nativescreen.app/
 license: "MIT"

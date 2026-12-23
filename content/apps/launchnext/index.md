@@ -5,6 +5,8 @@ category: "Utilities"
 tags:
   - launcher
   - app-management
+alternativeTo:
+  - launchpad
 repository: https://github.com/RoversX/LaunchNext
 website: https://closex.org/launchnext/
 license: "GPL-3.0"
@@ -12,7 +14,7 @@ licenseUrl: https://github.com/RoversX/LaunchNext/blob/main/LICENSE
 download: https://github.com/RoversX/LaunchNext/releases
 macos: "26"
 arch: both
-notarized: false
+notarized: true
 freeDownload: true
 featured: false
 added: '2026-10-17'

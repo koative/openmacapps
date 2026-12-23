@@ -7,6 +7,9 @@ tags:
   - messaging
   - chat
   - cross-platform
+alternativeTo:
+  - whatsapp
+  - facebook-messenger
 repository: https://github.com/telegramdesktop/tdesktop
 website: https://desktop.telegram.org
 license: GPL-3.0
@@ -37,7 +40,7 @@ Telegram Desktop puts your Telegram account on the Mac. You sign in with the pho
 
 Telegram publishes two Mac apps. This one is the cross-platform client built from the tdesktop repository, the same code that runs on Windows and Linux. The other is a separate macOS-only app, and both sign in to the same account.
 
-Secret chats behave differently from cloud chats. They are end-to-end encrypted and tied to the device where they began, so a secret chat started on your phone never shows up in the desktop app.
+Secret chats behave differently from cloud chats. They are end-to-end encrypted and tied to the device where they began, so a secret chat started on your phone never shows up in the desktop app. WhatsApp encrypts all personal chats end to end; Telegram keeps ordinary ones in its cloud.
 
 Day-to-day tasks follow the desktop layout. The menu button in the top-left corner starts a new group, the "…" button inside a group leads to its administrators, and right-clicking a message lets you report it.
 

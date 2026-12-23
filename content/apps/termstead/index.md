@@ -8,6 +8,7 @@ tags:
   - sftp
 alternativeTo:
   - mobaxterm
+  - microsoft-remote-desktop
 repository: "https://github.com/pkhorenyan/termstead"
 website: "https://github.com/pkhorenyan/termstead"
 license: "GPL-3.0-or-later"

@@ -6,6 +6,9 @@ tags:
   - backup
   - storage
   - automation
+alternativeTo:
+  - backblaze
+  - time-machine
 repository: "https://github.com/loomi-labs/arco"
 website: "https://arco-backup.com"
 license: "FSL-1.1-MIT"
@@ -32,6 +35,6 @@ assets:
     license: "FSL-1.1-MIT; upstream app icon, trademarks retained"
 ---
 
-Arco is a backup app for macOS and Linux that puts a graphical interface on top of Borg Backup. You create a backup profile, set a schedule and choose a destination: a local or external drive, a NAS, an SSH server or ArcoCloud. Backups are incremental and deduplicated, and they are encrypted on your machine before they leave it. Restores work by browsing the backup history and picking files or folders. It suits people who want Borg's engine and their existing Borg repositories without managing Borg by hand.
+Arco is a backup app for macOS and Linux that puts a graphical interface on top of Borg Backup. You create a backup profile, set a schedule and choose a destination: a local or external drive, a NAS, an SSH server or ArcoCloud. Backblaze offers no such choice and keeps everything in its own data centers. Arco backups are incremental and deduplicated, and they are encrypted on your machine before they leave it. Restores work by browsing the backup history and picking files or folders. It suits people who want Borg's engine and their existing Borg repositories without managing Borg by hand.
 
 The macOS installer is a notarized .pkg, and the website describes the app as a universal build for Intel and Apple silicon. The README does not state a supported macOS version; the app bundle declares 10.15 as its minimum. Caveats: the license is source-available under FSL-1.1-MIT, which is not an open-source license. ArcoCloud is an optional paid hosted storage service. The app itself is free to use with your own storage.

@@ -3,6 +3,8 @@ name: "Mooziac"
 summary: "Plays YouTube Music and YouTube videos in a Swift app with synced lyrics, SponsorBlock and a menu bar player."
 category: "Media"
 tags: ["music", "music-player", "youtube", "lyrics", "menu-bar"]
+alternativeTo:
+  - spotify
 repository: "https://github.com/shirkeharsh/mooziac"
 website: "https://mooziac.pages.dev"
 license: "MIT"
@@ -41,6 +43,6 @@ For music there is a small player in the menu bar, synced line-by-line lyrics fr
 
 Playlists, cache and history are kept in a local SQLite database, and the app contains no analytics.
 
-Kaset covers the same YouTube Music ground. Mooziac differs in adding a video player and local file playback.
+Spotify streams its own catalogue, while Mooziac draws on YouTube Music and YouTube. Kaset covers the same YouTube Music ground. Mooziac differs in adding a video player and local file playback.
 
 Mooziac needs macOS 13 or later and ships as one Universal build for Apple silicon and Intel. It is ad-hoc signed and not notarized, so macOS asks you to allow it on first launch. The developer's Homebrew tap installs the same disk image.

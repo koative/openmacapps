@@ -7,6 +7,8 @@ tags:
   - proxy
   - network
   - cross-platform
+alternativeTo:
+  - ngrok
 repository: https://github.com/luckjiawei/frpc-desktop
 website: https://jwinks.com/p/frp/
 license: "MIT"
@@ -32,7 +34,7 @@ assets:
     license: "MIT repository asset; trademarks retained"
 ---
 
-frp lets a machine behind NAT or a firewall expose services through a public frp server, and Frpc-Desktop handles the client side of that setup in a window. You enter the server details, add proxies through forms, pick local ports and start or stop the connection, all without writing `frpc.toml` by hand.
+frp lets a machine behind NAT or a firewall expose services through a public frp server, and Frpc-Desktop handles the client side of that setup in a window. You enter the server details, add proxies through forms, pick local ports and start or stop the connection, all without writing `frpc.toml` by hand. With ngrok, the company runs the public end of the tunnel; here you need an frp server of your own or access to one.
 
 - Proxy types include TCP, UDP, HTTP, STCP and XTCP, and TCP and UDP rules can cover a batch of ports.
 - HTTP proxies support basic authentication and subdomains.

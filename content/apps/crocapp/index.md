@@ -7,6 +7,8 @@ tags:
   - file-sharing
   - encryption
   - privacy
+alternativeTo:
+  - airdrop
 repository: "https://github.com/bakirgdev/CrocApp"
 website: "https://crocapp.dev"
 license: "MIT"
@@ -27,7 +29,7 @@ sources:
   - "https://github.com/schollz/croc"
 ---
 
-CrocApp sends files, folders or a block of text from your Mac to another device anywhere, with no account and no shared network. You pick what to send and the app shows a short code phrase such as apple-house-car, which you say aloud, message or show as a QR code. The other side types the phrase, previews the file list and accepts.
+CrocApp sends files, folders or a block of text from your Mac to another device anywhere, with no account and no shared network. You pick what to send and the app shows a short code phrase such as apple-house-car, which you say aloud, message or show as a QR code. The other side types the phrase, previews the file list and accepts. An AirDrop transfer has to start within about 10 meters; a code phrase has no such limit.
 
 It is a graphical front end for croc, the command-line transfer tool by Zack Scholl. CrocApp embeds croc's Go library instead of calling the binary, so the other device can run either CrocApp or the plain croc command.
 

@@ -8,6 +8,7 @@ tags:
   - search
 alternativeTo:
   - photo-mechanic
+  - adobe-bridge
 repository: "https://github.com/cristibaluta/Imagin-Raw"
 website: "https://github.com/cristibaluta/Imagin-Raw"
 license: "MIT"

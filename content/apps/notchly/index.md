@@ -6,6 +6,8 @@ tags:
   - notch
   - media-controls
   - notifications
+alternativeTo:
+  - alcove
 repository: https://github.com/Notchly/Notchly
 website: https://notchly.xyz/
 license: "MIT"
@@ -43,6 +45,6 @@ What it shows:
 
 With more than one monitor you choose how it behaves on the primary display. Settings also cover launch at login, a lock sound and how long the music preview stays up.
 
-If you work with Codex, Notchly can show an alert in the notch when a session needs your approval or has finished a task. You switch this on under Settings → Codex, choose whether each kind of alert plays a sound, and restart Codex so its local Stop hook can report finished tasks. Controlling Spotify or Apple Music from the notch may prompt macOS to ask for Automation permission.
+Alcove covers more ground, with HUDs and lock screen widgets, but it is closed source. If you work with Codex, Notchly can show an alert in the notch when a session needs your approval or has finished a task. You switch this on under Settings → Codex, choose whether each kind of alert plays a sound, and restart Codex so its local Stop hook can report finished tasks. Controlling Spotify or Apple Music from the notch may prompt macOS to ask for Automation permission.
 
 The project says it collects no personal data. It needs macOS 14.6 or later and ships one DMG that runs on both Apple silicon and Intel Macs. The 1.2.2 build is signed with a Developer ID and notarized by Apple, and Sparkle handles updates.

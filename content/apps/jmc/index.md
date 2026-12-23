@@ -6,6 +6,9 @@ tags:
   - music-player
   - media-library
   - music
+alternativeTo:
+  - itunes
+  - apple-music
 repository: "https://github.com/jcm93/jmc"
 website: "https://github.com/jcm93/jmc"
 license: "GPL-3.0"

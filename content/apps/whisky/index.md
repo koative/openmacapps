@@ -3,7 +3,9 @@ name: "Whisky"
 summary: "A SwiftUI front end for Wine that creates bottles and runs Windows apps and games on Apple silicon Macs."
 category: "Games"
 tags: ["gaming", "emulation", "native"]
-alternativeTo: ["crossover"]
+alternativeTo:
+  - crossover
+  - boot-camp
 repository: "https://github.com/frankea/Whisky"
 website: "https://frankea.github.io/Whisky/"
 license: "GPL-3.0"

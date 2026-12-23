@@ -10,6 +10,8 @@ tags:
 alternativeTo:
   - lightroom
   - acdsee
+  - google-photos
+  - adobe-bridge
 repository: https://invent.kde.org/graphics/digikam
 website: https://www.digikam.org/
 license: GPL-2.0-or-later

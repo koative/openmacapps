@@ -8,6 +8,8 @@ tags:
   - cross-platform
 alternativeTo:
   - cursor
+  - github-copilot
+  - windsurf
 repository: "https://github.com/LeulAria/volt"
 website: "https://getvolt.dev"
 license: "MIT"

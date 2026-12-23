@@ -3,7 +3,10 @@ name: "SiYuan"
 summary: "Keeps notes as blocks you can reference, embed and query, stored in a workspace folder on your Mac."
 category: "Writing"
 tags: ["notes", "markdown", "knowledge-base", "note-taking"]
-alternativeTo: ["notion", "obsidian"]
+alternativeTo:
+  - notion
+  - obsidian
+  - roam-research
 repository: "https://github.com/siyuan-note/siyuan"
 website: "https://b3log.org/siyuan/en/"
 license: "AGPL-3.0"

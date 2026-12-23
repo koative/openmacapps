@@ -3,6 +3,8 @@ name: "Alacritty"
 summary: "Runs your shell in a GPU-accelerated terminal configured through a TOML file."
 category: "Developer tools"
 tags: ["terminal", "shell", "cross-platform", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/alacritty/alacritty"
 website: "https://alacritty.org"
 license: "Apache-2.0"
@@ -20,7 +22,7 @@ icon: "./assets/icon.png"
 
 Alacritty runs your shell and command-line programs in a terminal window drawn with OpenGL. It starts with usable defaults and reads its settings from an `alacritty.toml` file that you create yourself, for example in `~/.config/alacritty/`. The full option list is in `man 5 alacritty` and on the website.
 
-Tabs, splits and a settings window are left out on purpose. The project leaves them to a window manager or a multiplexer such as tmux. What it adds on top of plain terminal emulation is keyboard-centred:
+Tabs, splits and a settings window are left out on purpose. The project leaves them to a window manager or a multiplexer such as tmux. Apple's Terminal has both tabs and a settings window, so Alacritty is the barer of the two. What it adds on top of plain terminal emulation is keyboard-centred:
 
 - Vi mode, opened with Control-Shift-Space, moves through the scrollback with vi keys and selects and copies text.
 - Search finds text in the scrollback with Command-F and Command-B on macOS.

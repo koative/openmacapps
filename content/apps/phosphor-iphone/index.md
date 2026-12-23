@@ -7,6 +7,10 @@ tags:
   - iphone
   - backup
   - file-transfer
+alternativeTo:
+  - itunes
+  - imazing
+  - 3utools
 repository: "https://github.com/momenbasel/Phosphor"
 website: "https://momenbasel.github.io/Phosphor/"
 license: "MIT"
@@ -30,6 +34,6 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Phosphor is a manager for iPhone, iPad and iPod touch. It creates local backups without iCloud, browses and extracts backup contents, and exports iMessage and SMS conversations to CSV, HTML, text or JSON. It also exports contacts and calendars, browses files on the device, drags files in and out, installs and removes IPA apps, and shows syslog and crash reports. It is for people who want their device data on a Mac without iCloud or a paid tool.
+Phosphor is a manager for iPhone, iPad and iPod touch. It creates local backups without iCloud, browses and extracts backup contents, and exports iMessage and SMS conversations to CSV, HTML, text or JSON. It also exports contacts and calendars, browses files on the device, drags files in and out, installs and removes IPA apps, and shows syslog and crash reports. iTunes used to make these backups and the Finder does now; Phosphor also opens a backup and exports single messages, photos or files from it. It is for people who want their device data on a Mac without iCloud or a paid tool.
 
 Requires macOS 14.0 or later and pymobiledevice3, installed with pipx; libimobiledevice is an optional fallback. The README says it supports iOS 17 to 26. The README does not say whether the build is notarized. Encrypted backups open with their password, which can optionally be saved in the Keychain.

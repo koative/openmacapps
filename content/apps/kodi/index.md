@@ -3,7 +3,10 @@ name: "Kodi"
 summary: "A media center that builds a library from your media and plays nearly all audio and video formats, including over the network."
 category: "Media"
 tags: ["video", "music", "media-center", "cross-platform", "video-player"]
-alternativeTo: ["plex", "infuse"]
+alternativeTo:
+  - plex
+  - infuse
+  - windows-media-player
 repository: "https://github.com/xbmc/xbmc"
 website: "https://kodi.tv"
 license: "GPL-2.0-or-later"

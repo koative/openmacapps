@@ -6,6 +6,8 @@ tags:
   - 3d-modeling
   - 3d
   - cross-platform
+alternativeTo:
+  - zbrush
 repository: "https://github.com/islandmed/SculptForge"
 website: "https://sculptforge.app"
 license: "GPL-3.0-or-later"

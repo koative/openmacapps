@@ -3,6 +3,10 @@ name: "OpenScreens"
 summary: "Connects to other Macs over Apple's Screen Sharing, to Windows over Remote Desktop and to Linux over VNC."
 category: "Utilities"
 tags: ["remote-desktop", "screen-sharing", "vnc", "ssh", "sftp"]
+alternativeTo:
+  - splashtop
+  - chrome-remote-desktop
+  - microsoft-remote-desktop
 repository: "https://github.com/burakgon/OpenScreens"
 website: "https://github.com/burakgon/OpenScreens"
 license: "MIT"
@@ -40,4 +44,4 @@ Saved computers sit in a library with groups, tags and search, synced through iC
 
 Remote Desktop sessions have limits for now. They carry no sound, no second display and no files, and cannot pass through a Remote Desktop Gateway. A connection to a Mac always lands in the session that Mac offers, with no choice between its login window and a user's session.
 
-Apple's Screen Sharing app does the Mac-to-Mac part too, but it has no iPhone or iPad version and does not reach Windows. OpenScreens also builds for iPhone and iPad from the same source. The Mac app needs macOS 26 or later and comes as a Universal build, signed and notarized. Its interface is in English and Simplified Chinese.
+Apple's Screen Sharing app does the Mac-to-Mac part too, but it has no iPhone or iPad version and does not reach Windows. Microsoft Remote Desktop, now called Windows App, opens Windows machines only. OpenScreens also builds for iPhone and iPad from the same source. The Mac app needs macOS 26 or later and comes as a Universal build, signed and notarized. Its interface is in English and Simplified Chinese.

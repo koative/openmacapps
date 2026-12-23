@@ -3,7 +3,12 @@ name: "Shotcut"
 summary: "Edits video on a multitrack timeline that mixes formats, resolutions and frame rates without importing clips first."
 category: "Media"
 tags: ["video", "video-editor", "timeline"]
-alternativeTo: ["final-cut-pro", "adobe-premiere-pro", "davinci-resolve", "capcut"]
+alternativeTo:
+  - final-cut-pro
+  - adobe-premiere-pro
+  - davinci-resolve
+  - capcut
+  - imovie
 repository: "https://github.com/mltframework/shotcut"
 website: "https://shotcut.org/"
 license: "GPL-3.0"

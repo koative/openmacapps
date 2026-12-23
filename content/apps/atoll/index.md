@@ -8,6 +8,7 @@ tags:
   - widgets
 alternativeTo:
   - notchnook
+  - alcove
 repository: https://github.com/Ebullioscopic/Atoll
 website: https://getatoll.app
 license: GPL-3.0

@@ -6,6 +6,8 @@ tags:
   - launcher
   - app-launching
   - keyboard-shortcuts
+alternativeTo:
+  - launchpad
 repository: https://github.com/Ryan-the-hito/Raspberry
 website: https://github.com/Ryan-the-hito/Raspberry
 license: "GPL-3.0"

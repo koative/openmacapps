@@ -14,6 +14,7 @@ website: "https://betterwispr.com"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/opennookorg/betterwispr/blob/main/LICENSE"
 download: "https://github.com/opennookorg/betterwispr/releases"
+homebrew: "betterwispr"
 macos: "14"
 arch: both
 notarized: true

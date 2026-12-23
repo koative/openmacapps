@@ -11,6 +11,8 @@ tags:
   - cross-platform
 alternativeTo:
   - todoist
+  - ticktick
+  - things-3
 repository: https://github.com/dongdongbh/Mindwtr
 website: https://mindwtr.app
 license: "AGPL-3.0"

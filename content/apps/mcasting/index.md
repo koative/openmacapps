@@ -3,6 +3,8 @@ name: "mCASTING"
 summary: "Casts AI voices for the characters of a game, video or voice-over, in the languages you choose, with a local library and MCP."
 category: "AI"
 tags: ["text-to-speech", "voice", "voice-cloning", "multilingual", "mcp", "local-ai", "game-development"]
+alternativeTo:
+  - elevenlabs
 repository: "https://github.com/starbudweiser/mCASTING"
 website: "https://starbudweiser.github.io/wshowcase/#mCASTING"
 license: "MIT"
@@ -21,7 +23,7 @@ assets: [{"path": "./assets/screenshot.png", "source": "https://github.com/starb
 icon: ./assets/icon.png
 ---
 
-mCASTING is a casting tool for AI voices. A project, such as a game, a video or a voice-over, is a list of characters, each with a role and a few sample lines, in one or two languages chosen for the project. You listen to voices from the library, compare them side by side and pick one for each character. You can also set a delivery per character, such as tired, joyful or angry.
+mCASTING is a casting tool for AI voices. ElevenLabs generates speech on its own servers; mCASTING runs open voice models on the Mac and treats an ElevenLabs account as an optional extra source. A project, such as a game, a video or a voice-over, is a list of characters, each with a role and a few sample lines, in one or two languages chosen for the project. You listen to voices from the library, compare them side by side and pick one for each character. You can also set a delivery per character, such as tired, joyful or angry.
 
 - The library holds about 600 voice recipes made with Qwen3-TTS VoiceDesign: men, women, children, animals and creatures. Their samples are computed on the Mac in the project's languages, among the 10 languages of the voice designer (English, French, German, Spanish, Italian, Portuguese, Russian, Chinese, Japanese and Korean). A language already computed is reused by other projects. You can filter the library by gender, age, tone and language.
 - Any voice can be heard in another language supported by an installed model, up to 23 with Chatterbox Multilingual or OmniVoice: the voice's sample is cloned to keep its timbre, and the app notes that a slight accent may remain.

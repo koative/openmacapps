@@ -3,7 +3,10 @@ name: "UTM"
 summary: "Runs virtual machines and emulates other systems through a Mac desktop interface."
 category: "Developer tools"
 tags: ["virtualization", "emulation", "virtual-machines"]
-alternativeTo: ["parallels-desktop", "vmware-fusion"]
+alternativeTo:
+  - parallels-desktop
+  - vmware-fusion
+  - boot-camp
 repository: "https://github.com/utmapp/UTM"
 website: "https://getutm.app"
 license: "Apache-2.0"

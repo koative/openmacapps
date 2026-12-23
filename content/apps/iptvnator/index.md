@@ -7,6 +7,8 @@ tags:
   - streaming
   - cross-platform
   - video-player
+alternativeTo:
+  - tivimate
 repository: https://github.com/4gray/iptvnator
 website: https://4gray.github.io/iptvnator/
 license: "MIT"
@@ -55,6 +57,6 @@ assets:
     license: MIT
 ---
 
-IPTVnator plays IPTV sources that you bring yourself: M3U or M3U8 playlists from a file or URL, plus Xtream Codes and Stalker portal accounts. Channels are grouped and searchable, an XMLTV guide shows what is airing, and favourites and watch history are kept across playlists. Movies and series from portals get detail pages with resume positions and an optional download manager.
+IPTVnator plays IPTV sources that you bring yourself: M3U or M3U8 playlists from a file or URL, plus Xtream Codes and Stalker portal accounts. Channels are grouped and searchable, an XMLTV guide shows what is airing, and favourites and watch history are kept across playlists. TiviMate plays the same kinds of source but is designed for Android TV and a remote control; IPTVnator is a desktop app. Movies and series from portals get detail pages with resume positions and an optional download manager.
 
 The project is a player only and supplies no channels or subscriptions; it warns that sites selling "IPTVnator" content are not affiliated with it. Streams play in a built-in HTML5 player or can be handed to mpv, VLC or IINA on macOS. Builds for macOS, Windows and Linux are published on GitHub.

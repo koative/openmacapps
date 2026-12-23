@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - 1password
   - lastpass
+  - dashlane
 repository: https://github.com/padloc/padloc
 website: https://padloc.app
 license: AGPL-3.0

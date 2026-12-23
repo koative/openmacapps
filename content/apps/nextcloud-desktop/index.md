@@ -9,6 +9,9 @@ tags:
   - cross-platform
 alternativeTo:
   - dropbox
+  - google-drive
+  - icloud-drive
+  - onedrive
 repository: https://github.com/nextcloud/desktop
 website: https://nextcloud.com
 license: "GPL-2.0-or-later"

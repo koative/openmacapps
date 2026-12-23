@@ -7,6 +7,8 @@ tags:
   - reading
   - epub
   - sync
+alternativeTo:
+  - kindle
 repository: "https://github.com/qyangcv/Rede"
 website: "https://github.com/qyangcv/Rede"
 license: "MIT"
@@ -41,6 +43,8 @@ The reader lets you change the font, line spacing, paragraph spacing and margins
 - Batch management of the library, with categories and a metadata view for each book.
 - Optional conversion of Traditional Chinese text to Simplified while you read.
 - Sync of books, categories, reading position and annotations through your private iCloud database. There is no account of its own.
+
+Amazon's Kindle app shows books bought from Amazon. Rede only opens files you import.
 
 Some things are out of scope. Rede does not open PDFs, DRM-protected books, fixed-layout books or comics, and it has no vertical text, WebDAV, OPDS or Calibre support. Traditional Chinese support is limited.
 

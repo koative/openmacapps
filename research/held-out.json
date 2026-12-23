@@ -593,5 +593,100 @@
     "repository": "https://github.com/Miri-Labs/MoMo-Agent",
     "date": "2026-12-04",
     "reason": "The Mac app is only a hub for iPhone and Watch apps users must build themselves."
+  },
+  {
+    "repository": "https://github.com/CopilotKit/OpenBot",
+    "date": "2026-12-23",
+    "reason": "Needs Docker and a separately licensed CopilotKit component with an account; the server does not start without it."
+  },
+  {
+    "repository": "https://github.com/madarco/agentbox",
+    "date": "2026-12-23",
+    "reason": "The menu bar app's source is private; only the command-line tool is open."
+  },
+  {
+    "repository": "https://github.com/ParetoSecurity/passlet",
+    "date": "2026-12-23",
+    "reason": "Set up and run from Terminal; the bundle holds only the command and a Touch ID helper."
+  },
+  {
+    "repository": "https://github.com/myhomegames/myhomegames-server",
+    "date": "2026-12-23",
+    "reason": "Background server with a browser page, no app window."
+  },
+  {
+    "repository": "https://github.com/donutbrowser/donutbrowser",
+    "date": "2026-12-23",
+    "reason": "Every profile runs in Wayfern, a proprietary Chromium build with its own terms."
+  },
+  {
+    "repository": "https://github.com/SinhyeokKang/doan-design",
+    "date": "2026-12-23",
+    "reason": "The source is not public; the repository holds only releases and the website."
+  },
+  {
+    "repository": "https://github.com/gemglobalventures/voxcarrel",
+    "date": "2026-12-23",
+    "reason": "The official build includes additions that are not in the repository."
+  },
+  {
+    "repository": "https://github.com/xyzizm/spotroute-core",
+    "date": "2026-12-23",
+    "reason": "The official build adds a closed-source module with paid features."
+  },
+  {
+    "repository": "https://github.com/tomyiyi/agy-switch",
+    "date": "2026-12-23",
+    "reason": "Rotates pooled Google accounts to stretch quotas and avoid risk checks."
+  },
+  {
+    "repository": "https://github.com/shadps4-emu/shadPS4",
+    "date": "2026-12-23",
+    "reason": "Emulator core started from Terminal; its window is a separate project, shadps4-emu/shadps4-qtlauncher."
+  },
+  {
+    "repository": "https://github.com/Wodiom/Spyglass",
+    "date": "2026-12-23",
+    "reason": "No preview appears without a paid license key."
+  },
+  {
+    "repository": "https://github.com/smresponsibilities/diypets",
+    "date": "2026-12-23",
+    "reason": "The Mac build is loose binaries without an app bundle, and it bundles third-party characters."
+  },
+  {
+    "repository": "https://github.com/devot-notes/devot",
+    "date": "2026-12-23",
+    "reason": "The signed app turns read-only after a 30-day trial without a license key."
+  },
+  {
+    "repository": "https://github.com/leecdiang/Apple-Health-Pro",
+    "date": "2026-12-23",
+    "reason": "Custom MITNC-1.0 license, not on the reviewed list."
+  },
+  {
+    "repository": "https://github.com/Genesius001/touchbar-layers",
+    "date": "2026-12-23",
+    "reason": "Not usable as downloaded: needs Node.js and an install script that adds background agents."
+  },
+  {
+    "repository": "https://github.com/botikadar/claude-usage-widget",
+    "date": "2026-12-23",
+    "reason": "Its main job needs a paid Claude plan."
+  },
+  {
+    "repository": "https://github.com/btcmigrationkit/btc-migration-kit",
+    "date": "2026-12-23",
+    "reason": "Ad-hoc signed, two weeks old, handles Bitcoin wallet keys, and cites a BIP that is not in bitcoin/bips."
+  },
+  {
+    "repository": "https://github.com/getLiveBridge/LiveBridge",
+    "date": "2026-12-23",
+    "reason": "Its main job needs a paid ChatGPT plan and Claude Code."
+  },
+  {
+    "repository": "https://github.com/osmates/osmates",
+    "date": "2026-12-23",
+    "reason": "Official builds add a private closed package with its own EULA."
   }
 ]

@@ -3,12 +3,15 @@ name: Pencil
 summary: A desktop tool for GUI mockups and diagrams, with built-in shape collections and export to PNG, PDF and HTML.
 category: Design
 tags:
-- prototyping
-- diagrams
-- cross-platform
+  - prototyping
+  - diagrams
+  - cross-platform
 alternativeTo:
-- figma
-- visio
+  - figma
+  - visio
+  - adobe-xd
+  - sketch
+  - lucidchart
 repository: https://github.com/evolus/pencil
 website: https://pencil.evolus.vn/
 license: GPL-2.0

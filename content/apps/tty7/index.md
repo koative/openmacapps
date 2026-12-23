@@ -3,6 +3,8 @@ name: "tty7"
 summary: "A GPU-rendered terminal whose shells keep running after the app quits, with agent and SSH tools."
 category: "Developer tools"
 tags: ["terminal", "ssh", "persistence", "agents", "cross-platform", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/l0ng-ai/tty7"
 website: "https://tty7.io"
 license: "Apache-2.0"
@@ -21,7 +23,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-Quit tty7 and the shells you started keep running, because a background server owns the shells and panes, not the window. After a reboot, the layout, the screen contents and supported agent conversations come back, with no tmux involved.
+Quit tty7 and the shells you started keep running, because a background server owns the shells and panes, not the window. Quitting Apple's Terminal ends them. After a reboot, the layout, the screen contents and supported agent conversations come back, with no tmux involved.
 
 - Tabs and splits, with Command-P opening Search Everywhere for actions, open tabs, hosts and past agent sessions.
 - Editor-style input in every pane: history-based suggestions, tab completion with explanations, highlighted syntax, multi-line editing and Control-R fuzzy history search, with no plugin to install.

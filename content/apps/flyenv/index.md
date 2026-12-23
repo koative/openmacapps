@@ -7,6 +7,8 @@ tags:
   - database
   - web
   - cross-platform
+alternativeTo:
+  - laravel-herd
 repository: https://github.com/xpf0000/FlyEnv
 website: https://flyenv.com
 license: "BSD-3-Clause"

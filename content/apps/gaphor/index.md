@@ -6,7 +6,9 @@ tags:
   - diagrams
   - modeling
   - cross-platform
-alternativeTo: ["visio"]
+alternativeTo:
+  - visio
+  - lucidchart
 repository: https://github.com/gaphor/gaphor
 website: https://gaphor.org
 license: "Apache-2.0"

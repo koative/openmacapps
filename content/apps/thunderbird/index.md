@@ -3,7 +3,9 @@ name: "Thunderbird"
 summary: "Reads several email accounts in one desktop program, with a calendar and an address book beside your mail."
 category: "Internet"
 tags: ["email", "calendar", "contacts"]
-alternativeTo: ["microsoft-outlook"]
+alternativeTo:
+  - microsoft-outlook
+  - apple-mail
 repository: "https://github.com/thunderbird/thunderbird-desktop"
 website: "https://www.thunderbird.net"
 license: "MPL-2.0"

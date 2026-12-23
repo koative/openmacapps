@@ -9,7 +9,11 @@ tags:
 - pomodoro
 - cross-platform
 alternativeTo:
-- todoist
+  - todoist
+  - toggl
+  - clockify
+  - ticktick
+  - things-3
 repository: https://github.com/super-productivity/super-productivity
 website: https://super-productivity.com
 license: MIT

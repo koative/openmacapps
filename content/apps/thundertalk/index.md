@@ -13,6 +13,8 @@ tags:
   - mcp
 alternativeTo:
   - wispr-flow
+  - elevenlabs
+  - macwhisper
 repository: "https://github.com/realAllenSong/ThunderTalk"
 website: "https://thundertalk.entropinia.com/"
 license: "AGPL-3.0"

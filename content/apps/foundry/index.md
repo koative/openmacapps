@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - raycast
   - alfred
+  - spotlight
 repository: "https://github.com/hridaya423/foundry"
 website: "https://foundry.hridya.tech"
 license: "MIT"

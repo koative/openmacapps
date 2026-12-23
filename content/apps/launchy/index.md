@@ -7,6 +7,8 @@ tags:
   - app-launching
   - keyboard-shortcuts
   - customization
+alternativeTo:
+  - launchpad
 repository: https://github.com/Punshnut/macos-launchy
 website: https://feuerbacher.me/projects/launchy
 license: AGPL-3.0
@@ -36,7 +38,7 @@ assets:
     license: AGPL-3.0 repository asset; Launchy name and logo retained by the project
 ---
 
-Launchy Launchpad opens a grid of your apps with a global shortcut, Command-Shift-Space by default, either full screen or as a smaller floating palette called Floaty mode. Another shortcut flips between the two without losing the layout, and a hot corner works for mouse-only use.
+Launchy Launchpad opens a grid of your apps with a global shortcut, Command-Shift-Space by default, either full screen or as a smaller floating palette called Floaty mode. Apple's Launchpad, gone since macOS 26, had no small version like this. Another shortcut flips between the two without losing the layout, and a hot corner works for mouse-only use.
 
 It scans /Applications, /System/Applications and, if you want, ~/Applications, caches the icons and fills pages of up to 7 by 5 apps. Typing filters the grid at once. Search matches anywhere in an app's name or bundle ID, ignores case and accents, and accepts the English name or the one in your system language. Return opens the top match.
 

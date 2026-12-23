@@ -8,6 +8,8 @@ tags:
   - streaming
 alternativeTo:
   - winamp
+  - windows-media-player
+  - roon
 repository: "https://github.com/ad-repo/nullplayer"
 website: "https://nullplayer.fyi"
 license: "GPL-3.0-only"

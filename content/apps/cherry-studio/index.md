@@ -3,7 +3,9 @@ name: "Cherry Studio"
 summary: "A desktop AI client for organizing conversations across multiple model providers."
 category: "AI"
 tags: ["ai-client", "chat", "model-providers"]
-alternativeTo: ["chatgpt"]
+alternativeTo:
+  - chatgpt
+  - perplexity
 repository: "https://github.com/CherryHQ/cherry-studio"
 website: "https://cherryai.com"
 license: "AGPL-3.0"

@@ -7,7 +7,9 @@ tags:
   - diagrams
   - flowcharts
   - offline
-alternativeTo: ["visio"]
+alternativeTo:
+  - visio
+  - lucidchart
 repository: https://github.com/jgraph/drawio-desktop
 website: https://www.drawio.com/
 license: GPL-3.0

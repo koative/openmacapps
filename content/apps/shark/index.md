@@ -8,7 +8,10 @@ tags:
   - files
   - terminal
   - previews
-alternativeTo: ["directory-opus", "total-commander"]
+alternativeTo:
+  - directory-opus
+  - total-commander
+  - finder
 repository: "https://github.com/andronasef/shark"
 website: "https://shark.andronasef.com"
 license: "Apache-2.0"

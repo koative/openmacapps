@@ -3,7 +3,13 @@ name: "Zed"
 summary: "Edits code with language servers, Git, a debugger, real-time collaboration and an optional AI agent."
 category: "Developer tools"
 tags: ["code-editor", "collaboration", "development"]
-alternativeTo: ["sublime-text", "visual-studio-code", "ultraedit", "cursor"]
+alternativeTo:
+  - sublime-text
+  - visual-studio-code
+  - ultraedit
+  - cursor
+  - github-copilot
+  - windsurf
 repository: "https://github.com/zed-industries/zed"
 website: "https://zed.dev"
 license: "GPL-3.0-or-later AND Apache-2.0"

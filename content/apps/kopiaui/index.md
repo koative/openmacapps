@@ -9,6 +9,9 @@ tags:
   - s3
   - sftp
   - cross-platform
+alternativeTo:
+  - backblaze
+  - time-machine
 repository: https://github.com/kopia/kopia
 website: https://kopia.io
 license: "Apache-2.0"
@@ -35,4 +38,4 @@ assets:
 
 Kopia backs up chosen files and folders as snapshots rather than imaging the whole disk. Data is split into chunks, deduplicated, compressed and encrypted on your Mac before it leaves, so the storage provider only sees encrypted blobs. Repositories can live on Amazon S3 or compatible services, Azure, Backblaze B2, Google Cloud Storage, WebDAV or SFTP servers, a local or network drive, or a Kopia repository server, and several machines can share one repository.
 
-KopiaUI is the graphical app: it creates or connects to repositories, sets snapshot policies and schedules, and browses or restores earlier snapshots. You provide and pay for the storage yourself. The macOS build comes as a DMG or ZIP for Apple silicon and Intel, and the `kopia` command-line tool is available separately for scripting.
+KopiaUI is the graphical app: it creates or connects to repositories, sets snapshot policies and schedules, and browses or restores earlier snapshots. You provide and pay for the storage yourself, whereas Backblaze ties its backup app to its own data centers. The macOS build comes as a DMG or ZIP for Apple silicon and Intel, and the `kopia` command-line tool is available separately for scripting.

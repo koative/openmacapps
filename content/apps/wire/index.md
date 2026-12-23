@@ -7,6 +7,11 @@ tags:
   - encrypted-chat
   - collaboration
   - cross-platform
+alternativeTo:
+  - whatsapp
+  - facebook-messenger
+  - skype
+  - google-meet
 repository: https://github.com/wireapp/wire-desktop
 website: https://wire.com
 license: "GPL-3.0-or-later"
@@ -35,7 +40,7 @@ assets:
     license: "Wire trademark and logo of Wire Swiss GmbH; the project grants no trademark license; shown unmodified only to identify the app"
 ---
 
-Wire carries your end-to-end encrypted chats, voice and video calls and shared files, and this app brings those conversations into a Mac window. It is an Electron wrapper around Wire's web app, and you sign in with a Wire account. Personal accounts cover private use, and the free team plan takes up to five people. Paid plans add larger video conferences, single sign-on and admin controls.
+Wire carries your end-to-end encrypted chats, voice and video calls and shared files, and this app brings those conversations into a Mac window. It is an Electron wrapper around Wire's web app, and you sign in with a Wire account. WhatsApp instead links its Mac app to an account on a phone. Personal accounts cover private use, and the free team plan takes up to five people. Paid plans add larger video conferences, single sign-on and admin controls.
 
 - You can create groups, search conversations, add reactions, draw sketches and send recorded audio or video messages.
 - A timer on a message deletes it from the conversation when it runs out, in one-to-one and group chats, and works for texts, pictures, documents and pings.

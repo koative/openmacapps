@@ -10,7 +10,9 @@ tags:
   - subtitles
   - yt-dlp
   - cross-platform
-alternativeTo: ["potplayer"]
+alternativeTo:
+  - potplayer
+  - quicktime-player
 repository: "https://github.com/risenxxx/frame-player"
 website: "https://frameplayer.app"
 license: "GPL-3.0"

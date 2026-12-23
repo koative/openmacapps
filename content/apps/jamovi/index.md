@@ -3,6 +3,8 @@ name: "jamovi"
 summary: "Analyzes data in a statistical spreadsheet with an approachable graphical interface."
 category: "Education"
 tags: ["statistics", "research", "data-analysis"]
+alternativeTo:
+  - spss
 repository: "https://github.com/jamovi/jamovi"
 website: "https://www.jamovi.org/"
 license: "AGPL-3.0"

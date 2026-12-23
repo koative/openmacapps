@@ -3,6 +3,8 @@ name: "MuseScore Studio"
 summary: "Compose, arrange, and print sheet music with a dedicated notation editor."
 category: "Media"
 tags: ["music", "notation", "composition"]
+alternativeTo:
+  - guitar-pro
 repository: "https://github.com/musescore/MuseScore"
 website: "https://musescore.org/"
 license: "GPL-3.0-only"
@@ -28,6 +30,8 @@ Note entry is built to be quick, and a connected MIDI keyboard can enter notes t
 - A built-in synthesizer plays the score, with a mixer for each instrument and support for SoundFonts.
 - VST instruments and effects already installed on the Mac show up in the mixer.
 - Muse Sounds libraries install through the separate Muse Hub app, which lives in the menu bar.
+
+Guitar Pro is a tablature editor first. MuseScore Studio starts from standard notation, adds tablature staves for fretted instruments, and opens Guitar Pro files from `.gp3` to `.gp`.
 
 The Mac download page offers two versions: one bundled with Muse Hub, which needs macOS 12 or higher, and MuseScore Studio on its own. Finished scores can be uploaded to musescore.com or shared on Audio.com from inside the app, though nothing requires it.
 

@@ -3,6 +3,8 @@ name: "JASP"
 summary: "Runs statistical analyses through a graphical interface with tables and plots that update as you work."
 category: "Education"
 tags: ["statistics", "research", "data-analysis"]
+alternativeTo:
+  - spss
 repository: "https://github.com/jasp-stats/jasp-desktop"
 website: "https://jasp-stats.org/"
 license: "AGPL-3.0"

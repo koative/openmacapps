@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - 1password
   - lastpass
+  - dashlane
 repository: https://github.com/ProtonMail/WebClients
 website: https://proton.me/pass
 license: "GPL-3.0"

@@ -3,6 +3,8 @@ name: "Upscayl"
 summary: "Enlarges low-resolution images with AI upscaling models that run on your own GPU."
 category: "AI"
 tags: ["image-upscaling", "images", "local-ai"]
+alternativeTo:
+  - topaz-gigapixel
 repository: "https://github.com/upscayl/upscayl"
 website: "https://upscayl.org"
 license: "AGPL-3.0"
@@ -27,4 +29,4 @@ Upscayl needs a Vulkan-compatible GPU, and the README warns that many integrated
 
 The desktop app and its backend are under the GNU AGPL 3.0 and free to download. Upscayl Cloud is a separate web service from the same team with its own pricing, and a Mac App Store version is sold as well.
 
-Upscaling guesses at detail, so it helps with small or blocky images. It cannot fix a photo that is out of focus or badly blurred.
+Upscaling guesses at detail, so it helps with small or blocky images. It cannot fix a photo that is out of focus or badly blurred. Topaz Gigapixel, a closed-source upscaler, can also run as a plug-in inside other photo software; Upscayl is a standalone app.

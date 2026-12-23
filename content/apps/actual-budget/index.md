@@ -8,6 +8,9 @@ tags:
   - local-first
   - self-hosted
   - cross-platform
+alternativeTo:
+  - quicken
+  - ynab
 repository: https://github.com/actualbudget/actual
 website: https://actualbudget.org
 license: "MIT"
@@ -32,6 +35,6 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Actual is a budgeting app built around envelope budgeting: every dollar of income is assigned to a category, and you track spending against those amounts month by month. It handles multiple accounts, imported bank files, scheduled transactions, rules that categorize transactions automatically, and reports on spending and net worth.
+Actual is a budgeting app built around envelope budgeting: every dollar of income is assigned to a category, and you track spending against those amounts month by month. It handles multiple accounts, imported bank files, scheduled transactions, rules that categorize transactions automatically, and reports on spending and net worth. YNAB budgets by the same envelope idea but keeps your data in its online service, while Actual stores the budget file on your Mac.
 
 The desktop app keeps your budget on your Mac and works on its own. Syncing between devices or using it from a browser needs the separate Actual sync server, which you can host yourself or rent from third-party hosts such as PikaPods. The project is community-run, and the Mac download comes in Apple silicon and Intel builds.

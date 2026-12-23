@@ -10,6 +10,7 @@ tags:
 alternativeTo:
   - google-chrome
   - arc
+  - safari
 repository: "https://github.com/driceroland/Search"
 website: "https://searchbrowser.app"
 license: "MIT"

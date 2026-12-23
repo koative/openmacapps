@@ -9,6 +9,7 @@ tags:
   - spotlight
 alternativeTo:
   - alfred
+  - spotlight
 repository: "https://github.com/robsonpbr/copperlight"
 website: "https://copperlight.app"
 license: "GPL-3.0"

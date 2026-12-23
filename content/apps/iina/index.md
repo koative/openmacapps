@@ -3,7 +3,10 @@ name: "IINA"
 summary: "Plays video and audio through the mpv engine, with trackpad gestures, Picture in Picture and plugins."
 category: "Media"
 tags: ["video", "audio", "native", "video-player"]
-alternativeTo: ["potplayer"]
+alternativeTo:
+  - potplayer
+  - quicktime-player
+  - windows-media-player
 repository: "https://github.com/iina/iina"
 website: "https://iina.io"
 license: "GPL-3.0"

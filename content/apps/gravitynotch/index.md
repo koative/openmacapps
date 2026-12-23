@@ -9,6 +9,8 @@ tags:
   - clipboard
   - ocr
   - coding-agents
+alternativeTo:
+  - alcove
 repository: "https://github.com/adrielakak/GravityNotch"
 website: "https://adrielakak.github.io/GravityNotch/"
 license: "GPL-3.0"
@@ -38,7 +40,7 @@ icon: ./assets/icon.png
 
 GravityNotch fills the area around a MacBook's notch with live panels, in the style of the iPhone's Dynamic Island. It started as a fork of Boring Notch and keeps its music player, calendar and file shelf, then adds a good deal on top.
 
-Volume, display brightness, keyboard backlight and Caps Lock changes show as animated HUDs in the notch, on macOS 26 and 27 as well. A music player also appears over the lock screen, with a scrub bar and synced lyrics from LRCLIB or, with Apple Music, its own timed lyrics. A Playing Next view lets you jump ahead in the queue.
+Volume, display brightness, keyboard backlight and Caps Lock changes show as animated HUDs in the notch, on macOS 26 and 27 as well. A music player also appears over the lock screen, with a scrub bar and synced lyrics from LRCLIB or, with Apple Music, its own timed lyrics. A Playing Next view lets you jump ahead in the queue. Alcove concentrates on live activities and HUDs; GravityNotch also carries the tools below.
 
 Other tabs cover:
 

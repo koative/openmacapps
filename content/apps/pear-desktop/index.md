@@ -8,6 +8,8 @@ tags:
   - plugins
   - cross-platform
   - music-player
+alternativeTo:
+  - spotify
 repository: https://github.com/pear-devs/pear-desktop
 website: https://github.com/pear-devs/pear-desktop
 license: MIT
@@ -37,7 +39,7 @@ assets:
     license: "MIT repository asset; name and logo retained by the project; YouTube Music is a trademark of Google LLC"
 ---
 
-Pear Desktop wraps the YouTube Music web player in its own window and lets you switch on plugins that change how it plays and looks. The installed app is still called YouTube Music, and the project started life as `th-ch/youtube-music`; that old GitHub address now redirects here.
+Pear Desktop wraps the YouTube Music web player in its own window and lets you switch on plugins that change how it plays and looks. The installed app is still called YouTube Music, and the project started life as `th-ch/youtube-music`; that old GitHub address now redirects here. Compared with Spotify, the music comes from YouTube Music, and only the player around it is open source.
 
 The plugins live in the source tree, one folder each, and you turn them on individually. Among them:
 

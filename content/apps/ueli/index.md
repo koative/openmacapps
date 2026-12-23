@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - alfred
+  - spotlight
 repository: https://github.com/oliverschwendener/ueli
 website: https://ueli.app
 license: "MIT"

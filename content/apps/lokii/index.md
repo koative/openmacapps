@@ -7,7 +7,9 @@ tags:
   - files
   - finder
   - keyboard-shortcuts
-alternativeTo: ["everything"]
+alternativeTo:
+  - everything
+  - spotlight
 repository: "https://github.com/huangy7/lokii"
 website: "https://lokii.huangy.top"
 license: "MIT"

@@ -10,6 +10,8 @@ tags:
   - cross-platform
 alternativeTo:
   - tableplus
+  - datagrip
+  - navicat
 repository: "https://github.com/gridex/gridex"
 website: "https://gridex.app"
 license: "Apache-2.0"

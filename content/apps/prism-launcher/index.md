@@ -3,6 +3,9 @@ name: "Prism Launcher"
 summary: "Keeps separate Minecraft instances, each with its own mods and settings, and installs mods from Modrinth and CurseForge."
 category: "Games"
 tags: ["minecraft", "game-launcher", "mods"]
+alternativeTo:
+  - curseforge
+  - minecraft-launcher
 repository: "https://github.com/PrismLauncher/PrismLauncher"
 website: "https://prismlauncher.org"
 license: "GPL-3.0-only"
@@ -22,7 +25,7 @@ icon: "./assets/icon.png"
 
 Prism Launcher keeps each Minecraft setup in its own instance. You create an instance, add mods or a modpack, and launch that setup.
 
-Every instance has its own settings, mods and configuration, so a heavily modded pack and a plain game can exist side by side. Individual mods install and update from Modrinth and CurseForge inside the launcher, and it also installs and updates whole modpacks for you. You can manage more than one account.
+Every instance has its own settings, mods and configuration, so a heavily modded pack and a plain game can exist side by side. Individual mods install and update from Modrinth and CurseForge inside the launcher, and it also installs and updates whole modpacks for you. CurseForge's own app covers many games but keeps to its own library, while Prism Launcher is for Minecraft alone and searches Modrinth too. You can manage more than one account.
 
 The launcher is built with Qt and has no embedded web browser. You can customize its menu and switch to a custom theme.
 

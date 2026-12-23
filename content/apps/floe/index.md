@@ -9,7 +9,10 @@ tags:
   - clipboard
   - extensions
   - search
-alternativeTo: ["raycast", "alfred"]
+alternativeTo:
+  - raycast
+  - alfred
+  - spotlight
 repository: "https://github.com/thaw-app/Floe"
 website: "https://www.getthaw.app/floe"
 license: "AGPL-3.0"

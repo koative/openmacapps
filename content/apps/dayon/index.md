@@ -6,7 +6,11 @@ tags:
   - remote-desktop
   - remote-support
   - cross-platform
-alternativeTo: ["teamviewer", "anydesk"]
+alternativeTo:
+  - teamviewer
+  - anydesk
+  - splashtop
+  - chrome-remote-desktop
 repository: "https://github.com/RetGal/Dayon"
 website: "https://retgal.github.io/Dayon/"
 license: "GPL-3.0"

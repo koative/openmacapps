@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - tableplus
+  - datagrip
 repository: https://github.com/TabularisDB/tabularis
 website: https://tabularis.dev
 license: "Apache-2.0"
