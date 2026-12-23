@@ -157,7 +157,9 @@ export class Wall {
     const known = this.tiles.filter(
       (tile) => this.data!.apps[tile.index][6] > 300,
     );
-    const tile = known[Math.floor(Math.random() * known.length)];
+    // Without star counts in the build, any app will do.
+    const pool = known.length ? known : this.tiles;
+    const tile = pool[Math.floor(Math.random() * pool.length)];
     if (!tile) return Promise.resolve(null);
     this.lap = 0;
     const { lens } = this;
