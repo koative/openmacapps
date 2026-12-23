@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Github from '../components/GithubIcon.astro';
 import Stack from '../components/Stack.astro';
 import { Check, Copy, Download, Link, Trash } from '@lucide/astro';
 import { getApps, type CatalogApp } from '../lib/catalog';
@@ -77,6 +78,12 @@ const appsOf = (slugs: readonly string[]): CatalogApp[] =>
         <h2 id="manual-title" style="margin:0"></h2>
         <ul class="links" id="manual-list"></ul>
       </section>
+      <div class="band-actions">
+        <a class="button button-quiet" href={site.repository}>
+          <Github size={18} /> Star on GitHub
+        </a>
+        <span class="muted">It helps more people find these apps.</span>
+      </div>
     </div>
     <h2 class="sr-only">Apps</h2>
     <div class="app-grid" id="kit-apps" data-apps></div>

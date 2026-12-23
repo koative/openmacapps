@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CopyCommand from '../components/CopyCommand.astro';
+import Github from '../components/GithubIcon.astro';
 import { ClipboardPaste, Download } from '@lucide/astro';
 import { getApps, hundredsBelow } from '../lib/catalog';
 import { breadcrumbList, getAlternatives } from '../lib/guides';
@@ -80,9 +81,14 @@ const total = `${hundredsBelow(getApps().length).toLocaleString('en-US')}+`;
         <div>
           <h2 id="score" style="font-size:clamp(34px,4.4vw,58px)"></h2>
           <p class="lede" id="score-text"></p>
-          <button class="button" type="button" id="save-card">
-            <Download size={18} /> Save as image
-          </button>
+          <div class="band-actions">
+            <button class="button" type="button" id="save-card">
+              <Download size={18} /> Save as image
+            </button>
+            <a class="button button-quiet" href={site.repository}>
+              <Github size={18} /> Star on GitHub
+            </a>
+          </div>
         </div>
       </section>
       <section class="section" id="closed" aria-labelledby="closed-title">

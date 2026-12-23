@@ -1,0 +1,32 @@
+name: Thank contributors
+
+# pull_request_target, because a pull request from a fork only gets a read-only token.
+# Never check out or run the pull request's code here: this token can write.
+on:
+  pull_request_target:
+    types: [closed]
+    paths: ['content/apps/*/index.md']
+
+permissions:
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.pull_request.merged && github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          slugs=$(gh api --paginate "repos/$GH_REPO/pulls/$PR/files" --jq '.[] | select(.status == "added") | .filename | capture("^content/apps/(?<slug>[a-z0-9-]+)/index[.]md$") | .slug')
+          if [ -z "$slugs" ]; then exit 0; fi
+          # shellcheck disable=SC2086 # split on purpose: a slug is only [a-z0-9-]
+          {
+            printf 'Thanks for the addition! It goes live in a few minutes:\n\n'
+            printf -- '- https://openmacapps.com/apps/%s/\n' $slugs
+            printf '\nIf this is your app, you can link to its page from your README with a badge:\n\n```md\n'
+            printf '[![Listed on OpenMacApps](https://openmacapps.com/badge.svg)](https://openmacapps.com/apps/%s/)\n' $slugs
+            printf '```\n\nIf OpenMacApps is useful to you, [a star](https://github.com/%s) helps more people find these apps.\n' "$GH_REPO"
+          } | gh pr comment "$PR" --body-file -
