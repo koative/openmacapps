@@ -58,8 +58,10 @@ SmoothWheel turns the stepped scrolling of a regular mouse wheel into a glide. I
 
 Choose Precise, Balanced or Relaxed in the Scrolling tab. You can also adjust speed, smoothing and wheel direction, then save the combination under a name. The menu bar lets you switch between saved presets without opening Settings.
 
-After you grant Accessibility access and finish setup, smoothing starts automatically when you open the app. Launch at Login is optional. Hold Option to bypass smoothing for a few turns of the wheel, or press Control-Option-Command-S to pause and resume it. Apps on the exclusion list keep their usual scrolling.
+After you grant Accessibility access and finish setup, smoothing starts automatically when you open the app. Launch at Login is optional. Hold Option to bypass smoothing for a few turns of the wheel, or press Control-Option-Command-S to pause and resume it. Scrolling with Control or Command held passes through for zoom shortcuts, and apps on the exclusion list keep their usual scrolling.
 
-SmoothWheel 0.5.0 targets Apple silicon Macs running macOS 13 or later. The download is ad-hoc signed and isn't notarized, so macOS may ask you to approve the first launch.
+Mos, already in this catalog, also smooths the wheel and adds button bindings. SmoothWheel does less and leaves trackpad input untouched.
+
+SmoothWheel 0.5.0 targets Apple silicon Macs running macOS 13 or later. The download is ad-hoc signed and isn't notarized, so macOS blocks the first launch until you allow it in System Settings.
 
 The developer says that settings and scrolling activity stay on your Mac. Choosing Check for Updates and confirming the request fetches release notes from GitHub.
