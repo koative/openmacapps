@@ -6,8 +6,10 @@ import { licenseLabel } from '../lib/collections';
 import { formatStars, githubStats } from '../lib/github';
 interface Props {
   app: CatalogApp;
+  /** Why the app is on this page, shown instead of its summary. */
+  why?: string;
 }
-const { app } = Astro.props;
+const { app, why } = Astro.props;
 const github = githubStats(app.slug);
 const dormant = app.maintenance === 'unmaintained' || !!github?.archived;
 const restricted = app.sourceAvailability === 'source-available';
@@ -23,7 +25,9 @@ const restricted = app.sourceAvailability === 'source-available';
     <AppIcon app={app} size={56} />
     <div class="app-row-text">
       <h3>{app.name}</h3>
-      <p class="app-row-summary">{app.summary}</p>
+      <p class:list={['app-row-summary', { 'app-row-why': why }]}>
+        {why ?? app.summary}
+      </p>
       <p class="app-row-meta">
         {github && github.stars >= 10 && (
           <span aria-label={`${github.stars} GitHub stars`}>

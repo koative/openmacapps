@@ -1,16 +1,21 @@
 ---
 import { Check, Copy } from '@lucide/astro';
+import { commandParts, trustNote } from '../lib/collections';
 interface Props {
   text: string;
   label: string;
 }
 const { text, label } = Astro.props;
+const note = trustNote(text);
 ---
 
 <div class="command">
-  <code tabindex="0">{text}</code>
+  <code tabindex="0">
+    {commandParts(text).map((part, i) => (i % 2 ? part : <span>{part}</span>))}
+  </code>
   <button type="button" data-copy={text} aria-label={label}>
     <Copy size={17} />
     <Check size={18} stroke-width={2.6} />
   </button>
 </div>
+{note && <p class="command-note" set:html={note} />}

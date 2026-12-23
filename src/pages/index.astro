@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import AppIcon from '../components/AppIcon.astro';
 import CategoryTiles from '../components/CategoryTiles.astro';
 import CopyCommand from '../components/CopyCommand.astro';
+import Stack from '../components/Stack.astro';
 import Pager from '../components/Pager.astro';
 import { ArrowRight, Dices, Search } from '@lucide/astro';
 import { getApps, newestFirst } from '../lib/catalog';
@@ -315,8 +316,8 @@ let ringNext = 0;
       <div>
         <h2 id="kits-title">Set up a Mac in one command</h2>
         <p>
-          Five starter kits. Add one to yours, swap what you like, and install
-          the lot with Homebrew.
+          Starter kits for work, play and everything between. Add one to yours,
+          swap what you like, and install it with Homebrew.
         </p>
       </div>
       <a class="more" href={`${base}kit/`}>
@@ -324,14 +325,14 @@ let ringNext = 0;
       </a>
     </header>
     <div class="kits">
-      {collections.map((kit) => (
+      {collections.slice(0, 5).map((kit) => (
         <article class="kit-column">
           <h3>
             <a href={`${base}collections/${kit.id}/`}>{kit.name}</a>
           </h3>
           <p>{kit.description}</p>
           <ul>
-            {kit.apps.map((slug) => {
+            {Object.keys(kit.apps).map((slug) => {
               const app = bySlug.get(slug);
               return (
                 app && (
@@ -348,13 +349,30 @@ let ringNext = 0;
           <button
             class="button button-quiet button-small"
             type="button"
-            data-kit-all={kit.apps.join('+')}
+            data-kit-all={Object.keys(kit.apps).join('+')}
           >
-            Add all {kit.apps.length}
+            Add all {Object.keys(kit.apps).length}
           </button>
         </article>
       ))}
     </div>
+    <ul class="links kits-more">
+      {collections.slice(5).map((kit) => (
+        <li>
+          <a href={`${base}collections/${kit.id}/`}>
+            <Stack
+              apps={Object.keys(kit.apps).flatMap(
+                (slug) => bySlug.get(slug) ?? [],
+              )}
+            />
+            <span>
+              <b>{kit.name}</b>
+              <small>{kit.description}</small>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
   </section>
 
   <section class="band field" aria-labelledby="scan-title">
@@ -410,13 +428,13 @@ let ringNext = 0;
   import { getKit, setKit } from '../client/store';
   import { Wall } from '../client/wall';
   import type { Order } from '../client/wall-layout';
-  import { collections, categorySlug } from '../lib/collections';
+  import { categorySlug } from '../lib/collections';
 
   // Links shared before the catalog had its own pages used query filters on the home page.
   const base = import.meta.env.BASE_URL;
   const params = new URLSearchParams(location.search);
-  const collection = collections.find(
-    (entry) => entry.id === params.get('collection'),
+  const collection = document.querySelector<HTMLAnchorElement>(
+    `[href="${base}collections/${categorySlug(params.get('collection') ?? '')}/"]`,
   );
   const filters = ['q', 'category', 'tag', 'source', 'sort'].filter((key) =>
     params.has(key),
@@ -428,7 +446,7 @@ let ringNext = 0;
           `[href="${base}categories/${categorySlug(params.get('category')!)}/"]`,
         )
       : null;
-  if (collection) location.replace(`${base}collections/${collection.id}/`);
+  if (collection) location.replace(collection.href);
   else if (category) location.replace(category.href);
   else if (filters.length) location.replace(`${base}search/${location.search}`);
 

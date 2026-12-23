@@ -79,7 +79,7 @@ export async function GET() {
         topic.title,
         topic.apps.length,
       ]),
-      kits: collections.map((kit) => [kit.id, kit.name, kit.apps]),
+      kits: collections.map((kit) => [kit.id, kit.name, Object.keys(kit.apps)]),
       apps: rows,
     }),
     { headers: { 'Content-Type': 'application/json' } },

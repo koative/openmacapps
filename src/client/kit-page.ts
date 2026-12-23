@@ -1,8 +1,10 @@
 import {
   brewCommand,
+  commandParts,
   esc,
   iconHtml,
   loadCatalog,
+  trustNote,
   type App,
   type Catalog,
 } from './catalog';
@@ -55,7 +57,10 @@ function output(apps: App[]) {
       casks.length === apps.length
         ? 'One command installs all of it'
         : `One command installs ${casks.length} of ${apps.length}`;
-    $('#brew-command').textContent = command;
+    $('#brew-command').innerHTML = commandParts(command)
+      .map((part, i) => (i % 2 ? part : `<span>${esc(part)}</span>`))
+      .join('');
+    $('#brew-note').innerHTML = trustNote(command);
     $('#brew-copy').dataset.copy = command;
     const taps = [
       ...new Set(
