@@ -10,6 +10,8 @@ tags:
   - voice-typing
 alternativeTo:
   - otter-ai
+  - superwhisper
+  - macwhisper
 repository: https://github.com/moona3k/macparakeet
 website: https://macparakeet.com
 license: "GPL-3.0"

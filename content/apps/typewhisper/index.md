@@ -9,6 +9,8 @@ tags:
   - voice-typing
 alternativeTo:
   - wispr-flow
+  - superwhisper
+  - macwhisper
 repository: https://github.com/TypeWhisper/typewhisper-mac
 website: https://www.typewhisper.com
 license: "GPL-3.0-or-later"

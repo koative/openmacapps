@@ -12,6 +12,7 @@ tags:
 alternativeTo:
   - parallels-desktop
   - vmware-fusion
+  - boot-camp
 repository: "https://github.com/Zesty0wl/hypervisaur"
 website: "https://github.com/Zesty0wl/hypervisaur"
 license: "BSD-2-Clause"

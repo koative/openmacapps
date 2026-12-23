@@ -3,13 +3,15 @@ name: "Rio"
 summary: "Runs your shell in a Rust-built terminal with split panels, native macOS tabs, Vi mode and inline image protocols."
 category: "Developer tools"
 tags: ["terminal", "shell", "cross-platform", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/raphamorim/rio"
 website: "https://rioterm.com"
 license: "MIT"
 licenseUrl: "https://github.com/raphamorim/rio/blob/main/LICENSE"
 download: "https://github.com/raphamorim/rio/releases"
 arch: both
-notarized: false
+notarized: true
 freeDownload: true
 homebrew: "rio"
 featured: false
@@ -20,7 +22,7 @@ assets: [{"path": "./assets/icon.svg", "source": "https://github.com/raphamorim/
 icon: "./assets/icon.svg"
 ---
 
-Rio is the window your shell runs in: you open it, get a prompt, and run the same command-line tools you use anywhere else. Everything about it is set in `~/.config/rio/config.toml`, from fonts and colors to key bindings.
+Rio is the window your shell runs in: you open it, get a prompt, and run the same command-line tools you use anywhere else. Everything about it is set in `~/.config/rio/config.toml`, from fonts and colors to key bindings. Apple's Terminal keeps those choices in a settings window and has no Vi mode.
 
 - Split panels are on by default, and navigation can use Rio's own tabs, macOS native tabs or no tabs at all.
 - Vi mode, toggled with Option-Shift-Space, selects and copies text from the keyboard.

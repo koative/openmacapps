@@ -6,6 +6,9 @@ tags:
   - mouse
   - trackpad
   - scrolling
+alternativeTo:
+  - logitech-g-hub
+  - logitech-options
 repository: https://github.com/linearmouse/linearmouse
 website: https://linearmouse.app
 license: MIT
@@ -39,5 +42,7 @@ LinearMouse changes how a mouse or trackpad moves the pointer and scrolls, with 
 - Pointer speed and acceleration can be tuned, reset to the system defaults or switched off entirely.
 - Buttons and scroll actions can be remapped to keyboard shortcuts, media controls, Mission Control and gestures.
 - Profiles apply settings by device, by app and by display.
+
+Logi Options+ and G HUB configure Logitech hardware only. LinearMouse works with mice from any brand, but has no settings for keyboards or lighting.
 
 The download is a DMG with a Universal app for Apple silicon and Intel, signed with a Developer ID and notarized; version 0.12.0 sets macOS 10.15 as its minimum. It is also available as the `linearmouse` Homebrew cask. Translations come from contributors, through pull requests or Crowdin. The code is MIT-licensed, and the project takes donations through GitHub Sponsors, Open Collective and Ko-fi.

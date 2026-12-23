@@ -9,6 +9,7 @@ tags:
   - cross-platform
 alternativeTo:
   - claude-code
+  - claude-cowork
 repository: https://github.com/aaif-goose/goose
 website: https://goose-docs.ai
 license: "Apache-2.0"

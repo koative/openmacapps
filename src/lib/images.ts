@@ -11,6 +11,12 @@ const files = import.meta.glob<{ default: ImageMetadata }>(
 const metadata = (slug: string, path: string) =>
   files[`/content/apps/${slug}/${path.replace(/^\.\//, '')}`]?.default;
 
+/** Pixel size of a catalog image, so the page can hold its place before it loads. */
+export const imageSize = (slug: string, path: string) => {
+  const image = metadata(slug, path);
+  return { width: image?.width, height: image?.height };
+};
+
 /**
  * A WebP copy of an app image at `width` pixels (never enlarged), with a
  * `srcset` when several widths are asked for. Images Astro can't process (SVG,

@@ -8,7 +8,9 @@ tags:
   - tabs
   - keyboard-shortcuts
   - file-manager
-alternativeTo: ["directory-opus"]
+alternativeTo:
+  - directory-opus
+  - finder
 repository: "https://github.com/WizenPainter/shuffle"
 website: "https://shuffleapp.co"
 license: "MIT"

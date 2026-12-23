@@ -9,6 +9,9 @@ tags:
   - cross-platform
 alternativeTo:
   - dropbox
+  - google-drive
+  - icloud-drive
+  - onedrive
 repository: https://github.com/haiwen/seafile-client
 website: https://www.seafile.com
 license: "Apache-2.0"

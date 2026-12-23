@@ -10,6 +10,7 @@ tags:
   - timer
 alternativeTo:
   - notchnook
+  - alcove
 repository: "https://github.com/xnucade/AloeNotch"
 website: "https://aloenotch.com"
 license: "MIT"

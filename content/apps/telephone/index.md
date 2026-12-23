@@ -5,6 +5,8 @@ category: "Productivity"
 tags:
   - voip
   - network
+alternativeTo:
+  - skype
 repository: https://github.com/64characters/Telephone
 website: https://www.64characters.com/telephone/
 license: "GPL-3.0"
@@ -30,7 +32,7 @@ assets:
     license: "Official app icon from the App Store listing; trademark of 64 Characters, not covered by the GPL-3.0 code license"
 ---
 
-Telephone makes and takes phone calls on the Mac through a SIP account. You add the details from a VoIP provider or your company's phone server, and the Mac replaces a desk phone wherever it has a decent network connection. Without such an account it cannot place calls.
+Telephone makes and takes phone calls on the Mac through a SIP account. You add the details from a VoIP provider or your company's phone server, and the Mac replaces a desk phone wherever it has a decent network connection. Without such an account it cannot place calls. Skype sold its own calling credit until Microsoft retired it in May 2025; Telephone leaves the choice of provider to you.
 
 - Several SIP accounts can be set up at once.
 - Contact names autocomplete, and clicking a `sip:` or `tel:` link starts a call.

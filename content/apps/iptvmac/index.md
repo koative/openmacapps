@@ -7,13 +7,15 @@ tags:
   - streaming
   - video
   - native
+alternativeTo:
+  - tivimate
 repository: "https://github.com/Goelir/IPTVMac"
 website: "https://goelir.github.io/IPTVMac/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/Goelir/IPTVMac/blob/main/LICENSE"
 download: "https://github.com/Goelir/IPTVMac/releases/latest"
 macos: "14"
-arch: both
+arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false
@@ -32,6 +34,6 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-IPTVMac plays live channels from IPTV providers that use Xtream Codes logins or M3U playlists. It has instant search across channels, a built-in player with subtitles and Picture in Picture, catch-up, and downloads for offline viewing. The app includes no channels of its own: you add your provider or a playlist. It suits people who already have an IPTV service and want a native Mac player.
+IPTVMac plays live channels from IPTV providers that use Xtream Codes logins or M3U playlists. It has instant search across channels, a built-in player with subtitles and Picture in Picture, catch-up, and downloads for offline viewing. The app includes no channels of its own: you add your provider or a playlist. TiviMate does this job on Android TV, and IPTVMac does it in a Mac window. It suits people who already have an IPTV service and want a native Mac player.
 
 It needs an Apple silicon Mac (M1 or later) and macOS 14 or later; Intel Macs are not supported. The README says versions from 0.9.1 are signed with Developer ID and notarized, so the DMG opens with a double-click; older versions are not notarized and need Open Anyway in System Settings. There are no accounts or analytics, and the app talks only to the servers you add and to GitHub for updates. Many providers allow one connection per account, and downloads run one at a time.

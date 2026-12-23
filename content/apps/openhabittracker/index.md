@@ -8,6 +8,8 @@ tags:
   - notes
   - markdown
   - cross-platform
+alternativeTo:
+  - ticktick
 repository: https://github.com/Jinjinov/OpenHabitTracker
 website: https://openhabittracker.net
 license: "GPL-3.0"
@@ -30,6 +32,6 @@ assets:
     license: "GPL-3.0 repository asset; app name and icon retained by the author"
 ---
 
-OpenHabitTracker combines Markdown notes, scheduled tasks with checklists and timers, and habits that are measured by how overdue they are rather than by streaks. Lists can be searched, filtered by date, category and priority, and sorted separately for each type, and weekly statistics and charts show how habits are going.
+OpenHabitTracker combines Markdown notes, scheduled tasks with checklists and timers, and habits that are measured by how overdue they are rather than by streaks. Lists can be searched, filtered by date, category and priority, and sorted separately for each type, and weekly statistics and charts show how habits are going. TickTick also combines tasks with a habit tracker, but needs an account and adds a calendar and shared lists.
 
 There are no accounts, ads or in-app purchases; data stays on the device and can sync to a server you host yourself. Data can be imported and exported as JSON, YAML, TSV or Markdown. The Mac version is distributed through the Mac App Store, alongside Windows, Linux, mobile and web builds.

@@ -8,9 +8,9 @@ export const site = {
     'Open-source Mac apps for productivity, design, development, and more. Browse screenshots, source code, and clear license details for each macOS app.',
   url: 'https://openmacapps.com/',
   repository: 'https://github.com/koative/openmacapps',
-  /** Opaque bar colours from global.css `--bg-bar`, flattened onto `--bg`. */
-  themeColor: { light: '#fbfbfd', dark: '#1e1e1e' },
-  backgroundColor: '#ffffff',
+  /** The page ground in each appearance: `--ground` in global.css. */
+  themeColor: { light: '#f1f2f4', dark: '#121316' },
+  backgroundColor: '#f1f2f4',
 };
 
 export const basePath = new URL(site.url).pathname;

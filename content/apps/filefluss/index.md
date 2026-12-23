@@ -6,7 +6,9 @@ tags:
   - file-manager
   - cloud-storage
   - files
-alternativeTo: ["forklift"]
+alternativeTo:
+  - forklift
+  - finder
 repository: "https://github.com/rana-gmbh/FileFluss"
 website: "https://filefluss.de"
 license: "GPL-3.0"

@@ -6,6 +6,8 @@ tags:
   - mouse
   - scrolling
   - shortcuts
+alternativeTo:
+  - logitech-options
 repository: https://github.com/noah-nuebling/mac-mouse-fix
 website: https://macmousefix.com
 license: LicenseRef-Mac-Mouse-Fix
@@ -47,6 +49,6 @@ Mac Mouse Fix maps the buttons and wheel of a third-party mouse to the gestures 
 
 Scrolling has three smoothness levels. High adds momentum and a bounce at the end of a page, Regular uses short animations, and Off keeps the system behaviour but moves a fixed number of lines per wheel step. The mouse's scroll direction can be set separately from the trackpad's, and holding a modifier key gives precise scrolling or zoom.
 
-The full gesture set needs a mouse with five buttons. Some mice made for vendor drivers such as Logitech Options do not expose all their buttons, and the Apple Magic Mouse is not supported. A double-click action on a button delays that button's single click slightly.
+The full gesture set needs a mouse with five buttons. Some mice made for vendor drivers such as Logitech Options do not expose all their buttons, and the Apple Magic Mouse is not supported. Logi Options+ reaches those buttons but only on Logitech mice, while Mac Mouse Fix accepts any brand. A double-click action on a button delays that button's single click slightly.
 
 Version 3.1.0 supports macOS 10.15 Catalina or later; Mac Mouse Fix 2 covers macOS 10.11 and stays free. Version 3 has a 30-day trial counted only on days you use it, then a one-time purchase with no subscription. The GitHub ZIP holds a Universal app, notarized. The source is published under the developer's own license, which limits selling derived builds.

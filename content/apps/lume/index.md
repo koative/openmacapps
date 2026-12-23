@@ -6,6 +6,8 @@ tags:
   - video-player
   - streaming
   - video
+alternativeTo:
+  - tivimate
 repository: "https://github.com/bilipp/Lume"
 website: "https://getlume.org"
 license: "AGPL-3.0"
@@ -30,7 +32,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Lume is a native player for Apple platforms that connects to an Xtream Codes account or imports M3U and M3U8 playlists that you supply. It indexes the catalog locally for browsing and offers live TV with a program guide, catch-up where the provider supports it, a Multi-View grid of up to four channels, and watch progress with optional Trakt, Simkl and MDBList sync. Playback can use VLCKit, KSPlayer, AVPlayer, Lume's own beta engine or the optional AetherEngine. The project says it ships with no channels or content of its own.
+Lume is a native player for Apple platforms that connects to an Xtream Codes account or imports M3U and M3U8 playlists that you supply. It indexes the catalog locally for browsing and offers live TV with a program guide, catch-up where the provider supports it, a Multi-View grid of up to four channels, and watch progress with optional Trakt, Simkl and MDBList sync. TiviMate offers a guide, catch-up and multiview on Android TV; Lume brings them to the Mac and other Apple devices. Playback can use VLCKit, KSPlayer, AVPlayer, Lume's own beta engine or the optional AetherEngine. The project says it ships with no channels or content of its own.
 
 It suits people who already have an IPTV subscription and want a native Mac interface for it. The macOS sideload build is listed on the project's site as free and fully unlocked; the App Store edition offers the same code with paid Lume Pro features such as the recording server, Chromecast casting and Multi-View.
 

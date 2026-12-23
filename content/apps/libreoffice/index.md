@@ -3,7 +3,14 @@ name: "LibreOffice"
 summary: "Creates documents, spreadsheets, presentations, and drawings in an open desktop office suite."
 category: "Productivity"
 tags: ["office", "documents", "spreadsheets"]
-alternativeTo: ["microsoft-office", "microsoft-word", "microsoft-excel", "microsoft-powerpoint"]
+alternativeTo:
+  - microsoft-office
+  - microsoft-word
+  - microsoft-excel
+  - microsoft-powerpoint
+  - microsoft-publisher
+  - microsoft-access
+  - filemaker
 repository: "https://github.com/LibreOffice/core"
 website: "https://www.libreoffice.org/"
 license: "MPL-2.0"

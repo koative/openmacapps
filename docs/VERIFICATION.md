@@ -1,5 +1,9 @@
 # Release verification
 
+## Six listings whose source is gone — 2026-12-23
+
+HandySwitch, Mac Resource Monitor, Menubar Hide, NeatEditor, NeatPaste and Shieldxy were removed. Their repositories return 404 on GitHub; HandySwitch and Mac Resource Monitor first redirect to `NeatMacApps/NeatSwitch` and `NeatMacApps/NeatMonitor`, which are gone too. Without public source they no longer meet the first inclusion rule. The Notepad alternatives page now describes MacPad in place of NeatEditor.
+
 ## Every thin description rewritten — 2026-11-08
 
 After the 20-record pilot, every description under 100 words was rewritten to the house style in three waves, most-installed first (Homebrew cask installs over 365 days, then pages that already rank in search). 714 records were rewritten and re-verified (734 with the pilot); 5 were removed. No description in the catalog is now under 100 words.

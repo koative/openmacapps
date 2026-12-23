@@ -3,7 +3,11 @@ name: "Petrichor"
 summary: "An offline music player for local libraries, with smart playlists, synced lyrics and internet radio."
 category: "Media"
 tags: ["music", "audio-player", "library", "native", "music-player"]
-alternativeTo: ["musicbee", "foobar2000"]
+alternativeTo:
+  - musicbee
+  - foobar2000
+  - itunes
+  - apple-music
 repository: "https://github.com/kushalpandya/Petrichor"
 website: "https://petrichor.page"
 license: "MIT"

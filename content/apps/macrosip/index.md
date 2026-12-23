@@ -7,6 +7,8 @@ tags:
   - calls
   - messaging
   - menu-bar
+alternativeTo:
+  - skype
 repository: "https://github.com/HSMM/MacroSIP"
 website: "https://hsmm.github.io/MacroSIP/wiki/"
 license: "GPL-2.0"
@@ -32,7 +34,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-MacroSIP turns the Mac into a desk phone for a SIP account from your office PBX or VoIP provider. You dial from a small window or the menu bar icon, and incoming calls ring in a call window with a notification. The layout follows MicroSIP, the Windows softphone, and it imports MicroSIP settings with a preview.
+MacroSIP turns the Mac into a desk phone for a SIP account from your office PBX or VoIP provider. You dial from a small window or the menu bar icon, and incoming calls ring in a call window with a notification. The layout follows MicroSIP, the Windows softphone, and it imports MicroSIP settings with a preview. Skype, retired by Microsoft in May 2025, tied phone calls to its own credit. MacroSIP dials through any SIP account you already have.
 
 Up to four calls run at once. You hold, mute, send DTMF tones, transfer blind or attended, and merge calls into a local conference.
 

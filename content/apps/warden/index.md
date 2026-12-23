@@ -9,6 +9,7 @@ tags:
   - menu-bar
 alternativeTo:
   - chatgpt
+  - perplexity
 repository: https://github.com/SidhuK/WardenApp
 website: https://github.com/SidhuK/WardenApp
 license: "Apache-2.0"

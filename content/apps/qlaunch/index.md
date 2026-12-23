@@ -6,6 +6,8 @@ tags:
   - launcher
   - customization
   - native
+alternativeTo:
+  - launchpad
 repository: "https://github.com/qzrzz/QLaunch"
 website: "https://qzrzz.com/QLaunch/"
 license: "GPL-3.0"

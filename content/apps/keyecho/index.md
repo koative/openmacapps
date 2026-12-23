@@ -7,6 +7,8 @@ tags:
   - audio
   - customization
   - cross-platform
+alternativeTo:
+  - klack
 repository: https://github.com/ZacharyL2/KeyEcho
 website: https://keyecho.app
 license: "AGPL-3.0"
@@ -31,6 +33,6 @@ assets:
     license: "AGPL-3.0; upstream app icon, trademarks retained"
 ---
 
-KeyEcho listens for key presses system-wide and plays a matching switch sound locally, so any keyboard can sound like a clicky or thocky mechanical board. It is built with Tauri, Rust and Solid, keeps no account and does not upload what you type, though macOS asks for the permission needed to read global keyboard events.
+KeyEcho listens for key presses system-wide and plays a matching switch sound locally, so any keyboard can sound like a clicky or thocky mechanical board. It is built with Tauri, Rust and Solid, keeps no account and does not upload what you type, though macOS asks for the permission needed to read global keyboard events. Klack is a Mac app only, while KeyEcho also runs on Windows and Linux and takes sounds you record yourself.
 
 Free sound packs download inside the app, you can record and add your own, and the author sells optional extra packs that unlock with a license key; the app itself is free. Builds are published for Apple silicon and Intel Macs as well as Windows and Linux.

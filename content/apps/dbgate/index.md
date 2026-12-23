@@ -3,7 +3,10 @@ name: "DbGate"
 summary: "A database manager for querying SQL systems and exploring supported NoSQL stores."
 category: "Developer tools"
 tags: ["database", "sql", "nosql", "database-client"]
-alternativeTo: ["tableplus"]
+alternativeTo:
+  - tableplus
+  - datagrip
+  - navicat
 repository: "https://github.com/dbgate/dbgate"
 website: "https://www.dbgate.io"
 license: "GPL-3.0"

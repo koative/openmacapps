@@ -7,6 +7,8 @@ tags:
 - audio
 - menu-bar
 - customization
+alternativeTo:
+- klack
 repository: https://github.com/kamillobinski/thock
 website: https://thockapp.com
 license: MIT
@@ -32,7 +34,7 @@ assets:
   license: MIT repository asset; Thock name and icon retained by the author
 ---
 
-Thock plays a recorded switch sound each time you press a key, so typing on a Mac keyboard sounds like typing on a mechanical board. You choose a switch profile from the menu bar icon and keep typing; a global shortcut turns the sounds on and off.
+Thock plays a recorded switch sound each time you press a key, so typing on a Mac keyboard sounds like typing on a mechanical board. You choose a switch profile from the menu bar icon and keep typing; a global shortcut turns the sounds on and off. Klack also varies pitch and places sounds in space; Thock adds sound packs you import and a command-line tool.
 
 - Custom sound packs follow a simple JSON structure, so you can import other switch recordings or build your own.
 - Spatial audio places each sound by key and cursor position, using Apple's spatial renderer on headphones and a light stereo pan on speakers, with a slider for the width.

@@ -3,7 +3,10 @@ name: "DBX"
 summary: "A small cross-platform database client for MySQL, PostgreSQL, SQLite, Redis, MongoDB and many other data systems."
 category: "Developer tools"
 tags: ["database-client", "sql", "nosql", "cross-platform"]
-alternativeTo: ["tableplus"]
+alternativeTo:
+  - tableplus
+  - datagrip
+  - navicat
 repository: "https://github.com/t8y2/dbx"
 website: "https://dbxio.com"
 license: "Apache-2.0"

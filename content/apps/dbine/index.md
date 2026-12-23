@@ -8,6 +8,8 @@ tags:
   - sql
 alternativeTo:
   - tableplus
+  - datagrip
+  - navicat
 repository: "https://github.com/addlayer-io/dbine"
 website: "https://dbine.com"
 license: "Apache-2.0"

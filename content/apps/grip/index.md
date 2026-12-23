@@ -12,6 +12,7 @@ tags:
 alternativeTo:
   - cleanshot
   - screen-studio
+  - descript
 repository: "https://github.com/bestboystudio/grip"
 website: "https://bestboy.dev/grip"
 license: "AGPL-3.0"

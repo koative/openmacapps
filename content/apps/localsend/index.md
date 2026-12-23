@@ -3,6 +3,8 @@ name: "LocalSend"
 summary: "Sends files and text between nearby Mac, Windows, Linux, Android and iOS devices over the local network, with no account."
 category: "Utilities"
 tags: ["file-sharing", "local-network", "cross-platform"]
+alternativeTo:
+  - airdrop
 repository: "https://github.com/localsend/localsend"
 website: "https://localsend.org"
 license: "Apache-2.0"

@@ -10,6 +10,7 @@ tags:
   - shortcuts
 alternativeTo:
   - notchnook
+  - alcove
 repository: "https://github.com/aashrithchittamuru/MacNotch"
 website: "https://github.com/aashrithchittamuru/MacNotch"
 license: "MIT"

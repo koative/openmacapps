@@ -13,6 +13,7 @@ tags:
 alternativeTo:
   - wispr-flow
   - granola
+  - superwhisper
 repository: "https://github.com/iamarunbrahma/purr"
 website: "https://purr.arunbrahma.com"
 license: "MIT"

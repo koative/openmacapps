@@ -3,6 +3,8 @@ name: "LaunchNow"
 summary: "A customisable Launchpad replacement for recent macOS versions, with folders, search and keyboard navigation."
 category: "Utilities"
 tags: ["launcher", "customization", "keyboard-shortcuts", "trackpad"]
+alternativeTo:
+  - launchpad
 repository: "https://github.com/ggkevinnnn/LaunchNow"
 website: "https://github.com/ggkevinnnn/LaunchNow"
 license: "GPL-3.0"
@@ -20,7 +22,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-LaunchNow puts your apps back in a paged grid of icons. It runs in the background and opens either as a classic full-screen Launchpad or in a window style, and you can switch between the two.
+LaunchNow puts your apps back in a paged grid of icons. It runs in the background and opens either as a classic full-screen Launchpad or in a window style, and you can switch between the two. Apple's Launchpad only ever filled the screen, and macOS 26 dropped it.
 
 - Dragging one app onto another makes a folder, and apps move in and out of folders freely.
 - Holding Option locks the other icons in place while you build a folder.

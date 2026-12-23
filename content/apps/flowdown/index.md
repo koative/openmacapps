@@ -10,6 +10,7 @@ tags:
   - markdown
 alternativeTo:
   - chatgpt
+  - perplexity
 repository: https://github.com/Lakr233/FlowDown
 website: https://flowdown.ai/
 license: AGPL-3.0

@@ -3,7 +3,9 @@ name: "Museeks"
 summary: "A cross-platform player for the music files on your computer, with playlists, a queue, cover art and .m3u import."
 category: "Media"
 tags: ["music", "audio-player", "cross-platform", "music-player"]
-alternativeTo: ["musicbee"]
+alternativeTo:
+  - musicbee
+  - itunes
 repository: "https://github.com/martpie/museeks"
 website: "https://museeks.io"
 license: "MIT"

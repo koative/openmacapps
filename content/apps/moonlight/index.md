@@ -3,6 +3,8 @@ name: "Moonlight"
 summary: "Plays games streamed from your PC running a host such as Sunshine, with hardware video decoding and gamepad support."
 category: "Games"
 tags: ["streaming", "gaming", "controllers", "remote-desktop", "cross-platform"]
+alternativeTo:
+  - parsec
 repository: "https://github.com/moonlight-stream/moonlight-qt"
 website: "https://moonlight-stream.org"
 license: "GPL-3.0"
@@ -22,7 +24,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-Moonlight puts the games on your gaming PC onto your Mac screen. The PC runs a host, with Sunshine being the one the project recommends, and Moonlight shows the game or the whole desktop while your input goes back. You can play from another room, or from far away if you set up the host for remote access.
+Moonlight puts the games on your gaming PC onto your Mac screen. The PC runs a host, with Sunshine being the one the project recommends, and Moonlight shows the game or the whole desktop while your input goes back. You can play from another room, or from far away if you set up the host for remote access. Parsec hosts and plays from one app, whereas Moonlight is only the viewing half.
 
 - Hardware-accelerated decoding of H.264, HEVC and AV1. AV1 needs Sunshine and a host GPU that supports it.
 - HDR streaming and 7.1 surround sound.

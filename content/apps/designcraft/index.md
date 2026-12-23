@@ -9,7 +9,9 @@ tags:
   - typography
   - cross-platform
   - mcp
-alternativeTo: ["adobe-indesign"]
+alternativeTo:
+  - adobe-indesign
+  - microsoft-publisher
 repository: "https://github.com/storytold/designcraft"
 website: "https://getartcraft.com/apps/designcraft"
 license: "MIT OR Apache-2.0"

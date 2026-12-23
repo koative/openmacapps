@@ -1,8 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import AppLockup from '../../components/AppLockup.astro';
-import CollectionLink from '../../components/CollectionLink.astro';
-import { ArrowUpRight, ChevronLeft } from '@lucide/astro';
+import CompareTable from '../../components/CompareTable.astro';
+import Stack from '../../components/Stack.astro';
+import { githubStats } from '../../lib/github';
+import { ArrowRight, ArrowUpRight, ChevronLeft } from '@lucide/astro';
 import {
   allFree,
   appItemList,
@@ -11,6 +12,7 @@ import {
   getAlternatives,
   picksFirst,
   sourceCount,
+  type Alternative,
 } from '../../lib/guides';
 import { renderMarkdown } from '../../lib/markdown';
 import { site } from '../../lib/site';
@@ -22,12 +24,26 @@ export function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const apps = picksFirst(entry.apps);
+// Products the same apps replace come first, then the category's largest groups.
+const shared = (other: Alternative) =>
+  other.apps.filter((app) => entry.apps.some(({ slug }) => slug === app.slug))
+    .length;
 const related = getAlternatives()
   .filter(
-    (other) => other.category === entry.category && other.slug !== entry.slug,
+    (other) =>
+      other.slug !== entry.slug &&
+      (other.category === entry.category || shared(other) > 0),
   )
-  .sort((a, b) => b.apps.length - a.apps.length);
+  .sort((a, b) => shared(b) - shared(a) || b.apps.length - a.apps.length)
+  .slice(0, 12);
 const base = import.meta.env.BASE_URL;
+const top = [...apps]
+  .sort(
+    (a, b) =>
+      (githubStats(b.slug)?.stars ?? -1) - (githubStats(a.slug)?.stars ?? -1),
+  )
+  .slice(0, 3)
+  .map((app) => app.slug);
 const restricted = apps.some(
   (app) => app.sourceAvailability === 'source-available',
 );
@@ -58,6 +74,8 @@ const verified = new Date(`${entry.verified}T00:00:00Z`).toLocaleDateString(
     apps,
   )}
   section="alternatives/"
+  image={`${base}alternatives/${entry.slug}/card.jpg`}
+  imageAlt={`${apps.length} open-source alternatives to ${entry.name} for Mac`}
   lastReviewed={entry.verified}
   structuredData={[
     appItemList(apps),
@@ -67,79 +85,86 @@ const verified = new Date(`${entry.verified}T00:00:00Z`).toLocaleDateString(
     ]),
   ]}
 >
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href={`${base}alternatives/`}>
-      <ChevronLeft size={16} stroke-width={2.4} />
-      Alternatives
-    </a>
-  </nav>
-  <header class="page-head">
-    <h1>
-      {entry.onMac
-        ? `${lead} alternatives to ${entry.name}`
-        : `${entry.name} for Mac`}
-    </h1>
-    <p>
-      {entry.summary}
-      {!entry.onMac && ' It has no macOS version.'}
-    </p>
-  </header>
-  <div>
-    <div class="markdown-body" set:html={renderMarkdown(entry.body)} />
-    {/* A link to the product this page offers alternatives to is a reference, not an endorsement. */}
-    <a class="text-link" href={entry.website} rel="nofollow">
-      {entry.name} website <ArrowUpRight size={14} />
-    </a>
-    <details class="evidence">
-      <summary>
-        Sources, verified <time datetime={entry.verified}>{verified}</time>
-      </summary>
-      <ul>
-        {entry.sources.map((source) => (
-          <li>
-            <a href={source} rel="nofollow">
-              {source.replace('https://', '')}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </details>
-  </div>
-  <section class="section" aria-labelledby="apps-title">
-    <header class="shelf-head">
-      <div>
-        <h2 id="apps-title">Apps That Replace {entry.name}</h2>
-        <p>{sourceCount(apps, 'alternatives')}</p>
-      </div>
+  <div class="wrap">
+    <header class="page-head split">
+      <nav aria-label="Breadcrumb">
+        <a class="crumb" href={`${base}alternatives/`}>
+          <ChevronLeft size={17} />
+          Alternatives
+        </a>
+      </nav>
+      <h1>
+        {entry.onMac
+          ? `${lead} alternatives to ${entry.name}`
+          : `${entry.name} for Mac`}
+      </h1>
+      <p>
+        {entry.summary}
+        {!entry.onMac && ' It has no macOS version.'}
+      </p>
+      <div class="prose" set:html={renderMarkdown(entry.body)} />
     </header>
-    <div class="lockup-grid">
-      {apps.map((app) => (
-        <AppLockup app={app} />
-      ))}
-    </div>
-  </section>
-  {related.length > 0 && (
-    <section class="section" aria-labelledby="related-title">
-      <header class="shelf-head">
-        <div>
-          <h2 id="related-title">More {entry.category} Alternatives</h2>
-        </div>
-        <div class="shelf-actions">
-          <a class="see-all" href={`${base}alternatives/`}>
-            See All<span class="sr-only"> alternatives</span>
-          </a>
-        </div>
-      </header>
-      <ul class="collection-links">
-        {related.map((other) => (
-          <CollectionLink
-            href={`${base}alternatives/${other.slug}/`}
-            name={other.name}
-            description={`${other.apps.length} open-source alternatives`}
-            apps={picksFirst(other.apps)}
-          />
-        ))}
-      </ul>
+    <section aria-labelledby="apps-title">
+      <h2 id="apps-title" class="sr-only">
+        Apps that replace {entry.name}
+      </h2>
+      <CompareTable
+        apps={apps}
+        caption={`${sourceCount(apps, 'alternatives')} to ${entry.name}`}
+      />
     </section>
-  )}
+    <div style="padding-top:24px">
+      {top.length > 1 && (
+        <p>
+          <a class="more" href={`${base}compare/#${top.join('+')}`}>
+            Compare the {top.length === 2 ? 'two' : 'three most starred'} side
+            by side <ArrowRight size={17} />
+          </a>
+        </p>
+      )}
+      {/* A link to the product this page offers alternatives to is a reference, not an endorsement. */}
+      <p>
+        <a class="more" href={entry.website} rel="nofollow">
+          {entry.name} website <ArrowUpRight size={16} />
+        </a>
+      </p>
+      <details class="evidence">
+        <summary>
+          Sources, verified <time datetime={entry.verified}>{verified}</time>
+        </summary>
+        <ul>
+          {entry.sources.map((source) => (
+            <li>
+              <a href={source} rel="nofollow">
+                {source.replace('https://', '')}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    </div>
+    {related.length > 0 && (
+      <section class="section" aria-labelledby="related-title">
+        <header class="section-head">
+          <h2 id="related-title">Leave something else behind</h2>
+          <a class="more" href={`${base}alternatives/`}>
+            All products <ArrowRight size={17} />
+          </a>
+        </header>
+        <ul class="links">
+          {related.map((other) => (
+            <li>
+              <a href={`${base}alternatives/${other.slug}/`}>
+                <Stack apps={picksFirst(other.apps)} />
+                <span>
+                  <b>{other.name}</b>
+                  <small>{other.apps.length} open apps</small>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
 </Layout>

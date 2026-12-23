@@ -10,6 +10,7 @@ tags:
   - voice-typing
 alternativeTo:
   - wispr-flow
+  - superwhisper
 repository: https://github.com/cjpais/Handy
 website: https://handy.computer
 license: "MIT"

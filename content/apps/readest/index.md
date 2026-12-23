@@ -9,6 +9,9 @@ tags:
   - sync
   - annotation
   - ebook-reader
+alternativeTo:
+  - speechify
+  - kindle
 repository: "https://github.com/readest/readest"
 website: "https://readest.com"
 license: "AGPL-3.0"
@@ -45,6 +48,8 @@ Readest opens your ebooks and documents in one reader and keeps them in a librar
 - Parallel Read places two books or documents side by side, handy for a text and its translation.
 - Text-to-speech reads aloud, and EPUB 3 media overlays play with the matching text highlighted.
 - OPDS catalogs and Calibre libraries can be browsed from the app.
+
+Speechify also reads documents aloud and is built around that; Readest is a book reader first, with speech as one of its tools.
 
 Font, layout and theme colors are adjustable. The app also offers full keyboard navigation and works with VoiceOver.
 

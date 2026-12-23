@@ -14,6 +14,7 @@ alternativeTo:
   - cleanshot
   - snagit
   - loom
+  - descript
 repository: https://github.com/fayazara/Screendrop
 website: https://github.com/fayazara/Screendrop
 license: CC0-1.0

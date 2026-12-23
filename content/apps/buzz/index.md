@@ -3,7 +3,9 @@ name: "Buzz"
 summary: "Speech-to-text for recordings, YouTube links and live microphone audio, running Whisper-family models on your own computer."
 category: "AI"
 tags: ["transcription", "speech-to-text", "local-ai", "cross-platform"]
-alternativeTo: ["otter-ai"]
+alternativeTo:
+  - otter-ai
+  - macwhisper
 repository: "https://github.com/chidiwilliams/buzz"
 website: "https://chidiwilliams.github.io/buzz"
 license: "MIT"

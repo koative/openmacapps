@@ -1,0 +1,119 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CopyCommand from '../components/CopyCommand.astro';
+import { ClipboardPaste, Download } from '@lucide/astro';
+import { getApps, hundredsBelow } from '../lib/catalog';
+import { breadcrumbList, getAlternatives } from '../lib/guides';
+import { site } from '../lib/site';
+const products = getAlternatives().length;
+const total = `${hundredsBelow(getApps().length).toLocaleString('en-US')}+`;
+---
+
+<Layout
+  title={`How open is your Mac? Scan your apps — ${site.name}`}
+  description="Paste the names in your Applications folder and see which apps are open source and which have an open replacement. Nothing leaves your browser."
+  type="WebPage"
+  section="scan/"
+  structuredData={[breadcrumbList([['Scan your Mac', 'scan/']])]}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>How open is your Mac?</h1>
+      <p>
+        Compare your Applications folder with {total} open apps and {products}{' '}
+        closed products they replace. It takes two steps, and the list never
+        leaves this page.
+      </p>
+    </header>
+    <div class="scan-steps">
+      <section class="drop" aria-labelledby="step-copy">
+        <h2 id="step-copy" style="font-size:22px">
+          Copy the list
+        </h2>
+        <p>
+          Run this in Terminal. It copies the names in your Applications folder
+          and nothing else.
+        </p>
+        <CopyCommand
+          text="ls /Applications | pbcopy"
+          label="Copy the command"
+        />
+        <p>
+          No Terminal? Select everything in your Applications folder and drag it
+          onto the other box.
+        </p>
+      </section>
+      <section class="drop" id="drop" aria-labelledby="step-paste">
+        <h2 id="step-paste" style="font-size:22px">
+          Paste it here
+        </h2>
+        <label class="sr-only" for="app-list">
+          Names of your apps, one per line
+        </label>
+        <textarea
+          id="app-list"
+          placeholder={'1Password.app\nIINA.app\nRaycast.app'}
+          spellcheck="false"
+          autocomplete="off"
+          autocapitalize="off"
+        ></textarea>
+        <div class="band-actions">
+          <button class="button" type="button" id="paste">
+            <ClipboardPaste size={18} /> Paste and scan
+          </button>
+          <button class="button button-quiet" type="button" id="example">
+            Try an example
+          </button>
+        </div>
+      </section>
+    </div>
+    <p
+      id="scan-status"
+      class="muted"
+      role="status"
+      style="padding-top:14px"
+    ></p>
+
+    <div id="result" hidden>
+      <section class="scan-result field" aria-labelledby="score">
+        <div class="ring" id="ring" aria-hidden="true"></div>
+        <div>
+          <h2 id="score" style="font-size:clamp(34px,4.4vw,58px)"></h2>
+          <p class="lede" id="score-text"></p>
+          <button class="button" type="button" id="save-card">
+            <Download size={18} /> Save as image
+          </button>
+        </div>
+      </section>
+      <section class="section" id="closed" aria-labelledby="closed-title">
+        <header class="section-head">
+          <div>
+            <h2 id="closed-title"></h2>
+            <p>
+              Three open apps for each, best known first. Add the ones you want
+              to try to your kit.
+            </p>
+          </div>
+        </header>
+        <ul class="swap-list" id="closed-list"></ul>
+      </section>
+      <section class="section" id="open" aria-labelledby="open-title">
+        <header class="section-head">
+          <h2 id="open-title"></h2>
+        </header>
+        <div class="app-grid" id="open-list" data-apps></div>
+      </section>
+      <section class="section" id="unknown" aria-labelledby="unknown-title">
+        <h2 id="unknown-title"></h2>
+        <p class="muted" style="max-width:62ch;margin:10px 0 18px">
+          We match by name, so an app may be missing from the catalog or go by
+          another name. If one of these is open source, tell us.
+        </p>
+        <div class="chips" id="unknown-list"></div>
+      </section>
+    </div>
+  </div>
+</Layout>
+<script>
+  import '../client/scan';
+</script>

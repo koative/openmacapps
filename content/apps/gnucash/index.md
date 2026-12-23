@@ -3,6 +3,9 @@ name: "GnuCash"
 summary: "Keeps personal or small-business books in double-entry accounts, with reconciliation, scheduled transactions and reports."
 category: "Productivity"
 tags: ["finance", "accounting", "budgeting"]
+alternativeTo:
+  - quicken
+  - quickbooks
 repository: "https://github.com/Gnucash/gnucash"
 website: "https://www.gnucash.org/"
 license: "GPL-2.0-only OR GPL-3.0-only"
@@ -30,4 +33,4 @@ GnuCash keeps your books in double entry: every transaction debits one account a
 
 GnuCash 5.17 comes as two disk images. One is for Apple silicon Macs on macOS 11 or later, the other for Intel Macs on macOS 10.13 or later. The download page links both through SourceForge, and the GitHub releases carry Mac disk images too.
 
-Accounts can hold different currencies. Stock and fund holdings can fetch prices from online quote sources, which depends on Perl modules; the Mac disk image includes an Update Finance Quote tool that installs them. Books are saved as XML by default. Storage in SQLite, MySQL or PostgreSQL also exists, and the project marks it experimental. You can import Quicken QIF files and OFX files from banks.
+Accounts can hold different currencies. Stock and fund holdings can fetch prices from online quote sources, which depends on Perl modules; the Mac disk image includes an Update Finance Quote tool that installs them. Books are saved as XML by default. Storage in SQLite, MySQL or PostgreSQL also exists, and the project marks it experimental. You can import Quicken QIF files and OFX files from banks. Quicken links to banks for you; in GnuCash you usually bring those files in yourself.

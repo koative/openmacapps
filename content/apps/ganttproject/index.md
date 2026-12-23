@@ -6,6 +6,8 @@ tags:
   - project-management
   - planning
   - cross-platform
+alternativeTo:
+  - microsoft-project
 repository: https://github.com/bardsoftware/ganttproject
 website: https://www.ganttproject.biz
 license: "GPL-3.0"
@@ -32,6 +34,6 @@ assets:
 
 GanttProject plans projects on a Gantt chart. You build a task hierarchy, link tasks with dependencies, mark milestones, assign people and see their workload on a resource chart, and compare progress against saved baselines. It can also generate a PERT chart and calculate task costs.
 
-Projects can be exported to PDF, HTML and PNG, and exchanged with Microsoft Project and spreadsheet apps. Files can be shared over WebDAV, and the developers also run a separate paid collaboration service, GanttProject Cloud; the desktop app itself is free.
+Projects can be exported to PDF, HTML and PNG, and exchanged with Microsoft Project and spreadsheet apps. The Microsoft Project desktop program runs only on Windows, while GanttProject runs on the Mac, Windows and Linux. Files can be shared over WebDAV, and the developers also run a separate paid collaboration service, GanttProject Cloud; the desktop app itself is free.
 
-macOS builds come as separate DMGs for Apple silicon and Intel. The latest stable release is 3.3 from January 2024; a 3.4 beta is available as a pre-release.
+macOS builds come as separate DMGs for Apple silicon and Intel. Version 3.3 from January 2024 is the newest one with a Mac build: 3.4 came out in November 2026 without a Mac disk image.

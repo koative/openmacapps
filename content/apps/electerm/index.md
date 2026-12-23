@@ -14,6 +14,7 @@ alternativeTo:
   - putty
   - mobaxterm
   - winscp
+  - microsoft-remote-desktop
 repository: "https://github.com/electerm/electerm"
 website: "https://electerm.org"
 license: "MIT"

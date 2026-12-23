@@ -7,6 +7,8 @@ tags:
   - streaming
   - cloud-storage
   - cross-platform
+alternativeTo:
+  - tivimate
 repository: "https://github.com/jo32/tvbox-silicon"
 website: "https://yingxia.getmegaportal.com"
 license: "GPL-3.0"
@@ -34,7 +36,7 @@ icon: ./assets/icon.png
 
 Yingxia plays TVBox subscriptions, which are JSON lists of video sources, on the Mac as well as on iPhone, iPad and Apple TV. You import one or more subscription URLs, and Yingxia merges them into a single list of sources, each with its own shelf of categories and pages. One search runs across every source at once, and results appear as they arrive.
 
-The app ships with no content. What it plays depends entirely on the subscriptions and playlists you add.
+The app ships with no content. What it plays depends entirely on the subscriptions and playlists you add. TiviMate, an Android TV player, reads M3U, Xtream Codes and Stalker sources; Yingxia reads TVBox subscriptions, with M3U or TXT lists for live channels.
 
 - Live TV comes from M3U or TXT playlists, browsed by group like a guide.
 - Cloud Files plays video and music from Quark and UC drives and from AList or OpenList servers.

@@ -7,6 +7,8 @@ tags:
   - terminal
   - code-editor
   - workspaces
+alternativeTo:
+  - windsurf
 repository: "https://github.com/0-AI-UG/cate"
 website: "https://cate.cero-ai.com"
 license: "MIT"
@@ -32,7 +34,7 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Cate is a workspace for running several coding agents at once. Open a project folder and it becomes an infinite canvas where you place terminals, Monaco editors, browser panels and file viewers. Run Claude Code, Codex or another agent CLI in a Cate terminal, and each panel marks its agent as running, done or waiting for you, with a notification when one needs an answer.
+Cate is a workspace for running several coding agents at once. Open a project folder and it becomes an infinite canvas where you place terminals, Monaco editors, browser panels and file viewers. Run Claude Code, Codex or another agent CLI in a Cate terminal, and each panel marks its agent as running, done or waiting for you, with a notification when one needs an answer. Windsurf, now called Devin Desktop, groups its agents on a board next to its own editor and cloud service. Cate has no agent of its own and runs the ones you already use.
 
 - Type what you are working on and Cate creates a git worktree and branch, each with its own coloured area on the canvas.
 - Terminals return with their scrollback when you reopen a project, and agents reattach with their resume commands.

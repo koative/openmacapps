@@ -10,6 +10,7 @@ tags:
   - voice-typing
 alternativeTo:
   - wispr-flow
+  - superwhisper
 repository: https://github.com/altic-dev/FluidVoice
 website: https://altic.dev/fluid
 license: "GPL-3.0"

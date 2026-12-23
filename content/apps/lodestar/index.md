@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - raycast
   - alfred
+  - spotlight
 repository: "https://github.com/leoAnimesh/lodestar"
 website: "https://leoanimesh.github.io/lodestar"
 license: "MIT"

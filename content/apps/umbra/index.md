@@ -10,6 +10,8 @@ tags:
   - local-ai
 alternativeTo:
   - sublime-text
+  - github-copilot
+  - windsurf
 repository: "https://github.com/alex-cova/Penumbra"
 website: "https://umbraeditor.com"
 license: "Apache-2.0"

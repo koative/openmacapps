@@ -1,0 +1,57 @@
+---
+// The mark at page size: eleven category tiles and one slot left open for a new app.
+import AppIcon from './AppIcon.astro';
+import { Plus } from '@lucide/astro';
+import { getApps } from '../lib/catalog';
+import { categorySlug } from '../lib/collections';
+import { githubStats } from '../lib/github';
+import { categoryStyle, spectrum } from '../lib/spectrum';
+interface Props {
+  /** Heading level of the tile names, one below the heading above them. */
+  heading?: 'h2' | 'h3';
+}
+const { heading: Heading = 'h3' } = Astro.props;
+const apps = getApps();
+const base = import.meta.env.BASE_URL;
+const stars = (slug: string) => githubStats(slug)?.stars ?? 0;
+const tiles = spectrum.map(({ category }) => {
+  const list = apps.filter((app) => app.category === category);
+  return {
+    category,
+    count: list.length,
+    top: list
+      .filter((app) => app.icon)
+      .sort(
+        (a, b) => stars(b.slug) - stars(a.slug) || a.name.localeCompare(b.name),
+      )
+      .slice(0, 4),
+  };
+});
+---
+
+<ul class="tiles">
+  {tiles.map(({ category, count, top }) => (
+    <li>
+      <a
+        class="tile field"
+        style={categoryStyle(category)}
+        href={`${base}categories/${categorySlug(category)}/`}
+      >
+        <Heading>{category}</Heading>
+        <span class="tile-count num">{count.toLocaleString('en-US')} apps</span>
+        <span class="tile-icons" aria-hidden="true">
+          {top.map((app) => (
+            <AppIcon app={app} size={72} />
+          ))}
+        </span>
+      </a>
+    </li>
+  ))}
+  <li>
+    <a class="tile slot" href={`${base}submit/`}>
+      <Heading>This slot is open</Heading>
+      <p>Know an open Mac app we missed? Suggest it.</p>
+      <Plus size={44} stroke-width={2} />
+    </a>
+  </li>
+</ul>

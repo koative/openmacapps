@@ -6,6 +6,8 @@ tags:
   - file-sharing
   - android
   - network
+alternativeTo:
+  - airdrop
 repository: https://github.com/grishka/NearDrop
 website: https://github.com/grishka/NearDrop
 license: Unlicense
@@ -33,7 +35,7 @@ screenshots: []
 icon: ./assets/icon.png
 ---
 
-NearDrop lets your Mac exchange files with Android phones over Google's Nearby Share and Quick Share. It sits in the menu bar and saves incoming files to your Downloads folder. When a phone sends something, it displays a PIN, and the Mac shows a notification, which Do Not Disturb can hold back.
+NearDrop lets your Mac exchange files with Android phones over Google's Nearby Share and Quick Share. AirDrop is made for Apple devices, while NearDrop speaks the sharing system built into Android. It sits in the menu bar and saves incoming files to your Downloads folder. When a phone sends something, it displays a PIN, and the Mac shows a notification, which Do Not Disturb can hold back.
 
 Sending works the other way too. Right-click a file in Finder and choose Share, then NearDrop, or share a link from Safari's toolbar. Android only becomes visible after hearing a Bluetooth Low Energy broadcast that macOS won't let apps send, so the Mac usually can't find the phone by itself. NearDrop shows a QR code for the phone to scan instead, which is the only route on Samsung phones; on other Android phones the Quick Share button in Google Files also works.
 

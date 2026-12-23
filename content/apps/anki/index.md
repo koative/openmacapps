@@ -6,6 +6,8 @@ tags:
   - learning
   - flashcards
   - spaced-repetition
+alternativeTo:
+  - quizlet
 repository: https://github.com/ankitects/anki
 website: https://apps.ankiweb.net/
 license: AGPL-3.0-or-later
@@ -33,7 +35,7 @@ Anki quizzes you with flashcards and decides when each one comes back. After you
 
 Cards are grouped in decks, so you can drill one subject without the rest of your collection. A card can hold text, images, audio, video and scientific markup. You can change both how cards look and how the review timing works, and collections of more than 100,000 cards stay usable.
 
-Add-ons extend the desktop app with new features. Shared decks let you start from material other people have made, and you can publish your own.
+Add-ons extend the desktop app with new features. Shared decks let you start from material other people have made, and you can publish your own. Quizlet offers matching games and practice tests around its sets; Anki spends its effort on timing each review.
 
 The free AnkiWeb service syncs your cards between devices. On phones, AnkiMobile is the official iOS app and is sold to fund development, while AnkiDroid on Android costs nothing and is made by contributors.
 

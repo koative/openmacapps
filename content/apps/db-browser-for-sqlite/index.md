@@ -3,6 +3,8 @@ name: "DB Browser for SQLite"
 summary: "Opens SQLite database files in a spreadsheet-style window for editing tables, records and indexes or running SQL."
 category: "Developer tools"
 tags: ["database", "sqlite", "sql", "database-client"]
+alternativeTo:
+  - microsoft-access
 repository: "https://github.com/sqlitebrowser/sqlitebrowser"
 website: "https://sqlitebrowser.org"
 license: "MPL-2.0 OR GPL-3.0-or-later"
@@ -30,6 +32,6 @@ DB Browser for SQLite opens a SQLite database file and shows each table in a spr
 
 You can also create a new database and compact an existing one. SQLite needs no server, so the app works on the file directly.
 
-The grid looks like a spreadsheet, yet the project leaves out features that make no sense for a database, so it will not stand in for your spreadsheet app.
+The grid looks like a spreadsheet, yet the project leaves out features that make no sense for a database, so it will not stand in for your spreadsheet app. Microsoft Access, which runs only on Windows, adds entry forms and printed reports on top of its tables. DB Browser for SQLite stops at tables, queries and simple plots.
 
 Version 3.13.1, from October 2024, is the current release. The macOS download is one Universal disk image for Apple silicon and Intel, Developer ID-signed and notarized; nightly builds sit on the GitHub releases page. Code is dual-licensed: pick MPL 2.0 or GPL 3 or later.

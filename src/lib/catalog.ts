@@ -71,7 +71,12 @@ export const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const httpsUrl = z.url().refine((value) => {
   try {
     const url = new URL(value);
-    return url.protocol === 'https:' && !url.username && !url.password;
+    return (
+      url.protocol === 'https:' &&
+      !url.username &&
+      !url.password &&
+      !/\s/.test(value)
+    );
   } catch {
     return false;
   }
@@ -141,7 +146,10 @@ export const appSchema = z
       return !(
         pathname.includes('/releases/download/') ||
         hostname === 'raw.githubusercontent.com' ||
-        (!pathname.includes('/blob/') && /\.(?:dmg|pkg|zip|tar\.gz|tgz|tar\.xz|tar\.zst|saver|app)$/i.test(pathname))
+        (!pathname.includes('/blob/') &&
+          /\.(?:dmg|pkg|zip|tar\.gz|tgz|tar\.xz|tar\.zst|saver|app)$/i.test(
+            pathname,
+          ))
       );
     }, 'Link to the release or download page, not to a file: use https://github.com/<owner>/<repo>/releases/latest for GitHub releases'),
     // Requirements of the current official download, as checked in the bundle or stated upstream; omit when unknown.

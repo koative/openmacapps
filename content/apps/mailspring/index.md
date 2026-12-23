@@ -7,6 +7,8 @@ tags:
   - cross-platform
 alternativeTo:
   - microsoft-outlook
+  - apple-mail
+  - superhuman
 repository: "https://github.com/Foundry376/Mailspring"
 website: "https://www.getmailspring.com"
 license: "GPL-3.0"

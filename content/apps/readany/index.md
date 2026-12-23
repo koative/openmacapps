@@ -10,6 +10,9 @@ tags:
   - sync
   - cross-platform
   - ebook-reader
+alternativeTo:
+  - speechify
+  - kindle
 repository: "https://github.com/codedogQBY/ReadAny"
 website: "https://codedogqby.github.io/ReadAny/"
 license: "GPL-3.0-or-later"
@@ -32,6 +35,6 @@ assets:
     license: "GPL-3.0-or-later repository asset; app name and icon retained by ReadAny Team"
 ---
 
-ReadAny is a cross-platform e-book reader that pairs a conventional reading view with a set of AI-assisted tools. Alongside highlights, notes and text-to-speech, it can build a local index of your books so that you can search by meaning rather than exact words and ask questions about a book or a selected passage, with answers pointing back to the source text.
+ReadAny is a cross-platform e-book reader that pairs a conventional reading view with a set of AI-assisted tools. Alongside highlights, notes and text-to-speech, it can build a local index of your books so that you can search by meaning rather than exact words and ask questions about a book or a selected passage, with answers pointing back to the source text. Speechify turns documents and web pages into speech with its own voices; ReadAny speaks only the books in its library, using Edge, browser or DashScope voices.
 
 The AI features connect to a model provider of your choice, including hosted services and local runtimes such as Ollama, and the embeddings and vector store are kept on your machine. Libraries can sync over WebDAV. macOS disk images are published on the project's GitHub releases, and the README also documents installing through the project's own Homebrew tap.

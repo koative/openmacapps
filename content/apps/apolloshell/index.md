@@ -3,6 +3,8 @@ name: "ApolloShell"
 summary: "Adds a Linux-style sidebar with a dock, a launcher, a widget dashboard and a control centre to macOS 26."
 category: "Utilities"
 tags: ["launcher", "dock", "customization"]
+alternativeTo:
+  - dock
 repository: "https://github.com/Silvertree2010/ApolloShell"
 website: "https://silvertree2010.github.io/ApolloShell/"
 license: "AGPL-3.0"

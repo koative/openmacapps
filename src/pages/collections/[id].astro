@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import AppLockup from '../../components/AppLockup.astro';
-import CollectionLink from '../../components/CollectionLink.astro';
+import AppRow from '../../components/AppRow.astro';
+import Stack from '../../components/Stack.astro';
 import { getApps, type CatalogApp } from '../../lib/catalog';
 import { brewCommand, collections } from '../../lib/collections';
 import CopyCommand from '../../components/CopyCommand.astro';
@@ -27,47 +27,73 @@ const base = import.meta.env.BASE_URL;
 <Layout
   title={`${collection.name}: open-source Mac apps — ${site.name}`}
   description={`${collection.description} ${apps.length} hand-picked open-source Mac apps, with license details and official download links.`}
-  section={`collections/${collection.id}/`}
   structuredData={[
     appItemList(apps),
     breadcrumbList([[collection.name, `collections/${collection.id}/`]]),
   ]}
 >
-  <header class="page-head">
-    <h1>{collection.name}</h1>
-    <p>{collection.description}</p>
-  </header>
-  <div class="lockup-grid">
-    {apps.map((app) => (
-      <AppLockup app={app} />
-    ))}
-  </div>
-  {install && (
-    <section class="section badge" aria-labelledby="install-all">
-      <h2 id="install-all">Install with Homebrew</h2>
-      <p class="note">
-        {casks.length === apps.length
-          ? `One command installs all ${apps.length} apps.`
-          : `One command installs the ${casks.length} of ${apps.length} apps that have a Homebrew cask.`}
-      </p>
-      <CopyCommand text={install} label="Copy Homebrew command" />
-    </section>
-  )}
-  <section class="section" aria-labelledby="more-collections">
-    <header class="shelf-head">
-      <div>
-        <h2 id="more-collections">More Collections</h2>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{collection.name}</h1>
+      <p>{collection.description}</p>
+      <div class="app-actions">
+        <button
+          class="button"
+          type="button"
+          data-add-kit={apps.map((app) => app.slug).join('+')}
+        >
+          Add all {apps.length} to your kit
+        </button>
       </div>
     </header>
-    <ul class="collection-links">
-      {others.map((other) => (
-        <CollectionLink
-          href={`${base}collections/${other.id}/`}
-          name={other.name}
-          description={other.description}
-          apps={appsOf(other.apps)}
-        />
+    {install && (
+      <section
+        class="panel"
+        style="margin-bottom:28px"
+        aria-labelledby="install-all"
+      >
+        <h2 id="install-all">
+          {casks.length === apps.length
+            ? `Install all ${apps.length} with Homebrew`
+            : `Install ${casks.length} of ${apps.length} with Homebrew`}
+        </h2>
+        <CopyCommand text={install} label="Copy Homebrew command" />
+      </section>
+    )}
+    <h2 class="sr-only">Apps</h2>
+    <div class="app-grid" data-apps>
+      {apps.map((app) => (
+        <AppRow app={app} />
       ))}
-    </ul>
-  </section>
+    </div>
+    <section class="section" aria-labelledby="more-collections">
+      <header class="section-head">
+        <h2 id="more-collections">Other starter kits</h2>
+      </header>
+      <ul class="links">
+        {others.map((other) => (
+          <li>
+            <a href={`${base}collections/${other.id}/`}>
+              <Stack apps={appsOf(other.apps)} />
+              <span>
+                <b>{other.name}</b>
+                <small>{other.description}</small>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
 </Layout>
+<script>
+  import { say } from '../../client/site';
+  import { getKit, setKit } from '../../client/store';
+  const button = document.querySelector<HTMLElement>('[data-add-kit]')!;
+  button.addEventListener('click', () => {
+    const before = getKit().length;
+    setKit([...getKit(), ...button.dataset.addKit!.split('+')]);
+    const added = getKit().length - before;
+    say(added ? `${added} added to your kit` : 'Your kit already has these');
+  });
+</script>

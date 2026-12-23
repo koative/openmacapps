@@ -9,6 +9,10 @@ export function GET() {
     [''],
     ['new/', newestFirst(getApps())[0]?.added],
     ['search/'],
+    ['scan/'],
+    ['kit/'],
+    ['compare/'],
+    ['submit/'],
     ['categories/'],
     ...categories.map((category): [string] => [
       `categories/${categorySlug(category)}/`,

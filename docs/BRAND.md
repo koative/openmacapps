@@ -1,60 +1,56 @@
 # OpenMacApps brand
 
-![The OpenMacApps brand board: app icon, light and dark lockups, the mark and favicon at true size on light and dark, and the palette](brand.png)
+![The OpenMacApps brand board: app icon, lockups on light and dark, the mark at several sizes, the eleven category colours and the typeface](brand.png)
 
-## The mark
+## The idea
 
-A blue squircle holding a white 2×2 grid of app tiles. The top-right tile is lifted up and out of the grid: the apps are open. It was chosen on 2026-11-06 and replaces the earlier blue square with a cube.
+The mark is the rim of a 4 × 4 grid: twelve tiles in the shape of an O. Eleven stand for the categories of the catalog. The twelfth, top right, stays open, because an open catalog always has room for the next app.
 
-The geometry is fixed. Use the files below; never redraw, rebalance or re-space the tiles.
+The home page is the same idea with real icons: every app in the catalog, sorted by colour around an opening. On an app's own page, its icon sits in the open slot.
 
 ## Files
 
-Everything lives in `public/brand/` and is served at `https://openmacapps.com/brand/`.
+`bun run brand` draws all of them from `src/lib/spectrum.ts` and `design/type.json`. Change those and run it again; never edit the output. Everything in `public/brand/` is served at `https://openmacapps.com/brand/`.
 
 | File | Use |
 | --- | --- |
-| `mark.svg` | Full-bleed squircle and glyph. Interface use above 24 px: the site's sidebar and top bar, lockups, documents. |
-| `mark-512.png` | `mark.svg` as a transparent PNG. |
-| `app-icon.svg` | 1024 px macOS-style icon: 824 px body at a 100 px inset, drop shadow, shadow under the lifted tile. Use where an app icon is expected (stores, listings, slides). |
-| `app-icon-1024.png`, `-512`, `-256`, `-128` | `app-icon.svg` rendered with a transparent background. |
-| `favicon.svg` | 16 px pixel-grid version. Use it for anything rendered at 24 px or smaller. |
-| `glyph.svg` | The 2×2 lifted-tile glyph alone, in `currentColor`. |
-| `glyph-white.svg`, `glyph-black.svg` | The glyph in white or black, for one-colour contexts (embossing, single-colour print, monochrome UI). |
-| `lockup-light.svg`, `lockup-dark.svg` | Mark plus wordmark, for light and dark backgrounds. |
+| `mark.svg`, `mark-512.png` | The mark in colour, on light or dark. |
+| `app-icon.svg`, `app-icon-1024.png`, `-512`, `-256`, `-128` | macOS-style icon: the mark on an ink body, 824 of 1024 px, with a soft shadow. Use where an app icon is expected. |
+| `favicon.svg` | 16 px version on the pixel grid. Use it at 24 px and below. |
+| `glyph.svg` | The mark in `currentColor`. |
+| `glyph-black.svg`, `glyph-white.svg` | The mark for one-colour printing. |
+| `lockup-light.svg`, `lockup-dark.svg` | Mark and name, for light and dark backgrounds. |
 
-Site icons in `public/` (`favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`), the README badge (`public/badge.svg`) and the social card (`public/social-card.png`) are derived from these files; `docs/PUBLISHING.md` explains how to re-render them. In the site, `src/components/BrandMark.astro` inlines `mark.svg`.
+`public/` also holds the site icons, the social card (`social-card.png`) and the README badge (`badge.svg`). The badge keeps its 171 × 20 size, because other projects embed it.
 
-## Palette
+## Colour
 
-- **Brand Blue `#0071E3`**: the site's Action Blue (`--accent-fill`). Use it wherever the brand needs a flat blue: buttons, links in brand material, a coloured background behind the white glyph.
-- **Icon gradient `#1A86F5` → `#0064D6`**, top to bottom: only inside the mark and the app icon. Never use it for buttons, text, backgrounds or charts.
-- **White `#FFFFFF`**: the glyph, always.
-- **Wordmark ink**: Label `#1D1D1F` on light backgrounds, `#F5F5F7` on dark ones.
+Clockwise from the open slot:
+
+| Category | Colour | Text on it |
+| --- | --- | --- |
+| Media | `#FB4B3A` | Ink |
+| Games | `#FF8424` | Ink |
+| Writing | `#FFB000` | Ink |
+| Education | `#F4D61C` | Ink |
+| Utilities | `#9BD32B` | Ink |
+| Privacy & security | `#33BD57` | Ink |
+| Internet | `#14C3A8` | Ink |
+| Productivity | `#23B5F3` | Ink |
+| Developer tools | `#2A62F4` | White |
+| AI | `#7648EE` | White |
+| Design | `#F25CAE` | Ink |
+
+Ink is `#111214`, the ground is `#F1F2F4`, and in dark mode they are `#F3F4F6` on `#121316`. There is no brand colour beyond these: the interface is ink on a quiet ground, and colour always belongs to a category or to an app.
 
 ## Type
 
-The wordmark is the product name, "OpenMacApps", set in bold with tight tracking. On the site it is live text in the system font (SF Pro on Apple platforms) at 700, -0.02em, from `site.name`. In the exported lockups it is outlined from Inter Display Bold (Inter 4.1, SIL Open Font License 1.1), so the files render the same everywhere.
+[Mona Sans](https://github.com/github/mona-sans), an open-source typeface by GitHub under the SIL Open Font License 1.1, self-hosted. The wordmark is weight 740 at 108% width with -0.022em tracking. The lockups carry it as outlines, so they look the same everywhere.
 
-## Lockups
+## Using the mark
 
-- Mark to the left of the wordmark, never above or below it.
-- The mark's height is 1.6 × the wordmark's cap height, and the mark is centred on the cap height.
-- The gap between mark and wordmark is 0.35 × the mark's height.
-- Use `lockup-light.svg` on white or light grey, `lockup-dark.svg` on near-black. On a photo or a busy background, use the mark alone.
-- Do not rebuild the lockup in another font or retype the wordmark next to the mark at other proportions.
-
-## Clear space and size
-
-- Keep clear space of at least 25% of the mark's width on every side, for the mark alone and for lockups (measured from the mark).
-- At 24 px or smaller, use `favicon.svg`: its tiles sit on the pixel grid and stay crisp.
-- Never render the mark below 16 px.
-
-## Don'ts
-
-- Don't recolour the glyph, the squircle or the gradient. The glyph is white on blue, or one-colour white or black on its own.
-- Never make it orange: on OpenMacApps, orange means source-available.
-- Don't rotate, skew, stretch or mirror the mark, and don't move the lifted tile.
-- Don't add effects: no extra shadows, glows, outlines, bevels or textures. The app icon's own shadows are part of `app-icon.svg` only.
-- Don't place the mark in a container shape (circle, rounded square) of another colour.
-- No Apple marks, Apple logos or "App Store" wording next to the mark or anywhere in brand material. OpenMacApps is independent and not affiliated with Apple.
+- Keep clear space of one tile (21% of the mark) on every side.
+- Don't fill the open slot with anything but an app's icon, and don't move it.
+- Don't change the order of the colours, rotate the mark or mirror it.
+- On a photo or a busy background, use the one-colour glyph or the app icon.
+- No Apple logos or "App Store" wording next to the mark. OpenMacApps is independent and not affiliated with Apple.

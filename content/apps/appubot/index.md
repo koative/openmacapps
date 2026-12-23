@@ -9,6 +9,8 @@ tags:
   - computer-use
   - telegram
   - cross-platform
+alternativeTo:
+  - claude-cowork
 repository: "https://github.com/sarthakguptadev/AppuBot"
 website: "https://appubot.com"
 license: "Apache-2.0"
@@ -36,7 +38,7 @@ icon: ./assets/icon.png
 
 AppuBot hands everyday computer chores to AI bots that work in the apps on your own Mac. You type or say what you need, such as renaming photos by the date they were taken, and a bot opens the app it needs and clicks, types and scrolls in its window while you watch. Its cursor moves on your screen, and you can take over or stop it at any time.
 
-Each bot thinks with a coding agent you are already signed in to: Claude Code, Codex with a ChatGPT account, GitHub Copilot, Cursor, Grok or OpenCode. AppuBot asks for no API keys and no account of its own, and its local gateway listens only on your Mac.
+Each bot thinks with a coding agent you are already signed in to: Claude Code, Codex with a ChatGPT account, GitHub Copilot, Cursor, Grok or OpenCode. AppuBot asks for no API keys and no account of its own, and its local gateway listens only on your Mac. Claude Cowork uses the screen as a last resort, after its connected tools and browser; for AppuBot, clicking and typing in your apps is the main method.
 
 - Every bot has its own name, job, model and memory, kept as plain notes you can edit.
 - Routines run a bot every hour, every weekday or on any schedule you set.

@@ -3,7 +3,13 @@ name: "Clementine"
 summary: "Plays and organizes a music library, with tabbed playlists, internet radio and music from streaming servers."
 category: "Media"
 tags: ["music", "audio-player", "library", "music-player"]
-alternativeTo: ["winamp", "musicbee", "foobar2000"]
+alternativeTo:
+  - winamp
+  - musicbee
+  - foobar2000
+  - itunes
+  - apple-music
+  - windows-media-player
 repository: "https://github.com/clementine-player/Clementine"
 website: "https://www.clementine-player.org/"
 license: "GPL-3.0-or-later"

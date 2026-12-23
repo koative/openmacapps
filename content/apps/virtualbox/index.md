@@ -9,6 +9,7 @@ tags:
 alternativeTo:
   - parallels-desktop
   - vmware-fusion
+  - boot-camp
 repository: https://github.com/VirtualBox/virtualbox
 website: https://www.virtualbox.org
 license: "GPL-3.0-only"

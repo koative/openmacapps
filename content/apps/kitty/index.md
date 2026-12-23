@@ -3,6 +3,8 @@ name: "kitty"
 summary: "A keyboard-driven terminal with GPU rendering, layouts, and extensible helper tools."
 category: "Developer tools"
 tags: ["terminal", "shell", "keyboard", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/kovidgoyal/kitty"
 website: "https://sw.kovidgoyal.net/kitty"
 license: "GPL-3.0"
@@ -21,7 +23,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://github.com/kovidgoyal/
 icon: "./assets/icon.png"
 ---
 
-kitty runs your shell in a GPU-drawn terminal window that you drive almost entirely from the keyboard. You split one window into several terminals, arrange them with a layout, and keep the whole setup in a single plain-text config file.
+kitty runs your shell in a GPU-drawn terminal window that you drive almost entirely from the keyboard. You split one window into several terminals, arrange them with a layout, and keep the whole setup in a single plain-text config file. Apple's Terminal is set up through profiles in a settings window instead.
 
 - Seven layouts arrange the terminals inside a window: Fat, Grid, Horizontal, Splits, Stack, Tall and Vertical. A shortcut cycles through them.
 - Images and animations display inside the terminal through kitty's own graphics protocol.

@@ -8,6 +8,8 @@ tags:
   - keyboard-shortcuts
   - local-ai
   - voice-typing
+alternativeTo:
+  - typeless
 repository: https://github.com/mylxsw/typeflux
 website: https://typeflux.app
 license: "AGPL-3.0"
@@ -39,7 +41,7 @@ assets:
 
 Hold Fn, speak and let go, and Typeflux types what you said at the cursor of whichever app is in front. When it cannot insert the text, the transcript lands on the clipboard instead. Select text first and say an instruction such as "make this shorter", and the selection is rewritten in place. That needs a configured language model.
 
-Speech recognition runs on the Mac with SenseVoice, Whisper or Qwen3-ASR, or through a cloud service. Once a local model is downloaded, dictation works offline.
+Speech recognition runs on the Mac with SenseVoice, Whisper or Qwen3-ASR, or through a cloud service. Once a local model is downloaded, dictation works offline. Typeless, by contrast, always transcribes on its own cloud servers.
 
 Dictation is one part of a larger app, with each feature on a shortcut you can change:
 

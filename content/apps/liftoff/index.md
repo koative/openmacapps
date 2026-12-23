@@ -7,6 +7,8 @@ tags:
   - window-management
   - previews
   - search
+alternativeTo:
+  - launchpad
 repository: "https://github.com/firstfu/Liftoff"
 website: "https://firstfu.github.io/Liftoff/"
 license: "GPL-3.0"

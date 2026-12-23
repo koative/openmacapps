@@ -3,7 +3,13 @@ name: "RustDesk"
 summary: "A remote desktop application with an option to use your own connection infrastructure."
 category: "Utilities"
 tags: ["remote-desktop", "screen-sharing", "cross-platform"]
-alternativeTo: ["teamviewer", "anydesk"]
+alternativeTo:
+  - teamviewer
+  - anydesk
+  - splashtop
+  - parsec
+  - chrome-remote-desktop
+  - microsoft-remote-desktop
 repository: "https://github.com/rustdesk/rustdesk"
 website: "https://rustdesk.com"
 license: "AGPL-3.0"

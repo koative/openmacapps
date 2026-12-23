@@ -12,6 +12,8 @@ tags:
   - cross-platform
 alternativeTo:
   - wispr-flow
+  - superwhisper
+  - macwhisper
 repository: https://github.com/OpenWhispr/openwhispr
 website: https://openwhispr.com
 license: "MIT"

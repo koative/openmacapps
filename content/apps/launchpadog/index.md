@@ -6,6 +6,8 @@ tags:
   - launcher
   - app-launching
   - search
+alternativeTo:
+  - launchpad
 repository: "https://github.com/SKbarbon/LaunchpadOG"
 website: "https://github.com/SKbarbon/LaunchpadOG"
 license: "MIT"

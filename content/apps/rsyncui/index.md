@@ -6,6 +6,8 @@ tags:
   - backup
   - sync
   - files
+alternativeTo:
+  - time-machine
 repository: https://github.com/rsyncOSX/RsyncUI
 website: https://rsyncui.netlify.app/docs/
 license: MIT
@@ -48,7 +50,7 @@ screenshots:
     credit: RsyncUI contributors
 ---
 
-RsyncUI saves each rsync job as a task with its source, destination and parameters, then runs it from a list when you need it. You choose options in the app and it builds the rsync and SSH arguments, so a repeat sync takes a click.
+RsyncUI saves each rsync job as a task with its source, destination and parameters, then runs it from a list when you need it. You choose options in the app and it builds the rsync and SSH arguments, so a repeat sync takes a click. Time Machine backs up a whole Mac on its own schedule; RsyncUI copies only the folders you list.
 
 - A dry run estimates each task first and reports how many files would be copied, created or deleted, and how much data would move.
 - Snapshot tasks use rsync's `--link-dest`, so each run stores only changed and deleted files and hard-links the rest. They need rsync 3.x.

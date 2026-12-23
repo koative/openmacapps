@@ -8,6 +8,8 @@ tags:
   - volume
   - brightness
   - media-controls
+alternativeTo:
+  - alcove
 repository: https://github.com/monuk7735/mew-notch
 website: https://monuk7735.github.io/mew-notch/
 license: "GPL-3.0"
@@ -34,7 +36,7 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-MewNotch puts the volume and brightness feedback on a MacBook into the notch. When you press a volume or brightness key, or use the Touch Bar, the change shows on the notch itself. The stock macOS overlays can be switched off.
+MewNotch puts the volume and brightness feedback on a MacBook into the notch. When you press a volume or brightness key, or use the Touch Bar, the change shows on the notch itself. The stock macOS overlays can be switched off. Alcove adds live activities and lock screen widgets, while MewNotch lets you show the output of your own shell commands.
 
 Hovering over the notch expands it, and the app adds more to the notch area:
 

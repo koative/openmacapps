@@ -9,6 +9,7 @@ tags:
   - local-ai
 alternativeTo:
   - wispr-flow
+  - typeless
 repository: "https://github.com/w20labs/reed"
 website: "https://reed.w20.ai"
 license: "Apache-2.0"

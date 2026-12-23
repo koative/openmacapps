@@ -12,6 +12,7 @@ website: "https://omlahore.github.io/RemoveMacAI/"
 license: "MIT"
 licenseUrl: "https://github.com/omlahore/RemoveMacAI/blob/main/LICENSE"
 download: "https://github.com/omlahore/RemoveMacAI/releases/latest"
+homebrew: "removemacai"
 macos: "15.1"
 arch: apple-silicon
 notarized: false

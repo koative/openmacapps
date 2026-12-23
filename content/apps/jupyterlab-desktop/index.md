@@ -8,6 +8,8 @@ tags:
   - data-analysis
   - science
   - cross-platform
+alternativeTo:
+  - matlab
 repository: https://github.com/jupyterlab/jupyterlab-desktop
 website: https://github.com/jupyterlab/jupyterlab-desktop
 license: "BSD-3-Clause"
@@ -35,6 +37,6 @@ assets:
 
 JupyterLab Desktop packages the JupyterLab notebook environment as a regular Mac app, so you can open notebooks and project folders without starting a server from the terminal. Double-clicking an `.ipynb` file opens it, recent sessions can be restored with their settings, and a `jlab` command opens folders, files or remote servers from the shell.
 
-The app ships with a Python environment installer and includes a manager for creating conda or venv environments and choosing which one each project uses. It can also connect to a JupyterLab server that is already running on your Mac or elsewhere.
+The app ships with a Python environment installer and includes a manager for creating conda or venv environments and choosing which one each project uses. That bundled environment has NumPy, SciPy, pandas and Matplotlib, so it handles numerical work and plots as MATLAB does, but in Python code. It can also connect to a JupyterLab server that is already running on your Mac or elsewhere.
 
 Separate installers are available for Apple silicon and Intel Macs, and the project lists macOS 12 or later as the requirement.

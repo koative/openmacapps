@@ -3,6 +3,8 @@ name: "WezTerm"
 summary: "A configurable terminal and multiplexer with tabs, panes, and Lua-based settings."
 category: "Developer tools"
 tags: ["terminal", "shell", "cross-platform", "terminal-emulator"]
+alternativeTo:
+  - terminal
 repository: "https://github.com/wezterm/wezterm"
 website: "https://wezterm.org"
 license: "MIT"
@@ -32,6 +34,6 @@ Configuration is a Lua file, `.wezterm.lua` in your home folder. Fonts, font siz
 - Scrollback is searchable with Ctrl-Shift-F.
 - Serial ports can be opened directly for embedded and Arduino work.
 
-The same app and the same Lua file also work on Linux, Windows, FreeBSD and NetBSD.
+The same app and the same Lua file also work on Linux, Windows, FreeBSD and NetBSD. Apple's Terminal is Mac-only and has no multiplexer for keeping remote tabs open.
 
 On the Mac it ships as a ZIP holding a Universal app for Apple silicon and Intel, signed with a Developer ID and notarized. The project builds on Big Sur and expects it to run back to Mojave. To use the `wezterm` command line tool, add the app's `Contents/MacOS` folder to your PATH. The latest stable release dates from February 2024, and nightly builds are offered next to it, also through Homebrew as `wezterm@nightly`.

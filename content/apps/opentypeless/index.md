@@ -18,6 +18,7 @@ arch: both
 notarized: true
 alternativeTo:
   - wispr-flow
+  - typeless
 freeDownload: true
 featured: false
 added: '2026-10-17'

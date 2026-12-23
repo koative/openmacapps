@@ -3,6 +3,9 @@ name: "Session"
 summary: "Sends end-to-end encrypted messages between Account IDs, with no phone number or email needed to sign up."
 category: "Internet"
 tags: ["messaging", "privacy", "chat"]
+alternativeTo:
+  - whatsapp
+  - facebook-messenger
 repository: "https://github.com/session-foundation/session-desktop"
 website: "https://getsession.org"
 license: "GPL-3.0"
@@ -19,7 +22,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://github.com/session-fou
 icon: "./assets/icon.png"
 ---
 
-Session sends end-to-end encrypted messages between Account IDs, so you sign up without a phone number or an email address. On the Mac you create a new ID or restore an existing one, then chat one to one, in small groups or in Communities of more than 100 members.
+Session sends end-to-end encrypted messages between Account IDs, so you sign up without a phone number or an email address. On the Mac you create a new ID or restore an existing one, then chat one to one, in small groups or in Communities of more than 100 members. WhatsApp needs a primary phone for every account, and Session does not.
 
 Messages do not pass through one central server. They travel over a network of nodes run by the community, wrapped in onion requests so that no single node sees both where a message came from and where it goes. The project says it collects no personal data.
 

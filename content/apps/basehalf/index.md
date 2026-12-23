@@ -9,6 +9,8 @@ tags:
   - coding-agents
   - agents
   - local-first
+alternativeTo:
+  - xmind
 repository: "https://github.com/Pointa-Labs/basehalf"
 website: "https://basehalf.com"
 license: "Apache-2.0"
@@ -43,6 +45,6 @@ The same canvas serves several jobs:
 - A notebook, with papers, PDFs and e-books as cards, so an agent's answers name the note or page they come from.
 - A studio that generates video, images and sound from connected frames and shot notes, using your own keys with 16 providers.
 
-Connections are saved as plain text inside the notes, so an agent can follow a branch the way you do. Everything stays an ordinary folder of Markdown and other files, with no account and no server of its own. Requests to video and image providers go straight from your computer.
+Connections are saved as plain text inside the notes, so an agent can follow a branch the way you do. Everything stays an ordinary folder of Markdown and other files, with no account and no server of its own. Xmind saves a map as a document of its own; in BaseHalf the map is the folder, and each branch is a file. Requests to video and image providers go straight from your computer.
 
 BaseHalf is built on the open-source code of VS Code, whose file browser, Git, search and terminals it keeps. It needs macOS 12 or later on an Apple silicon Mac. Version 0.7.2 is ad-hoc signed and not notarized, so macOS may refuse the first launch until you allow it in System Settings.

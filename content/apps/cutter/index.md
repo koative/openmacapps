@@ -8,6 +8,8 @@ tags:
   - debugging
   - security
   - cross-platform
+alternativeTo:
+  - ida-pro
 repository: https://github.com/rizinorg/cutter
 website: https://cutter.re
 license: "GPL-3.0"
@@ -37,7 +39,7 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Cutter opens an executable as disassembly, a control-flow graph or raw bytes, and you rename functions and add comments as you work out what the code does. It is a graphical front end to rizin, the reverse engineering framework, and its built-in rizin console takes rizin commands directly.
+Cutter opens an executable as disassembly, a control-flow graph or raw bytes, and you rename functions and add comments as you work out what the code does. It is a graphical front end to rizin, the reverse engineering framework, and its built-in rizin console takes rizin commands directly. With IDA Pro, the decompilers you get depend on the edition you buy; Cutter ships one in every release build.
 
 - Release builds include Ghidra's decompiler as a native plugin, so no Java install is needed.
 - The hex editor lets you change any byte, and patching works on bytes or whole instructions.

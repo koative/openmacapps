@@ -9,11 +9,11 @@ tags:
   - clipboard-manager
 alternativeTo:
   - paste
-repository: https://github.com/EcoPasteHub/EcoPaste
-website: https://github.com/EcoPasteHub/EcoPaste
+repository: https://github.com/ayangweb/EcoPaste
+website: https://github.com/ayangweb/EcoPaste
 license: Apache-2.0
-licenseUrl: https://github.com/EcoPasteHub/EcoPaste/blob/master/LICENSE
-download: https://github.com/EcoPasteHub/EcoPaste/releases
+licenseUrl: https://github.com/ayangweb/EcoPaste/blob/master/LICENSE
+download: https://github.com/ayangweb/EcoPaste/releases
 arch: both
 notarized: false
 freeDownload: true
@@ -21,16 +21,16 @@ featured: false
 added: 2026-10-17
 verified: "2026-11-08"
 sources:
-  - https://github.com/EcoPasteHub/EcoPaste
-  - https://github.com/EcoPasteHub/EcoPaste/blob/master/LICENSE
-  - https://github.com/EcoPasteHub/EcoPaste/blob/master/README.md
-  - https://github.com/EcoPasteHub/EcoPaste/releases
-  - https://raw.githubusercontent.com/EcoPasteHub/EcoPaste/master/README.md
-  - https://github.com/EcoPasteHub/EcoPaste/releases/tag/v1.1.0
+  - https://github.com/ayangweb/EcoPaste
+  - https://github.com/ayangweb/EcoPaste/blob/master/LICENSE
+  - https://github.com/ayangweb/EcoPaste/blob/master/README.md
+  - https://github.com/ayangweb/EcoPaste/releases
+  - https://raw.githubusercontent.com/ayangweb/EcoPaste/master/README.md
+  - https://github.com/ayangweb/EcoPaste/releases/tag/v1.1.0
   - https://pasteapp.io/
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/EcoPasteHub/EcoPaste/blob/5139d30b0f4c1309356a9b308c05092f1038bc9b/src-tauri/assets/logo.png
+    source: https://github.com/ayangweb/EcoPaste/blob/5139d30b0f4c1309356a9b308c05092f1038bc9b/src-tauri/assets/logo.png
     credit: EcoPaste contributors
     license: Apache-2.0; upstream app artwork, trademark rights retained.
 screenshots: []

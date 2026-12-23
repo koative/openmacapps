@@ -6,7 +6,11 @@ tags:
 - files
 - file-manager
 - cross-platform
-alternativeTo: ["total-commander", "directory-opus", "forklift"]
+alternativeTo:
+  - total-commander
+  - directory-opus
+  - forklift
+  - finder
 repository: https://github.com/doublecmd/doublecmd
 website: https://doublecmd.sourceforge.io/
 license: GPL-2.0

@@ -9,6 +9,8 @@ tags:
   - privacy
 alternativeTo:
   - microsoft-outlook
+  - apple-mail
+  - superhuman
 repository: "https://github.com/karem505/rusty-inbox"
 website: "https://aboelmakarem.pro/apps/rusty-inbox"
 license: "MIT OR Apache-2.0"

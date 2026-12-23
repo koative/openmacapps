@@ -3,6 +3,8 @@ name: "MusicBrainz Picard"
 summary: "Match albums to MusicBrainz and clean up the tags in a local music collection."
 category: "Media"
 tags: ["music", "metadata", "tagging"]
+alternativeTo:
+  - mp3tag
 repository: "https://github.com/metabrainz/picard"
 website: "https://picard.musicbrainz.org/"
 license: "GPL-2.0-or-later"
@@ -22,7 +24,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://github.com/metabrainz/
 icon: "./assets/icon.png"
 ---
 
-Picard reads a folder of music files, works out which album release each track belongs to, and writes MusicBrainz data back into the tags. Nothing is written until you save. Working album by album lets it use the MusicBrainz release data as fully as possible.
+Picard reads a folder of music files, works out which album release each track belongs to, and writes MusicBrainz data back into the tags. Nothing is written until you save. Working album by album lets it use the MusicBrainz release data as fully as possible. Mp3tag is an editor you steer field by field, with lookups as an extra; Picard starts from the database match and fills the fields for you.
 
 - Files with no tags at all can still be identified through AcoustID audio fingerprints, which match the sound itself.
 - Inserting a CD looks up the whole disc by its disc ID, and Picard can submit new disc IDs.

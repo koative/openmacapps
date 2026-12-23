@@ -3,7 +3,12 @@ name: "Jami"
 summary: "A communication app for messages and calls using a distributed network."
 category: "Internet"
 tags: ["messaging", "calls", "peer-to-peer"]
-alternativeTo: ["zoom"]
+alternativeTo:
+  - zoom
+  - whatsapp
+  - facebook-messenger
+  - skype
+  - google-meet
 repository: "https://github.com/savoirfairelinux/jami-client-qt"
 website: "https://jami.net"
 license: "GPL-3.0-or-later"

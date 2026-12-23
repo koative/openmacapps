@@ -9,6 +9,7 @@ tags:
   - terminal-emulator
 alternativeTo:
   - claude-code
+  - terminal
 repository: https://github.com/warpdotdev/warp
 website: https://www.warp.dev
 license: AGPL-3.0-only AND MIT

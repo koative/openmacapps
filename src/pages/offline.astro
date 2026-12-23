@@ -5,30 +5,20 @@ import { site } from '../lib/site';
 ---
 
 <Layout title={`You’re offline — ${site.name}`} type="WebPage" noindex>
-  <section class="empty-state not-found">
+  <section class="wrap centered">
     <WifiOff size={44} stroke-width={1.5} />
-    <h1>You’re Offline</h1>
-    <p>
+    <h1>You’re offline</h1>
+    <p class="muted">
       This page isn’t saved on this device. Check your connection and try again.
     </p>
-    <div class="contribute-actions">
+    <div class="band-actions">
       {/* The service worker serves this page at the requested address, so an empty href reloads it. */}
-      <a
-        class="lg-glass lg-button"
-        data-variant="filled"
-        data-size="lg"
-        href=""
-      >
+      <a class="button" href="">
         <RotateCw size={16} />
-        Try Again
+        Try again
       </a>
-      <a
-        class="lg-glass lg-button button-secondary"
-        data-size="lg"
-        data-tint
-        href={import.meta.env.BASE_URL}
-      >
-        Discover
+      <a class="button button-quiet" href={import.meta.env.BASE_URL}>
+        Home
       </a>
     </div>
   </section>

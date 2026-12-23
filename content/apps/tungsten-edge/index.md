@@ -3,6 +3,8 @@ name: "Tungsten Edge"
 summary: "A per-window taskbar for the bottom of the screen, with one clickable card per open window."
 category: "Productivity"
 tags: ["window-management", "dock", "taskbar"]
+alternativeTo:
+  - dock
 repository: "https://github.com/moonbai-studio/tungsten-edge"
 website: "https://tungstenedge.app"
 license: "GPL-3.0-or-later"
@@ -22,7 +24,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-Tungsten Edge puts a taskbar along the bottom of the screen with one card for each open window, so getting back to a particular document takes a single click. Apps with only one window shrink to an icon. A card with a greyed title belongs to a window that is minimized or whose app is hidden, and clicking it brings the window back.
+Tungsten Edge puts a taskbar along the bottom of the screen with one card for each open window, so getting back to a particular document takes a single click. Apple's Dock has one icon per app instead, however many windows are open. Apps with only one window shrink to an icon. A card with a greyed title belongs to a window that is minimized or whose app is hidden, and clicking it brings the window back.
 
 - An app drawer at the right end holds apps you rarely use and can keep pinned favorites, like a launcher.
 - Folders pinned beside the Trash open as a fan, grid or list, the way Dock stacks do.

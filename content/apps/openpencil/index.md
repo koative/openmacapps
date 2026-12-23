@@ -8,7 +8,10 @@ tags:
   - prototyping
   - collaboration
   - cross-platform
-alternativeTo: ["figma"]
+alternativeTo:
+  - figma
+  - adobe-xd
+  - sketch
 repository: https://github.com/open-pencil/open-pencil
 website: https://openpencil.dev
 license: "MIT"

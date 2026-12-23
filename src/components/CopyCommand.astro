@@ -3,47 +3,14 @@ import { Check, Copy } from '@lucide/astro';
 interface Props {
   text: string;
   label: string;
-  /** Shows the full text on hover when the line is cut off. */
-  title?: boolean;
 }
-const { text, label, title = false } = Astro.props;
+const { text, label } = Astro.props;
 ---
 
-{/* Glisse's Input, read-only: the command, and a copy button at its far end. */}
-<div class="lg-glass lg-input brew" data-size="lg">
-  <code title={title ? text : undefined}>{text}</code>
-  <span class="lg-input-trailing">
-    <button
-      class="brew-copy"
-      type="button"
-      data-copy={text}
-      aria-label={label}
-      hidden
-    >
-      <Copy class="brew-copy-idle" size={16} />
-      <Check class="brew-copy-done" size={16} />
-    </button>
-    <span class="sr-only" role="status"></span>
-  </span>
+<div class="command">
+  <code tabindex="0">{text}</code>
+  <button type="button" data-copy={text} aria-label={label}>
+    <Copy size={17} />
+    <Check size={18} stroke-width={2.6} />
+  </button>
 </div>
-<script>
-  // Without JavaScript the command stays selectable; the copy button needs the Clipboard API.
-  for (const button of document.querySelectorAll<HTMLButtonElement>(
-    '.brew-copy',
-  )) {
-    if (!navigator.clipboard) continue;
-    const status = button.nextElementSibling!;
-    let reset: ReturnType<typeof setTimeout>;
-    button.hidden = false;
-    button.addEventListener('click', async () => {
-      await navigator.clipboard.writeText(button.dataset.copy!);
-      button.classList.add('copied');
-      status.textContent = 'Copied';
-      clearTimeout(reset);
-      reset = setTimeout(() => {
-        button.classList.remove('copied');
-        status.textContent = '';
-      }, 1600);
-    });
-  }
-</script>

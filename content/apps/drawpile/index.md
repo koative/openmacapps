@@ -8,7 +8,9 @@ tags:
   - animation
   - collaboration
   - cross-platform
-alternativeTo: ["clip-studio-paint"]
+alternativeTo:
+  - clip-studio-paint
+  - procreate
 repository: "https://github.com/drawpile/Drawpile"
 website: "https://drawpile.net/"
 license: "GPL-3.0-or-later"

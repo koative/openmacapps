@@ -31,9 +31,9 @@ export function GET() {
         icon('icon-maskable-512.png', 512, 'maskable'),
       ],
       shortcuts: [
-        shortcut('Search', 'search/'),
-        shortcut('Categories', 'categories/'),
-        shortcut('Alternatives', 'alternatives/'),
+        shortcut('Browse', 'search/'),
+        shortcut('Scan your Mac', 'scan/'),
+        shortcut('Kit', 'kit/'),
       ],
     }),
     { headers: { 'Content-Type': 'application/manifest+json' } },

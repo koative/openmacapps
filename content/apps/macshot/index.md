@@ -15,6 +15,7 @@ alternativeTo:
   - snipping-tool
   - sharex
   - lightshot
+  - gyazo
 repository: "https://github.com/sw33tLie/macshot"
 website: "https://macshot.io"
 license: "GPL-3.0"

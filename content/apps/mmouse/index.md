@@ -3,6 +3,9 @@ name: "mMOUSE"
 summary: "Sets up each mouse from the menu bar: scrolling, pointer, buttons and gestures, with profiles per mouse and per application."
 category: "Utilities"
 tags: ["mouse", "menu-bar", "scrolling", "buttons", "logitech", "automation"]
+alternativeTo:
+  - logitech-g-hub
+  - logitech-options
 repository: "https://github.com/starbudweiser/mMOUSE"
 website: "https://github.com/starbudweiser/mMOUSE"
 license: "MIT"
@@ -25,6 +28,6 @@ mMOUSE sets up mice on macOS from the menu bar. Scrolling can follow the system,
 
 Detect a button records what each control really sends, whether a mouse button, a keystroke, a horizontal wheel or a media command, so the list matches your model. Each control can then have a short press, a long press, a double click or a held action, with modifiers, or a drag in four directions, two buttons pressed together or a held button plus the wheel. Actions cover pages, Mission Control and desktops, media, brightness, another mouse button, a keyboard shortcut, a script file or a macOS Shortcut. The left button is never remapped.
 
-Each mouse keeps its own settings, and an application profile replaces only what you change in it. A profile can also be limited to one mouse or one display. A schematic of the mouse puts a numbered marker on each detected control. For Logitech mice connected over Bluetooth or cable, mMOUSE can write sensor resolution, high-resolution wheel, buttons handed to it and read the battery level, only when you choose a value. Mice behind a Unifying or Bolt receiver are not supported yet. It can also stop Logi Options+ and bring it back, so the two do not act on the same buttons, and it imports LinearMouse settings without importing shell commands.
+Each mouse keeps its own settings, and an application profile replaces only what you change in it. A profile can also be limited to one mouse or one display. A schematic of the mouse puts a numbered marker on each detected control. For Logitech mice connected over Bluetooth or cable, mMOUSE can write sensor resolution, high-resolution wheel, buttons handed to it and read the battery level, only when you choose a value. Mice behind a Unifying or Bolt receiver are not supported yet. It can also stop Logi Options+ and bring it back, so the two do not act on the same buttons, and it imports LinearMouse settings without importing shell commands. Unlike Logi Options+ or G HUB, it works with mice from any brand.
 
 macOS asks for the Accessibility permission. Mouse identification and pointer settings rely on private macOS interfaces that a system update could break. The release is universal, requires macOS 14 and is notarized. It is inspired by LinearMouse, shares no code with it and is not affiliated with its authors. The interface is in French, English, Spanish and Italian.

@@ -13,6 +13,8 @@ alternativeTo:
   - microsoft-word
   - microsoft-excel
   - microsoft-powerpoint
+  - microsoft-access
+  - filemaker
 repository: https://github.com/apache/openoffice
 website: https://www.openoffice.org
 license: "Apache-2.0"

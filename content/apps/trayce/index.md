@@ -8,6 +8,9 @@ tags:
   - api
   - inspection
   - cross-platform
+alternativeTo:
+  - charles-proxy
+  - fiddler
 repository: https://github.com/evanrolfe/trayce_gui
 website: https://trayce.dev
 license: "GPL-3.0"
@@ -35,7 +38,7 @@ assets:
     license: "GPL-3.0 (repository license); upstream project asset"
 ---
 
-Start TrayceGUI with its agent container running beside your services, and the traffic of your local Docker containers appears in a list you can search and filter. You see what a service actually sends and receives without routing it through a proxy.
+Start TrayceGUI with its agent container running beside your services, and the traffic of your local Docker containers appears in a list you can search and filter. You see what a service actually sends and receives without routing it through a proxy. Charles and Fiddler are such proxies: they also see traffic outside Docker and can change a request on its way, while TrayceGUI only watches.
 
 The capture comes from TrayceAgent, a separate Docker container that attaches eBPF probes and streams what it intercepts back to the GUI. No CA certificate is needed, even for TLS. The protocols it understands:
 

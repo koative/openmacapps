@@ -9,6 +9,8 @@ tags:
   - transcription
   - local-ai
   - menu-bar
+alternativeTo:
+  - superwhisper
 repository: https://github.com/Starmel/OpenSuperWhisper
 website: https://github.com/Starmel/OpenSuperWhisper
 license: "MIT"
@@ -34,6 +36,6 @@ assets:
 
 OpenSuperWhisper records your voice when you press a global shortcut, then turns the speech into text on your Mac. Recording can be bound to a key combination, a single modifier key such as Right Option or Fn, or a spare mouse button, and a hold-to-record mode stops as soon as you let go.
 
-Transcription runs locally with whisper.cpp or Parakeet models that you download from inside the app, with automatic language detection and optional autocorrection for Chinese, Japanese and Korean text. You can also drop audio files on it to transcribe them in a queue, and pick the input microphone from the menu bar.
+Transcription runs locally with whisper.cpp or Parakeet models that you download from inside the app, with automatic language detection and optional autocorrection for Chinese, Japanese and Korean text. You can also drop audio files on it to transcribe them in a queue, and pick the input microphone from the menu bar. Superwhisper adds AI modes that rewrite what you said and can use cloud models, while OpenSuperWhisper sticks to transcription on the Mac.
 
 It needs macOS 14 or later on an Apple silicon Mac; there is no Intel build.

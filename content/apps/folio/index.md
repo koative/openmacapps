@@ -11,6 +11,7 @@ tags:
 alternativeTo:
   - forklift
   - total-commander
+  - finder
 repository: "https://github.com/HapochkaV/Folio"
 website: "https://github.com/HapochkaV/Folio"
 license: "AGPL-3.0"

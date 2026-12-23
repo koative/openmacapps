@@ -1,36 +1,28 @@
 ---
-// Glisse's stylesheet first: its components are drawn by it, and ours set them after.
-import 'glisse/styles.css';
 import '../styles/global.css';
+import latin from '../assets/fonts/mona-sans-latin.woff2?url';
 import {
-  ArrowUpRight,
-  FileCheck,
-  GitBranch,
-  Hammer,
-  Info,
-  LampDesk,
-  Paintbrush,
-  PenTool,
+  Backpack,
+  House,
+  LayoutGrid,
+  Moon,
+  ScanLine,
   Search,
-  Shapes,
-  ArrowRightLeft,
-  Star,
   Sun,
+  SunMoon,
 } from '@lucide/astro';
 import Github from '../components/GithubIcon.astro';
 import BrandMark from '../components/BrandMark.astro';
-import CategoryGlyph from '../components/CategoryGlyph.astro';
-import TabBar from '../components/TabBar.tsx';
-import { categories } from '../lib/catalog';
-import { collections, categorySlug } from '../lib/collections';
 import { site, absoluteUrl, serializeJsonLd } from '../lib/site';
 interface Props {
   title?: string;
   description?: string;
   /** schema.org type of this page. */
   type?: 'CollectionPage' | 'AboutPage' | 'WebPage';
-  /** Sidebar entry to keep selected when this page sits beneath it, e.g. "categories/media/". */
+  /** Header entry to keep lit when this page sits beneath it: "search/", "alternatives/" or "new/". */
   section?: string;
+  /** Icon placed in the mark's open slot: the app this page is about. */
+  slotIcon?: string;
   image?: string;
   imageAlt?: string;
   noindex?: boolean;
@@ -50,6 +42,7 @@ const {
   description = site.description,
   type = 'CollectionPage',
   section,
+  slotIcon,
   image,
   imageAlt = site.title,
   noindex = false,
@@ -88,7 +81,7 @@ const graph = [
     '@id': `${site.url}#website`,
     name: site.name,
     url: site.url,
-    description: 'An app-store-style catalogue of open-source Mac apps.',
+    description: 'A catalogue of open-source Mac apps.',
     inLanguage: 'en',
     publisher: {
       '@type': 'Organization',
@@ -114,37 +107,20 @@ const graph = [
   ...nodes,
 ];
 const path = Astro.url.pathname;
-// A sidebar row: the page itself is current, and a page beneath it keeps it lit.
-const link = (href: string) => {
-  const current = path === `${base}${href}`;
-  return {
-    href: `${base}${href}`,
-    'aria-current': current ? ('page' as const) : undefined,
-    'data-active': current || href === section ? '' : undefined,
-  };
-};
-// Mobile tabs, Search apart; a page under a tab (a category, an app in one) keeps it lit.
-const tabs = [
-  { value: 'discover', label: 'Discover', href: '' },
-  { value: 'categories', label: 'Categories', href: 'categories/' },
-  { value: 'alternatives', label: 'Alternatives', href: 'alternatives/' },
-  { value: 'about', label: 'About', href: 'about/' },
-];
-const tab =
-  tabs.find(({ href }) =>
-    href
-      ? path.startsWith(`${base}${href}`) || section?.startsWith(href)
-      : path === base || section === '',
-  )?.value ?? null;
-const tabItems = tabs.map((t) => ({ ...t, href: `${base}${t.href}` }));
-const searchTab = link('search/');
-const collectionGlyphs = {
-  everyday: Sun,
-  focus: LampDesk,
-  developer: Hammer,
-  creative: Paintbrush,
-  design: PenTool,
-};
+// The page itself is current; a page beneath an entry keeps it lit.
+const link = (href: string) => ({
+  href: `${base}${href}`,
+  'aria-current': path === `${base}${href}` ? ('page' as const) : undefined,
+  'data-active': href && href === section ? '' : undefined,
+});
+const nav = [
+  ['search/', 'Browse'],
+  ['alternatives/', 'Alternatives'],
+  ['new/', 'What’s new'],
+  ['scan/', 'Scan'],
+] as const;
+// Majors a visitor may run; the panel in the page foot offers them.
+const macosVersions = ['27', '26', '15', '14', '13', '12', '11', '10.15'];
 ---
 
 <!doctype html>
@@ -157,7 +133,7 @@ const collectionGlyphs = {
     />
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
-    {/* Match the opaque colour of the translucent top bar (`--bg-bar`) in each appearance. */}
+    {/* Match the page ground (`--ground`) in each appearance. */}
     <meta
       name="theme-color"
       content={site.themeColor.light}
@@ -186,7 +162,7 @@ const collectionGlyphs = {
     {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={shareImage} />
     <meta property="og:image:alt" content={imageAlt} />
-    {!image && (
+    {(!image || image.endsWith('/card.jpg')) && (
       <>
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -223,6 +199,15 @@ const collectionGlyphs = {
       />
     )}
     <title>{pageTitle}</title>
+    <link rel="preload" href={latin} as="font" type="font/woff2" crossorigin />
+    {/* A chosen appearance applies before the first paint. */}
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('oma-theme');
+        if (saved === 'light' || saved === 'dark')
+          document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
     <!-- 100% privacy-first analytics -->
     <script
       is:inline
@@ -234,158 +219,73 @@ const collectionGlyphs = {
     <a class="skip-link" href="#main">
       Skip to content
     </a>
-    <div class="shell">
-      {/* Glisse's Sidebar, written out as its markup so it needs no script. */}
-      <aside class="sidebar lg-glass lg-sidebar-panel">
-        <div class="lg-sidebar-header">
-          <a class="brand" href={base}>
-            <BrandMark id="brand-mark-sidebar" />
-            {site.name}
-          </a>
-          <form class="sidebar-search" action={`${base}search/`} role="search">
-            <label class="sr-only" for="sidebar-search">
-              Search apps
-            </label>
-            <div class="lg-glass lg-input" data-size="md">
-              <span class="lg-input-icon">
-                <Search size={16} stroke-width={2} aria-hidden="true" />
-              </span>
-              <input
-                id="sidebar-search"
-                name="q"
-                type="search"
-                placeholder="Search"
-                autocomplete="off"
-                enterkeyhint="search"
-              />
-              <span class="lg-input-trailing" aria-hidden="true">
-                <kbd>/</kbd>
-              </span>
-            </div>
-          </form>
-        </div>
-        <nav class="lg-sidebar-content" aria-label="Store">
-          <div class="lg-sidebar-group">
-            <ul class="lg-sidebar-menu">
-              {(
-                [
-                  ['', Star, 'Discover'],
-                  ['search/', Search, 'Search'],
-                  ['categories/', Shapes, 'Categories'],
-                  ['alternatives/', ArrowRightLeft, 'Alternatives'],
-                ] as const
-              ).map(([href, Icon, label]) => (
-                <li class="lg-sidebar-menu-item">
-                  <a class="lg-sidebar-menu-button" {...link(href)}>
-                    <Icon size={18} />
-                    <span>{label}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div class="lg-sidebar-group">
-            <div class="lg-sidebar-group-label" id="nav-collections">
-              Collections
-            </div>
-            <ul class="lg-sidebar-menu" aria-labelledby="nav-collections">
-              {collections.map((collection) => {
-                const Glyph = collectionGlyphs[collection.id];
-                return (
-                  <li class="lg-sidebar-menu-item">
-                    <a
-                      class="lg-sidebar-menu-button"
-                      {...link(`collections/${collection.id}/`)}
-                    >
-                      <Glyph size={18} />
-                      <span>{collection.name}</span>
-                    </a>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-          <div class="lg-sidebar-group">
-            <div class="lg-sidebar-group-label" id="nav-categories">
-              Categories
-            </div>
-            <ul class="lg-sidebar-menu" aria-labelledby="nav-categories">
-              {categories.map((category) => (
-                <li class="lg-sidebar-menu-item">
-                  <a
-                    class="lg-sidebar-menu-button"
-                    {...link(`categories/${categorySlug(category)}/`)}
-                  >
-                    <CategoryGlyph category={category} size={20} />
-                    <span>{category}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </nav>
-        <hr class="lg-sidebar-separator" />
-        <nav class="lg-sidebar-footer" aria-label="Project">
-          <ul class="lg-sidebar-menu">
-            <li class="lg-sidebar-menu-item">
-              <a class="lg-sidebar-menu-button" {...link('about/')}>
-                <Info size={18} />
-                <span>About {site.name}</span>
-              </a>
-            </li>
-            <li class="lg-sidebar-menu-item">
-              <a class="lg-sidebar-menu-button" {...link('how-we-verify/')}>
-                <FileCheck size={18} />
-                <span>How We Verify</span>
-              </a>
-            </li>
-            {(
-              [
-                [contributeUrl, GitBranch, 'Contribute'],
-                [site.repository, Github, 'GitHub'],
-              ] as const
-            ).map(([href, Icon, label]) => (
-              <li class="lg-sidebar-menu-item">
-                <a class="lg-sidebar-menu-button" href={href}>
-                  <Icon size={18} />
-                  <span>{label}</span>
-                </a>
-                <span class="lg-sidebar-menu-badge" aria-hidden="true">
-                  <ArrowUpRight size={13} />
-                </span>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      </aside>
-      <header class="topbar">
+    <header class="header">
+      <div class="header-row">
         <a class="brand" href={base}>
-          <BrandMark id="brand-mark-topbar" />
+          <BrandMark slotIcon={slotIcon} />
           {site.name}
         </a>
-        <a
-          class="lg-glass lg-button topbar-github"
-          data-icon="only"
-          data-size="lg"
-          href={site.repository}
-          aria-label={`${site.name} on GitHub`}
-        >
-          <Github size={20} />
-        </a>
-      </header>
-      <main id="main" tabindex="-1">
-        <slot />
-      </main>
-      <footer class="footer">
-        <div class="footer-main">
-          <nav aria-label="Footer">
-            <a href={`${base}about/`}>About {site.name}</a>
-            <a href={`${base}how-we-verify/`}>How We Verify</a>
-            <a href={contributeUrl}>Contribute</a>
-            <a href={`${site.repository}/issues/new?template=app.yml`}>
-              Suggest an App
+        <nav aria-label="Main">
+          {nav.map(([href, label]) => (
+            <a {...link(href)}>
+              <span>
+                {label}
+                {href === 'scan/' && (
+                  <span class="nav-rest">{' your Mac'}</span>
+                )}
+              </span>
             </a>
-            <a href={site.repository}>Source Code</a>
+          ))}
+        </nav>
+        <div class="header-tools">
+          <button class="header-find" type="button" data-palette>
+            <Search size={17} stroke-width={2.3} aria-hidden="true" />
+            <span>Find an app</span>
+            <span class="key">⌘K</span>
+          </button>
+          <a class="icon-button kit-link" {...link('kit/')}>
+            <Backpack size={19} aria-hidden="true" />
+            Kit
+            <span class="count-badge" data-kit-count hidden></span>
+          </a>
+          <button
+            class="icon-button"
+            type="button"
+            data-theme-toggle
+            aria-label="Switch appearance"
+          >
+            <SunMoon size={19} />
+            <Sun size={19} />
+            <Moon size={19} />
+          </button>
+          <a
+            class="icon-button"
+            href={site.repository}
+            aria-label={`${site.name} on GitHub`}
+          >
+            <Github size={20} />
+          </a>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-row">
+        <div>
+          <nav aria-label="Footer">
+            <a href={`${base}categories/`}>Categories</a>
+            <a href={`${base}topics/`}>Topics</a>
+            <a href={`${base}alternatives/`}>Alternatives</a>
+            <a href={`${base}new/`}>What’s new</a>
+            <a href={`${base}about/`}>About</a>
+            <a href={`${base}how-we-verify/`}>How we verify</a>
+            <a href={contributeUrl}>Contribute</a>
+            <a href={`${base}compare/`}>Compare</a>
+            <a href={`${base}submit/`}>Add an app</a>
+            <a href={site.repository}>Source code</a>
+            <a href={`${base}feed.xml`}>RSS</a>
             <a href={`${base}catalog.json`}>Catalog JSON</a>
           </nav>
           <p>
@@ -397,7 +297,6 @@ const collectionGlyphs = {
           </p>
         </div>
         <a
-          class="footer-badge"
           href="https://www.simpleanalytics.com?referral=ragug&utm_source=openmacapps.com&utm_content=badge"
           referrerpolicy="origin"
           target="_blank"
@@ -413,83 +312,78 @@ const collectionGlyphs = {
             crossorigin="anonymous"
           />
         </a>
-      </footer>
-      <nav class="tabbar" aria-label="Tabs">
-        <TabBar client:media="(max-width: 900px)" tabs={tabItems} value={tab} />
-        <a
-          class="lg-glass lg-button tabbar-search"
-          data-icon="only"
-          {...searchTab}
-        >
-          <Search size={24} />
-          <span class="sr-only">Search</span>
-        </a>
-      </nav>
-    </div>
+      </div>
+    </footer>
+    <nav class="tabbar" aria-label="Tabs">
+      <a {...link('')}>
+        <House size={21} />
+        Home
+      </a>
+      <a {...link('search/')}>
+        <LayoutGrid size={21} />
+        Browse
+      </a>
+      <button type="button" data-palette>
+        <Search size={21} />
+        Find
+      </button>
+      <a {...link('scan/')}>
+        <ScanLine size={21} />
+        Scan
+      </a>
+      <a {...link('kit/')}>
+        <Backpack size={21} />
+        Kit
+        <span class="count-badge" data-kit-count hidden></span>
+      </a>
+    </nav>
+    <div class="toast" id="toast" role="status"></div>
+    <dialog class="sheet" id="mac-dialog" aria-labelledby="mac-title">
+      <form method="dialog">
+        <h2 id="mac-title">Your Mac</h2>
+        <p>
+          We mark apps that won’t run on it. The answer stays in this browser.
+        </p>
+        <label class="sr-only" for="mac-macos">
+          macOS version
+        </label>
+        <select class="select" id="mac-macos" name="macos">
+          <option value="">Any macOS version</option>
+          {macosVersions.map((version) => (
+            <option value={version}>macOS {version}</option>
+          ))}
+        </select>
+        <fieldset>
+          <legend class="sr-only">Chip</legend>
+          {(
+            [
+              ['', 'Any chip'],
+              ['apple-silicon', 'Apple silicon'],
+              ['intel', 'Intel'],
+            ] as const
+          ).map(([value, label]) => (
+            <label class="option">
+              <input type="radio" name="chip" value={value} checked={!value} />
+              {label}
+            </label>
+          ))}
+        </fieldset>
+        <div class="sheet-actions">
+          <button class="button">Save</button>
+          <button
+            class="button button-quiet"
+            formnovalidate
+            value="cancel"
+            type="button"
+            data-close-sheet
+          >
+            Cancel
+          </button>
+        </div>
+      </form>
+    </dialog>
   </body>
 </html>
 <script>
-  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
-
-  // Shelf paging: show chevrons only when the track overflows.
-  document.querySelectorAll<HTMLElement>('[data-shelf]').forEach((shelf) => {
-    const track = shelf.querySelector<HTMLElement>('[data-track]')!;
-    shelf.dataset.paged = '';
-    const pager = shelf.querySelector<HTMLElement>('[data-pager]')!;
-    const [prev, next] =
-      pager.querySelectorAll<HTMLButtonElement>('[data-page]');
-    const sync = () => {
-      const overflow = track.scrollWidth > track.clientWidth + 1;
-      pager.hidden = !overflow;
-      prev.disabled = track.scrollLeft <= 1;
-      next.disabled =
-        track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
-    };
-    for (const button of [prev, next])
-      button.addEventListener('click', () =>
-        track.scrollBy({
-          left: Number(button.dataset.page) * track.clientWidth,
-          behavior: reduceMotion.matches ? 'instant' : 'smooth',
-        }),
-      );
-    track.addEventListener('scroll', sync, { passive: true });
-    new ResizeObserver(sync).observe(track);
-  });
-
-  // Name only the clicked app's icon so it can morph into the product page header.
-  document.addEventListener('click', (event) => {
-    const link = (event.target as Element).closest?.('a');
-    const icon = link?.querySelector<HTMLElement>('.app-icon');
-    if (!link || !icon || !link.pathname.includes('/apps/')) return;
-    document
-      .querySelectorAll<HTMLElement>('.app-icon')
-      .forEach((other) => other.style.removeProperty('view-transition-name'));
-    icon.style.setProperty('view-transition-name', 'app-icon');
-  });
-
-  // "/" focuses the visible search field.
-  document.addEventListener('keydown', (event) => {
-    const target = event.target as HTMLElement;
-    if (
-      event.key !== '/' ||
-      event.ctrlKey ||
-      event.metaKey ||
-      event.altKey ||
-      ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName) ||
-      target.isContentEditable
-    )
-      return;
-    const field = [
-      ...document.querySelectorAll<HTMLInputElement>(
-        '#search, #sidebar-search',
-      ),
-    ].find((input) => input.offsetParent);
-    if (!field) return;
-    event.preventDefault();
-    field.focus();
-  });
-
-  // Offline fallback; development stays uncached so edits show immediately.
-  if (import.meta.env.PROD && 'serviceWorker' in navigator)
-    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`);
+  import '../client/site';
 </script>

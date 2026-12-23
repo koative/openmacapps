@@ -1,20 +1,14 @@
 ---
-import FilterCombobox from '../components/FilterCombobox.tsx';
-import SourceFilter from '../components/SourceFilter.tsx';
 import Layout from '../layouts/Layout.astro';
-import AppLockup from '../components/AppLockup.astro';
-import { PackageOpen, Search, X } from '@lucide/astro';
-import { getApps, categories } from '../lib/catalog';
+import { ListFilter, Search } from '@lucide/astro';
+import { getApps } from '../lib/catalog';
 import { macosRank } from '../lib/collections';
 import { githubStats } from '../lib/github';
-import { getAlternatives } from '../lib/guides';
+import { categoryStyle, spectrum } from '../lib/spectrum';
 import { site } from '../lib/site';
 const apps = getApps();
-const hasStars = apps.some((app) => githubStats(app.slug));
-// Product names each app replaces, so searching "bartender" finds its alternatives.
-const replaces = new Map(
-  getAlternatives().map((entry) => [entry.slug, entry.name]),
-);
+const base = import.meta.env.BASE_URL;
+const hasStats = apps.some((app) => githubStats(app.slug));
 const tagCounts = new Map<string, number>();
 for (const tag of apps.flatMap((app) => app.tags))
   tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1);
@@ -33,417 +27,203 @@ const macosOptions = [
     ),
   ),
 ].sort((a, b) => macosRank(b) - macosRank(a));
+const count = apps.length.toLocaleString('en-US');
 ---
 
 <Layout
   title={`Search open-source Mac apps — ${site.name}`}
-  description={`Search ${apps.length.toLocaleString('en-US')} open-source and source-available Mac apps by name, category, tag, license, or the proprietary app they replace.`}
+  description={`Search ${count} open-source and source-available Mac apps by name, category, tag, license, or the proprietary app they replace.`}
   section="search/"
 >
-  <header class="page-head">
-    <h1>Search</h1>
-  </header>
-  <form class="search-controls" id="search-controls" role="search">
-    <label class="sr-only" for="search">
-      Search apps, categories, or tags
-    </label>
-    {/* Glisse's Search Field. */}
-    <div class="lg-glass lg-input search-field" data-size="lg">
-      <span class="lg-input-icon">
-        <Search size={16} stroke-width={2} aria-hidden="true" />
-      </span>
-      <input
-        id="search"
-        name="q"
-        type="search"
-        placeholder="Apps, categories, or tags"
-        autocomplete="off"
-        enterkeyhint="search"
-      />
-    </div>
-    <div class="filters">
-      <SourceFilter client:load />
-      <input type="hidden" id="source-filter" name="source" value="" />
-      <FilterCombobox
-        client:load
-        target="category-filter"
-        label="Category"
-        placeholder="All Categories"
-      />
-      <select hidden id="category-filter" name="category">
-        <option value="">All Categories</option>
-        {categories.map((category) => (
-          <option>{category}</option>
-        ))}
-      </select>
-      <FilterCombobox
-        client:load
-        target="tag-filter"
-        label="Tag"
-        placeholder="All Tags"
-      />
-      <select hidden id="tag-filter" name="tag">
-        <option value="">All Tags</option>
-        {tags.map((tag) => (
-          <option value={tag} data-label={tag.replaceAll('-', ' ')}>
-            {tag.replaceAll('-', ' ')} ({tagCounts.get(tag)})
-          </option>
-        ))}
-      </select>
-      <FilterCombobox
-        client:load
-        target="macos-filter"
-        label="Your macOS version"
-        placeholder="Any macOS"
-      />
-      <select hidden id="macos-filter" name="macos">
-        <option value="">Any macOS</option>
-        {macosOptions.map((version) => (
-          <option value={version}>Runs on macOS {version}</option>
-        ))}
-      </select>
-      <FilterCombobox
-        client:load
-        target="chip-filter"
-        label="Your Mac's chip"
-        placeholder="Any Chip"
-      />
-      <select hidden id="chip-filter" name="chip">
-        <option value="">Any Chip</option>
-        <option value="apple-silicon">Runs on Apple Silicon</option>
-        <option value="intel">Runs on Intel</option>
-      </select>
-      <label class="lg-glass lg-select" data-size="md">
-        <span class="sr-only">Sort</span>
-        <select id="sort" name="sort">
+  <div class="wrap">
+    <h1 class="sr-only">Browse open-source Mac apps</h1>
+    <form class="browse" id="browse" role="search" action={`${base}search/`}>
+      <div class="browse-top">
+        <div class="finder">
+          <div class="finder-field">
+            <Search size={19} stroke-width={2.3} aria-hidden="true" />
+            <label class="sr-only" for="search">
+              Search apps
+            </label>
+            <input
+              id="search"
+              name="q"
+              type="search"
+              placeholder={`Search ${count} apps`}
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              enterkeyhint="search"
+              data-main-search
+            />
+          </div>
+        </div>
+        <button
+          class="button button-quiet filter-open"
+          type="button"
+          id="filter-open"
+        >
+          <ListFilter size={18} /> Filters
+          <span class="count-badge" id="filter-count" hidden></span>
+        </button>
+        <label class="sr-only" for="sort">
+          Sort
+        </label>
+        <select class="select" id="sort" name="sort">
+          <option value="">Best match</option>
+          {hasStats && <option value="stars">Most stars</option>}
+          {hasStats && <option value="updated">Latest release</option>}
+          <option value="newest">Newest here</option>
           <option value="name">Name</option>
-          <option value="featured">{site.name} Picks First</option>
-          <option value="newest">Recently Added</option>
-          {hasStars && <option value="stars">Most GitHub Stars</option>}
         </select>
-        <svg viewBox="0 0 16 16" aria-hidden="true">
-          <path d="m5 6.5 3-3 3 3M5 9.5l3 3 3-3"></path>
-        </svg>
-      </label>
-    </div>
-    <div class="result-line">
-      <p id="result-count" role="status" aria-live="polite" aria-atomic="true">
-        {apps.length.toLocaleString('en-US')} apps
+      </div>
+
+      <div class="filters" id="filters">
+        <fieldset>
+          <legend>Must</legend>
+          {(
+            [
+              ['mac', 'Run on my Mac'],
+              ['brew', 'Install with Homebrew'],
+              ['notarized', 'Be notarized by Apple'],
+              ...(hasStats ? [['active', 'Be updated this quarter']] : []),
+              ['shots', 'Have a screenshot'],
+            ] as [string, string][]
+          ).map(([name, label]) => (
+            <label class="option">
+              <input type="checkbox" name="must" value={name} />
+              {label}
+              <span class="tally" data-tally={`must:${name}`}></span>
+            </label>
+          ))}
+          <p
+            class="muted"
+            id="mac-line"
+            style="padding-top:6px;font-size:14px"
+            hidden
+          >
+            <span></span>{' '}
+            <button class="text-button" type="button" data-mac-edit>
+              Change
+            </button>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Category</legend>
+          <label class="option">
+            <input type="radio" name="category" value="" checked />
+            Everything
+            <span class="tally" data-tally="category:"></span>
+          </label>
+          {spectrum.map(({ category }) => (
+            <label class="option">
+              <input type="radio" name="category" value={category} />
+              <span class="dot" style={categoryStyle(category)} />
+              {category}
+              <span class="tally" data-tally={`category:${category}`}></span>
+            </label>
+          ))}
+        </fieldset>
+        <fieldset>
+          <legend>License</legend>
+          {(
+            [
+              ['', 'Any'],
+              ['open-source', 'Open source'],
+              ['source-available', 'Source available'],
+            ] as const
+          ).map(([value, label]) => (
+            <label class="option">
+              <input
+                type="radio"
+                name="source"
+                value={value}
+                checked={!value}
+              />
+              {label}
+              <span class="tally" data-tally={`source:${value}`}></span>
+            </label>
+          ))}
+        </fieldset>
+        <fieldset style="gap:8px">
+          <legend>Tag and requirements</legend>
+          <label class="sr-only" for="tag-filter">
+            Tag
+          </label>
+          <select class="select" id="tag-filter" name="tag">
+            <option value="">Any tag</option>
+            {tags.map((tag) => (
+              <option value={tag}>
+                {tag.replaceAll('-', ' ')} ({tagCounts.get(tag)})
+              </option>
+            ))}
+          </select>
+          <label class="sr-only" for="macos-filter">
+            macOS version
+          </label>
+          <select class="select" id="macos-filter" name="macos">
+            <option value="">Any macOS</option>
+            {macosOptions.map((version) => (
+              <option value={version}>Runs on macOS {version}</option>
+            ))}
+          </select>
+          <label class="sr-only" for="chip-filter">
+            Chip
+          </label>
+          <select class="select" id="chip-filter" name="chip">
+            <option value="">Any chip</option>
+            <option value="apple-silicon">Runs on Apple silicon</option>
+            <option value="intel">Runs on Intel</option>
+          </select>
+        </fieldset>
+        <button class="button filters-done" type="button" id="filters-done">
+          Show results
+        </button>
+      </div>
+
+      <div class="result-line">
+        <p
+          id="result-count"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          Loading {count} apps…
+        </p>
+        <span class="chips" id="active-filters"></span>
+      </div>
+      <div class="results">
+        <div class="app-grid" id="results" data-apps></div>
+        <div class="empty" id="empty" hidden>
+          <h2>Nothing fits all of that</h2>
+          <p class="muted" id="empty-text"></p>
+          <button class="button" type="button" id="reset">
+            Clear filters
+          </button>
+        </div>
+        <div id="sentinel"></div>
+      </div>
+    </form>
+    <noscript>
+      <style>
+        #browse {
+          display: none;
+        }
+      </style>
+      <p style="padding-block:32px 16px">
+        All {count} apps are listed here. Turn on JavaScript to search and
+        filter.
       </p>
-      <button
-        class="lg-glass lg-button clear-filters"
-        data-size="sm"
-        data-icon
-        data-tint
-        id="clear-filters"
-        type="button"
-        hidden
-      >
-        <X size={14} /> Clear Filters
-      </button>
-    </div>
-  </form>
-  <noscript>
-    <!-- The controls need JavaScript; showing them from the first paint avoids a layout shift. -->
-    <style>
-      #search-controls {
-        display: none;
-      }
-    </style>
-    <p class="note">
-      All {apps.length.toLocaleString('en-US')} apps are listed below. Turn on
-      JavaScript to search and filter.
-    </p>
-  </noscript>
-  <div class="lockup-grid" id="results">
-    {apps.map((app) => (
-      <AppLockup
-        app={app}
-        searchable
-        replaces={app.alternativeTo.map((id) => replaces.get(id) ?? id)}
-      />
-    ))}
-  </div>
-  <div class="load-more" id="load-more-container" hidden>
-    <button
-      type="button"
-      class="lg-glass lg-button button-secondary"
-      data-size="lg"
-      data-tint
-      id="load-more"
-    >
-      Show More
-    </button>
-  </div>
-  <div class="empty-state" id="empty-state" hidden>
-    <PackageOpen size={44} stroke-width={1.5} />
-    <h2>No Results</h2>
-    <p>Try a different name, category, or tag.</p>
-    <button
-      type="button"
-      class="lg-glass lg-button button-secondary"
-      data-size="lg"
-      data-tint
-      id="reset-search"
-    >
-      Show All Apps
-    </button>
+      <ul>
+        {apps.map((app) => (
+          <li>
+            <a href={`${base}apps/${app.slug}/`}>{app.name}</a>: {app.summary}
+          </li>
+        ))}
+      </ul>
+    </noscript>
   </div>
 </Layout>
 <script>
-  import { macosRank as rank } from '../lib/collections';
-  const form = document.querySelector<HTMLFormElement>('#search-controls')!;
-  const search = document.querySelector<HTMLInputElement>('#search')!;
-  const sidebarSearch =
-    document.querySelector<HTMLInputElement>('#sidebar-search')!;
-  const category =
-    document.querySelector<HTMLSelectElement>('#category-filter')!;
-  const tag = document.querySelector<HTMLSelectElement>('#tag-filter')!;
-  const macos = document.querySelector<HTMLSelectElement>('#macos-filter')!;
-  const chip = document.querySelector<HTMLSelectElement>('#chip-filter')!;
-  const sort = document.querySelector<HTMLSelectElement>('#sort')!;
-  // The license filter's value; the segmented control island writes it and reads it back.
-  const sources = ['', 'open-source', 'source-available'];
-  const source = document.querySelector<HTMLInputElement>('#source-filter')!;
-  const setSource = (value: string) => {
-    source.value = sources.includes(value) ? value : '';
-    source.dispatchEvent(new Event('sync'));
-  };
-  const grid = document.querySelector<HTMLElement>('#results')!;
-  // The search text comes from what each card already shows (name, summary,
-  // license) plus its category, tags and the products it replaces, read once.
-  const cards = [...grid.querySelectorAll<HTMLElement>('[data-app]')].map(
-    (element) => {
-      const text = (selector: string) =>
-        element.querySelector(selector)?.textContent?.trim() ?? '';
-      const name = text('h3');
-      const category = element.dataset.category!;
-      const tags = element.dataset.tags!.split(',');
-      return {
-        element,
-        name,
-        category,
-        tags,
-        added: element.dataset.added!,
-        featured: element.dataset.featured !== undefined,
-        source: element.dataset.source ?? 'open-source',
-        macos: element.dataset.macos ? rank(element.dataset.macos) : null,
-        arch: element.dataset.arch,
-        stars: Number(element.dataset.stars ?? -1),
-        haystack: [
-          name,
-          text('.lockup-summary'),
-          category,
-          tags.join(' '),
-          element.dataset.replaces ?? '',
-          text('.fine-print'),
-        ]
-          .join(' ')
-          .toLowerCase(),
-      };
-    },
-  );
-  type Card = (typeof cards)[number];
-  // Sorted lists per sort key; the grid is only reordered when the key changes.
-  const orders = new Map<string, Card[]>();
-  let shownOrder = cards;
-  function ordered() {
-    let list = orders.get(sort.value);
-    if (!list) {
-      list = [...cards].sort((a, b) => {
-        if (sort.value === 'featured' && a.featured !== b.featured)
-          return a.featured ? -1 : 1;
-        if (sort.value === 'newest' && a.added !== b.added)
-          return b.added.localeCompare(a.added);
-        if (sort.value === 'stars' && a.stars !== b.stars)
-          return b.stars - a.stars;
-        return a.name.localeCompare(b.name);
-      });
-      orders.set(sort.value, list);
-    }
-    if (list !== shownOrder) {
-      if (list.some((card, index) => card !== shownOrder[index]))
-        grid.append(...list.map((card) => card.element));
-      shownOrder = list;
-    }
-    return list;
-  }
-  const count = document.querySelector<HTMLElement>('#result-count')!;
-  const clear = document.querySelector<HTMLButtonElement>('#clear-filters')!;
-  const empty = document.querySelector<HTMLElement>('#empty-state')!;
-  const moreContainer = document.querySelector<HTMLElement>(
-    '#load-more-container',
-  )!;
-  const more = document.querySelector<HTMLButtonElement>('#load-more')!;
-  const pageSize = 24;
-  let visibleLimit = pageSize;
-
-  function readUrl() {
-    const previousLimit = Number(history.state?.catalogLimit);
-    visibleLimit = Number.isFinite(previousLimit)
-      ? Math.max(pageSize, Math.min(cards.length, previousLimit))
-      : pageSize;
-    const params = new URLSearchParams(location.search);
-    search.value = sidebarSearch.value = params.get('q') || '';
-    // Unknown values leave no option selected; fall back to the first one.
-    for (const [select, fallback] of [
-      [category, ''],
-      [tag, ''],
-      [macos, ''],
-      [chip, ''],
-      [sort, 'name'],
-    ] as const) {
-      select.value = params.get(select.name) || fallback;
-      if (select.selectedIndex < 0) select.value = fallback;
-    }
-    setSource(params.get('source') || '');
-  }
-
-  function update(
-    writeUrl: false | 'replace' | 'push' = 'replace',
-    keepLimit = false,
-  ) {
-    if (!keepLimit) visibleLimit = pageSize;
-    const query = search.value
-      .trim()
-      .toLowerCase()
-      .split(/\s+/)
-      .filter(Boolean);
-    const licence = source.value;
-    // A major version covers its point releases: "14" keeps apps that need 14.5.
-    const macosLimit = macos.value
-      ? rank(macos.value) + (macos.value.includes('.') ? 0 : 99)
-      : null;
-    // Apps without recorded requirements drop out once either filter is set.
-    // Intel builds run on Apple silicon through Rosetta 2.
-    const runs = (card: Card) =>
-      (macosLimit === null ||
-        (card.macos !== null && card.macos <= macosLimit)) &&
-      (!chip.value ||
-        (chip.value === 'intel'
-          ? card.arch === 'intel' || card.arch === 'both'
-          : !!card.arch));
-    let matched = 0;
-    // Tag counts follow the other filters, so every tag offered leads to at least one result.
-    const tagMatches = new Map<string, number>();
-    for (const card of ordered()) {
-      const othersMatch =
-        query.every((term) => card.haystack.includes(term)) &&
-        (!category.value || card.category === category.value) &&
-        (!licence || card.source === licence) &&
-        runs(card);
-      if (othersMatch)
-        for (const cardTag of card.tags)
-          tagMatches.set(cardTag, (tagMatches.get(cardTag) ?? 0) + 1);
-      const matches =
-        othersMatch && (!tag.value || card.tags.includes(tag.value));
-      if (matches) matched++;
-      const hidden = !matches || matched > visibleLimit;
-      if (card.element.hidden !== hidden) card.element.hidden = hidden;
-    }
-    for (const option of tag.options) {
-      if (!option.value) continue;
-      const available = tagMatches.get(option.value) ?? 0;
-      option.textContent = `${option.dataset.label} (${available})`;
-      // Safari ignores hidden options, so empty tags are also disabled.
-      option.hidden = option.disabled =
-        !available && option.value !== tag.value;
-    }
-    // The comboboxes follow their hidden selects (see FilterCombobox.tsx).
-    for (const select of [category, tag, macos, chip])
-      select.dispatchEvent(new Event('sync'));
-    const shown = Math.min(matched, visibleLimit);
-    const noun =
-      matched === cards.length ? 'apps' : matched === 1 ? 'result' : 'results';
-    count.textContent =
-      matched > shown
-        ? `Showing ${shown} of ${matched.toLocaleString('en-US')} ${noun}`
-        : `${matched.toLocaleString('en-US')} ${noun}`;
-    moreContainer.hidden = matched <= visibleLimit;
-    more.textContent = `Show ${Math.min(pageSize, matched - shown)} More`;
-    empty.hidden = matched > 0;
-    grid.hidden = matched === 0;
-    clear.hidden = !(
-      search.value ||
-      category.value ||
-      tag.value ||
-      macos.value ||
-      chip.value ||
-      licence
-    );
-    if (writeUrl) {
-      const url = new URL(location.href);
-      for (const [key, value] of [
-        ['q', search.value.trim()],
-        ['category', category.value],
-        ['tag', tag.value],
-        ['macos', macos.value],
-        ['chip', chip.value],
-        ['source', licence],
-        ['sort', sort.value === 'name' ? '' : sort.value],
-      ]) {
-        if (value) url.searchParams.set(key, value);
-        else url.searchParams.delete(key);
-      }
-      if (writeUrl === 'push' && url.href !== location.href)
-        history.pushState({ catalogLimit: visibleLimit }, '', url);
-      else
-        history.replaceState(
-          { ...history.state, catalogLimit: visibleLimit },
-          '',
-          url,
-        );
-    } else {
-      history.replaceState(
-        { ...history.state, catalogLimit: visibleLimit },
-        '',
-        location.href,
-      );
-    }
-  }
-
-  form.addEventListener('submit', (event) => event.preventDefault());
-  search.addEventListener('input', () => {
-    sidebarSearch.value = search.value;
-    update();
-  });
-  // The sidebar field drives this page directly instead of reloading it.
-  sidebarSearch.form!.addEventListener('submit', (event) =>
-    event.preventDefault(),
-  );
-  sidebarSearch.addEventListener('input', () => {
-    search.value = sidebarSearch.value;
-    update();
-  });
-  [category, tag, macos, chip, sort, source].forEach((element) =>
-    element.addEventListener('change', () => update('push')),
-  );
-  function reset() {
-    search.value = sidebarSearch.value = '';
-    category.value = '';
-    tag.value = '';
-    macos.value = '';
-    chip.value = '';
-    sort.value = 'name';
-    setSource('');
-    update('push');
-    search.focus();
-  }
-  clear.addEventListener('click', reset);
-  document.querySelector('#reset-search')!.addEventListener('click', reset);
-  more.addEventListener('click', () => {
-    const before = new Set(cards.filter((card) => !card.element.hidden));
-    visibleLimit += pageSize;
-    update(false, true);
-    shownOrder
-      .find((card) => !card.element.hidden && !before.has(card))
-      ?.element.querySelector<HTMLAnchorElement>('.lockup-link')
-      ?.focus({ preventScroll: true });
-  });
-  window.addEventListener('popstate', () => {
-    readUrl();
-    update(false, true);
-  });
-  readUrl();
-  update(false, true);
+  import '../client/browse';
 </script>

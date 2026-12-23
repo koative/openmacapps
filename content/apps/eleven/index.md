@@ -6,6 +6,8 @@ tags:
   - reverse-engineering
   - debugging
   - coding-agents
+alternativeTo:
+  - ida-pro
 repository: "https://github.com/Zfinix/eleven"
 website: "https://eleven.chizi.app"
 license: "Apache-2.0"
@@ -31,6 +33,6 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Eleven opens Mach-O, ELF and PE binaries, Android APKs and GPU kernels, and shows pseudocode, assembly, cross-references and strings. An agent that speaks the Agent Client Protocol works in the same window: it can open functions, rename them, add notes and propose byte patches, which you accept or decline. Disassembly comes from Ghidra through REA, or from Rizin. It suits reverse engineers who want an agent in the loop.
+Eleven opens Mach-O, ELF and PE binaries, Android APKs and GPU kernels, and shows pseudocode, assembly, cross-references and strings. An agent that speaks the Agent Client Protocol works in the same window: it can open functions, rename them, add notes and propose byte patches, which you accept or decline. Disassembly comes from Ghidra through REA, or from Rizin. IDA Pro relies on Hex-Rays' own disassembler and decompilers instead, and has no need of the extra tools. It suits reverse engineers who want an agent in the loop.
 
 The README gives macOS 14 or later on Apple silicon as the requirement and says the app is signed and notarized by Apple. On first run it installs or reuses Rizin, Ghidra 12.x with Java 21, and an agent adapter as needed, so you need an agent such as Claude, Codex or Gemini. The README says Eleven is free and accepts sponsorship.

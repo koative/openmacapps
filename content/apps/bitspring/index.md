@@ -9,6 +9,8 @@ tags:
   - equalizer
   - headphones
   - cross-platform
+alternativeTo:
+  - roon
 repository: "https://github.com/crash2bash/bitspring"
 website: "https://bitspring.app"
 license: "GPL-3.0-only"
@@ -46,6 +48,8 @@ Sound shaping is off until you ask for it, and an indicator switches from Bit-pe
 - Any file can be converted to DSD64, DSD128 or DSD256 on the fly.
 - Settings are kept per output device, so a headphone correction never plays through the speakers.
 - Volume levelling applies one gain per track or album from ReplayGain tags or its own EBU R128 measurement.
+
+Roon sends music to audio devices around the house. BitSpring plays through the computer or phone it runs on.
 
 A quality check reads a file's spectrum to spot fake hi-res, measures dynamic range, and can compare CD rips with the CUETools Database. An ABX blind test lets you check whether you hear a difference. A local API for Home Assistant or a Stream Deck is off by default.
 

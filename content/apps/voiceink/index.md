@@ -3,7 +3,9 @@ name: "VoiceInk"
 summary: "Types what you dictate into the current app, using on-device speech models, push-to-talk shortcuts and per-app modes."
 category: "AI"
 tags: ["dictation", "speech-to-text", "local-ai", "keyboard-shortcuts", "voice-typing"]
-alternativeTo: ["wispr-flow"]
+alternativeTo:
+  - wispr-flow
+  - superwhisper
 repository: "https://github.com/Beingpax/VoiceInk"
 website: "https://tryvoiceink.com"
 license: "GPL-3.0"

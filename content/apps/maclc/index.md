@@ -9,7 +9,10 @@ tags:
   - bittorrent
   - youtube
   - subtitles
-alternativeTo: ["infuse", "potplayer"]
+alternativeTo:
+  - infuse
+  - potplayer
+  - quicktime-player
 repository: "https://github.com/OZBM/MacLC"
 website: "https://www.hazenstudio.com/maclc/"
 license: "GPL-2.0-or-later"

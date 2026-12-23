@@ -7,6 +7,8 @@ tags:
 - shell
 - coding-agents
 - terminal-emulator
+alternativeTo:
+  - terminal
 repository: https://github.com/tw93/Kaku
 website: https://kaku.fun
 license: MIT
@@ -35,7 +37,7 @@ assets:
   license: MIT repository asset; Kaku name and logo retained by the author
 ---
 
-Kaku opens as a ready-to-use terminal: JetBrains Mono, a light or dark theme that can follow the system, shell completions and syntax highlighting are set up before you type anything. It is built on WezTerm, so the full Lua configuration is still there when you want it, and most existing WezTerm configs carry over.
+Kaku opens as a ready-to-use terminal: JetBrains Mono, a light or dark theme that can follow the system, shell completions and syntax highlighting are set up before you type anything. In Apple's Terminal you add each of those yourself. It is built on WezTerm, so the full Lua configuration is still there when you want it, and most existing WezTerm configs carry over.
 
 Cmd-T opens a tab and Cmd-D splits a pane. Windows, panes and working directories come back after a restart. A right-click menu covers pasting, searching, splitting and closing, and Cmd-click opens URLs and file paths even when a long URL wraps across lines.
 

@@ -9,6 +9,7 @@ tags:
 alternativeTo:
   - parallels-desktop
   - vmware-fusion
+  - boot-camp
 repository: "https://github.com/swiftvm-app/swiftvm"
 website: "https://swiftvm.app"
 license: "Apache-2.0"

@@ -6,6 +6,9 @@ tags:
   - messaging
   - encrypted-chat
   - privacy
+alternativeTo:
+  - whatsapp
+  - facebook-messenger
 repository: https://github.com/simplex-chat/simplex-chat
 website: https://simplex.chat
 license: AGPL-3.0
@@ -28,7 +31,7 @@ assets:
 
 SimpleX Chat sends end-to-end encrypted messages between people who connect by link or QR code, with no phone number, username or other account ID. To start a conversation you share a one-time invitation link with a friend, or show the QR code during a video call or in person, and the connection is made when they open it.
 
-Because there is no identifier to look you up by, nobody can reach you until you hand out a link. You can also create a long-term contact address to post publicly; requests through it arrive for you to accept or reject, and deleting the address later leaves the contacts you made with it in place. Messages use double ratchet encryption with an extra layer on top.
+Because there is no identifier to look you up by, nobody can reach you until you hand out a link. You can also create a long-term contact address to post publicly; requests through it arrive for you to accept or reject, and deleting the address later leaves the contacts you made with it in place. WhatsApp builds each account around a primary phone; SimpleX Chat has no account and can run on the Mac alone. Messages use double ratchet encryption with an extra layer on top.
 
 - You can keep as many chat profiles as you like, each stored only on your device.
 - Incognito mode gives every new contact or group a random profile name.

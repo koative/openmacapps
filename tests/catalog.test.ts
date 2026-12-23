@@ -212,6 +212,7 @@ test('rejects unsafe folder names', () => {
 test('validates HTTPS, SPDX, unique normalized tags and real dates', () => {
   for (const patch of [
     { repository: 'http://github.com/example/app' },
+    { sources: ['https://example.org/a https://example.org/b'] },
     { website: 'https://user:secret@example.org' },
     { license: 'source-available' },
     { license: 'MIT OR Proprietary' },

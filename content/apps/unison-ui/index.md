@@ -7,6 +7,9 @@ tags:
   - sync
   - backup
   - ssh
+alternativeTo:
+  - google-drive
+  - icloud-drive
 repository: "https://github.com/bcourbage/unison-ui-mac"
 website: "https://bcourbage.github.io/unison-ui-mac/"
 license: "GPL-3.0-or-later"
@@ -32,6 +35,6 @@ assets:
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
 ---
 
-Unison UI puts the Unison file synchronizer behind a native window. It runs two-way sync between local folders and remote machines over SSH, keeps sync profiles, and shows every proposed change and conflict for review before any file is touched. Profiles can also be opened from the command line for review. It suits people who keep folders in step with a server or another Mac and want Unison's engine with a visual front end instead of the terminal.
+Unison UI puts the Unison file synchronizer behind a native window. It runs two-way sync between local folders and remote machines over SSH, keeps sync profiles, and shows every proposed change and conflict for review before any file is touched. Profiles can also be opened from the command line for review. Google Drive and iCloud Drive route files through company servers, while Unison UI works only between the places you connect. It suits people who keep folders in step with a server or another Mac and want Unison's engine with a visual front end instead of the terminal.
 
 It needs macOS 15 or later on Apple silicon. The release zip is Developer ID signed and notarized, and it embeds Unison 2.54.0. The remote side must run a compatible Unison for SSH profiles. Update checks can include an optional, anonymous system profile.

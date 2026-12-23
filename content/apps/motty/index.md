@@ -12,6 +12,7 @@ tags:
 alternativeTo:
   - termius
   - mobaxterm
+  - microsoft-remote-desktop
 repository: "https://github.com/t8y2/motty"
 website: "https://motty.page"
 license: "Apache-2.0"

@@ -20,7 +20,7 @@
   <a href="https://openmacapps.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.webp">
-      <img src="docs/preview.webp" width="900" alt="The OpenMacApps Discover page: a Mac-style sidebar, Spotlight cards over real app screenshots and a Recently Added shelf with Get buttons">
+      <img src="docs/preview.webp" width="900" alt="The OpenMacApps home page: every app icon in the catalog laid out as a colour wheel around a search field">
     </picture>
   </a>
 </p>
@@ -29,8 +29,12 @@
 
 - **The license from the file, not a guess.** GitHub's license detector reports `NOASSERTION` for Rectangle, Sequel Ace, CotEditor and HandBrake; their license files say MIT, MIT, Apache-2.0 and GPL-2.0. Each listing links the file it was read from and the date it was checked.
 - **Source available, labelled.** Apps whose code comes with extra restrictions (Commons Clause, FSL, CC BY-NC and similar) carry a separate label, explained on their page and easy to filter out. They are never counted as open source.
-- **Official downloads only.** The Get button goes to the project's own release page or website. A Homebrew command is shown only when the cask installs from that same source. Nothing is mirrored or repackaged.
+- **Official downloads only.** The Download button goes to the project's own release page or website. A Homebrew command is shown only when the cask installs from that same source. Nothing is mirrored or repackaged.
 - **Status you can see.** When a project stops (no release or meaningful commit for about two years, or its README says so), the app carries an Unmaintained label instead of disappearing.
+- **A swap list for your Mac.** [Scan](https://openmacapps.com/scan/) compares the names in your Applications folder with the catalog and shows an open replacement for each closed app. The list never leaves your browser.
+- **A whole setup in one command.** Collect apps in a [kit](https://openmacapps.com/kit/), then install them with one Homebrew command, a Brewfile or a link you can share.
+- **Apps side by side.** [Compare](https://openmacapps.com/compare/) puts up to four apps next to each other: license, macOS and chip, latest release, notarization and Homebrew.
+- **A checker for your own app.** [Add an app](https://openmacapps.com/submit/) reads a GitHub repository, says what a listing still needs and drafts the record.
 
 Inclusion is not a security audit or an endorsement. The [research notes](docs/RESEARCH.md) list every source and every app left out, with the reason.
 
@@ -38,21 +42,21 @@ Inclusion is not a security audit or an endorsement. The [research notes](docs/R
 
 <!-- catalog:start -->
 
-2,295 macOS apps: **2,257 open source** and **38 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
+2,576 macOS apps: **2,529 open source** and **47 source available**. Source-available apps have additional restrictions and are labeled separately. Each category's list is generated from [content/apps](content/apps); edit the app folders to contribute.
 
 | Category | Apps |
 | --- | ---: |
-| [Productivity](catalog/productivity.md) | 363 |
-| [Developer tools](catalog/developer-tools.md) | 390 |
-| [Utilities](catalog/utilities.md) | 673 |
-| [Media](catalog/media.md) | 221 |
-| [Privacy & security](catalog/privacy-security.md) | 76 |
-| [Writing](catalog/writing.md) | 69 |
-| [Design](catalog/design.md) | 78 |
-| [Internet](catalog/internet.md) | 128 |
-| [Education](catalog/education.md) | 30 |
-| [Games](catalog/games.md) | 55 |
-| [AI](catalog/ai.md) | 212 |
+| [Productivity](catalog/productivity.md) | 402 |
+| [Developer tools](catalog/developer-tools.md) | 446 |
+| [Utilities](catalog/utilities.md) | 765 |
+| [Media](catalog/media.md) | 250 |
+| [Privacy & security](catalog/privacy-security.md) | 80 |
+| [Writing](catalog/writing.md) | 75 |
+| [Design](catalog/design.md) | 84 |
+| [Internet](catalog/internet.md) | 144 |
+| [Education](catalog/education.md) | 32 |
+| [Games](catalog/games.md) | 60 |
+| [AI](catalog/ai.md) | 238 |
 
 <!-- catalog:end -->
 

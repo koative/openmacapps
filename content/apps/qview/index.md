@@ -6,6 +6,8 @@ tags:
   - images
   - minimal
   - cross-platform
+alternativeTo:
+  - irfanview
 repository: https://github.com/jurplel/qView
 website: https://interversehq.com/qview/
 license: "GPL-3.0"
@@ -32,7 +34,7 @@ assets:
 
 qView is an image viewer that shows a picture in a window with nothing but a title bar. There are no toolbars, so the image gets the space.
 
-It reads the common formats, including BMP, GIF, JPEG, PNG, TIFF and WebP. It preloads images on several threads, so stepping through a folder stays quick. Its developer says it opens almost instantly and uses little memory and CPU.
+It reads the common formats, including BMP, GIF, JPEG, PNG, TIFF and WebP. It preloads images on several threads, so stepping through a folder stays quick. IrfanView on Windows adds editing, batch conversion and plug-ins to its viewer, and qView leaves those out. Its developer says it opens almost instantly and uses little memory and CPU.
 
 - Animated GIFs come with playback controls.
 - You can rotate and mirror the image you are viewing.

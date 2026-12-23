@@ -1,0 +1,43 @@
+---
+import AppIcon from './AppIcon.astro';
+import KitToggle from './KitToggle.astro';
+import type { CatalogApp } from '../lib/catalog';
+import { licenseLabel } from '../lib/collections';
+import { formatStars, githubStats } from '../lib/github';
+interface Props {
+  app: CatalogApp;
+}
+const { app } = Astro.props;
+const github = githubStats(app.slug);
+const dormant = app.maintenance === 'unmaintained' || !!github?.archived;
+const restricted = app.sourceAvailability === 'source-available';
+---
+
+<article
+  class="app-row"
+  data-app={app.slug}
+  data-macos={app.macos}
+  data-arch={app.arch}
+>
+  <a class="app-row-link" href={`${import.meta.env.BASE_URL}apps/${app.slug}/`}>
+    <AppIcon app={app} size={56} />
+    <div class="app-row-text">
+      <h3>{app.name}</h3>
+      <p class="app-row-summary">{app.summary}</p>
+      <p class="app-row-meta">
+        {github && github.stars >= 10 && (
+          <span aria-label={`${github.stars} GitHub stars`}>
+            ★ {formatStars(github.stars)}
+          </span>
+        )}
+        <span class:list={{ caution: dormant || restricted }}>
+          {github?.archived && app.maintenance !== 'unmaintained'
+            ? 'Archived'
+            : licenseLabel(app)}
+        </span>
+        <span class="caution" data-fit></span>
+      </p>
+    </div>
+  </a>
+  <KitToggle slug={app.slug} name={app.name} />
+</article>

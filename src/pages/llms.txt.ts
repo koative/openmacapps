@@ -14,8 +14,13 @@ export function GET() {
   const body = `${llmsHeader(apps)}
 ## Key pages
 
-${link('Discover', '', 'featured apps, editorial collections, categories and open-source alternatives.')}
-${link('Search', 'search/', `all ${apps.length.toLocaleString('en-US')} apps on one page, filterable by name, category, tag, license and the proprietary app they replace.`)}
+${link('Home', '', 'search, open-source alternatives, recent releases, starter kits and categories.')}
+${link('Browse', 'search/', `all ${apps.length.toLocaleString('en-US')} apps, filterable by name, category, tag, license, macOS version, chip and the proprietary app they replace.`)}
+${link('What’s new', 'new/', 'releases of the last seven days and the newest listings.')}
+${link('Scan', 'scan/', 'compares the names in an Applications folder with the catalog, in the browser, and suggests open replacements.')}
+${link('Kit', 'kit/', 'collects apps into one Homebrew command, a Brewfile or a link to share.')}
+${link('Compare', 'compare/', 'up to four apps side by side.')}
+${link('Add an app', 'submit/', 'checks a GitHub repository and drafts its listing.')}
 ${link('Categories', 'categories/', `the ${categories.length} categories and the topics within them.`)}
 ${link('Alternatives', 'alternatives/', `open-source replacements for ${alternatives.length} proprietary products.`)}
 ${link('Topics', 'topics/', `${topics.length} kinds of tool, each with the apps that do that job.`)}

@@ -10,6 +10,7 @@ tags:
 alternativeTo:
   - snagit
   - lightshot
+  - gyazo
 repository: https://github.com/flameshot-org/flameshot
 website: https://flameshot.org
 license: "GPL-3.0-or-later"

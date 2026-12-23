@@ -8,6 +8,8 @@ tags:
   - chat
   - meetings
   - transcription
+alternativeTo:
+  - claude-cowork
 repository: https://github.com/dotcomjack/grux
 website: https://gruxai.com
 license: "MIT"
@@ -39,4 +41,4 @@ It talks to the model you choose: Anthropic with your own API key, an OpenAI-com
 - Meetings record the microphone and system audio and transcribe on the device with WhisperKit.
 - A plain text log records each command it runs.
 
-There is no Grux account or server. The 3.3.1 download is for Apple silicon, needs macOS 14 or later, and is signed and notarized. The repository was started in August 2026, and the app has changed quickly since.
+There is no Grux account or server. Claude Cowork works on files and tools through a paid Claude plan, while Grux can run on a local model with no account at all. The 3.3.1 download is for Apple silicon, needs macOS 14 or later, and is signed and notarized. The repository was started in August 2026, and the app has changed quickly since.

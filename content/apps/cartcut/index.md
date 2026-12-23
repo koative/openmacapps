@@ -12,6 +12,7 @@ alternativeTo:
   - adobe-premiere-pro
   - davinci-resolve
   - capcut
+  - imovie
 repository: "https://github.com/cartesiancs/cartcut"
 website: "https://cartesiancs.com/cartcut"
 license: "MIT"

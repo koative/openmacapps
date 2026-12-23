@@ -9,6 +9,8 @@ tags:
   - equalizer
   - menu-bar
   - widgets
+alternativeTo:
+  - spotify
 repository: "https://github.com/dcoded-dev/songtide"
 website: "https://songtide.dcoded.dev"
 license: "GPL-3.0"
@@ -36,7 +38,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Songtide wraps YouTube Music in a Mac interface. The website runs in a web view with its own navigation and player hidden, and Songtide draws a sidebar, toolbar, menus and player bar around it in SwiftUI and AppKit. You sign in with your own Google account, and what you can play depends on that account.
+Songtide wraps YouTube Music in a Mac interface. The website runs in a web view with its own navigation and player hidden, and Songtide draws a sidebar, toolbar, menus and player bar around it in SwiftUI and AppKit. You sign in with your own Google account, and what you can play depends on that account. Compared with Spotify, songs and playlists come from YouTube Music, and Songtide supplies the Mac interface around them.
 
 On top of the service it adds:
 

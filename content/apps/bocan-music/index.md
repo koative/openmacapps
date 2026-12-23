@@ -8,6 +8,8 @@ tags:
   - podcasts
 alternativeTo:
   - musicbee
+  - itunes
+  - apple-music
 repository: "https://github.com/bocan/bocan-music"
 website: "https://bocan.app/"
 license: "Apache-2.0"

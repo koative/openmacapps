@@ -3,7 +3,9 @@ name: "Logseq"
 summary: "Connect daily notes and ideas through an outliner with backlinks and linked references."
 category: "Writing"
 tags: ["notes", "outliner", "knowledge-base", "note-taking"]
-alternativeTo: ["obsidian"]
+alternativeTo:
+  - obsidian
+  - roam-research
 repository: "https://github.com/logseq/logseq"
 website: "https://logseq.com/"
 license: "AGPL-3.0"

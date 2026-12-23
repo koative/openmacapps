@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import CollectionLink from '../../components/CollectionLink.astro';
+import Stack from '../../components/Stack.astro';
 import { ChevronLeft } from '@lucide/astro';
 import {
   breadcrumbList,
@@ -19,7 +19,7 @@ const base = import.meta.env.BASE_URL;
     .slice(0, 3)
     .map((topic) => lowerTitle(topic.title))
     .join(', ')} and more.`.slice(0, 160)}
-  section="categories/"
+  section="search/"
   structuredData={[
     {
       '@type': 'ItemList',
@@ -37,24 +37,29 @@ const base = import.meta.env.BASE_URL;
     ]),
   ]}
 >
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href={`${base}categories/`}>
-      <ChevronLeft size={16} stroke-width={2.4} />
-      Categories
-    </a>
-  </nav>
-  <header class="page-head">
-    <h1>Topics</h1>
-    <p>Open-source Mac apps grouped by the job they do.</p>
-  </header>
-  <ul class="collection-links">
-    {topics.map((topic) => (
-      <CollectionLink
-        href={`${base}topics/${topic.slug}/`}
-        name={topic.title}
-        description={`${topic.apps.length} apps`}
-        apps={picksFirst(topic.apps)}
-      />
-    ))}
-  </ul>
+  <div class="wrap">
+    <header class="page-head">
+      <nav aria-label="Breadcrumb">
+        <a class="crumb" href={`${base}categories/`}>
+          <ChevronLeft size={17} />
+          Categories
+        </a>
+      </nav>
+      <h1>Topics</h1>
+      <p>Open-source Mac apps grouped by the job they do.</p>
+    </header>
+    <ul class="links">
+      {topics.map((topic) => (
+        <li>
+          <a href={`${base}topics/${topic.slug}/`}>
+            <Stack apps={picksFirst(topic.apps)} />
+            <span>
+              <b>{topic.title}</b>
+              <small>{topic.apps.length} apps</small>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
 </Layout>

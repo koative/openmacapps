@@ -3,6 +3,8 @@ name: "Sunshine"
 summary: "A self-hosted game streaming host that sends your desktop and games to Moonlight clients."
 category: "Games"
 tags: ["streaming", "gaming", "self-hosted", "remote-desktop", "cross-platform"]
+alternativeTo:
+  - parsec
 repository: "https://github.com/LizardByte/Sunshine"
 website: "https://app.lizardbyte.dev/Sunshine/"
 license: "GPL-3.0"
@@ -31,6 +33,6 @@ Sunshine turns a computer into a game streaming host for Moonlight, and any Moon
 
 Most of the project's hardware tables are about AMD, Intel and Nvidia graphics on Windows and Linux, and its install guide calls the macOS version experimental. On a Mac, Sunshine captures the screen with ScreenCaptureKit and encodes video through Apple's Video Toolbox, on Apple silicon or Intel graphics. Software encoding is available on every platform.
 
-The README lists macOS 15 or later, though the Apple silicon app in the latest stable release, 2026.914.233613, is built for macOS 14.2 and later. Separate disk images exist for Apple silicon and Intel, and a LizardByte Homebrew tap installs it too. That Apple silicon app is signed with a Developer ID and notarized, though the disk image around it is not signed. The same release carries builds for Windows, Linux and FreeBSD.
+The README lists macOS 15 or later, though the Apple silicon app in the latest stable release, 2026.914.233613, is built for macOS 14.2 and later. Separate disk images exist for Apple silicon and Intel, and a LizardByte Homebrew tap installs it too. That Apple silicon app is signed with a Developer ID and notarized, though the disk image around it is not signed. The same release carries builds for Windows, Linux and FreeBSD. Parsec, a closed-source rival, hosts only from Windows and macOS.
 
 For the network, the README lists 5 GHz 802.11ac Wi-Fi at both ends as the minimum, and suggests wired Cat5e or better for 4K and HDR streams.

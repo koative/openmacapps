@@ -11,6 +11,7 @@ tags:
   - cross-platform
 alternativeTo:
   - zoom
+  - google-meet
 repository: https://github.com/jitsi/jitsi-meet-electron
 website: https://jitsi.org/downloads/
 license: "Apache-2.0"

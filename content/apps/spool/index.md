@@ -9,6 +9,8 @@ tags:
   - rust
 alternativeTo:
   - microsoft-outlook
+  - apple-mail
+  - superhuman
 repository: "https://github.com/wes/spool"
 website: "https://joedesigns.com/spool"
 license: "MIT"

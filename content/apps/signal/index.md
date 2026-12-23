@@ -6,6 +6,10 @@ tags:
   - messaging
   - encrypted-chat
   - cross-platform
+alternativeTo:
+  - whatsapp
+  - facebook-messenger
+  - skype
 repository: https://github.com/signalapp/Signal-Desktop
 website: https://signal.org
 license: AGPL-3.0
@@ -43,6 +47,6 @@ Signal Desktop puts your Signal conversations on the Mac, where you can read and
 
 It works only as a linked device, and Signal has to be installed on your Android phone or iPhone first. To link it, you open the Mac app, which shows a QR code, and scan that code from Settings > Linked devices on the phone. During linking you choose whether to transfer message history. With the transfer, the phone sends over every chat plus media from the past 45 days. Without it, getting them later means reinstalling the desktop app and linking again.
 
-The link has limits. If the phone stays offline for more than 30 days, its linked devices are unlinked, and so is a desktop app nobody has used for 45 days. One account can have five linked devices. Relinking always needs the primary phone.
+The link has limits. If the phone stays offline for more than 30 days, its linked devices are unlinked, and so is a desktop app nobody has used for 45 days. WhatsApp is stricter about the phone: its linked devices drop off after 14 days without it. One account can have five linked devices. Relinking always needs the primary phone.
 
 Signal Messenger publishes the source under the AGPLv3, and the same app runs on Windows and Linux. The download page offers a Universal DMG for Apple silicon and Intel. The current build requires macOS 13 or later, and the Apple silicon app from Signal's updater is Developer ID-signed and notarized.

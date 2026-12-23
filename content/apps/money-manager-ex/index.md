@@ -3,6 +3,9 @@ name: "Money Manager Ex"
 summary: "Records income and spending across your accounts, with categories, budgets, scheduled payments and reports."
 category: "Productivity"
 tags: ["finance", "budgeting", "expenses"]
+alternativeTo:
+  - quicken
+  - ynab
 repository: "https://github.com/moneymanagerex/moneymanagerex"
 website: "https://moneymanagerex.org/"
 license: "GPL-2.0"
@@ -28,6 +31,8 @@ Money Manager Ex keeps your household books. You enter what comes in and what go
 - Budgets run per year or per month and compare the plan with what you spent.
 - Receipts, invoices and contracts can be attached to transactions, accounts and assets.
 - Data comes in from QIF and CSV files and goes out as QIF, CSV or HTML.
+
+Quicken connects to your bank to fetch transactions. Money Manager Ex works from what you type or import.
 
 Reports with charts are one click away. For anything they miss, you can write your own report with SQL queries, Lua and an HTML front end, or pick one from the project's general-reports repository.
 

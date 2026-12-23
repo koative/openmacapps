@@ -8,6 +8,7 @@ tags:
   - files
 alternativeTo:
   - notchnook
+  - alcove
 repository: https://github.com/TheBoredTeam/boring.notch
 website: https://theboring.name/
 license: GPL-3.0

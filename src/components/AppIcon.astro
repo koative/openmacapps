@@ -1,29 +1,22 @@
 ---
-import { categories, type CatalogApp } from '../lib/catalog';
-import { categorySlug } from '../lib/collections';
+import type { CatalogApp } from '../lib/catalog';
 import { appImage } from '../lib/images';
+import { field, toneOf } from '../lib/tone';
 interface Props {
   app: CatalogApp;
   size?: number;
   eager?: boolean;
-  /** Names the icon for the shelf-to-page view transition. */
+  /** Names the icon for the transition from a list into the product page. */
   morph?: boolean;
 }
 const { app, size = 56, eager = false, morph = false } = Astro.props;
-const style = morph ? 'view-transition-name:app-icon' : undefined;
-// Missing artwork borrows one of the category tile colours, picked from the slug so a
-// category page of fallbacks is not one flat colour.
-const tint = categorySlug(
-  categories[
-    [...app.slug].reduce((sum, char) => sum + char.charCodeAt(0), 0) %
-      categories.length
-  ],
-);
+const name = morph ? 'view-transition-name:app-icon' : undefined;
 // Twice the displayed size for sharp edges on Retina screens; two widths keep the build small.
 const icon =
   app.icon && app.iconUrl
     ? await appImage(app.slug, app.icon, app.iconUrl, [size > 64 ? 256 : 128])
     : null;
+const tone = icon ? null : field(await toneOf(app));
 ---
 
 {icon ? (
@@ -35,14 +28,14 @@ const icon =
     height={size}
     loading={eager ? 'eager' : 'lazy'}
     decoding="async"
-    style={style}
+    style={name}
   />
 ) : (
   <span
     class="app-icon icon-fallback"
-    style={`--size:${size}px;--tile:var(--cat-${tint});${style ?? ''}`}
+    style={`--size:${size}px;--tile:${tone!.color};--on-tile:${tone!.ink === 'ink' ? '#111214' : '#fff'};${name ?? ''}`}
     aria-hidden="true"
   >
-    {app.name.slice(0, 1)}
+    {[...app.name][0]}
   </span>
 )}

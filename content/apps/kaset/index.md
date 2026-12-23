@@ -3,6 +3,8 @@ name: "Kaset"
 summary: "An unofficial Mac player for YouTube Music and YouTube with media keys, lyrics and a play queue."
 category: "Media"
 tags: ["music", "video", "streaming", "youtube", "music-player"]
+alternativeTo:
+  - spotify
 repository: "https://github.com/sozercan/kaset"
 website: "https://sozercan.github.io/kaset/"
 license: "MIT"
@@ -21,7 +23,7 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-Kaset plays YouTube Music and YouTube in a Mac window with a sidebar and a player bar, and a switch at the bottom of the sidebar flips between the two. DRM-protected YouTube Music tracks play through your own Premium subscription, and signing in with a Google account personalizes both services.
+Kaset plays YouTube Music and YouTube in a Mac window with a sidebar and a player bar, and a switch at the bottom of the sidebar flips between the two. DRM-protected YouTube Music tracks play through your own Premium subscription, and signing in with a Google account personalizes both services. Compared with Spotify, the catalogue is YouTube Music's, and videos and subscriptions sit in the same window.
 
 On the music side:
 

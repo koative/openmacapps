@@ -3,7 +3,10 @@ name: "VLC"
 summary: "Plays video and audio files, discs and network streams with its own built-in codecs."
 category: "Media"
 tags: ["video", "audio", "cross-platform", "video-player"]
-alternativeTo: ["potplayer"]
+alternativeTo:
+  - potplayer
+  - quicktime-player
+  - windows-media-player
 repository: "https://github.com/videolan/vlc"
 website: "https://www.videolan.org/vlc/"
 license: "GPL-2.0-or-later"

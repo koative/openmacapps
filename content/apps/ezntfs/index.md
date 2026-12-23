@@ -8,6 +8,8 @@ tags:
   - external-drives
   - macfuse
   - windows
+alternativeTo:
+  - paragon-ntfs
 repository: "https://github.com/ixiehao/ezNTFS"
 website: "https://ixiehao.github.io/ezNTFS/"
 license: "MIT"
@@ -46,7 +48,7 @@ assets:
 
 ezNTFS lets a Mac write to external disks formatted as NTFS, the Windows file system that macOS only reads. Each connected disk gets a card with its size, free space and state, and a button to mount it read-write. Turn on Auto Mount for a disk and it is mounted that way each time it is connected. The app stays in the menu bar when its window is closed.
 
-Copy & Verify copies files and folders one at a time, then reads every copy back and checks its SHA-256 digest before the batch appears in a new folder. Safely Eject ejects the whole physical disk with all its volumes.
+Copy & Verify copies files and folders one at a time, then reads every copy back and checks its SHA-256 digest before the batch appears in a new folder. Safely Eject ejects the whole physical disk with all its volumes. Paragon NTFS for Mac can also format and check NTFS volumes, which ezNTFS does not offer.
 
 The work is done by NTFS-3G on top of macFUSE. It needs more setup than most apps:
 

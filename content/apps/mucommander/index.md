@@ -6,7 +6,11 @@ tags:
   - files
   - file-manager
   - cross-platform
-alternativeTo: ["total-commander", "directory-opus", "forklift"]
+alternativeTo:
+  - total-commander
+  - directory-opus
+  - forklift
+  - finder
 repository: https://github.com/mucommander/mucommander
 website: https://www.mucommander.com
 license: "GPL-3.0"

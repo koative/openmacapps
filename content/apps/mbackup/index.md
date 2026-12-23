@@ -8,6 +8,8 @@ tags:
   - menu-bar
   - sync
   - desktop-mac-toolkit
+alternativeTo:
+  - time-machine
 repository: https://github.com/starbudweiser/mBACKUP
 website: "https://starbudweiser.github.io/wshowcase/#mBACKUP"
 license: MIT

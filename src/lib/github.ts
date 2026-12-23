@@ -22,6 +22,9 @@ function load() {
   return cache;
 }
 
+/** The day the numbers were read, YYYY-MM-DD. */
+export const githubFetched = () => load()?.fetched;
+
 export const githubStats = (slug: string): GithubStats | undefined =>
   load()?.apps[slug];
 
