@@ -59,6 +59,7 @@ const appsOf = (slugs: readonly string[]): CatalogApp[] =>
             <Check size={18} stroke-width={2.6} />
           </button>
         </div>
+        <p class="command-note" id="brew-note" style="margin:0"></p>
         <div class="band-actions">
           <button
             class="button button-quiet button-small"
@@ -91,8 +92,8 @@ const appsOf = (slugs: readonly string[]): CatalogApp[] =>
       <ul class="links">
         {collections.map((kit) => (
           <li>
-            <a href={`${base}kit/#${kit.apps.join('+')}`}>
-              <Stack apps={appsOf(kit.apps)} />
+            <a href={`${base}kit/#${Object.keys(kit.apps).join('+')}`}>
+              <Stack apps={appsOf(Object.keys(kit.apps))} />
               <span>
                 <b>{kit.name}</b>
                 <small>{kit.description}</small>

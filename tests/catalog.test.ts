@@ -5,7 +5,13 @@ import os from 'node:os';
 import path from 'node:path';
 import { stringify as stringifyYaml } from 'yaml';
 import { appSchema, loadCatalog } from '../src/lib/catalog.ts';
-import { licenseLabel } from '../src/lib/collections.ts';
+import {
+  brewCommand,
+  collections,
+  commandParts,
+  licenseLabel,
+  trustNote,
+} from '../src/lib/collections.ts';
 
 const valid = {
   name: 'Example App',
@@ -317,4 +323,36 @@ test('records checked under the writing standard need a full, direct description
   write('older', { ...valid, repository: 'https://github.com/example/older' });
   setBody(sentence.repeat(7));
   assert.equal(loadCatalog(directory).length, 2);
+});
+
+test('starter kits point at apps that are listed and still maintained', () => {
+  const apps = loadCatalog();
+  const bySlug = new Map(apps.map((app) => [app.slug, app]));
+  assert.equal(
+    new Set(collections.map((kit) => kit.id)).size,
+    collections.length,
+  );
+  for (const kit of collections) {
+    const picks = Object.entries(kit.apps);
+    assert.ok(picks.length >= 8 && picks.length <= 10, `${kit.id} size`);
+    for (const [slug, why] of picks) {
+      const app = bySlug.get(slug);
+      assert.ok(app, `${kit.id}: ${slug} is not in the catalog`);
+      assert.notEqual(app.maintenance, 'unmaintained', `${kit.id}: ${slug}`);
+      assert.match(why, /[.]$/, `${kit.id}: ${slug} needs a sentence`);
+    }
+  }
+});
+
+test('a tap gets its own line and a link; an official cask gets neither', () => {
+  const tapped = brewCommand(['iina', 'koative/tap/bucketdeck']);
+  assert.equal(
+    commandParts(tapped).join(''),
+    'brew trust koative/tap &&\nbrew install --cask iina koative/tap/bucketdeck',
+  );
+  assert.match(
+    trustNote(tapped),
+    /github\.com\/koative\/homebrew-tap">koative\/tap</,
+  );
+  assert.equal(trustNote(brewCommand(['iina'])), '');
 });

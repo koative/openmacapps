@@ -886,9 +886,6 @@ dialog[open] {
   overflow: auto;
   font: 13px/1.5 var(--mono);
 }
-.command:has(pre) {
-  align-items: start;
-}
 @media (max-width: 860px) {
   .submit-result,
   .draft-fields {
@@ -1077,6 +1074,9 @@ dialog[open] {
   line-height: 1.36;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+}
+.app-row-why {
+  -webkit-line-clamp: none;
 }
 .app-row-meta span {
   overflow: hidden;
@@ -1327,12 +1327,12 @@ dialog[open] {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0;
-  border-top: 1px solid var(--line);
+  border-block: 1px solid var(--line);
 }
 .kit-column {
   display: flex;
   flex-direction: column;
-  padding: 24px 20px 4px;
+  padding: 24px 20px;
   border-left: 1px solid var(--line);
 }
 .kit-column:first-child {
@@ -1367,6 +1367,11 @@ dialog[open] {
 .kit-column .button {
   align-self: start;
   margin-top: auto;
+}
+
+/* The kits past the first five */
+.kits-more {
+  margin-top: 18px;
 }
 
 /* Scan band ----------------------------------------------------------- */
@@ -1534,8 +1539,12 @@ dialog[open] {
   line-height: 1.25;
 }
 .links small {
+  display: block;
+  margin-top: 2px;
   color: var(--ink-2);
   font-size: 13.5px;
+  line-height: 1.35;
+  text-wrap: balance;
 }
 
 /* App page ------------------------------------------------------------ */
@@ -1670,7 +1679,7 @@ dialog[open] {
 }
 .command {
   display: flex;
-  align-items: center;
+  align-items: start;
   gap: 8px;
   min-width: 0;
   padding: 5px 5px 5px 15px;
@@ -1680,10 +1689,25 @@ dialog[open] {
 .command code {
   flex: 1;
   overflow-x: auto;
+  min-width: 0;
   padding-block: 9px;
   font-size: 13.5px;
-  white-space: nowrap;
-  scrollbar-width: none;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+/* A cask name moves to the next line whole; it only breaks when it is wider than the box. */
+.command code span {
+  display: inline-block;
+  max-width: 100%;
+}
+.command-note {
+  margin-top: 10px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+.command-note:empty {
+  display: none;
 }
 .command button {
   display: grid;

@@ -1,4 +1,9 @@
-import { brewCommand, macosRank } from '../lib/collections';
+import {
+  brewCommand,
+  commandParts,
+  macosRank,
+  trustNote,
+} from '../lib/collections';
 
 const base = import.meta.env.BASE_URL;
 
@@ -213,7 +218,7 @@ export function ago(date: string): string {
   return `${years} ${years === 1 ? 'year' : 'years'} ago`;
 }
 
-export { brewCommand, macosRank };
+export { brewCommand, commandParts, macosRank, trustNote };
 
 /** Escapes text for the few places that build markup from catalog strings. */
 export const esc = (text: string) =>
