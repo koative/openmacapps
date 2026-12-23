@@ -1,0 +1,18 @@
+---
+import AppIcon from './AppIcon.astro';
+import type { CatalogApp } from '../lib/catalog';
+interface Props {
+  apps: CatalogApp[];
+  size?: number;
+  limit?: number;
+}
+const { apps, size = 34, limit = 3 } = Astro.props;
+// Overlapping letters read as noise, so a stack shows only apps with artwork.
+const shown = apps.filter((app) => app.icon).slice(0, limit);
+---
+
+<span class="stack" aria-hidden="true">
+  {shown.map((app) => (
+    <AppIcon app={app} size={size} />
+  ))}
+</span>

@@ -191,10 +191,10 @@ export const appItemList = (apps: CatalogApp[]) => ({
   })),
 });
 
-/** schema.org BreadcrumbList from Discover down to the current page; paths are site-relative. */
+/** schema.org BreadcrumbList from Home down to the current page; paths are site-relative. */
 export const breadcrumbList = (trail: [name: string, path: string][]) => ({
   '@type': 'BreadcrumbList',
-  itemListElement: [['Discover', ''] as const, ...trail].map(
+  itemListElement: [['Home', ''] as const, ...trail].map(
     ([name, path], index) => ({
       '@type': 'ListItem',
       position: index + 1,

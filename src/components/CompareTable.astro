@@ -1,0 +1,178 @@
+---
+import AppIcon from './AppIcon.astro';
+import KitToggle from './KitToggle.astro';
+import type { CatalogApp } from '../lib/catalog';
+import { licenseLabel, macosRank } from '../lib/collections';
+import { formatStars, githubStats } from '../lib/github';
+interface Props {
+  apps: CatalogApp[];
+  caption: string;
+  /** The app this page is about, marked in the list. */
+  current?: string;
+}
+const { apps, caption, current } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const chips = {
+  both: 'Any Mac',
+  'apple-silicon': 'Apple silicon',
+  intel: 'Intel',
+} as const;
+const rows = apps
+  .map((app) => ({ app, github: githubStats(app.slug) }))
+  .sort((a, b) => (b.github?.stars ?? -1) - (a.github?.stars ?? -1));
+const hasStats = rows.some(({ github }) => github);
+const day = (date: string) =>
+  new Date(`${date}T00:00:00Z`).toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+---
+
+{/* Rows arrive sorted by stars; the header buttons re-sort them in the browser. */}
+<div class="table-scroll" tabindex="0" role="region" aria-label={caption}>
+  <table class="compare" data-compare data-apps>
+    <caption class="sr-only">{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">
+          <button type="button" data-sort="name">
+            App
+          </button>
+        </th>
+        {hasStats && (
+          <>
+            <th scope="col" aria-sort="descending">
+              <button type="button" data-sort="stars">
+                Stars
+              </button>
+            </th>
+            <th scope="col">
+              <button type="button" data-sort="release">
+                Last release
+              </button>
+            </th>
+          </>
+        )}
+        <th scope="col">
+          <button type="button" data-sort="macos">
+            macOS
+          </button>
+        </th>
+        <th scope="col">Chip</th>
+        <th scope="col">Homebrew</th>
+        <th scope="col">Notarized</th>
+        <th scope="col">License</th>
+        <th scope="col">
+          <span class="sr-only">Kit</span>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(({ app, github }) => (
+        <tr
+          data-app={app.slug}
+          data-macos={app.macos}
+          data-arch={app.arch}
+          data-name={app.name.toLowerCase()}
+          data-stars={github?.stars ?? -1}
+          data-release={github?.release?.date ?? ''}
+          data-rank={app.macos ? macosRank(app.macos) : 9999}
+        >
+          <th scope="row">
+            <a
+              href={`${base}apps/${app.slug}/`}
+              aria-current={app.slug === current ? 'page' : undefined}
+            >
+              <AppIcon app={app} size={48} />
+              <span>
+                <b>{app.name}</b>
+                <small>{app.summary}</small>
+              </span>
+            </a>
+          </th>
+          {hasStats && (
+            <>
+              <td>{github ? formatStars(github.stars) : '–'}</td>
+              <td>
+                {github?.archived ? (
+                  <span class="caution">Archived</span>
+                ) : github?.release ? (
+                  <time datetime={github.release.date}>
+                    {day(github.release.date)}
+                  </time>
+                ) : (
+                  '–'
+                )}
+              </td>
+            </>
+          )}
+          <td>
+            {app.macos ? `${app.macos}+` : '–'}{' '}
+            <span class="caution" data-fit></span>
+          </td>
+          <td>{app.arch ? chips[app.arch] : '–'}</td>
+          <td>{app.homebrew ? <span class="good">Yes</span> : 'No'}</td>
+          <td>
+            {app.notarized === undefined ? (
+              '–'
+            ) : app.notarized ? (
+              <span class="good">Yes</span>
+            ) : (
+              'No'
+            )}
+          </td>
+          <td
+            class:list={{
+              caution: app.sourceAvailability === 'source-available',
+            }}
+          >
+            {licenseLabel(app)}
+          </td>
+          <td>
+            <KitToggle slug={app.slug} name={app.name} />
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<script>
+  for (const table of document.querySelectorAll<HTMLTableElement>(
+    '[data-compare]',
+  )) {
+    const body = table.tBodies[0];
+    table.tHead!.addEventListener('click', (event) => {
+      const button = (event.target as Element).closest<HTMLElement>(
+        '[data-sort]',
+      );
+      if (!button) return;
+      const key = button.dataset.sort!;
+      const head = button.closest('th')!;
+      const natural = key === 'name' || key === 'macos' ? 1 : -1;
+      const now = head.getAttribute('aria-sort');
+      const direction = now ? (now === 'ascending' ? -1 : 1) : natural;
+      for (const cell of table.tHead!.querySelectorAll('th'))
+        cell.removeAttribute('aria-sort');
+      head.setAttribute(
+        'aria-sort',
+        direction === 1 ? 'ascending' : 'descending',
+      );
+      const value = (row: HTMLElement) =>
+        key === 'stars'
+          ? Number(row.dataset.stars)
+          : key === 'macos'
+            ? Number(row.dataset.rank)
+            : key === 'release'
+              ? row.dataset.release!
+              : row.dataset.name!;
+      body.append(
+        ...[...body.rows].sort((a, b) => {
+          const [x, y] = [value(a), value(b)];
+          return x < y ? -direction : x > y ? direction : 0;
+        }),
+      );
+    });
+  }
+</script>

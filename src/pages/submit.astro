@@ -1,0 +1,132 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ArrowUpRight, Check, Copy } from '@lucide/astro';
+import { categories } from '../lib/catalog';
+import { breadcrumbList } from '../lib/guides';
+import { site } from '../lib/site';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout
+  title={`Add your Mac app — ${site.name}`}
+  description="Paste a GitHub repository to see whether an open-source Mac app is ready to be listed, and get the listing written for you to check and send."
+  type="WebPage"
+  section="submit/"
+  structuredData={[breadcrumbList([['Add an app', 'submit/']])]}
+>
+  <div class="wrap submit">
+    <header class="page-head">
+      <h1>Add an app</h1>
+      <p>
+        Paste its GitHub repository. We look for what a listing needs, then
+        draft the listing so you only correct it.
+      </p>
+      <form class="submit-form" id="submit-form">
+        <label class="sr-only" for="repo">
+          GitHub repository
+        </label>
+        <input
+          id="repo"
+          type="text"
+          inputmode="url"
+          placeholder="github.com/owner/app"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          required
+          data-main-search
+        />
+        <button class="button" type="submit">
+          Check it
+        </button>
+      </form>
+      <p class="submit-note" id="submit-status" role="status">
+        Your browser asks GitHub directly. Nothing is sent to us.
+      </p>
+    </header>
+
+    <div class="submit-result" id="submit-result" hidden>
+      <section class="panel" aria-labelledby="ready-title">
+        <h2 id="ready-title"></h2>
+        <ul class="checks" id="submit-checks"></ul>
+      </section>
+      <section class="panel" id="draft" aria-labelledby="draft-title">
+        <h2 id="draft-title">Your listing</h2>
+        <form class="draft-fields" id="draft-fields">
+          <label>
+            Name <input name="name" type="text" maxlength="60" />
+          </label>
+          <label>
+            Category
+            <select name="category">
+              {categories.map((category) => (
+                <option>{category}</option>
+              ))}
+            </select>
+          </label>
+          <label class="wide">
+            <span>
+              What it does, in one line{' '}
+              <output id="summary-left" class="muted"></output>
+            </span>
+            <input name="summary" type="text" maxlength="130" />
+          </label>
+        </form>
+        <div class="band-actions">
+          <a class="button" id="send" href={site.repository}>
+            Suggest it on GitHub <ArrowUpRight size={17} />
+          </a>
+        </div>
+        <p class="muted">
+          Opens a filled-in form on GitHub. You send it yourself.
+        </p>
+        <details class="evidence">
+          <summary>Add it yourself with a pull request</summary>
+          <p style="margin:12px 0">
+            Save this as <code id="record-path"></code>, describe the app below
+            the second line of dashes, and follow the{' '}
+            <a href={`${site.repository}/blob/main/CONTRIBUTING.md`}>
+              contributing guide
+            </a>
+            .
+          </p>
+          <div class="command">
+            <pre id="record" tabindex="0"></pre>
+            <button
+              type="button"
+              id="record-copy"
+              data-copy=""
+              aria-label="Copy the record"
+            >
+              <Copy size={17} />
+              <Check size={18} stroke-width={2.6} />
+            </button>
+          </div>
+        </details>
+      </section>
+    </div>
+
+    <section class="section" aria-labelledby="rules-title">
+      <h2 id="rules-title">What gets listed</h2>
+      <div class="prose" style="margin-top:20px">
+        <ul>
+          <li>A Mac app with a window, menu bar or Quick Look interface.</li>
+          <li>Its source is public, with a license file in the repository.</li>
+          <li>The project itself offers a built app to download.</li>
+          <li>
+            Stars don’t matter, and neither does age. New and small apps are
+            welcome.
+          </li>
+        </ul>
+        <p>
+          Command-line tools, closed apps and apps that do nothing without a
+          paid account stay out.{' '}
+          <a href={`${base}how-we-verify/`}>How we verify</a> has the details.
+        </p>
+      </div>
+    </section>
+  </div>
+</Layout>
+<script>
+  import '../client/submit';
+</script>

@@ -8,7 +8,21 @@
 
 Pages never show the original image files. `src/lib/images.ts` hands every catalog icon and screenshot to Astro's image service at build time, which writes resized WebP copies to `_astro/`: icons at twice their displayed size (128 or 256 px), screenshots as `srcset` pairs. The originals are still copied to `public/catalog/` for `catalog.json`, social cards and the full-size screenshot links.
 
-Astro builds a static store: Discover (`/`), Search (`/search/`), a page per category (`/categories/<slug>/`) and editorial collection (`/collections/<id>/`, defined in `src/lib/collections.ts`), and a product page per app (`/apps/<slug>/`). Search filters run in the browser over the already-rendered list of every app; its query, category, tag, license, and sort state live in the URL, and older `/?category=…` style links redirect there. Every page, source link, and the full app list remain available without JavaScript. There is no database, authentication, remote search service, or runtime GitHub API dependency.
+Astro builds static pages: Home (`/`), Browse (`/search/`), What's new (`/new/`), Scan (`/scan/`), Kit (`/kit/`), Compare (`/compare/`), Add an app (`/submit/`), a page per category (`/categories/<slug>/`) and starter kit (`/collections/<id>/`, defined in `src/lib/collections.ts`), and a page per app (`/apps/<slug>/`). There is no database, authentication, remote search service, or runtime GitHub API dependency.
+
+The browser side is plain TypeScript in `src/client/`, with no framework:
+
+- `apps.json` (`src/pages/apps.json.ts`) is the search index. Browse, the finder, the ⌘K palette, Quick Look, Scan, Kit, Compare and Add an app load it on first use through `src/client/catalog.ts`; the two files share one row layout and change together.
+- `wall.json` and `wall.webp` feed the wall on the home page: where each icon goes, and all icons on one sheet. `src/client/wall-layout.ts` places them by colour, stars or date added, and `scripts/brand.ts` reuses it for the social card.
+- `src/lib/tone.ts` reads one colour from each icon and turns it into a page colour whose text keeps at least 5:1 contrast.
+- `src/client/store.ts` keeps the visitor's kit and Mac in `localStorage`. Nothing a visitor enters is sent to us.
+- `src/client/repo-check.ts` holds the rules of Add an app: what counts as a Mac build, what is missing, and the drafted record. The visitor's browser asks the public GitHub API itself, so no token or server is involved and GitHub's hourly limit per address applies.
+- `src/lib/card.ts` draws the 1200 × 630 share image of every app and alternatives page (`card.jpg`). Its letters are outlines in `design/letters.json`, made from Mona Sans by `uv run design/outline.py`, because image libraries ignore a font that is not installed. Finished cards are kept in `node_modules/.cache/cards`.
+- `src/lib/licenses.ts` says in one sentence what a license asks. Combined and unusual licenses get no sentence.
+
+Reading works without JavaScript: every app, category, alternatives and topic page is complete HTML, and Browse lists all apps in a `<noscript>` block. Filters live in the URL, and older `/?category=…` style links redirect to them.
+
+The icon colours and the sheet are cached in `node_modules/.cache` until an icon changes, because drawing them takes about 25 seconds.
 
 ## Why folders instead of a database or one JSON file?
 

@@ -1,31 +1,27 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { ArrowLeft, PackageOpen } from '@lucide/astro';
+import BrandMark from '../components/BrandMark.astro';
+import { ArrowLeft } from '@lucide/astro';
 import { site } from '../lib/site';
 ---
 
 <Layout title={`Page not found — ${site.name}`} type="WebPage" noindex>
-  <section class="empty-state not-found">
-    <PackageOpen size={44} stroke-width={1.5} />
-    <h1>This Page Isn’t Available</h1>
-    <p>The link may be broken, or the page may have moved.</p>
-    <div class="contribute-actions">
-      <a
-        class="lg-glass lg-button"
-        data-variant="filled"
-        data-size="lg"
-        href={import.meta.env.BASE_URL}
-      >
+  <section class="wrap centered">
+    <BrandMark size={96} />
+    <h1>This page isn’t here</h1>
+    <p class="muted">
+      This slot is empty. The link may be broken, or the page may have moved.
+    </p>
+    <div class="band-actions">
+      <a class="button" href={import.meta.env.BASE_URL}>
         <ArrowLeft size={16} />
-        Discover
+        Home
       </a>
       <a
-        class="lg-glass lg-button button-secondary"
-        data-size="lg"
-        data-tint
+        class="button button-quiet"
         href={`${import.meta.env.BASE_URL}search/`}
       >
-        Search Apps
+        Browse apps
       </a>
     </div>
   </section>

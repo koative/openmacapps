@@ -1,21 +1,19 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import AppLockup from '../../components/AppLockup.astro';
-import CategoryGlyph from '../../components/CategoryGlyph.astro';
-import CollectionLink from '../../components/CollectionLink.astro';
-import Shelf from '../../components/Shelf.astro';
-import ShotCard from '../../components/ShotCard.astro';
-import { ChevronLeft } from '@lucide/astro';
+import AppIcon from '../../components/AppIcon.astro';
+import AppRow from '../../components/AppRow.astro';
+import { ArrowRight, ChevronLeft } from '@lucide/astro';
 import { getApps, categories } from '../../lib/catalog';
 import { categorySlug } from '../../lib/collections';
+import { githubStats } from '../../lib/github';
 import {
   appItemList,
   breadcrumbList,
   getTopics,
-  picksFirst,
   topicCategory,
 } from '../../lib/guides';
 import { site } from '../../lib/site';
+import { categoryStyle } from '../../lib/spectrum';
 export function getStaticPaths() {
   return categories.map((category) => ({
     params: { category: categorySlug(category) },
@@ -23,8 +21,12 @@ export function getStaticPaths() {
   }));
 }
 const { category } = Astro.props;
-const apps = getApps().filter((app) => app.category === category);
-const withShots = apps.filter((app) => app.screenshots.length);
+const stars = (slug: string) => githubStats(slug)?.stars ?? -1;
+// Best known first; without GitHub data the order falls back to the catalog's, by name.
+const apps = getApps()
+  .filter((app) => app.category === category)
+  .sort((a, b) => stars(b.slug) - stars(a.slug));
+const band = apps.filter((app) => app.icon).slice(0, 16);
 const topics = getTopics().filter((topic) => topicCategory(topic) === category);
 const path = `categories/${categorySlug(category)}/`;
 // Each category reads as a plural noun phrase: "games", not "games apps".
@@ -42,7 +44,6 @@ const nouns: Record<(typeof categories)[number], string> = {
   AI: 'AI apps',
 };
 const noun = nouns[category];
-const heading = noun.charAt(0).toUpperCase() + noun.slice(1);
 const count = apps.length.toLocaleString('en-US');
 const base = import.meta.env.BASE_URL;
 ---
@@ -50,7 +51,7 @@ const base = import.meta.env.BASE_URL;
 <Layout
   title={`Open-source ${noun} for Mac — ${site.name}`}
   description={`${count} open-source and source-available ${noun} for macOS, with license details and official download links.`}
-  section={path}
+  section="search/"
   structuredData={[
     appItemList(apps),
     breadcrumbList([
@@ -59,60 +60,48 @@ const base = import.meta.env.BASE_URL;
     ]),
   ]}
 >
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href={`${base}categories/`}>
-      <ChevronLeft size={16} stroke-width={2.4} />
-      Categories
-    </a>
-  </nav>
-  <header class="page-head page-head-glyph">
-    <CategoryGlyph category={category} size={56} />
-    <div>
-      <h1>{category}</h1>
-      <p>{count} apps</p>
+  <header class="app-hero field" style={categoryStyle(category)}>
+    <div class="wrap">
+      <nav aria-label="Breadcrumb">
+        <a class="crumb" href={`${base}categories/`}>
+          <ChevronLeft size={17} />
+          Categories
+        </a>
+      </nav>
+      <h1 class="long" style="margin-top:18px">
+        {category}
+      </h1>
+      <p class="category-line">
+        {count} open {noun} for the Mac, best known first.
+      </p>
+      <div class="category-icons" aria-hidden="true">
+        {band.map((app) => (
+          <AppIcon app={app} size={64} eager />
+        ))}
+      </div>
     </div>
   </header>
-  {withShots.length > 0 && (
-    <Shelf id="in-action" title="See It in Action" variant="shots">
-      {withShots.map((app, index) => (
-        <ShotCard app={app} eager={index === 0} />
-      ))}
-    </Shelf>
-  )}
-  {topics.length > 0 && (
-    <section class="section" aria-labelledby="topics-title">
-      <header class="shelf-head">
-        <div>
-          <h2 id="topics-title">Browse by Topic</h2>
-        </div>
-        <div class="shelf-actions">
-          <a class="see-all" href={`${base}topics/`}>
-            See All<span class="sr-only"> topics</span>
-          </a>
-        </div>
-      </header>
-      <ul class="collection-links">
+  <div class="wrap" style="padding-top:32px">
+    <div class="category-tools">
+      <div class="chips">
         {topics.map((topic) => (
-          <CollectionLink
-            href={`${base}topics/${topic.slug}/`}
-            name={topic.title}
-            description={`${topic.apps.length} apps`}
-            apps={picksFirst(topic.apps)}
-          />
+          <a class="chip" href={`${base}topics/${topic.slug}/`}>
+            {topic.title}
+          </a>
         ))}
-      </ul>
-    </section>
-  )}
-  <section class="section" aria-labelledby="all-title">
-    <header class="shelf-head">
-      <div>
-        <h2 id="all-title">All {heading}</h2>
       </div>
-    </header>
-    <div class="lockup-grid">
+      <a
+        class="more"
+        href={`${base}search/?category=${encodeURIComponent(category)}`}
+      >
+        Filter and sort <ArrowRight size={17} />
+      </a>
+    </div>
+    <h2 class="sr-only">All {noun}</h2>
+    <div class="app-grid" data-apps>
       {apps.map((app) => (
-        <AppLockup app={app} />
+        <AppRow app={app} />
       ))}
     </div>
-  </section>
+  </div>
 </Layout>

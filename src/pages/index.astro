@@ -1,109 +1,232 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import AppIcon from '../components/AppIcon.astro';
-import AppLockup from '../components/AppLockup.astro';
-import CategoryGlyph from '../components/CategoryGlyph.astro';
-import Shelf from '../components/Shelf.astro';
-import ShotCard from '../components/ShotCard.astro';
-import SpotlightCard from '../components/SpotlightCard.astro';
-import CollectionLink from '../components/CollectionLink.astro';
-import { ArrowUpRight } from '@lucide/astro';
-import { getApps, categories, newestFirst } from '../lib/catalog';
-import { collections, spotlights, categorySlug } from '../lib/collections';
-import { getAlternatives, picksFirst, sourceCount } from '../lib/guides';
-import { site } from '../lib/site';
+import CategoryTiles from '../components/CategoryTiles.astro';
+import CopyCommand from '../components/CopyCommand.astro';
+import Pager from '../components/Pager.astro';
+import { ArrowRight, Dices, Search } from '@lucide/astro';
+import { getApps, newestFirst } from '../lib/catalog';
+import { categorySlug, collections, spotlights } from '../lib/collections';
+import { githubFetched, githubStats } from '../lib/github';
+import { getAlternatives } from '../lib/guides';
+import { appImage } from '../lib/images';
+import { categoryStyle, spectrum } from '../lib/spectrum';
+import { field, toneOf } from '../lib/tone';
 const apps = getApps();
-const topAlternatives = [...getAlternatives()]
-  .sort((a, b) => b.apps.length - a.apps.length)
-  .slice(0, 8);
-const bySlug = new Map(apps.map((app) => [app.slug, app]));
-const openSourceCount = apps.filter(
-  (app) => app.sourceAvailability === 'open-source',
-).length;
-const sourceAvailable = apps.filter(
-  (app) => app.sourceAvailability === 'source-available',
-);
-const spotlit = spotlights.flatMap((spot) => {
-  const app = bySlug.get(spot.slug);
-  return app?.screenshots.length ? [{ ...spot, app }] : [];
-});
-const inAction = apps.filter(
-  (app) =>
-    app.screenshots.length &&
-    !spotlit.some((spot) => spot.app.slug === app.slug),
-);
 const base = import.meta.env.BASE_URL;
+const bySlug = new Map(apps.map((app) => [app.slug, app]));
+const count = (n: number) => n.toLocaleString('en-US');
+const stars = (slug: string) => githubStats(slug)?.stars ?? 0;
+const alternatives = getAlternatives();
+
+// Products most Mac users know, each with a good spread of open replacements.
+const swaps = [
+  'cleanmymac',
+  'raycast',
+  'cleanshot',
+  'bartender',
+  'istat-menus',
+  '1password',
+  'photoshop',
+  'notion',
+].flatMap((slug) => {
+  const entry = alternatives.find((item) => item.slug === slug);
+  return entry
+    ? [
+        {
+          ...entry,
+          apps: entry.apps
+            .filter((app) => app.icon)
+            .sort((a, b) => stars(b.slug) - stars(a.slug)),
+          total: entry.apps.length,
+        },
+      ]
+    : [];
+});
+
+// The best-known apps among the releases of the last week; without GitHub data, the newest listings.
+const fetched = githubFetched();
+const weekAgo =
+  fetched &&
+  new Date(Date.parse(fetched) - 6 * 86_400_000).toISOString().slice(0, 10);
+const shipped = weekAgo
+  ? apps.filter(
+      (app) => (githubStats(app.slug)?.release?.date ?? '') >= weekAgo,
+    )
+  : [];
+const releases = shipped.length
+  ? shipped
+      .sort((a, b) => stars(b.slug) - stars(a.slug))
+      .slice(0, 16)
+      .sort((a, b) =>
+        githubStats(b.slug)!.release!.date.localeCompare(
+          githubStats(a.slug)!.release!.date,
+        ),
+      )
+  : newestFirst(apps).slice(0, 16);
+const day = (date: string) =>
+  new Date(`${date}T00:00:00Z`).toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+
+const posters = await Promise.all(
+  spotlights.flatMap((spot) => {
+    const app = bySlug.get(spot.slug);
+    if (!app?.screenshots.length) return [];
+    const shot = app.screenshots[0];
+    return [
+      (async () => ({
+        ...spot,
+        app,
+        shot,
+        tone: field(await toneOf(app)),
+        image: await appImage(app.slug, shot.src, shot.url, [800, 1600]),
+      }))(),
+    ];
+  }),
+);
+
+// An example Mac for the Scan band: open apps, closed ones and the free slot in an O.
+const ringApps = [
+  'iina',
+  'ghostty',
+  'maccy',
+  'rectangle',
+  'obs-studio',
+  'zed',
+  'localsend',
+  'handbrake',
+  'blender',
+  'stats',
+  'bruno',
+  'ollama',
+  'krita',
+  'utm',
+  'audacity',
+].flatMap((slug) => {
+  const app = bySlug.get(slug);
+  return app?.icon ? [app] : [];
+});
+const ringSide = 7;
+const ring = Array.from({ length: ringSide * ringSide }, (_, index) => {
+  const column = index % ringSide;
+  const row = Math.floor(index / ringSide);
+  return column === 0 ||
+    row === 0 ||
+    column === ringSide - 1 ||
+    row === ringSide - 1
+    ? index === ringSide - 1
+      ? 'free'
+      : index % 3 === 1
+        ? 'shut'
+        : 'open'
+    : 'core';
+});
+const ringOpen = ring.filter((cell) => cell === 'open').length;
+const ringShut = ring.filter((cell) => cell === 'shut').length;
+let ringNext = 0;
 ---
 
 <Layout section="">
-  <header class="page-head">
-    <h1>Discover</h1>
-    <p>
-      {`${apps.length.toLocaleString('en-US')} Mac apps with published source code: ${openSourceCount.toLocaleString('en-US')} open source, ${sourceAvailable.length} source available.`}
-    </p>
-  </header>
-
-  <Shelf id="spotlight" title="In the Spotlight" variant="spotlights">
-    {spotlit.map((spot, index) => (
-      <SpotlightCard
-        app={spot.app}
-        headline={spot.headline}
-        stage={spot.stage}
-        byline={spot.byline}
-        eager={index < 2}
-      />
-    ))}
-  </Shelf>
-
-  <Shelf
-    id="recently-added"
-    title="Recently Added"
-    subtitle="The newest apps in the catalog."
-    href={`${base}new/`}
-  >
-    {newestFirst(apps)
-      .slice(0, 12)
-      .map((app) => (
-        <AppLockup app={app} />
-      ))}
-  </Shelf>
-
-  {collections.map((collection) => (
-    <Shelf
-      id={`collection-${collection.id}`}
-      title={collection.name}
-      subtitle={collection.description}
-      href={`${base}collections/${collection.id}/`}
-    >
-      {collection.apps.map((slug) => {
-        const app = bySlug.get(slug);
-        return app && <AppLockup app={app} />;
-      })}
-    </Shelf>
-  ))}
-
-  <section class="section" aria-labelledby="categories-title">
-    <header class="shelf-head">
-      <div>
-        <h2 id="categories-title">Browse by Category</h2>
+  <section class="hero" id="hero">
+    <canvas class="wall" id="wall" aria-hidden="true"></canvas>
+    <div class="wall-label" id="wall-label" aria-hidden="true" hidden>
+      <span></span>
+    </div>
+    <div class="hero-core" id="hero-core">
+      <h1>{count(apps.length)} Mac apps with nothing to hide</h1>
+      <p>
+        Every app here publishes its source code. Find one by name, by the job
+        it does, or by the app you want to leave behind.
+      </p>
+      <form class="finder" action={`${base}search/`} role="search">
+        <div class="finder-field">
+          <Search size={20} stroke-width={2.3} aria-hidden="true" />
+          <label class="sr-only" for="hero-search">
+            Find a Mac app
+          </label>
+          <input
+            id="hero-search"
+            name="q"
+            type="text"
+            placeholder="Try “clipboard” or “Raycast”"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            enterkeyhint="search"
+            data-main-search
+          />
+          <span class="key">/</span>
+        </div>
+        <div class="finder-list" id="hero-results" hidden></div>
+      </form>
+      <div class="hero-try">
+        <span>Replace</span>
+        {['CleanMyMac', 'Raycast', 'Photoshop', 'Notion', '1Password'].map(
+          (name) => (
+            <button type="button" data-try={name}>
+              {name}
+            </button>
+          ),
+        )}
       </div>
-      <div class="shelf-actions">
-        <a class="see-all" href={`${base}categories/`}>
-          See All<span class="sr-only"> categories</span>
+    </div>
+  </section>
+  <div class="hero-foot">
+    <div class="arrange" role="group" aria-label="Arrange the wall by">
+      <button type="button" data-order="colour" aria-pressed="true">
+        Color
+      </button>
+      <button type="button" data-order="stars" aria-pressed="false">
+        Stars
+      </button>
+      <button type="button" data-order="newest" aria-pressed="false">
+        Newest
+      </button>
+    </div>
+    <button type="button" class="surprise" id="surprise">
+      <Dices size={18} stroke-width={2.2} /> Surprise me
+    </button>
+    <nav class="legend" id="legend" aria-label="Categories">
+      {spectrum.map(({ category }) => (
+        <a
+          href={`${base}categories/${categorySlug(category)}/`}
+          data-category={category}
+        >
+          <span class="dot" style={categoryStyle(category)}></span>
+          {category}
         </a>
+      ))}
+    </nav>
+  </div>
+
+  <section class="section wrap" aria-labelledby="swaps-title">
+    <header class="section-head">
+      <div>
+        <h2 id="swaps-title">What are you replacing?</h2>
+        <p>
+          Pick the app you want to leave. We list the open ones that do its job
+          and compare them on activity, requirements and license.
+        </p>
       </div>
+      <a class="more" href={`${base}alternatives/`}>
+        All {alternatives.length} products <ArrowRight size={17} />
+      </a>
     </header>
-    <ul class="category-grid">
-      {categories.map((category) => (
+    <ul class="swaps">
+      {swaps.map((entry) => (
         <li>
-          <a
-            class="category-tile"
-            href={`${base}categories/${categorySlug(category)}/`}
-          >
-            <CategoryGlyph category={category} size={36} />
-            <span>{category}</span>
-            <span class="count">
-              {apps.filter((app) => app.category === category).length}
+          <a href={`${base}alternatives/${entry.slug}/`}>
+            <span class="swap-name">{entry.name}</span>
+            <span class="swap-apps" aria-hidden="true">
+              {entry.apps.slice(0, 6).map((app) => (
+                <AppIcon app={app} size={48} />
+              ))}
+            </span>
+            <span class="swap-count num">
+              {entry.total} <span>open apps</span>
             </span>
           </a>
         </li>
@@ -111,108 +234,272 @@ const base = import.meta.env.BASE_URL;
     </ul>
   </section>
 
-  {topAlternatives.length > 0 && (
-    <section class="section" aria-labelledby="alternatives-title">
-      <header class="shelf-head">
-        <div>
-          <h2 id="alternatives-title">Open-Source Alternatives</h2>
-          <p>Open-source apps that do the job of familiar proprietary ones.</p>
-        </div>
-        <div class="shelf-actions">
-          <a class="see-all" href={`${base}alternatives/`}>
-            See All<span class="sr-only"> alternatives</span>
+  <section class="section wrap" aria-labelledby="releases-title">
+    <header class="section-head">
+      <div>
+        <h2 id="releases-title">
+          {weekAgo ? 'Shipped this week' : 'Just added'}
+        </h2>
+        <p>
+          {weekAgo
+            ? `${count(shipped.length || releases.length)} apps in the catalog published a release in the last seven days. These are the best known.`
+            : 'The newest apps in the catalog.'}
+        </p>
+      </div>
+      <a class="more" href={`${base}new/`}>
+        Everything new <ArrowRight size={17} />
+      </a>
+    </header>
+    <ul class="releases" data-apps>
+      {releases.map((app) => {
+        const release = weekAgo && githubStats(app.slug)?.release;
+        return (
+          <li data-app={app.slug}>
+            <a href={`${base}apps/${app.slug}/`}>
+              <AppIcon app={app} size={44} />
+              <span style="min-width:0">
+                <b>{app.name}</b>
+                <span class="version">
+                  {release ? release.tag : app.category}
+                </span>
+              </span>
+              <time datetime={release ? release.date : app.added}>
+                {day(release ? release.date : app.added)}
+              </time>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="section gallery" aria-labelledby="posters-title" data-gallery>
+    <header class="section-head wrap">
+      <h2 id="posters-title">Start with these</h2>
+      <div class="section-tools">
+        <Pager label="app" />
+      </div>
+    </header>
+    <div class="track" data-track data-apps>
+      {posters.map(({ app, headline, byline, shot, tone, image }, index) => (
+        <a
+          class="poster field"
+          style={`--field:${tone.color};--on-field:${tone.ink === 'ink' ? '#111214' : '#fff'}`}
+          href={`${base}apps/${app.slug}/`}
+          data-app={app.slug}
+        >
+          <div class="poster-copy">
+            <AppIcon app={app} size={72} />
+            <div class="poster-line">{headline}</div>
+            <h3>{app.name}</h3>
+            <p>{app.summary}</p>
+            {byline && <p>{byline}</p>}
+          </div>
+          <div class="poster-shot">
+            <img
+              src={image.src}
+              srcset={image.srcset}
+              sizes="(max-width: 760px) 90vw, 800px"
+              alt={shot.alt}
+              loading={index ? 'lazy' : 'eager'}
+              decoding="async"
+            />
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="kits-title">
+    <header class="section-head">
+      <div>
+        <h2 id="kits-title">Set up a Mac in one command</h2>
+        <p>
+          Five starter kits. Add one to yours, swap what you like, and install
+          the lot with Homebrew.
+        </p>
+      </div>
+      <a class="more" href={`${base}kit/`}>
+        Your kit <ArrowRight size={17} />
+      </a>
+    </header>
+    <div class="kits">
+      {collections.map((kit) => (
+        <article class="kit-column">
+          <h3>
+            <a href={`${base}collections/${kit.id}/`}>{kit.name}</a>
+          </h3>
+          <p>{kit.description}</p>
+          <ul>
+            {kit.apps.map((slug) => {
+              const app = bySlug.get(slug);
+              return (
+                app && (
+                  <li data-app={slug}>
+                    <a href={`${base}apps/${slug}/`}>
+                      <AppIcon app={app} size={30} />
+                      {app.name}
+                    </a>
+                  </li>
+                )
+              );
+            })}
+          </ul>
+          <button
+            class="button button-quiet button-small"
+            type="button"
+            data-kit-all={kit.apps.join('+')}
+          >
+            Add all {kit.apps.length}
+          </button>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="band field" aria-labelledby="scan-title">
+    <div class="wrap band-row">
+      <div>
+        <h2 id="scan-title">How open is your Mac?</h2>
+        <p>
+          Copy the names in your Applications folder, paste them here, and see
+          which apps are already open and which have an open replacement. The
+          list never leaves your browser.
+        </p>
+        <CopyCommand
+          text="ls /Applications | pbcopy"
+          label="Copy the command"
+        />
+        <div class="band-actions" style="margin-top:14px">
+          <a class="button" href={`${base}scan/`}>
+            Scan your Mac
           </a>
         </div>
-      </header>
-      <ul class="collection-links">
-        {topAlternatives.map((entry) => (
-          <CollectionLink
-            href={`${base}alternatives/${entry.slug}/`}
-            name={entry.name}
-            description={sourceCount(entry.apps, 'alternatives')}
-            apps={picksFirst(entry.apps)}
-          />
-        ))}
-      </ul>
-    </section>
-  )}
-
-  <Shelf
-    id="in-action"
-    title="See It in Action"
-    subtitle="Real screenshots from each project."
-    variant="shots"
-  >
-    {inAction.map((app) => (
-      <ShotCard app={app} />
-    ))}
-  </Shelf>
-
-  <Shelf
-    id="source-available"
-    title="Source Available"
-    subtitle="Published code with extra license restrictions, explained on every page."
-    href={`${base}search/?source=source-available`}
-  >
-    {sourceAvailable.map((app) => (
-      <AppLockup app={app} />
-    ))}
-  </Shelf>
-
-  <section class="contribute" aria-labelledby="contribute-title">
-    <div class="contribute-icons" aria-hidden="true">
-      {['ghostty', 'iina', 'localsend', 'zed', 'maccy'].map((slug) => {
-        const app = bySlug.get(slug);
-        return app && <AppIcon app={app} size={44} />;
-      })}
+      </div>
+      <div class="ring" aria-hidden="true">
+        {ring.map((cell) =>
+          cell === 'core' || cell === 'free' ? (
+            <span />
+          ) : cell === 'shut' ? (
+            <span class="shut" />
+          ) : (
+            (() => {
+              const app = ringApps[ringNext++ % ringApps.length];
+              return <AppIcon app={app} size={56} />;
+            })()
+          ),
+        )}
+        <div class="ring-core">
+          <b>{Math.round((ringOpen / (ringOpen + ringShut)) * 100)}%</b>
+          <span>open, on an example Mac</span>
+        </div>
+      </div>
     </div>
-    <div>
-      <h2 id="contribute-title">Know a great open-source Mac app?</h2>
-      <p>
-        Every listing is one folder of Markdown and images. Suggest an app, fix
-        a link, or add a better screenshot.
-      </p>
-    </div>
-    <div class="contribute-actions">
-      <a
-        class="lg-glass lg-button"
-        data-variant="filled"
-        data-size="lg"
-        href={`${site.repository}/issues/new?template=app.yml`}
-      >
-        Suggest an App
-      </a>
-      <a
-        class="lg-glass lg-button button-secondary"
-        data-size="lg"
-        data-tint
-        href={`${site.repository}/blob/main/CONTRIBUTING.md`}
-      >
-        Contribution Guide <ArrowUpRight size={15} />
-      </a>
-    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="categories-title">
+    <header class="section-head">
+      <h2 id="categories-title">Eleven categories, and room for one more</h2>
+    </header>
+    <CategoryTiles />
   </section>
 </Layout>
 <script>
+  import { Finder } from '../client/finder';
+  import { look, say } from '../client/site';
+  import { getKit, setKit } from '../client/store';
+  import { Wall } from '../client/wall';
+  import type { Order } from '../client/wall-layout';
   import { collections, categorySlug } from '../lib/collections';
-  // Links shared before the store had dedicated pages used query filters on the home page.
+
+  // Links shared before the catalog had its own pages used query filters on the home page.
+  const base = import.meta.env.BASE_URL;
   const params = new URLSearchParams(location.search);
   const collection = collections.find(
     (entry) => entry.id === params.get('collection'),
   );
-  const base = import.meta.env.BASE_URL;
-  // A lone category (by name or slug) opens its category page, found among the tiles above.
-  const categoryTile =
-    params.has('category') &&
-    !['q', 'tag', 'source', 'sort'].some((key) => params.has(key))
-      ? document.querySelector<HTMLAnchorElement>(
-          `.category-tile[href="${base}categories/${categorySlug(params.get('category')!)}/"]`,
+  const filters = ['q', 'category', 'tag', 'source', 'sort'].filter((key) =>
+    params.has(key),
+  );
+  const legend = document.querySelector<HTMLElement>('#legend')!;
+  const category =
+    filters.length === 1 && filters[0] === 'category'
+      ? legend.querySelector<HTMLAnchorElement>(
+          `[href="${base}categories/${categorySlug(params.get('category')!)}/"]`,
         )
       : null;
   if (collection) location.replace(`${base}collections/${collection.id}/`);
-  else if (categoryTile) location.replace(categoryTile.href);
-  else if (
-    ['q', 'category', 'tag', 'source', 'sort'].some((key) => params.has(key))
-  )
-    location.replace(`${base}search/${location.search}`);
+  else if (category) location.replace(category.href);
+  else if (filters.length) location.replace(`${base}search/${location.search}`);
+
+  const wall = new Wall(
+    document.querySelector<HTMLCanvasElement>('#wall')!,
+    document.querySelector<HTMLElement>('#hero-core')!,
+    document.querySelector<HTMLElement>('#wall-label')!,
+    (slug, event) => {
+      if (event.metaKey || event.ctrlKey)
+        window.open(`${base}apps/${slug}/`, '_blank', 'noopener');
+      else look(slug, []);
+    },
+  );
+  wall.start().catch(() => {}); // Without the wall the finder and the page still work.
+
+  const input = document.querySelector<HTMLInputElement>('#hero-search')!;
+  const results = document.querySelector<HTMLElement>('#hero-results')!;
+  const finder = new Finder(input, results, {
+    onMatches: (apps) =>
+      wall.highlight(apps && new Set(apps.map((app) => app.index))),
+  });
+  document.addEventListener('pointerdown', (event) => {
+    if (!input.form!.contains(event.target as Node)) finder.show(false);
+  });
+  input.addEventListener('focus', () => {
+    if (input.value) finder.show(true);
+  });
+  for (const button of document.querySelectorAll<HTMLElement>('[data-try]'))
+    button.addEventListener('click', () => {
+      input.value = button.dataset.try!;
+      input.focus();
+      input.dispatchEvent(new Event('input'));
+    });
+
+  for (const button of document.querySelectorAll<HTMLElement>('[data-order]'))
+    button.addEventListener('click', () => {
+      for (const other of document.querySelectorAll('[data-order]'))
+        other.setAttribute('aria-pressed', String(other === button));
+      wall.arrange(button.dataset.order as Order);
+    });
+  const surprise = document.querySelector<HTMLButtonElement>('#surprise')!;
+  // Not `disabled` while it travels: that would drop the focus Quick Look returns to.
+  let travelling = false;
+  surprise.addEventListener('click', async () => {
+    if (travelling) return;
+    travelling = true;
+    const slug = await wall.surprise();
+    travelling = false;
+    if (slug) look(slug, []);
+  });
+
+  // Pointing at a category lights its apps on the wall.
+  legend.addEventListener('pointerover', (event) => {
+    const link = (event.target as Element).closest<HTMLElement>(
+      '[data-category]',
+    );
+    if (link && !input.value) wall.highlightCategory(link.dataset.category!);
+  });
+  legend.addEventListener('pointerleave', () => {
+    if (!input.value) wall.highlightCategory(null);
+  });
+
+  for (const button of document.querySelectorAll<HTMLElement>('[data-kit-all]'))
+    button.addEventListener('click', () => {
+      const before = getKit().length;
+      setKit([...getKit(), ...button.dataset.kitAll!.split('+')]);
+      const added = getKit().length - before;
+      say(
+        added
+          ? `${added} ${added === 1 ? 'app' : 'apps'} added to your kit`
+          : 'Your kit already has these',
+      );
+    });
 </script>

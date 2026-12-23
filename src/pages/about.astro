@@ -38,106 +38,103 @@ const sources = [
   description="How this directory selects macOS apps, reviews source licenses, credits original creators, and welcomes contributions to its open-source catalog."
   type="AboutPage"
 >
-  <article class="about-page">
-    <header class="page-head">
-      <h1>About {site.name}</h1>
-      <p>
-        Great software is being made in the open, every day. {site.name} is a
-        place to find it, understand it, and support the people behind it.
-      </p>
-    </header>
-    <section>
-      <h2>A collection with a point of view.</h2>
-      <p>
-        We’re building a useful starting point for open-source software on
-        macOS. Small menu bar helpers sit alongside creative tools, text
-        editors, and everyday essentials. Each listing brings together what
-        matters: what it does, its source code, its license, and its official
-        download. Every listing shows the app’s icon, and screenshots appear
-        where the project publishes ones we can reuse.
-      </p>
-      <p>
-        {site.name} is a community project by{' '}
-        <a href="https://github.com/koative">Koative</a>. It’s an independent
-        directory, not an app installer or a software marketplace. Official
-        project pages handle downloads, support, and any paid distribution
-        options.
-      </p>
-    </section>
-    <div class="about-principles">
-      <article>
-        <h3>Know what the license allows.</h3>
+  <article class="wrap">
+    <div class="article">
+      <header class="page-head">
+        <h1>About {site.name}</h1>
         <p>
-          Open-source apps sit alongside clearly labeled source-available apps.
-          The latter publish their code with additional restrictions. Use the
-          source filter to browse either group, and read each app’s license
-          notes.
+          Great software is being made in the open, every day. {site.name} is a
+          place to find it, understand it, and support the people behind it.
         </p>
-      </article>
-      <article>
-        <h3>Evidence, not guesswork.</h3>
+      </header>
+      <section class="prose-section">
+        <h2>A collection with a point of view.</h2>
         <p>
-          Every entry links to the repository and license we checked, with a
-          verification date. That date is a record of our review, not a security
-          certification. Read{' '}
-          <a href={`${base}how-we-verify/`}>how we verify</a>.
+          We’re building a useful starting point for open-source software on
+          macOS. Small menu bar helpers sit alongside creative tools, text
+          editors, and everyday essentials. Each listing brings together what
+          matters: what it does, its source code, its license, and its official
+          download. Every listing shows the app’s icon, and screenshots appear
+          where the project publishes ones we can reuse.
         </p>
-      </article>
-      <article>
-        <h3>Real apps. Real images.</h3>
         <p>
-          Icons and screenshots come from the original projects. Their sources,
-          credits, and rights travel with each listing. No generated app
-          screenshots.
+          {site.name} is a community project by{' '}
+          <a href="https://github.com/koative">Koative</a>. It’s an independent
+          directory, not an app installer or a software marketplace. Official
+          project pages handle downloads, support, and any paid distribution
+          options.
         </p>
-      </article>
-      <article>
-        <h3>One folder. One contribution.</h3>
+      </section>
+      <div class="principles" style="margin-top:56px">
+        <article>
+          <h3>Know what the license allows.</h3>
+          <p>
+            Open-source apps sit alongside clearly labeled source-available
+            apps. The latter publish their code with additional restrictions.
+            Use the source filter to browse either group, and read each app’s
+            license notes.
+          </p>
+        </article>
+        <article>
+          <h3>Evidence, not guesswork.</h3>
+          <p>
+            Every entry links to the repository and license we checked, with a
+            verification date. That date is a record of our review, not a
+            security certification. Read{' '}
+            <a href={`${base}how-we-verify/`}>how we verify</a>.
+          </p>
+        </article>
+        <article>
+          <h3>Real apps. Real images.</h3>
+          <p>
+            Icons and screenshots come from the original projects. Their
+            sources, credits, and rights travel with each listing. No generated
+            app screenshots.
+          </p>
+        </article>
+        <article>
+          <h3>One folder. One contribution.</h3>
+          <p>
+            A small Markdown file and its images power the website and README
+            together. Everything is versioned, reviewable, and easy to improve.
+          </p>
+        </article>
+      </div>
+      <section class="prose-section">
+        <h2>Standing on open shoulders.</h2>
         <p>
-          A small Markdown file and its images power the website and README
-          together. Everything is versioned, reviewable, and easy to improve.
+          This collection started with Jeffrey Jackson’s Mac apps list and grew
+          through research across these community directories. They’re discovery
+          sources; each application is verified independently.
         </p>
-      </article>
+        <ul class="links" style="margin-block:18px">
+          {sources.map(([name, url]) => (
+            <li>
+              <a href={url}>
+                <b>{name}</b>
+                <ArrowUpRight size={16} />
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p>
+          Read our{' '}
+          <a href={`${site.repository}/blob/main/docs/RESEARCH.md`}>
+            research and inclusion policy
+          </a>{' '}
+          for the comparisons, exclusions, and licensing details.
+        </p>
+      </section>
+      <section class="prose-section">
+        <h2>One slot is always open.</h2>
+        <p>
+          Have an app we should know about? Found an outdated link or a better
+          screenshot? You don’t need to be the original developer to help.
+        </p>
+        <a class="button" href={`${site.repository}/blob/main/CONTRIBUTING.md`}>
+          Contribute to {site.name} <ArrowUpRight size={16} />
+        </a>
+      </section>
     </div>
-    <section>
-      <h2>Standing on open shoulders.</h2>
-      <p>
-        This collection started with Jeffrey Jackson’s Mac apps list and grew
-        through research across these community directories. They’re discovery
-        sources; each application is verified independently.
-      </p>
-      <ul class="source-list">
-        {sources.map(([name, url]) => (
-          <li>
-            <a href={url}>
-              {name}
-              <ArrowUpRight size={16} />
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p>
-        Read our{' '}
-        <a href={`${site.repository}/blob/main/docs/RESEARCH.md`}>
-          research and inclusion policy
-        </a>{' '}
-        for the comparisons, exclusions, and licensing details.
-      </p>
-    </section>
-    <section>
-      <h2>There’s room on the shelf.</h2>
-      <p>
-        Have an app we should know about? Found an outdated link or a better
-        screenshot? You don’t need to be the original developer to help.
-      </p>
-      <a
-        class="lg-glass lg-button"
-        data-variant="filled"
-        data-size="lg"
-        href={`${site.repository}/blob/main/CONTRIBUTING.md`}
-      >
-        Contribute to {site.name} <ArrowUpRight size={16} />
-      </a>
-    </section>
   </article>
 </Layout>

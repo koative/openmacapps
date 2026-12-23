@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Stack from '../components/Stack.astro';
+import { Check, Copy, Download, Link, Trash } from '@lucide/astro';
+import { getApps, type CatalogApp } from '../lib/catalog';
+import { collections } from '../lib/collections';
+import { breadcrumbList } from '../lib/guides';
+import { site } from '../lib/site';
+const base = import.meta.env.BASE_URL;
+const bySlug = new Map(getApps().map((app) => [app.slug, app]));
+const appsOf = (slugs: readonly string[]): CatalogApp[] =>
+  slugs.flatMap((slug) => bySlug.get(slug) ?? []);
+---
+
+<Layout
+  title={`Your Mac app kit: install it all at once — ${site.name}`}
+  description="Collect open-source Mac apps into a kit, install them with one Homebrew command, download a Brewfile, or share the whole setup as a link."
+  type="WebPage"
+  section="kit/"
+  structuredData={[breadcrumbList([['Kit', 'kit/']])]}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1 id="kit-title">Your kit</h1>
+      <p id="kit-lede">
+        Collect apps as you browse, then install them together or send the whole
+        setup to someone as a link.
+      </p>
+      <div class="app-actions" id="kit-actions" hidden>
+        <button class="button" type="button" id="share">
+          <Link size={18} /> Copy share link
+        </button>
+        <button class="button button-quiet" type="button" id="clear">
+          <Trash size={18} /> Empty kit
+        </button>
+      </div>
+      <div class="app-actions" id="shared-actions" hidden>
+        <button class="button" type="button" id="keep">
+          Add these to my kit
+        </button>
+        <a class="button button-quiet" href={`${base}kit/`} id="own">
+          Open my kit
+        </a>
+      </div>
+    </header>
+
+    <div class="kit-out" id="out" hidden>
+      <section class="panel" id="brew" aria-labelledby="brew-title">
+        <h2 id="brew-title" style="margin:0"></h2>
+        <div class="command">
+          <code id="brew-command" tabindex="0"></code>
+          <button
+            type="button"
+            id="brew-copy"
+            data-copy=""
+            aria-label="Copy Homebrew command"
+          >
+            <Copy size={17} />
+            <Check size={18} stroke-width={2.6} />
+          </button>
+        </div>
+        <div class="band-actions">
+          <button
+            class="button button-quiet button-small"
+            type="button"
+            id="brewfile"
+          >
+            <Download size={16} /> Download Brewfile
+          </button>
+          <span class="muted" style="font-size:14.5px">
+            Needs <a href="https://brew.sh/">Homebrew</a>.
+          </span>
+        </div>
+      </section>
+      <section class="panel" id="manual" aria-labelledby="manual-title">
+        <h2 id="manual-title" style="margin:0"></h2>
+        <ul class="links" id="manual-list"></ul>
+      </section>
+    </div>
+    <h2 class="sr-only">Apps</h2>
+    <div class="app-grid" id="kit-apps" data-apps></div>
+
+    <section
+      class:list={['section']}
+      style="padding-top:56px"
+      aria-labelledby="starters"
+    >
+      <header class="section-head">
+        <h2 id="starters">Start from a kit</h2>
+      </header>
+      <ul class="links">
+        {collections.map((kit) => (
+          <li>
+            <a href={`${base}kit/#${kit.apps.join('+')}`}>
+              <Stack apps={appsOf(kit.apps)} />
+              <span>
+                <b>{kit.name}</b>
+                <small>{kit.description}</small>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Layout>
+<script>
+  import '../client/kit-page';
+</script>

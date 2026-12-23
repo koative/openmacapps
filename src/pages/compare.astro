@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Link, Plus, Search } from '@lucide/astro';
+import { breadcrumbList } from '../lib/guides';
+import { site } from '../lib/site';
+const base = import.meta.env.BASE_URL;
+const pairs = [
+  ['IINA', 'VLC', 'mpv', ['iina', 'vlc', 'mpv']],
+  ['Ghostty', 'iTerm2', 'kitty', ['ghostty', 'iterm2', 'kitty']],
+  ['Zed', 'VSCodium', '', ['zed', 'vscodium']],
+  ['Joplin', 'Logseq', 'SiYuan', ['joplin', 'logseq', 'siyuan']],
+] as const;
+---
+
+<Layout
+  title={`Compare open-source Mac apps side by side — ${site.name}`}
+  description="Put up to four open-source Mac apps next to each other: license, macOS and chip support, latest release, notarization and Homebrew."
+  type="WebPage"
+  section="compare/"
+  structuredData={[breadcrumbList([['Compare', 'compare/']])]}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1 id="compare-title">Compare apps</h1>
+      <p id="compare-lede">
+        Put up to four apps next to each other. Rows where they differ stand
+        out.
+      </p>
+    </header>
+    <div class="compare-tools">
+      <form class="finder compare-finder" id="compare-form" role="search">
+        <div class="finder-field">
+          <Search size={20} stroke-width={2.3} aria-hidden="true" />
+          <label class="sr-only" for="compare-input">
+            Add an app
+          </label>
+          <input
+            id="compare-input"
+            type="text"
+            placeholder="Add an app"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            data-main-search
+          />
+          <Plus size={20} stroke-width={2.3} aria-hidden="true" />
+        </div>
+        <div class="finder-list" id="compare-results" hidden></div>
+      </form>
+      <button
+        class="button button-quiet"
+        type="button"
+        id="compare-link"
+        hidden
+      >
+        <Link size={18} /> Copy link
+      </button>
+      <button class="button button-quiet" type="button" id="compare-kit" hidden>
+        Add all to kit
+      </button>
+    </div>
+    <div id="versus" class="versus-scroll" aria-live="polite"></div>
+    <section class="section" id="compare-ideas" aria-labelledby="ideas-title">
+      <h2 id="ideas-title">Start with one of these</h2>
+      <ul class="chips" style="margin-top:20px">
+        {pairs.map(([a, b, c, slugs]) => (
+          <li>
+            <a class="chip" href={`${base}compare/#${slugs.join('+')}`}>
+              {[a, b, c].filter(Boolean).join(' vs ')}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Layout>
+<script>
+  import '../client/compare';
+</script>

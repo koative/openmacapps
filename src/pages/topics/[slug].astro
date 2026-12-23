@@ -1,9 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import AppLockup from '../../components/AppLockup.astro';
-import CollectionLink from '../../components/CollectionLink.astro';
+import CompareTable from '../../components/CompareTable.astro';
+import Stack from '../../components/Stack.astro';
 import { ChevronLeft } from '@lucide/astro';
-import { categorySlug } from '../../lib/collections';
 import {
   allFree,
   appItemList,
@@ -44,7 +43,7 @@ const free =
       ? topic.description.replace(/^Open-source/, 'Free, open-source')
       : topic.description
   }
-  section={category ? `categories/${categorySlug(category)}/` : 'categories/'}
+  section="search/"
   structuredData={[
     appItemList(apps),
     breadcrumbList([
@@ -53,52 +52,38 @@ const free =
     ]),
   ]}
 >
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href={`${base}topics/`}>
-      <ChevronLeft size={16} stroke-width={2.4} />
-      Topics
-    </a>
-  </nav>
-  <header class="page-head">
-    <h1>{topic.title}</h1>
-    <p>{topic.description}</p>
-  </header>
-  <div class="markdown-body" set:html={renderMarkdown(topic.body)} />
-  <section class="section" aria-labelledby="apps-title">
-    <header class="shelf-head">
-      <div>
-        <h2 id="apps-title">All Apps</h2>
-        <p>{sourceCount(apps, 'apps')}</p>
-      </div>
+  <div class="wrap">
+    <header class="page-head split">
+      <nav aria-label="Breadcrumb">
+        <a class="crumb" href={`${base}topics/`}>
+          <ChevronLeft size={17} />
+          Topics
+        </a>
+      </nav>
+      <h1>{topic.title}</h1>
+      <p>{topic.description}</p>
+      <div class="prose" set:html={renderMarkdown(topic.body)} />
     </header>
-    <div class="lockup-grid">
-      {apps.map((app) => (
-        <AppLockup app={app} />
-      ))}
-    </div>
-  </section>
-  {related.length > 0 && (
-    <section class="section" aria-labelledby="related-title">
-      <header class="shelf-head">
-        <div>
-          <h2 id="related-title">More {category} Topics</h2>
-        </div>
-        <div class="shelf-actions">
-          <a class="see-all" href={`${base}topics/`}>
-            See All<span class="sr-only"> topics</span>
-          </a>
-        </div>
-      </header>
-      <ul class="collection-links">
-        {related.map((other) => (
-          <CollectionLink
-            href={`${base}topics/${other.slug}/`}
-            name={other.title}
-            description={`${other.apps.length} apps`}
-            apps={picksFirst(other.apps)}
-          />
-        ))}
-      </ul>
-    </section>
-  )}
+    <CompareTable apps={apps} caption={sourceCount(apps, 'apps')} />
+    {related.length > 0 && (
+      <section class="section" aria-labelledby="related-title">
+        <header class="section-head">
+          <h2 id="related-title">More in {category}</h2>
+        </header>
+        <ul class="links">
+          {related.map((other) => (
+            <li>
+              <a href={`${base}topics/${other.slug}/`}>
+                <Stack apps={picksFirst(other.apps)} />
+                <span>
+                  <b>{other.title}</b>
+                  <small>{other.apps.length} apps</small>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
 </Layout>
