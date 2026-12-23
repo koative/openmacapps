@@ -12,7 +12,7 @@ license: "MIT"
 licenseUrl: "https://github.com/Kernel-Hunter/mudroom/blob/main/LICENSE"
 download: "https://github.com/Kernel-Hunter/mudroom/releases/latest"
 macos: "26"
-arch: intel
+arch: apple-silicon
 notarized: false
 freeDownload: true
 featured: false

@@ -11,7 +11,7 @@ website: https://runnersh.dev
 license: "MIT"
 licenseUrl: https://github.com/yicheng47/runner/blob/main/LICENSE
 download: https://github.com/yicheng47/runner/releases
-arch: apple-silicon
+arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
@@ -30,4 +30,4 @@ assets:
 
 Runner groups command-line coding agents such as Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI and pi into reusable crews with assigned roles, then sets a crew to work on a mission. Each agent keeps its own interactive session in a real terminal pane, while a shared feed carries messages between agents and questions that need your answer.
 
-Sessions are held by a background service, so agents keep running when the window is closed, and every action is also available as a `runner` command for scripts or other agents. Runner does not install the agents; it uses the ones already on your `PATH`. The project describes itself as alpha software, and the macOS build is an Apple Silicon disk image on GitHub releases.
+Sessions are held by a background service, so agents keep running when the window is closed, and every action is also available as a `runner` command for scripts or other agents. Runner does not install the agents; it uses the ones already on your `PATH`. The project describes itself as alpha software, and the macOS builds are separate disk images for Apple silicon and Intel on GitHub releases.

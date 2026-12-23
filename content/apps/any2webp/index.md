@@ -13,8 +13,8 @@ website: "https://ixiehao.github.io/Any2WebP/"
 license: "MIT"
 licenseUrl: "https://github.com/ixiehao/Any2WebP/blob/main/LICENSE"
 download: "https://github.com/ixiehao/Any2WebP/releases/latest"
-macos: "26"
-arch: apple-silicon
+macos: "13"
+arch: both
 notarized: false
 freeDownload: true
 featured: false
@@ -56,4 +56,4 @@ It also makes and edits animations:
 
 Inputs include JPEG, PNG, HEIC, AVIF, TIFF, PSD, JPEG XL and more, besides the video formats. Video import needs FFmpeg and ffprobe; the Help menu checks for them and can install them through Homebrew. The app is built with Tauri.
 
-It needs macOS 26 or later on Apple silicon. Version 0.2.30 is ad-hoc signed and not notarized, so the first launch has to be allowed in System Settings. Apart from update checks against GitHub, the app sends nothing; media and file names stay on the Mac.
+It needs macOS 13 or later, with separate downloads for Apple silicon and Intel. Version 0.2.30 is ad-hoc signed and not notarized, so the first launch has to be allowed in System Settings. Apart from update checks against GitHub, the app sends nothing; media and file names stay on the Mac.

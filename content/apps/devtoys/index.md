@@ -9,7 +9,7 @@ license: "MIT"
 licenseUrl: "https://github.com/DevToys-app/DevToys/blob/main/LICENSE.md"
 download: "https://devtoys.app/download"
 macos: "12"
-arch: apple-silicon
+arch: both
 notarized: true
 freeDownload: true
 homebrew: "devtoys"

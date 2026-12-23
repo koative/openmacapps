@@ -15,6 +15,7 @@ One dated line per project decision, oldest first. When a decision replaces an e
 - 2026-11-07: Structured data never carries `aggregateRating`, `Review` or `Rating` markup, because the catalog has no ratings or reviews; `bun run check:links` fails the build output if it does.
 - 2026-11-07: Every change reaches `main` through a pull request; nothing is pushed to `main` directly.
 - 2026-11-08: Prose app counts stay round ("1,800+", "More than 1,800"), computed from the catalog so they stay true as it grows. Exact counts remain where the page lists the apps.
+- 2026-12-23: No app counts where nobody recomputes them: the GitHub description, the README and its picture, `package.json` and the lists in `catalog/`. The site may show counts, because every build computes them.
 - 2026-11-08: App descriptions follow the house style in CONTRIBUTING.md ("Writing the description"): the app in third person, the reader as "you", facts only from primary sources, no stock frames or puffery, at most two attributions. `src/lib/writing.ts` enforces the mechanical rules on every record verified from this date.
 - 2026-11-08: When sources disagree on a requirement such as the minimum macOS, the project's download page or release notes win.
 - 2026-11-09: Public copy never claims that licenses were checked "by hand"; it says what the check is: the license is read from the license file.

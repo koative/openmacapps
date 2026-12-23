@@ -13,7 +13,7 @@ license: MIT
 licenseUrl: https://github.com/DhananjayBhosale/MacDuo/blob/main/LICENSE
 download: https://github.com/DhananjayBhosale/MacDuo/releases
 macos: "13"
-arch: intel
+arch: both
 notarized: false
 freeDownload: true
 featured: false

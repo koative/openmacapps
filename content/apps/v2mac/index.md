@@ -1,6 +1,6 @@
 ---
 name: "V2Mac"
-summary: "Native SwiftUI client for Xray-core with subscriptions, latency tests, routing and TUN mode, for Apple silicon Macs."
+summary: "Native SwiftUI client for Xray-core with subscriptions, latency tests, routing and TUN mode, for Apple silicon and Intel Macs."
 category: "Internet"
 tags:
   - proxy
@@ -11,8 +11,8 @@ website: "https://v2macapp.github.io/"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/v2macapp/v2mac/blob/main/LICENSE"
 download: "https://github.com/v2macapp/v2mac/releases"
-macos: "26"
-arch: apple-silicon
+macos: "14"
+arch: both
 notarized: false
 freeDownload: true
 featured: false
@@ -33,4 +33,4 @@ assets:
 
 V2Mac is a menu bar client for Xray-core, the engine behind VLESS, VMess, Trojan, Shadowsocks and Hysteria2 proxies. You paste a subscription link, pick a server, and it provides a local SOCKS5 and HTTP proxy, or routes the whole Mac through a TUN tunnel. Rules can send traffic by region, site or app, and Proxifier profiles can be imported. It suits people who already run Xray or V2Ray servers and want a native Mac client, not a hosted VPN service.
 
-The app needs macOS 26 or later on Apple silicon. The DMG is not notarized, so the first launch needs Open Anyway in System Settings; a Homebrew cask is also published. The README says the app has no analytics or telemetry. Secure Sandbox is marked beta, and its components are downloaded only when you first open it. The project is GPL-3.0 and bundles Xray-core under MPL-2.0.
+The app needs macOS 14 or later, with separate downloads for Apple silicon and Intel. The DMG is not notarized, so the first launch needs Open Anyway in System Settings; a Homebrew cask is also published. The README says the app has no analytics or telemetry. Secure Sandbox is marked beta, and its components are downloaded only when you first open it. The project is GPL-3.0 and bundles Xray-core under MPL-2.0.

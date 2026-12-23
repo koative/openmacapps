@@ -13,7 +13,7 @@ license: "MIT"
 licenseUrl: "https://github.com/liuzhao1225/codex-account-switcher/blob/main/LICENSE"
 download: "https://github.com/liuzhao1225/codex-account-switcher/releases/latest"
 macos: "14"
-arch: apple-silicon
+arch: both
 notarized: true
 freeDownload: true
 featured: false
@@ -34,4 +34,4 @@ assets:
 
 Codex Account Switcher keeps several Codex accounts on one Mac, such as personal, work and client logins. You add each account once through the browser, then pick one from the menu bar. After you confirm, the app closes Codex Desktop, switches the saved credentials, checks the selected account and reopens Desktop. It does not rotate accounts on its own, and the menu bar shows weekly usage, with the 5-hour window available as an option.
 
-It requires macOS 14 or later on Apple Silicon. The README says the DMG is signed and notarized, and the app updates through Sparkle; the Windows version is outside this entry. Each saved account is a complete reusable credential file protected by file permissions, and the README warns that backups or other tools with access to your files can copy it. The project is independent and not affiliated with OpenAI.
+It requires macOS 14 or later and runs on Apple silicon and Intel. The README says the DMG is signed and notarized, and the app updates through Sparkle; the Windows version is outside this entry. Each saved account is a complete reusable credential file protected by file permissions, and the README warns that backups or other tools with access to your files can copy it. The project is independent and not affiliated with OpenAI.
