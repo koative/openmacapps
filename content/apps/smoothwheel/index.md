@@ -15,15 +15,18 @@ download: "https://github.com/AntonMazur/SmoothWheel/releases/latest"
 macos: "13"
 arch: apple-silicon
 notarized: false
+homebrew: antonmazur/tap/smoothwheel
 freeDownload: true
 featured: false
 added: "2026-11-20"
-verified: "2026-11-20"
+verified: "2026-12-23"
 sources:
   - "https://github.com/AntonMazur/SmoothWheel"
   - "https://github.com/AntonMazur/SmoothWheel/blob/main/LICENSE"
   - "https://github.com/AntonMazur/SmoothWheel/releases/latest"
-  - "https://github.com/AntonMazur/SmoothWheel/releases/tag/v0.3.17"
+  - "https://github.com/AntonMazur/SmoothWheel/releases/tag/v0.5.0"
+  - "https://smoothwheel.vercel.app/privacy.html"
+  - "https://github.com/AntonMazur/homebrew-tap/blob/main/Casks/smoothwheel.rb"
   - "https://github.com/AntonMazur/SmoothWheel/blob/main/docs/INSTALL.md"
   - "https://smoothwheel.vercel.app"
 screenshots:
@@ -53,15 +56,12 @@ icon: ./assets/icon.png
 
 SmoothWheel turns the stepped scrolling of a regular mouse wheel into a glide. It sits in the menu bar and only reshapes wheel events. Scrolling on a trackpad is continuous already, so it passes through unchanged.
 
-The Scrolling tab holds the controls:
+Choose Precise, Balanced or Relaxed in the Scrolling tab. You can also adjust speed, smoothing and wheel direction, then save the combination under a name. The menu bar lets you switch between saved presets without opening Settings.
 
-- three presets, Precise, Balanced and Relaxed
-- separate sliders for scroll speed and for how long the motion eases out
-- a wheel direction you can reverse without touching the trackpad's
-- a Playground tab to try the feel before using it elsewhere
-
-Apps added under App exclusions keep their own scrolling. Holding Option skips the smoothing for a moment, and scrolling with Control or Command held passes through for zoom shortcuts. Smoothing starts switched off at each launch, so you turn it on from the menu bar.
+After you grant Accessibility access and finish setup, smoothing starts automatically when you open the app. Launch at Login is optional. Hold Option to bypass smoothing for a few turns of the wheel, or press Control-Option-Command-S to pause and resume it. Scrolling with Control or Command held passes through for zoom shortcuts, and apps on the exclusion list keep their usual scrolling.
 
 Mos, already in this catalog, also smooths the wheel and adds button bindings. SmoothWheel does less and leaves trackpad input untouched.
 
-The app needs macOS 13 or later and the Accessibility permission. Version 0.3.17 is an Apple silicon build, ad-hoc signed and not notarized, so the first launch has to be allowed in System Settings. The developer says it makes no network requests and has tested it with a Razer mouse, while compatibility across many apps is still being checked.
+SmoothWheel 0.5.0 targets Apple silicon Macs running macOS 13 or later. The download is ad-hoc signed and isn't notarized, so macOS blocks the first launch until you allow it in System Settings.
+
+The developer says that settings and scrolling activity stay on your Mac. Choosing Check for Updates and confirming the request fetches release notes from GitHub.
