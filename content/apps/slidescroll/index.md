@@ -9,7 +9,7 @@ tags:
   - keyboard
   - workspaces
 repository: "https://github.com/majnioui/SlideScroll"
-website: "https://slidescroll.majnioui.me"
+website: "https://slidescroll.moel.dev"
 license: "MIT"
 licenseUrl: "https://github.com/majnioui/SlideScroll/blob/main/LICENSE"
 download: "https://github.com/majnioui/SlideScroll/releases/latest"

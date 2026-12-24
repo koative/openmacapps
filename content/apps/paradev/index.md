@@ -39,7 +39,6 @@ sources:
   - "https://paradev.com/pricing"
   - "https://github.com/ParadevAI/Paradev/blob/17bbe6500096902186d300690da77c485dbd8e22/apps/desktop/src/renderer/routes/_authenticated/layout.tsx"
   - "https://github.com/ParadevAI/Paradev/blob/17bbe6500096902186d300690da77c485dbd8e22/apps/desktop/src/main/lib/analytics/index.ts"
-  - "https://formulae.brew.sh/cask/superset"
   - "https://github.com/koative/openmacapps/issues/81"
 assets:
   - path: ./assets/agents.png

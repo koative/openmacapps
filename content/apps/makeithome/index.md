@@ -7,11 +7,11 @@ tags:
   - widgets
   - clipboard
   - notes
-repository: https://github.com/Geckos-Ink/MakeItHome
-website: https://github.com/Geckos-Ink/MakeItHome
+repository: https://github.com/GeckosInk/MakeItHome
+website: https://github.com/GeckosInk/MakeItHome
 license: "MPL-2.0"
-licenseUrl: https://github.com/Geckos-Ink/MakeItHome/blob/main/LICENSE
-download: https://github.com/Geckos-Ink/MakeItHome/releases
+licenseUrl: https://github.com/GeckosInk/MakeItHome/blob/main/LICENSE
+download: https://github.com/GeckosInk/MakeItHome/releases
 macos: "12.3"
 arch: both
 freeDownload: true
@@ -20,16 +20,16 @@ added: '2026-10-17'
 verified: "2026-11-08"
 icon: ./assets/icon.png
 sources:
-  - https://github.com/Geckos-Ink/MakeItHome
-  - https://github.com/Geckos-Ink/MakeItHome/blob/main/LICENSE
-  - https://github.com/Geckos-Ink/MakeItHome/releases
+  - https://github.com/GeckosInk/MakeItHome
+  - https://github.com/GeckosInk/MakeItHome/blob/main/LICENSE
+  - https://github.com/GeckosInk/MakeItHome/releases
   - https://apps.apple.com/us/app/makeithome-screen-extender/id6444596296?mt=12
-  - https://raw.githubusercontent.com/Geckos-Ink/MakeItHome/main/README.md
-  - https://github.com/Geckos-Ink/MakeItHome/releases/tag/release-2.1.3
-  - https://github.com/Geckos-Ink/MakeItHome-AppExtension-Demo
+  - https://raw.githubusercontent.com/GeckosInk/MakeItHome/main/README.md
+  - https://github.com/GeckosInk/MakeItHome/releases/tag/release-2.1.3
+  - https://github.com/GeckosInk/MakeItHome-AppExtension-Demo
 assets:
   - path: ./assets/icon.png
-    source: https://raw.githubusercontent.com/Geckos-Ink/MakeItHome/main/MakeItHome/Assets.xcassets/AppIcon.appiconset/icon_256.png
+    source: https://raw.githubusercontent.com/GeckosInk/MakeItHome/main/MakeItHome/Assets.xcassets/AppIcon.appiconset/icon_256.png
     credit: "Riccardo Cecchini"
     license: "MPL-2.0; upstream app icon, trademarks retained"
 ---

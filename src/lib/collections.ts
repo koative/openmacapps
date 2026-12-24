@@ -304,8 +304,6 @@ export const collections: {
         'Rewrites or translates what you said, depending on the app you are in.',
       macparakeet:
         'Dictation, audio files and meetings in one app, for Apple silicon Macs.',
-      betterwispr:
-        'Follows commands like “new line” and takes a list of your names and jargon.',
       yap: 'A shortcut, a live preview and a searchable history. It needs macOS 26.',
       buzz: 'Turns recordings and YouTube links into text or subtitles.',
       meetily:

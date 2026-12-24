@@ -1,6 +1,6 @@
 ---
 name: 'Teleport'
-summary: 'Share one keyboard and pointing device between several Macs, with clipboard sync, as a lightweight virtual KVM.'
+summary: "Shares one keyboard and pointing device across multiple Macs over the network, with clipboard sync."
 category: 'Utilities'
 tags:
   - keyboard
@@ -15,10 +15,12 @@ website: https://github.com/johndbritton/teleport
 license: GPL-2.0
 licenseUrl: https://github.com/johndbritton/teleport/blob/main/LICENSE
 download: https://github.com/johndbritton/teleport/releases
+maintenance: "unmaintained"
+maintenanceNote: "No release since February 2022 and no change to the code since August 2024."
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/johndbritton/teleport
@@ -32,6 +34,12 @@ assets:
     license: 'GPL-2.0 repository asset; Teleport name and icon retained by the project'
 ---
 
-Teleport lets one keyboard and pointing device control several Macs on the same network, much like a software KVM switch. A Mac can act as the client that sends input to another machine or as the server that accepts it, and the clipboard is synchronized so text copied on one Mac can be pasted on another.
+Move one keyboard and pointing device across several Macs on your network without a hardware switch. Teleport is a GPL-2.0 alternative to Synergy focused on Mac-to-Mac input sharing.
 
-Teleport began as Julien Robert's closed-source utility and was opened up after it was discontinued; it is now kept running by volunteers, led by John Britton, with fixes rather than new features as the goal. Older extras such as file drag-and-drop and encrypted traffic are described as unsupported. The latest release is v1.3.5 from February 2022, also available as the `abyssoft-teleport` Homebrew cask.
+The project started as closed-source software by Julien Robert and opened up after discontinuation. Volunteers led by John Britton now maintain it ad-hoc to keep key features working rather than add new ones.
+
+- Client mode sends your keyboard and pointing-device input to another Mac.
+- Server mode lets another Mac control your local keyboard and pointing device.
+- Pasteboard synchronization shares the clipboard across Macs, and a Sync Sleep Status option lets the remote Mac stay awake when the controlling one sleeps.
+
+Older features including file drag and drop, encrypted network traffic, and status displays are unsupported and may be removed if they break. The latest release dates from 2022, and the README only confirms key features on macOS Big Sur. It installs from GitHub Releases or the abyssoft-teleport Homebrew cask.

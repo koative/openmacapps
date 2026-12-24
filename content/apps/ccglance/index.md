@@ -12,6 +12,8 @@ website: "https://github.com/hatoya/ccglance"
 license: "MIT"
 licenseUrl: "https://github.com/hatoya/ccglance/blob/main/LICENSE"
 download: "https://github.com/hatoya/ccglance/releases/latest"
+maintenance: "unmaintained"
+maintenanceNote: "The developer ended development in December 2026 and archived the repository; version 1.24.0 is the last release."
 macos: "12"
 notarized: true
 freeDownload: true

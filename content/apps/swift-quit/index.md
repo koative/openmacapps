@@ -18,7 +18,7 @@ homebrew: "swift-quit"
 featured: false
 added: '2026-10-17'
 verified: "2026-11-08"
-sources: ["https://github.com/onebadidea/swiftquit", "https://github.com/onebadidea/swiftquit/blob/main/LICENSE", "https://github.com/onebadidea/swiftquit/releases", "https://swiftquit.com", "https://formulae.brew.sh/cask/swift-quit", "https://raw.githubusercontent.com/onebadidea/swiftquit/main/README.md", "https://github.com/onebadidea/swiftquit/releases/tag/v1.5"]
+sources: ["https://github.com/onebadidea/swiftquit", "https://github.com/onebadidea/swiftquit/blob/main/LICENSE", "https://github.com/onebadidea/swiftquit/releases", "https://formulae.brew.sh/cask/swift-quit", "https://raw.githubusercontent.com/onebadidea/swiftquit/main/README.md", "https://github.com/onebadidea/swiftquit/releases/tag/v1.5"]
 icon: ./assets/icon.png
 assets:
   - path: ./assets/icon.png

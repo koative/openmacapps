@@ -9,10 +9,10 @@ tags:
   - feeds
   - markdown
 repository: "https://github.com/Planetable/Planet"
-website: "https://www.planetable.xyz/"
+website: "https://github.com/Planetable/Planet"
 license: "MIT"
 licenseUrl: "https://github.com/Planetable/Planet/blob/main/LICENSE"
-download: "https://www.planetable.xyz/"
+download: "https://github.com/Planetable/Planet/releases/latest"
 macos: "12"
 arch: both
 notarized: true
@@ -26,7 +26,6 @@ sources:
   - "https://github.com/Planetable/Planet"
   - "https://github.com/Planetable/Planet/blob/main/LICENSE"
   - "https://github.com/Planetable/Planet/releases"
-  - "https://www.planetable.xyz/"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/Planetable/Planet/main/Planet/Assets.xcassets/AppIcon.appiconset/Planetable%20Lite%20512.png"

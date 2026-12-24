@@ -10,7 +10,7 @@ tags:
 repository: https://github.com/LongSoft/UEFITool
 website: https://github.com/LongSoft/UEFITool
 license: "BSD-2-Clause"
-licenseUrl: https://github.com/LongSoft/UEFITool/blob/new_engine/LICENSE.md
+licenseUrl: https://github.com/LongSoft/UEFITool/blob/main/LICENSE.md
 download: https://github.com/LongSoft/UEFITool/releases
 macos: "11"
 arch: both
@@ -23,7 +23,7 @@ verified: "2026-11-08"
 icon: ./assets/icon.png
 sources:
   - https://github.com/LongSoft/UEFITool
-  - https://github.com/LongSoft/UEFITool/blob/new_engine/LICENSE.md
+  - https://github.com/LongSoft/UEFITool/blob/main/LICENSE.md
   - https://github.com/LongSoft/UEFITool/releases
   - https://github.com/LongSoft/UEFITool/blob/new_engine/README.md
   - https://github.com/LongSoft/UEFITool/releases/tag/A76

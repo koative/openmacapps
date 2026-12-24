@@ -11,6 +11,8 @@ website: "https://coincide.dev"
 license: "MIT"
 licenseUrl: "https://github.com/apoorvdarshan/coincide/blob/main/LICENSE"
 download: "https://github.com/apoorvdarshan/coincide-archived/releases/latest"
+maintenance: "unmaintained"
+maintenanceNote: "Discontinued by its developer; the repository is archived."
 macos: "26"
 arch: both
 notarized: true

@@ -10,11 +10,11 @@ alternativeTo:
   - foobar2000
   - apple-music
   - roon
-repository: "https://github.com/szeremeta1/Vespertine"
+repository: "https://github.com/vespertineapp/Vespertine"
 website: "https://vespertineapp.com"
 license: "GPL-3.0-or-later"
-licenseUrl: "https://github.com/szeremeta1/Vespertine/blob/main/LICENSE"
-download: "https://github.com/szeremeta1/Vespertine/releases/latest"
+licenseUrl: "https://github.com/vespertineapp/Vespertine/blob/main/LICENSE"
+download: "https://github.com/vespertineapp/Vespertine/releases/latest"
 macos: "14.4"
 arch: both
 notarized: true
@@ -24,13 +24,13 @@ added: "2026-11-06"
 verified: "2026-11-06"
 icon: "./assets/icon.png"
 sources:
-  - "https://github.com/szeremeta1/Vespertine"
-  - "https://github.com/szeremeta1/Vespertine/blob/main/LICENSE"
-  - "https://github.com/szeremeta1/Vespertine/releases/latest"
+  - "https://github.com/vespertineapp/Vespertine"
+  - "https://github.com/vespertineapp/Vespertine/blob/main/LICENSE"
+  - "https://github.com/vespertineapp/Vespertine/releases/latest"
   - "https://vespertineapp.com"
 assets:
   - path: "./assets/icon.png"
-    source: "https://raw.githubusercontent.com/szeremeta1/Vespertine/main/App/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512%402x.png"
+    source: "https://raw.githubusercontent.com/vespertineapp/Vespertine/main/App/Resources/Assets.xcassets/AppIcon.appiconset/icon_512x512%402x.png"
     credit: "Vespertine contributors"
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---

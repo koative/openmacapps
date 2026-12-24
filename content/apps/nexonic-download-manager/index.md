@@ -6,11 +6,11 @@ tags:
   - download-manager
   - downloads
   - internet
-repository: "https://github.com/Shahrukhalid/nexonic-download-manager"
-website: "https://shahrukhalid.github.io/nexonic-download-manager/"
+repository: "https://github.com/nexonic-technologies/nexonic-download-manager"
+website: "https://nexonictechnologies.com/project/ndm/"
 license: "MIT OR Apache-2.0"
-licenseUrl: "https://github.com/Shahrukhalid/nexonic-download-manager/blob/main/LICENSE"
-download: "https://github.com/Shahrukhalid/nexonic-download-manager/releases/latest"
+licenseUrl: "https://github.com/nexonic-technologies/nexonic-download-manager/blob/main/LICENSE"
+download: "https://github.com/nexonic-technologies/nexonic-download-manager/releases/latest"
 macos: "13"
 arch: both
 notarized: false
@@ -20,13 +20,13 @@ added: "2026-11-06"
 verified: "2026-11-06"
 icon: "./assets/icon.png"
 sources:
-  - "https://github.com/Shahrukhalid/nexonic-download-manager"
-  - "https://github.com/Shahrukhalid/nexonic-download-manager/blob/main/LICENSE"
-  - "https://github.com/Shahrukhalid/nexonic-download-manager/releases"
-  - "https://shahrukhalid.github.io/nexonic-download-manager/"
+  - "https://github.com/nexonic-technologies/nexonic-download-manager"
+  - "https://github.com/nexonic-technologies/nexonic-download-manager/blob/main/LICENSE"
+  - "https://github.com/nexonic-technologies/nexonic-download-manager/releases"
+  - "https://nexonictechnologies.com/project/ndm/"
 assets:
   - path: "./assets/icon.png"
-    source: "https://raw.githubusercontent.com/Shahrukhalid/nexonic-download-manager/main/branding/universal/generated/macos/AppIcon.iconset/icon_512x512%402x.png"
+    source: "https://raw.githubusercontent.com/nexonic-technologies/nexonic-download-manager/main/branding/universal/generated/macos/AppIcon.iconset/icon_512x512%402x.png"
     credit: "Nexonic Download Manager contributors"
     license: "MIT OR Apache-2.0; upstream app icon, trademarks retained"
 ---

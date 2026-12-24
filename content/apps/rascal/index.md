@@ -9,7 +9,7 @@ tags:
 alternativeTo:
   - finder
 repository: "https://github.com/chang-07/rascal"
-website: "https://chang-07.github.io/rascal/"
+website: "https://github.com/chang-07/rascal"
 license: "MIT"
 licenseUrl: "https://github.com/chang-07/rascal/blob/main/LICENSE"
 download: "https://github.com/chang-07/rascal/releases/latest"
@@ -23,7 +23,6 @@ sources:
   - "https://github.com/chang-07/rascal"
   - "https://github.com/chang-07/rascal/blob/main/LICENSE"
   - "https://github.com/chang-07/rascal/releases/tag/v0.1.6"
-  - "https://chang-07.github.io/rascal/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/chang-07/rascal/releases/download/v0.1.6/Rascal-arm64.dmg

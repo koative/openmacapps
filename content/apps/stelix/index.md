@@ -9,7 +9,7 @@ tags:
   - local-ai
   - apple-silicon
 repository: "https://github.com/stelix-app/stelix"
-website: "https://getstelix.com"
+website: "https://github.com/stelix-app/stelix"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/stelix-app/stelix/blob/main/LICENSE"
 download: "https://github.com/stelix-app/stelix/releases/latest"
@@ -24,7 +24,6 @@ sources:
   - "https://github.com/stelix-app/stelix"
   - "https://github.com/stelix-app/stelix/blob/main/LICENSE"
   - "https://github.com/stelix-app/stelix/releases/tag/1.2.0"
-  - "https://getstelix.com"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/stelix-app/stelix/blob/main/App/Resources/AppIcon.icns

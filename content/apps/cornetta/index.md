@@ -8,10 +8,12 @@ tags:
   - privacy
   - meetings
 repository: "https://github.com/stellakamikaze/cornetta"
-website: "https://cornetta.stellakamikaze.org/en/"
+website: "https://github.com/stellakamikaze/cornetta"
 license: "MIT"
 licenseUrl: "https://github.com/stellakamikaze/cornetta/blob/master/LICENSE"
 download: "https://github.com/stellakamikaze/cornetta/releases"
+maintenance: "unmaintained"
+maintenanceNote: "Retired by its developer in December 2026; the website is closed and the repository is archived."
 macos: "14.4"
 arch: both
 notarized: false
@@ -23,7 +25,6 @@ sources:
   - "https://github.com/stellakamikaze/cornetta"
   - "https://github.com/stellakamikaze/cornetta/blob/master/LICENSE"
   - "https://github.com/stellakamikaze/cornetta/releases"
-  - "https://cornetta.stellakamikaze.org/en/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/stellakamikaze/cornetta/releases/download/v0.4.0/Cornetta-0.4.0.dmg

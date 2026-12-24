@@ -8,15 +8,20 @@ website: "https://github.com/claration/impactor"
 license: "MIT"
 licenseUrl: "https://github.com/claration/impactor/blob/main/LICENSE"
 download: "https://github.com/claration/impactor/releases"
+arch: both
+maintenance: "unmaintained"
+maintenanceNote: "The repository is archived; its last change was in November 2026."
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 sources: ["https://github.com/claration/impactor", "https://github.com/claration/impactor/blob/main/LICENSE", "https://github.com/claration/impactor/releases"]
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/claration/impactor/blob/main/package/macos/Impactor.app/Contents/Resources/AppIcon.icns", "credit": "Impactor contributors (icon by Paige)", "license": "MIT; upstream project asset, trademarks retained"}]
 ---
 
-Impactor sideloads apps onto an iPhone, iPad or Apple TV. You sign in with your Apple Account, and the app does the steps Xcode would: it registers the device, creates a development certificate and provisioning profile, re-signs the IPA and installs it over the connection to the device. It can also install helpers such as SideStore and LiveContainer, generate the pairing files those apps need, and inject tweaks into an app before installing it.
+When you want to put an IPA onto an iPhone or iPad without opening Xcode, Impactor handles the signing and install flow with your own Apple Account. It registers the device, creates a certificate, builds a provisioning profile, re-signs the binary, and installs it. It supports iOS 9.0 or later, includes a command-line tool called plumesign, and ships as a universal macOS download or via Homebrew.
 
-Apple's rules still apply. With a free Apple Account, signed apps expire after seven days and only a few app IDs can be registered; a paid developer membership lifts those limits. The signing key is kept on the Mac you used, so it must be copied to another computer to continue there. The project was previously published as PlumeImpactor.
+Impactor also installs helpers like SideStore and LiveContainer, generates device-specific pairing files over USB, and exports P12 certificates. For advanced tweaks, it injects `.deb` and `.dylib` files, adds `.framework`, `.bundle`, and `.appex` directories, and can replace Cydia Substrate with ElleKit. It can also request extra entitlements such as `increased-memory-limit` for emulators and turn off App Store updates for apps fetched with ipatool.
+
+Impactor uses your Apple Account to register devices, request certificates, and fetch provisioning profiles from Apple. Certificates last 365 days, and Impactor keeps the private signing key locally, so switching computers requires copying it over or generating a new one. With a free Apple Account, signed apps expire after seven days and app registrations are capped. The project was formerly called PlumeImpactor. Its GitHub repository is archived, so the project has ended and no more updates are expected.

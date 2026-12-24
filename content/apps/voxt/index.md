@@ -12,18 +12,20 @@ repository: https://github.com/sgl-project/sglang-omni/tree/main/Voxt
 website: https://voxt.actnow.dev/
 license: "Apache-2.0"
 licenseUrl: https://github.com/sgl-project/sglang-omni/blob/main/Voxt/LICENSE
-download: https://github.com/hehehai/voxt/releases/latest
+download: https://sgl-project.github.io/sglang-omni/get_started/voxt.html
+macos: "15"
+arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/sgl-project/sglang-omni/tree/main/Voxt
   - https://github.com/sgl-project/sglang-omni/blob/main/Voxt/LICENSE
   - https://github.com/sgl-project/sglang-omni/blob/main/Voxt/PROVENANCE.md
-  - https://github.com/hehehai/voxt
-  - https://github.com/hehehai/voxt/releases/latest
+  - https://sgl-project.github.io/sglang-omni/get_started/voxt.html
+  - https://github.com/sgl-project/sglang-omni/releases/tag/voxt-v2.2.0
   - https://voxt.actnow.dev/
 assets:
   - path: ./assets/icon.png
@@ -32,6 +34,10 @@ assets:
     license: "Apache-2.0 repository asset; name and icon retained by the Voxt project"
 ---
 
-Voxt is a dictation tool that shows a live transcript while you speak and inserts the result where you are typing. Beyond plain transcription, it can translate what you said, translate selected text with a shortcut, or treat your speech as a prompt and insert the generated text instead. Note Mode and Meeting Mode handle longer recordings.
+Tap the right Option key in any app, speak, and tap it again to type the result at your cursor; press Esc to cancel. Tap right Option with Shift to translate speech or selected text into 22 target languages. Press Control with right Option to rewrite selected text in a card.
 
-The app started in the hehehai/voxt repository, which is now archived; development continues in the Voxt folder of the SGLang-Omni repository under the same Apache 2.0 license. Builds are still published on the original repository's releases page, the official website and the author's Homebrew tap.
+Tap right Command to record a voice note instead of typing. Meetings captures your microphone, remote call audio or both, with live captions and a summary afterward. Recording the other side needs System Audio Recording permission. A personal dictionary guides Qwen3-ASR and the language models. History keeps recordings for Retry and exports to Markdown or JSONL.
+
+Voxt requires Apple silicon and macOS 15 or later, and does not run on Intel Macs. First launch needs Microphone and Accessibility permissions, plus about 280 MB for the app and 3.2 GB for the recommended speech model.
+
+Local speech recognition is the default through the SGLang-Omni MLX runtime, while cloud speech and OpenAI-compatible language model APIs are optional. Voxt has no account or analytics, going online only for chosen model downloads, announcements, and update checks. API keys stay in the Keychain, though exporting a library with keys included writes them in plain text.

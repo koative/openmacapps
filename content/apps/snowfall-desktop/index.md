@@ -25,7 +25,6 @@ sources:
   - "https://github.com/BarredEwe/Snowfall/releases/tag/1.1.0"
   - "https://github.com/BarredEwe/Snowfall/blob/main/PRIVACY.md"
   - "https://barredewe.github.io/snowfall-website/"
-  - "https://apps.apple.com/us/app/snowfall-desktop/id6756177814"
   - "https://github.com/BarredEwe/homebrew-cask/blob/main/Casks/snowfall.rb"
 assets:
   - path: ./assets/icon.png

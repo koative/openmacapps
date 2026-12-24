@@ -12,6 +12,8 @@ website: https://bwya77.github.io/DockAnchor/
 license: MIT
 licenseUrl: https://github.com/bwya77/DockAnchor/blob/main/LICENSE
 download: https://github.com/bwya77/DockAnchor/releases
+maintenance: "unmaintained"
+maintenanceNote: "The repository is archived; its last change was in July 2026."
 macos: "15.4"
 arch: apple-silicon
 notarized: true

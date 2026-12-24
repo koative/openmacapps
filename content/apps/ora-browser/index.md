@@ -7,7 +7,7 @@ tags:
   - privacy
   - native
 repository: https://github.com/the-ora/browser
-website: https://www.orabrowser.com
+website: "https://github.com/the-ora/browser"
 license: "GPL-3.0"
 licenseUrl: https://github.com/the-ora/browser/blob/main/LICENSE
 download: https://github.com/the-ora/browser/releases

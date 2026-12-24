@@ -7,11 +7,13 @@ tags:
   - processes
   - diagnostics
   - coding-agents
-repository: "https://github.com/Significant-Hobbies/performancedaddy"
+repository: "https://github.com/sarthakagrawal927/performancedaddy"
 website: "https://performance.daddyrad.com"
 license: "MIT"
-licenseUrl: "https://github.com/Significant-Hobbies/performancedaddy/blob/main/LICENSE"
-download: "https://github.com/Significant-Hobbies/performancedaddy/releases/latest"
+licenseUrl: "https://github.com/sarthakagrawal927/performancedaddy/blob/main/LICENSE"
+download: "https://github.com/sarthakagrawal927/performancedaddy/releases/latest"
+maintenance: "unmaintained"
+maintenanceNote: "The repository is archived; its last change was in November 2026."
 macos: "14"
 arch: both
 notarized: true
@@ -21,13 +23,13 @@ added: "2026-11-06"
 verified: "2026-11-06"
 icon: "./assets/icon.png"
 sources:
-  - "https://github.com/Significant-Hobbies/performancedaddy"
-  - "https://github.com/Significant-Hobbies/performancedaddy/blob/main/LICENSE"
-  - "https://github.com/Significant-Hobbies/performancedaddy/releases/latest"
+  - "https://github.com/sarthakagrawal927/performancedaddy"
+  - "https://github.com/sarthakagrawal927/performancedaddy/blob/main/LICENSE"
+  - "https://github.com/sarthakagrawal927/performancedaddy/releases/latest"
   - "https://performance.daddyrad.com"
 assets:
   - path: "./assets/icon.png"
-    source: "https://github.com/Significant-Hobbies/performancedaddy/releases/download/v0.3.0-26/performancedaddy-0.3.0-build26-universal.dmg"
+    source: "https://github.com/sarthakagrawal927/performancedaddy/releases/download/v0.3.0-26/performancedaddy-0.3.0-build26-universal.dmg"
     credit: "Sarthak Agrawal"
     license: "MIT; upstream app icon, trademarks retained"
 ---

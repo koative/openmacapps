@@ -11,6 +11,8 @@ website: https://github.com/bytedance/UI-TARS-desktop
 license: "Apache-2.0"
 licenseUrl: https://github.com/bytedance/UI-TARS-desktop/blob/main/LICENSE
 download: https://github.com/bytedance/UI-TARS-desktop/releases/tag/v0.2.4
+maintenance: "unmaintained"
+maintenanceNote: "The repository is archived; its last change was in October 2026."
 arch: both
 freeDownload: true
 featured: false
