@@ -18,7 +18,7 @@ homebrew: "vesktop"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Vencord/Vesktop
@@ -26,6 +26,9 @@ sources:
   - https://vesktop.dev/install/mac/
   - https://github.com/Vencord/Vesktop/releases
   - https://github.com/Vendicated/Vencord
+  - https://vesktop.dev
+  - https://vencord.dev/faq
+  - https://github.com/Vencord/Vesktop/blob/main/README.md
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/Vencord/Vesktop/main/build/icon.icns
@@ -33,8 +36,12 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Vesktop is a replacement desktop app for Discord. It loads the Discord web client in its own Electron shell instead of the official app, and ships with Vencord, a client mod that adds a plugin list and custom themes. The project describes it as lighter than the official client and says it blocks Discord's own telemetry and limits what Discord can reach on your system.
+Vesktop opens Discord in its own desktop window, with the Vencord client mod already installed. Sign in with your usual account, then turn on plugins or load a theme from Vencord's settings.
 
-You sign in with a normal Discord account. The macOS download is a universal build for Apple silicon and Intel Macs. Global keyboard shortcuts are not supported yet.
+Vencord ships more than 100 built-in plugins and a CSS editor, and it can import BetterDiscord themes. Its settings can optionally be synced between devices. BetterDiscord plugins do not work, although many have a Vencord equivalent.
 
-Client modifications break Discord's Terms of Service. Vencord's own documentation says it knows of no bans for using it, but recommends against client mods if losing your account would be a serious problem.
+On the Mac, keyboard shortcuts such as push to talk can be bound in Vesktop's settings or in Discord's own. They work once you grant Vesktop the Accessibility permission. The download is one universal build for Apple silicon and Intel, and Homebrew has a cask. If Vencord stops working, the tray menu has a Repair Vencord command.
+
+The project says Vesktop has no tracking or telemetry of its own, blocks Discord's analytics and heavily limits Discord's access to your system. It also describes the app as much lighter than the official client.
+
+There is a catch to weigh first. Client modifications are against Discord's Terms of Service. Vencord's FAQ says there are no known cases of bans for using them. It still advises against any client mod if losing your account would be a disaster, and suggests not posting screenshots of Vencord in servers that might ban you for it.

@@ -44,7 +44,7 @@ Xtreme Download Manager (XDM) takes a download from your browser, fetches it ove
 - You can grab every file of one type from a page, or verify a finished file's checksum.
 - A headless mode downloads from Terminal.
 
-XDM does not download DRM-protected content. Version 9 is a rewrite that the project calls active development, so behaviour may change between releases.
+XDM does not download DRM-protected content. Version 9 is a rewrite that the project calls active development, so behavior may change between releases.
 
 Where Internet Download Manager is made for Windows, XDM runs on macOS and Linux as well. The Mac downloads are separate builds for Apple silicon and Intel. Finished files are quarantined like browser downloads, so Gatekeeper still checks them.
 

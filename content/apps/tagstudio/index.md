@@ -1,6 +1,6 @@
 ---
 name: "TagStudio"
-summary: "Organise photos and other files with rich tags, fields and boolean search, layered over your existing folders."
+summary: "Organizes photos and other files with rich tags, fields and boolean search, layered over your existing folders."
 category: "Productivity"
 tags:
   - files
@@ -19,7 +19,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/TagStudioDev/TagStudio
@@ -27,6 +27,8 @@ sources:
   - https://github.com/TagStudioDev/TagStudio/blob/main/REUSE.toml
   - https://github.com/TagStudioDev/TagStudio/releases
   - https://docs.tagstud.io/install/
+  - https://github.com/TagStudioDev/TagStudio/blob/main/README.md
+  - https://github.com/TagStudioDev/TagStudio/blob/v9.6.4/docs/install.md
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/TagStudioDev/TagStudio/main/src/tagstudio/resources/icon.icns
@@ -34,6 +36,12 @@ assets:
     license: "GPL-3.0-only (per REUSE.toml); upstream app icon, trademarks retained"
 ---
 
-TagStudio turns any folder into a library and lets you describe its files with tags that have aliases, colours and parent tags, plus text and date fields. Searches combine tags, paths, file types and media types with AND, OR and NOT, and a preview panel shows images, including RAW formats, as well as video, audio, text and several creative-app project files.
+TagStudio lets you label the files in a folder and find them again by those labels. Open the folder as a library, select some files and press Command-T to add or create a tag. Nothing is moved or copied.
 
-It is a tagging and cataloguing tool rather than a photo editor: files stay where they are, and the library data lives in a SQLite database inside a hidden folder at the library root. Adobe Bridge also tags photos and design files in place, but it opens them in Adobe's apps, and TagStudio has no such link. The project still labels its releases alpha. Builds for Apple silicon and Intel Macs are on GitHub releases; video thumbnails and playback need FFmpeg installed separately.
+Tags can carry aliases, colors and parent tags, so searching a parent also finds its children. Text and date fields hold details such as a title or author. Searches combine tags, paths and file types with AND, OR, NOT and parentheses, and can list everything still untagged.
+
+The preview panel handles images including RAW, video, audio, text, PSD, Blender and Krita files, among others. Video and audio thumbnails and playback need FFmpeg installed separately, and ripgrep is recommended for faster folder scanning.
+
+Library data sits in a SQLite database in a hidden `.TagStudio` folder at the top of the library. Tags are not written into your files, so other programs, Adobe Bridge included, will not see them. Files renamed or moved outside the app are mostly relinked at the next sync.
+
+The project still calls its releases alpha, and there is no built-in cloud sync. Get it from GitHub releases, in separate builds for Apple silicon and Intel; other package sources are unofficial. macOS may block the first launch because Apple cannot check the app. Allow it with Open Anyway under Privacy & Security in System Settings.

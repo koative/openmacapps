@@ -18,13 +18,14 @@ freeDownload: true
 homebrew: "clash-verge-rev"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: '2026-12-24'
 icon: ./assets/icon.png
 sources:
   - https://github.com/clash-verge-rev/clash-verge-rev
   - https://github.com/clash-verge-rev/clash-verge-rev/blob/dev/LICENSE
   - https://github.com/clash-verge-rev/clash-verge-rev/releases
   - https://formulae.brew.sh/cask/clash-verge-rev
+  - https://github.com/clash-verge-rev/clash-verge-rev/blob/dev/PRIVACY.md
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/clash-verge-rev/clash-verge-rev/dev/src-tauri/icons/icon.png
@@ -32,6 +33,18 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Clash Verge Rev continues the original Clash Verge project as a graphical front end for the Mihomo proxy core, also known as Clash.Meta. It imports the configuration profiles you supply, switches proxy groups and nodes, edits rules visually, and routes traffic through either the system proxy or a TUN virtual network interface.
+Paste a subscription link or load a profile into Clash Verge Rev, pick a proxy group and node, and your Mac's traffic follows the rules in that profile. The app is a front end for the mihomo (Clash.Meta) core, which it bundles. It supplies no proxy servers, so you need your own or a provider's.
 
-Profiles can be extended with merge and script enhancements, and settings can be backed up over WebDAV. The app is built with Rust and Tauri; the project's releases cover macOS 11 or later on Intel and Apple silicon, alongside Windows and Linux, and a Homebrew cask is available.
+- System proxy mode covers apps that honor the macOS proxy settings.
+- TUN mode creates a virtual network interface to route the rest.
+- Merge files and scripts adjust a downloaded profile.
+- Visual editors change nodes and rules.
+- WebDAV backup copies your setup to a server you choose.
+
+It continues the earlier Clash Verge project and is built with Rust and Tauri.
+
+The maintainers say the app has no accounts or telemetry, and keeps settings and logs on your Mac. Two connections are on by default. It checks for updates at startup, partly through third-party GitHub mirrors. The Home page card also asks an outside service for your public IP address and location.
+
+Treat a WebDAV backup as sensitive. WebDAV credentials are removed before upload, but the server addresses, passwords and subscription URLs inside your profiles are not.
+
+The releases support macOS 11 or later on Apple silicon and Intel.

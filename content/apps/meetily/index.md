@@ -22,7 +22,7 @@ homebrew: "meetily"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: '2026-12-24'
 icon: ./assets/icon.png
 sources:
   - https://github.com/Zackriya-Solutions/meetily
@@ -30,6 +30,8 @@ sources:
   - https://github.com/Zackriya-Solutions/meetily/releases
   - https://github.com/Zackriya-Solutions/meetily/blob/main/PRIVACY_POLICY.md
   - https://meetily.ai
+  - https://formulae.brew.sh/cask/meetily
+  - https://www.granola.ai/security
 assets:
   - path: ./assets/icon.png
     source: https://github.com/Zackriya-Solutions/meetily/blob/main/frontend/src-tauri/icons/icon.png
@@ -37,8 +39,14 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Meetily captures a meeting from your microphone and your Mac's system audio at the same time, so it can record calls from different meeting apps. It transcribes in real time on your machine with Whisper or Parakeet models, and can also import existing recordings or re-transcribe one with a different model or language.
+Press record in Meetily before a call and it captures your microphone and the Mac's system audio together, showing a transcript as people talk. No bot joins the meeting. Afterwards it writes a summary with a model you pick.
 
-Summaries come from the language model you choose. Ollama keeps everything local, and Claude, Groq, OpenRouter or any OpenAI-compatible endpoint can be used with your own key. Recordings, transcripts and models are stored on your Mac, and the optional usage analytics are off unless you turn them on.
+Transcription runs on your Mac with Whisper or Parakeet. You can also import an audio file, or transcribe a saved meeting again with another model or language, a feature marked as beta.
 
-The macOS download is for Apple silicon only and uses Metal and Core ML acceleration. This open-source Community Edition is free; the company also sells Meetily PRO, a separate product built on a different codebase with extra features.
+Summaries can stay local through Ollama. Claude, Groq, OpenRouter, OpenAI and compatible endpoints work too, and then the transcript text is sent to that service. Granola, by comparison, does both transcription and summaries in its cloud.
+
+The developer says recordings and transcripts stay on your Mac, and usage analytics are off until you opt in. Official builds may still fetch seasonal artwork from meetily.ai.
+
+The free Community Edition is MIT licensed. Speaker identification, custom summary templates, PDF and DOCX export and automatic meeting detection belong to Meetily PRO, a paid product from the same company.
+
+The Mac build runs only on Apple silicon, with macOS 12 or later according to Homebrew. Metal and Core ML acceleration are switched on automatically.

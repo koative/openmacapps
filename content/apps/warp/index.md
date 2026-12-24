@@ -18,7 +18,7 @@ download: https://www.warp.dev/download
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: '2026-12-24'
 icon: ./assets/icon.png
 sources:
   - https://github.com/warpdotdev/warp
@@ -27,6 +27,10 @@ sources:
   - https://www.warp.dev/blog/warp-is-now-open-source
   - https://www.warp.dev/download
   - https://formulae.brew.sh/cask/warp
+  - https://docs.warp.dev/terminal/blocks/
+  - https://docs.warp.dev/agents/local-agents/interacting-with-agents/terminal-and-agent-modes/
+  - https://docs.warp.dev/getting-started/quickstart/installation-and-setup/
+  - https://docs.warp.dev/support-and-community/privacy-and-security/privacy/
 screenshots:
   - src: ./assets/screenshot.webp
     alt: "Warp window with an agent running tasks on the left and a code diff review panel on the right."
@@ -43,6 +47,10 @@ assets:
     license: "AGPL-3.0-only AND MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
-Warp is a terminal built around blocks: each command and its output form a unit you can select, copy, share or search, and input is edited like text in an editor rather than a single shell line. On top of that it adds a file tree, diff views and a panel for running Warp's own agent or third-party command-line agents side by side.
+Type a command in Warp and it lands, with its output, in a block that you can copy, search, filter, bookmark or share on its own. The same window runs coding agents. Press Command-Return on an empty prompt to start a conversation with Warp's built-in agent, or run a command-line agent such as Claude Code, Codex or Gemini CLI.
 
-The client moved to an open-source repository in April 2026; its UI framework crates are MIT and the rest is AGPL-3.0. Signing in is optional, but hosted features such as Warp's AI models and Drive sync run on the company's servers. Install the signed build from warp.dev or the official Homebrew cask; self-compiled copies run as a separate `warp-oss` app without auto-updates.
+That is the main difference from Claude Code, which is one of the agents Warp can host, and from Terminal, which does not come with an agent. You can keep using Warp as an ordinary terminal, since agent controls stay mostly out of the way until you ask for them.
+
+Creating an account is optional. Warp's hosted AI and cloud features run on the company's servers, and paid plans exist for heavier agent use. In Settings, under Privacy, the Help improve Warp switch controls analytics and the collection of some content, including AI prompts and console text. Crash reports and cloud storage of AI conversations have their own switches. Secret redaction for AI requests is off until you enable it.
+
+Warp runs on macOS 10.14 or later with Metal, on Apple silicon or Intel. The client has been open source since 2026. Its two UI framework crates are MIT and the rest is AGPL-3.0.

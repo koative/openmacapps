@@ -1,6 +1,6 @@
 ---
 name: Orca
-summary: Run several AI coding agents side by side, each in its own git worktree, with terminals and review tools.
+summary: Runs several AI coding agents side by side, each in its own git worktree, with terminals and review tools.
 category: AI
 tags:
 - coding-agents
@@ -8,7 +8,7 @@ tags:
 - terminal
 - agents
 repository: https://github.com/stablyai/orca
-website: https://www.onorca.dev
+website: https://orca.dev
 license: MIT
 licenseUrl: https://github.com/stablyai/orca/blob/main/LICENSE
 download: https://github.com/stablyai/orca/releases
@@ -16,13 +16,18 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: '2026-12-24'
 icon: ./assets/icon.png
 sources:
 - https://github.com/stablyai/orca
 - https://github.com/stablyai/orca/blob/main/LICENSE
 - https://github.com/stablyai/orca/releases
-- https://onorca.dev/download
+- https://orca.dev/download
+- https://orca.dev/docs/install
+- https://orca.dev/docs/telemetry
+- https://orca.dev/docs/bots
+- https://orca.dev/docs/bots/security
+- https://orca.dev/docs/ways-to-run
 screenshots:
   - src: ./assets/screenshot.webp
     alt: "Orca window with a list of bots on the left, a chat about a checkout bug in the middle and an issue panel on the right."
@@ -39,6 +44,16 @@ assets:
   license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
-Orca is a desktop workspace for supervising terminal-based coding agents such as Claude Code, Codex and OpenCode. Each agent gets an isolated git worktree, so one prompt can be sent to several agents and the results compared before merging the best one. Split terminals, diff annotation that feeds comments back to the agent, and GitHub and Linear browsing keep review in the same window.
+Open a repository in Orca, type a task, and hand it to Claude Code, Codex, OpenCode or another command-line agent. Each one works in its own git worktree, so several attempts can run side by side without touching each other's files. You compare the diffs, leave notes on changed lines, send them back to the agent and merge the result you want.
 
-Agents can also run on a remote machine over SSH, and a companion mobile app can follow and nudge them. macOS builds for Apple silicon and Intel are published on GitHub releases and linked from the official site.
+- Split panes hold agents, terminals, a browser and diffs.
+- GitHub, Linear and Jira tasks appear in one list, and each can start its own workspace.
+- One agent can split a large job among worker agents and collect their results.
+- Agents can run on an SSH host, a paired Orca server or a cloud VM from your own provider.
+- A companion app for iOS and Android tells you when an agent needs a reply.
+
+Bots are named assistants that take jobs from a chat or a schedule, using your own agent sign-in. Reaching one from Slack, GitHub or Linear requires an Orca account, and those requests pass through Orca Cloud.
+
+You bring the agents, so their plans and usage limits still apply. Whatever an agent reads goes to its model provider. Orca also collects pseudonymous usage telemetry, which the developer says excludes prompts and file contents. Turn it off under Settings, then Privacy.
+
+There are separate Mac downloads for Apple silicon and Intel, and the project's Homebrew tap offers the same app.

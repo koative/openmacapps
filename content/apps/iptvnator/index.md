@@ -14,11 +14,13 @@ website: https://4gray.github.io/iptvnator/
 license: "MIT"
 licenseUrl: https://github.com/4gray/iptvnator/blob/master/LICENSE.md
 download: https://github.com/4gray/iptvnator/releases
+macos: "12"
+arch: both
 freeDownload: true
 homebrew: "iptvnator"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 screenshots:
   - src: ./assets/dashboard-dark.webp
@@ -38,6 +40,9 @@ sources:
   - https://github.com/4gray/iptvnator/blob/master/LICENSE.md
   - https://github.com/4gray/iptvnator/releases
   - https://formulae.brew.sh/cask/iptvnator
+  - https://4gray.github.io/iptvnator/download/macos/
+  - https://github.com/4gray/iptvnator/blob/master/docs/features.md
+  - https://play.google.com/store/apps/details?id=ar.tvplayer.tv
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/4gray/iptvnator/master/apps/web/src/assets/icons/favicon.icns
@@ -57,6 +62,16 @@ assets:
     license: MIT
 ---
 
-IPTVnator plays IPTV sources that you bring yourself: M3U or M3U8 playlists from a file or URL, plus Xtream Codes and Stalker portal accounts. Channels are grouped and searchable, an XMLTV guide shows what is airing, and favourites and watch history are kept across playlists. TiviMate plays the same kinds of source but is designed for Android TV and a remote control; IPTVnator is a desktop app. Movies and series from portals get detail pages with resume positions and an optional download manager.
+IPTVnator plays the TV streams you already have access to. Add an M3U or M3U8 playlist from a file or web address, or sign in to an Xtream Codes or Stalker portal, then browse channels, films and series.
 
-The project is a player only and supplies no channels or subscriptions; it warns that sites selling "IPTVnator" content are not affiliated with it. Streams play in a built-in HTML5 player or can be handed to mpv, VLC or IINA on macOS. Builds for macOS, Windows and Linux are published on GitHub.
+The app supplies no channels or subscriptions. The project also warns about unofficial websites using its name, so download from its own site or GitHub.
+
+- An XMLTV guide shows current and upcoming programs, with a multi-channel timeline and catch-up where your provider offers it.
+- Favorites and watch history work across playlists, and films and episodes resume where you stopped.
+- Portal films and episodes can be downloaded to watch later.
+- Built-in players support picture-in-picture, and streams can go to MPV, VLC or IINA instead.
+- Posters, cast and plot details from TMDB are optional and need your own API key.
+
+TiviMate handles the same playlist types, but it is designed for Android TV and a remote control. IPTVnator runs on the Mac and offers a phone remote for the desktop player.
+
+Builds are signed and notarized for Apple silicon and Intel, and need macOS 12 or later. A self-hosted web version also runs with Docker, though it lacks the download manager, external-player launching and the XMLTV guide for M3U playlists. An embedded MPV player is available on desktop but still marked experimental.
