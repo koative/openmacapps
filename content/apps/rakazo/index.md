@@ -27,11 +27,20 @@ sources:
   - "https://github.com/elie222/rakazo/blob/main/LICENSE"
   - "https://github.com/elie222/rakazo/releases/tag/v0.20.0"
   - "https://rakazo.com/download/"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Rakazo showing a chat with an inbox agent, a list of agents on the left and a routine editor on the right."
+    source: "https://github.com/elie222/rakazo/blob/e11adfe4102857b695f41f9b5b876197d81a8422/docs/screenshots/readme/routines.png"
+    credit: "Rakazo contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/elie222/rakazo/blob/main/apps/desktop/assets/app-icons/default-macos.png
     credit: Rakazo contributors
     license: Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/elie222/rakazo/blob/e11adfe4102857b695f41f9b5b876197d81a8422/docs/screenshots/readme/routines.png"
+    credit: "Rakazo contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

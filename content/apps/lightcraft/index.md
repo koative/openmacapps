@@ -31,11 +31,20 @@ sources:
   - "https://getartcraft.com/apps/lightcraft"
   - "https://www.adobe.com/products/photoshop-lightroom.html"
   - "https://www.captureone.com/"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "LightCraft editing a lavender field picture, with presets, color sliders, a histogram and a filmstrip."
+    source: "https://github.com/storytold/lightcraft/blob/5d42c68594d8c072158739690787f6b080d1787b/docs/images/presets-mixer.jpg"
+    credit: "LightCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/lightcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.lightcraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/lightcraft/blob/5d42c68594d8c072158739690787f6b080d1787b/docs/images/presets-mixer.jpg"
+    credit: "LightCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

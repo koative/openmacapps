@@ -38,11 +38,20 @@ sources:
   - "https://www.dyad.sh/docs/guides/versioning"
   - "https://www.dyad.sh/docs/faq"
   - "https://www.dyad.sh/pro"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Dyad on its start screen, with a list of apps in the sidebar and a prompt box for describing what to build."
+    source: "https://github.com/user-attachments/assets/f6c83dfc-6ffd-4d32-93dd-4b9c46d17790"
+    credit: "Dyad contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/dyad-sh/dyad/blob/main/assets/icon/logo.png
     credit: Dyad contributors
     license: Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/user-attachments/assets/f6c83dfc-6ffd-4d32-93dd-4b9c46d17790"
+    credit: "Dyad contributors"
+    license: "FSL-1.1-ALv2 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

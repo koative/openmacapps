@@ -28,11 +28,20 @@ sources:
   - "https://github.com/storytold/filmcraft/blob/main/LICENSE-APACHE"
   - "https://github.com/storytold/filmcraft/releases/tag/v0.21.0"
   - "https://getartcraft.com/apps/filmcraft"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "FilmCraft editing an Apollo 11 sequence, with effect controls, a launch preview, color sliders and the timeline."
+    source: "https://github.com/storytold/filmcraft/blob/5a1dcee991cd920338c7fa9eb81d4581a9d2da61/docs/images/filmcraft-hero.png"
+    credit: "FilmCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/filmcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.filmcraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/filmcraft/blob/5a1dcee991cd920338c7fa9eb81d4581a9d2da61/docs/images/filmcraft-hero.png"
+    credit: "FilmCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

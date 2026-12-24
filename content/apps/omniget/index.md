@@ -30,12 +30,20 @@ sources:
   - https://github.com/tonhowtf/omniget/releases/tag/v1.0.4
   - https://getomniget.com/
   - https://getomniget.com/docs/install
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "OmniGet showing its Canvas view, with two terminal panels and a plan note connected on a dark grid."
+    source: "https://github.com/tonhowtf/omniget/blob/76b910e024bdcee96ce987e195bda162161314db/assets/readme/canvas.webp"
+    credit: "OmniGet contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/tonhowtf/omniget/releases/download/v1.0.4/omniget_1.0.4_aarch64.dmg
     credit: OmniGet contributors
     license: GPL-3.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/tonhowtf/omniget/blob/76b910e024bdcee96ce987e195bda162161314db/assets/readme/canvas.webp"
+    credit: "OmniGet contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

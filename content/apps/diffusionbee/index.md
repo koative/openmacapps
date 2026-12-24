@@ -18,7 +18,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/divamgupta/diffusionbee-stable-diffusion-ui", "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE", "https://diffusionbee.com/download", "https://raw.githubusercontent.com/divamgupta/diffusionbee-stable-diffusion-ui/master/README.md", "https://diffusionbee.com", "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3", "https://www.midjourney.com/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/electron_app/build/Icon-256.png", "credit": "DiffusionBee contributors", "license": "AGPL-3.0; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "DiffusionBee on the Inpainting tab, showing a generated dog on a park bench above the text prompt."
+    source: "https://user-images.githubusercontent.com/1890549/198915395-71d4d278-2434-4e21-aea6-42988593941a.png"
+    credit: "DiffusionBee contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/electron_app/build/Icon-256.png", "credit": "DiffusionBee contributors", "license": "AGPL-3.0; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://user-images.githubusercontent.com/1890549/198915395-71d4d278-2434-4e21-aea6-42988593941a.png", "credit": "DiffusionBee contributors", "license": "AGPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

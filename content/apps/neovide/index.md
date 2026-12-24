@@ -17,7 +17,12 @@ added: "2026-11-02"
 verified: "2026-11-08"
 sources: ["https://github.com/neovide/neovide", "https://github.com/neovide/neovide/blob/main/LICENSE", "https://github.com/neovide/neovide/releases", "https://neovide.dev/installation.html", "https://raw.githubusercontent.com/neovide/neovide/main/README.md", "https://neovide.dev/features.html", "https://neovide.dev/configuration.html"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/neovide/neovide/blob/main/assets/neovide-1024.png", "credit": "Neovide contributors", "license": "MIT; upstream project asset, trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Neovide with two overlapping Mac windows editing Rust source files, one of them with a row of system tabs."
+    source: "https://github.com/neovide/neovide/blob/e91965a4a9de92a3e95eb776b191ef9cccb071b4/website/docs/assets/system-tabs.png"
+    credit: "Neovide contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/neovide/neovide/blob/main/assets/neovide-1024.png", "credit": "Neovide contributors", "license": "MIT; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/neovide/neovide/blob/e91965a4a9de92a3e95eb776b191ef9cccb071b4/website/docs/assets/system-tabs.png", "credit": "Neovide contributors", "license": "MIT (repository license); upstream project screenshot, trademarks retained"}]
 ---
 
 Neovide runs Neovim in a Mac window of its own. You edit exactly as you would in Terminal, with the same keys, configuration and plugins, while Neovide draws the text and adds effects a terminal cannot show.

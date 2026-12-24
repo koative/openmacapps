@@ -17,7 +17,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/libretro/RetroArch", "https://github.com/libretro/RetroArch/blob/master/COPYING", "https://www.retroarch.com/?page=platforms", "https://www.retroarch.com/", "https://raw.githubusercontent.com/libretro/RetroArch/master/README.md", "https://apps.apple.com/us/app/retroarch/id6499539433", "https://buildbot.libretro.com/stable/1.22.2/apple/osx/universal/RetroArch_Metal.dmg"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/apple/OSX/Media.xcassets/AppIcon.appiconset/mac256.png", "credit": "RetroArch contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "RetroArch showing its main menu, with a sidebar of sections and actions such as Load Core and Load Content."
+    source: "https://github.com/libretro/RetroArch/blob/25e70aae7c804df243731303d23093c65606101d/docs/ozone-main-menu.jpg"
+    credit: "RetroArch contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/apple/OSX/Media.xcassets/AppIcon.appiconset/mac256.png", "credit": "RetroArch contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/libretro/RetroArch/blob/25e70aae7c804df243731303d23093c65606101d/docs/ozone-main-menu.jpg", "credit": "RetroArch contributors", "license": "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 ---
 
 RetroArch runs classic games through cores, plug-in emulators and game engines that all share one menu and one set of settings. You download the cores you need, scan your game collection, and RetroArch sorts it by system with thumbnails, so controls and video options are configured once for everything.

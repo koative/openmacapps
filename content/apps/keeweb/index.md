@@ -33,11 +33,20 @@ sources:
   - "https://github.com/keeweb/keeweb/releases/tag/v1.18.7"
   - "https://github.com/keeweb/keeweb/releases/tag/v1.18.9"
   - "https://1password.com/personal"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "KeeWeb showing a demo password database, with a list of entries and the details of a Visa Electron card."
+    source: "https://github.com/keeweb/keeweb/blob/ad7891de92cf666400a6b4c859eeb731b0f68761/img/screenshot.png"
+    credit: "KeeWeb contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/keeweb/keeweb/master/graphics/icon.icns"
     credit: "Antelle and KeeWeb contributors"
     license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/keeweb/keeweb/blob/ad7891de92cf666400a6b4c859eeb731b0f68761/img/screenshot.png"
+    credit: "KeeWeb contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Open an existing KeePass `kdbx` file in KeeWeb, or create a new vault. It reads files made by KeePass, KeePassXC and similar apps. You can run it as a desktop app on macOS, Windows and Linux, or in a browser through the project's hosted web app.
