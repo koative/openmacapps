@@ -5,7 +5,7 @@ category: "Developer tools"
 tags: ["code-editor", "text-editor", "native"]
 alternativeTo: ["sublime-text", "notepad-plus-plus"]
 repository: "https://github.com/textmate/textmate"
-website: "https://macromates.com"
+website: "https://github.com/textmate/textmate"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/textmate/textmate/blob/master/LICENSE"
 download: "https://macromates.com/download"

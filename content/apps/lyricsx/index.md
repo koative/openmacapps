@@ -24,7 +24,6 @@ sources:
   - "https://github.com/ddddxxx/LyricsX"
   - "https://github.com/ddddxxx/LyricsX/blob/master/LICENSE"
   - "https://github.com/ddddxxx/LyricsX/releases"
-  - "https://apps.apple.com/app/lyricsx/id1254743014"
   - "https://raw.githubusercontent.com/ddddxxx/LyricsX/master/README.md"
   - "https://github.com/ddddxxx/LyricsX/releases/tag/v1.6.3"
 assets:

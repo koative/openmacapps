@@ -6,11 +6,11 @@ tags:
   - drones
   - flight-controller
   - cross-platform
-repository: https://github.com/betaflight/betaflight-configurator
+repository: https://github.com/betaflight/betaflight-app
 website: https://betaflight.com
 license: "GPL-3.0"
-licenseUrl: https://github.com/betaflight/betaflight-configurator/blob/master/LICENSE
-download: https://github.com/betaflight/betaflight-configurator/releases
+licenseUrl: https://github.com/betaflight/betaflight-app/blob/master/LICENSE
+download: https://github.com/betaflight/betaflight-app/releases
 arch: both
 notarized: false
 freeDownload: true
@@ -19,16 +19,16 @@ added: '2026-10-17'
 verified: '2026-11-08'
 icon: ./assets/icon.png
 sources:
-  - https://github.com/betaflight/betaflight-configurator
-  - https://github.com/betaflight/betaflight-configurator/blob/master/LICENSE
-  - https://github.com/betaflight/betaflight-configurator/releases
+  - https://github.com/betaflight/betaflight-app
+  - https://github.com/betaflight/betaflight-app/blob/master/LICENSE
+  - https://github.com/betaflight/betaflight-app/releases
   - https://app.betaflight.com
-  - https://raw.githubusercontent.com/betaflight/betaflight-configurator/master/README.md
+  - https://raw.githubusercontent.com/betaflight/betaflight-app/master/README.md
   - https://betaflight.com
-  - https://github.com/betaflight/betaflight-configurator/releases/tag/2026.6.2
+  - https://github.com/betaflight/betaflight-app/releases/tag/2026.6.2
 assets:
   - path: ./assets/icon.png
-    source: https://raw.githubusercontent.com/betaflight/betaflight-configurator/master/src/images/bf_icon.icns
+    source: https://raw.githubusercontent.com/betaflight/betaflight-app/master/src/images/bf_icon.icns
     credit: "Betaflight contributors"
     license: "GPL-3.0 repository asset; Betaflight name and logo retained by the project"
 ---

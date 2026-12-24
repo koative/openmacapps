@@ -688,5 +688,15 @@
     "repository": "https://github.com/osmates/osmates",
     "date": "2026-12-23",
     "reason": "Official builds add a private closed package with its own EULA."
+  },
+  {
+    "repository": "https://github.com/opennookorg/betterwispr",
+    "date": "2026-12-24",
+    "reason": "Became a paid app in version 0.2 and withdrew its source code and license."
+  },
+  {
+    "repository": "https://github.com/Yvsleyen00941/Cockpit",
+    "date": "2026-12-24",
+    "reason": "The repository holds the source of an earlier project, not of the released app."
   }
 ]

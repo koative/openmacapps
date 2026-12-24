@@ -7,11 +7,11 @@ tags:
   - lock-screen
   - camera
   - security
-repository: "https://github.com/RyouDYFZ/RecognizeMe"
-website: "https://github.com/RyouDYFZ/RecognizeMe"
+repository: "https://github.com/RyoShiori/RecognizeMe"
+website: "https://github.com/RyoShiori/RecognizeMe"
 license: "GPL-3.0"
-licenseUrl: "https://github.com/RyouDYFZ/RecognizeMe/blob/main/LICENSE"
-download: "https://github.com/RyouDYFZ/RecognizeMe/releases/latest"
+licenseUrl: "https://github.com/RyoShiori/RecognizeMe/blob/main/LICENSE"
+download: "https://github.com/RyoShiori/RecognizeMe/releases/latest"
 macos: "15"
 arch: apple-silicon
 notarized: true
@@ -20,12 +20,12 @@ featured: false
 added: "2026-12-04"
 verified: "2026-12-04"
 sources:
-  - "https://github.com/RyouDYFZ/RecognizeMe"
-  - "https://github.com/RyouDYFZ/RecognizeMe/blob/main/LICENSE"
-  - "https://github.com/RyouDYFZ/RecognizeMe/releases/tag/v1.2.2"
+  - "https://github.com/RyoShiori/RecognizeMe"
+  - "https://github.com/RyoShiori/RecognizeMe/blob/main/LICENSE"
+  - "https://github.com/RyoShiori/RecognizeMe/releases/tag/v1.2.2"
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/RyouDYFZ/RecognizeMe/blob/main/docs/app-icon-light.png
+    source: https://github.com/RyoShiori/RecognizeMe/blob/main/docs/app-icon-light.png
     credit: RecognizeMe contributors
     license: GPL-3.0; upstream app icon, trademarks retained
 icon: ./assets/icon.png

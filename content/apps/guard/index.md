@@ -8,7 +8,7 @@ tags:
   - privacy
   - menu-bar
 repository: "https://github.com/FaisalFehad/Guard"
-website: "https://guard-app.net"
+website: "https://github.com/FaisalFehad/Guard"
 license: "MIT"
 licenseUrl: "https://github.com/FaisalFehad/Guard/blob/main/LICENSE"
 download: "https://github.com/FaisalFehad/Guard/releases/latest"
@@ -23,7 +23,6 @@ sources:
   - "https://github.com/FaisalFehad/Guard"
   - "https://github.com/FaisalFehad/Guard/blob/main/LICENSE"
   - "https://github.com/FaisalFehad/Guard/releases/latest"
-  - "https://guard-app.net"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/FaisalFehad/Guard/main/Resources/AppIcon.icns"

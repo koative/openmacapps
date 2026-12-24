@@ -5,11 +5,11 @@ category: "Games"
 tags: ["streaming", "gaming", "self-hosted", "remote-desktop", "cross-platform"]
 alternativeTo:
   - parsec
-repository: "https://github.com/LizardByte/Sunshine"
+repository: "https://github.com/SunshineStream/Sunshine"
 website: "https://app.lizardbyte.dev/Sunshine/"
 license: "GPL-3.0"
-licenseUrl: "https://github.com/LizardByte/Sunshine/blob/master/LICENSE"
-download: "https://github.com/LizardByte/Sunshine/releases"
+licenseUrl: "https://github.com/SunshineStream/Sunshine/blob/master/LICENSE"
+download: "https://github.com/SunshineStream/Sunshine/releases"
 macos: "15"
 arch: both
 notarized: false
@@ -18,19 +18,19 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources:
-  - "https://github.com/LizardByte/Sunshine"
-  - "https://github.com/LizardByte/Sunshine/blob/master/LICENSE"
-  - "https://github.com/LizardByte/Sunshine/releases"
-  - "https://raw.githubusercontent.com/LizardByte/Sunshine/master/README.md"
+  - "https://github.com/SunshineStream/Sunshine"
+  - "https://github.com/SunshineStream/Sunshine/blob/master/LICENSE"
+  - "https://github.com/SunshineStream/Sunshine/releases"
+  - "https://raw.githubusercontent.com/SunshineStream/Sunshine/master/README.md"
   - "https://docs.lizardbyte.dev/projects/sunshine/latest/md_docs_2getting__started.html"
-  - "https://github.com/LizardByte/Sunshine/releases/tag/v2026.914.233613"
+  - "https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613"
 icon: "./assets/icon.png"
 screenshots:
   - src: ./assets/screenshot.webp
     alt: "Sunshine web interface on the Applications page with Desktop and Steam Big Picture entries."
-    source: "https://github.com/LizardByte/Sunshine/blob/75d5886528dd11aece7153979f2592e2a3bd3621/docs/images/applications.png"
+    source: "https://github.com/SunshineStream/Sunshine/blob/75d5886528dd11aece7153979f2592e2a3bd3621/docs/images/applications.png"
     credit: "Sunshine contributors"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/LizardByte/Sunshine/master/sunshine.png", "credit": "LizardByte and Sunshine contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/LizardByte/Sunshine/blob/75d5886528dd11aece7153979f2592e2a3bd3621/docs/images/applications.png", "credit": "Sunshine contributors", "license": "GPL-3.0 (repository license); upstream project screenshot, trademarks retained"}]
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/SunshineStream/Sunshine/master/sunshine.png", "credit": "LizardByte and Sunshine contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/SunshineStream/Sunshine/blob/75d5886528dd11aece7153979f2592e2a3bd3621/docs/images/applications.png", "credit": "Sunshine contributors", "license": "GPL-3.0 (repository license); upstream project screenshot, trademarks retained"}]
 ---
 
 Sunshine turns a computer into a game streaming host for Moonlight, and any Moonlight client on another device can connect to it. You configure Sunshine and pair clients in a web interface, opened in a browser on the host or from a mobile device.

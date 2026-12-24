@@ -5,20 +5,20 @@ category: "Utilities"
 tags: ["launcher", "customization", "keyboard-shortcuts", "trackpad"]
 alternativeTo:
   - launchpad
-repository: "https://github.com/ggkevinnnn/LaunchNow"
-website: "https://github.com/ggkevinnnn/LaunchNow"
+repository: "https://github.com/AndreaKevinGuo/LaunchNow"
+website: "https://github.com/AndreaKevinGuo/LaunchNow"
 license: "GPL-3.0"
-licenseUrl: "https://github.com/ggkevinnnn/LaunchNow/blob/main/LICENSE"
-download: "https://github.com/ggkevinnnn/LaunchNow/releases"
+licenseUrl: "https://github.com/AndreaKevinGuo/LaunchNow/blob/main/LICENSE"
+download: "https://github.com/AndreaKevinGuo/LaunchNow/releases"
 macos: "26"
 arch: both
 freeDownload: true
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-sources: ["https://github.com/ggkevinnnn/LaunchNow", "https://github.com/ggkevinnnn/LaunchNow/blob/main/LICENSE", "https://github.com/ggkevinnnn/LaunchNow/releases/tag/v1.9.2", "https://raw.githubusercontent.com/ggkevinnnn/LaunchNow/main/README.md", "https://raw.githubusercontent.com/RoversX/LaunchNext/main/README.md"]
+sources: ["https://github.com/AndreaKevinGuo/LaunchNow", "https://github.com/AndreaKevinGuo/LaunchNow/blob/main/LICENSE", "https://github.com/AndreaKevinGuo/LaunchNow/releases/tag/v1.9.2", "https://raw.githubusercontent.com/AndreaKevinGuo/LaunchNow/main/README.md", "https://raw.githubusercontent.com/RoversX/LaunchNext/main/README.md"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/ggkevinnnn/LaunchNow/main/LaunchNow/AppIcon.icon/Assets/%E6%9C%AA%E5%91%BD%E5%90%8D%202.png", "credit": "ggkevinnnn and LaunchNow contributors", "license": "Icon file from the GPL-3.0 repository; it resembles Apple's Launchpad artwork, and any Apple trademarks remain Apple's"}]
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/AndreaKevinGuo/LaunchNow/main/LaunchNow/AppIcon.icon/Assets/%E6%9C%AA%E5%91%BD%E5%90%8D%202.png", "credit": "ggkevinnnn and LaunchNow contributors", "license": "Icon file from the GPL-3.0 repository; it resembles Apple's Launchpad artwork, and any Apple trademarks remain Apple's"}]
 screenshots: []
 ---
 

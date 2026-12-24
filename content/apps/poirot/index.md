@@ -1,34 +1,39 @@
 ---
 name: "Poirot"
-summary: "Browse Claude Code sessions, diffs, costs and configuration in a Mac app instead of digging through transcript files."
+summary: "Browses Claude Code sessions, diffs, costs, and configuration from local files in a Mac app."
 category: "AI"
 tags:
   - coding-agents
   - usage-tracking
   - history
   - menu-bar
-repository: https://github.com/a7t-ai/poirot
+repository: https://github.com/leonardocardoso/poirot
 website: https://poirot.fyi
 license: "MIT"
-licenseUrl: https://github.com/a7t-ai/poirot/blob/main/LICENSE
-download: https://github.com/a7t-ai/poirot/releases
+licenseUrl: https://github.com/leonardocardoso/poirot/blob/main/LICENSE
+download: https://github.com/leonardocardoso/poirot/releases
+macos: "15"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
-  - https://github.com/a7t-ai/poirot
-  - https://github.com/a7t-ai/poirot/blob/main/LICENSE
-  - https://github.com/a7t-ai/poirot/releases
+  - https://github.com/leonardocardoso/poirot
+  - https://github.com/leonardocardoso/poirot/blob/main/LICENSE
+  - https://github.com/leonardocardoso/poirot/releases
   - https://poirot.fyi
 assets:
   - path: ./assets/icon.png
-    source: https://raw.githubusercontent.com/a7t-ai/poirot/main/Poirot/Resources/Assets.xcassets/AppIcon.appiconset/macOS_256pt_1x.png
+    source: https://raw.githubusercontent.com/leonardocardoso/poirot/main/Poirot/Resources/Assets.xcassets/AppIcon.appiconset/macOS_256pt_1x.png
     credit: "Leonardo Cardoso and Poirot contributors"
     license: "MIT repository asset; trademarks retained"
 ---
 
-Poirot reads the transcripts and settings Claude Code keeps in your home folder and presents them as a browsable history: sessions grouped by project, full conversations with tool calls and thinking blocks, file diffs, and a fuzzy search across all of it. A dashboard adds token and cost breakdowns, and the menu bar can show subscription rate-limit gauges.
+Poirot reads your local Claude Code transcripts and lets you search sessions, prompt history, plans, memory files, and debug logs with Command-K. The app parses JSONL transcripts from `~/.claude/projects/` and groups them by project with timestamps, model details, and token counts. Conversations render markdown, syntax-highlighted inline diffs, terminal output, tool calls, and collapsible thinking blocks, and sessions export to Markdown or PDF.
 
-It also gives a view onto Claude Code's configuration, including slash commands, skills, MCP servers, hooks, plugins, plans and per-project memory, and can create and edit custom sub-agents. Downloads are DMGs on GitHub releases, with a Homebrew tap from the project. The repository was previously published as leonardocardoso/poirot.
+Recent projects load lazily in batches of 10, 20, 40, 50, 100, or all. Command-K searches only the data loaded so far.
+
+A configuration view covers global and project slash commands, skills, hooks, plugins, output styles, TODOs, and MCP servers with live connection status. You can also create, edit, duplicate, delete, import, and export custom sub-agents as JSON. Files open in VS Code, Cursor, Xcode, or Zed, and Bash commands copy or open in terminals such as iTerm2, Warp, Ghostty, Kitty, or Alacritty.
+
+An analytics dashboard tracks token usage, cost breakdowns, model distribution, and session trends. Live 5-hour and 7-day subscription rate-limit gauges appear in the dashboard and menu bar by reusing Claude Code's existing OAuth token. The developer says the app works offline with no login, tracking, analytics, or separate API key. Building from source requires macOS 15.0 or later and Xcode 16.0 or later, and the latest release uses the `a7t-ai/poirot` Homebrew tap.

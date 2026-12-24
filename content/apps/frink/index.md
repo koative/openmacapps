@@ -7,7 +7,7 @@ tags:
   - automation
   - coding-agents
 repository: "https://github.com/benord-labs/frink"
-website: "https://frink.dev"
+website: "https://github.com/benord-labs/frink"
 license: "MIT"
 licenseUrl: "https://github.com/benord-labs/frink/blob/main/LICENSE"
 download: "https://github.com/benord-labs/frink/releases"
@@ -20,7 +20,6 @@ sources:
   - "https://github.com/benord-labs/frink"
   - "https://github.com/benord-labs/frink/blob/main/LICENSE"
   - "https://github.com/benord-labs/frink/releases"
-  - "https://frink.dev"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/benord-labs/frink/blob/main/build/icon.png

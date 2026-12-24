@@ -10,11 +10,11 @@ alternativeTo:
   - the-unarchiver
   - winrar
   - winzip
-repository: https://github.com/sarensw/MacPacker
+repository: https://github.com/MacPacker/MacPacker
 website: https://macpacker.app
 license: GPL-3.0
-licenseUrl: https://github.com/sarensw/MacPacker/blob/main/LICENSE
-download: https://github.com/sarensw/MacPacker/releases
+licenseUrl: https://github.com/MacPacker/MacPacker/blob/main/LICENSE
+download: https://github.com/MacPacker/MacPacker/releases
 macos: "14.6"
 arch: both
 notarized: true
@@ -23,10 +23,10 @@ homebrew: "macpacker"
 featured: false
 added: 2026-10-17
 verified: "2026-11-08"
-sources: ["https://github.com/sarensw/MacPacker", "https://github.com/sarensw/MacPacker/blob/main/LICENSE", "https://github.com/sarensw/MacPacker/blob/main/README.md", "https://github.com/sarensw/MacPacker/releases", "https://github.com/sarensw/MacPacker/releases/tag/v1.2.0", "https://macpacker.app", "https://theunarchiver.com/"]
+sources: ["https://github.com/MacPacker/MacPacker", "https://github.com/MacPacker/MacPacker/blob/main/LICENSE", "https://github.com/MacPacker/MacPacker/blob/main/README.md", "https://github.com/MacPacker/MacPacker/releases", "https://github.com/MacPacker/MacPacker/releases/tag/v1.2.0", "https://macpacker.app", "https://theunarchiver.com/"]
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/sarensw/MacPacker/blob/ab37a6123924a387e015edf75365ccd37a51b99d/assets/AppIcon-iOS-Default-1024x1024%401x.png
+    source: https://github.com/MacPacker/MacPacker/blob/ab37a6123924a387e015edf75365ccd37a51b99d/assets/AppIcon-iOS-Default-1024x1024%401x.png
     credit: MacPacker contributors
     license: GPL-3.0; upstream app artwork, trademark rights retained.
 screenshots: []

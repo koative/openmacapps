@@ -7,14 +7,15 @@ tags:
   - network
   - cross-platform
 repository: https://github.com/Juwan-Hwang/Zephyr
-website: https://juwan-hwang.github.io/Zephyr/
+website: https://zephyr.juwanh.com/
 license: "MIT"
 licenseUrl: https://github.com/Juwan-Hwang/Zephyr/blob/main/LICENSE
 download: https://github.com/Juwan-Hwang/Zephyr/releases
+arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Juwan-Hwang/Zephyr
@@ -28,6 +29,8 @@ assets:
     license: "MIT; upstream project icon, trademarks retained"
 ---
 
-Zephyr is a desktop front end for the Mihomo proxy core. It imports subscriptions from a URL or file, manages several YAML configurations, switches between rule, global and direct modes, and can set the system proxy or route traffic through TUN mode, with live connection and traffic views.
+Import a proxy subscription by URL, file, or drag and drop, then route Mac traffic through Mihomo in rule, global, or direct mode. Zephyr manages multiple YAML configurations, toggles the macOS system proxy or TUN mode, and shows live connections and traffic history. Its Prism engine applies declarative rule patches, scores nodes for smart selection with separate failover, and runs scripts in a QuickJS sandbox without network, filesystem, or subprocess APIs.
 
-Its Prism engine applies declarative patches to rules, scores nodes by latency and reliability for automatic selection and failover, and runs user scripts in a sandbox. The Tauri app ships full and lite macOS disk images for Apple silicon and Intel. The project states that its code is AI-generated and that its security measures have not been fully verified, so weigh that before routing traffic through it.
+The biggest limit is trust: the developer says the entire codebase is AI-generated and warns that its security, stability, and performance have not been fully verified. Weigh that before sending traffic through it. Release v2.6.4 only ships disk images for Apple silicon Macs. Full builds include the Mihomo core and GeoIP and GeoSite data; Lite builds omit them for setups that already have those files locally.
+
+Plan for roughly 300 MB of memory. Unlock checks query AI and streaming services through the selected node without reading or saving accounts or cookies, and results stay in local memory. TUN mode injects DNS hijack rules, and an optional WebRTC toggle (off by default) routes UDP STUN ports 3478 and 19302 through your proxy group in rule mode with TUN enabled. Subscription metadata is encrypted with a key derived from hardware fingerprints.
