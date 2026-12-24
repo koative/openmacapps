@@ -22,11 +22,20 @@ sources:
   - https://github.com/bytedance/UI-TARS-desktop/blob/main/LICENSE
   - https://github.com/bytedance/UI-TARS-desktop/releases/tag/v0.2.4
   - https://github.com/bytedance/UI-TARS-desktop/blob/main/docs/quick-start.md
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "UI-TARS Desktop welcome window offering a Computer Operator and a Browser Operator to start from."
+    source: "https://github.com/bytedance/UI-TARS-desktop/blob/3ac2cb8d946d78d5ff92ad17b318eaafa18c178c/apps/ui-tars/images/mac_app.png"
+    credit: "UI-TARS Desktop contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/bytedance/UI-TARS-desktop/blob/main/apps/ui-tars/resources/icon.icns
     credit: "ByteDance and UI-TARS Desktop contributors"
     license: "Apache-2.0; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/bytedance/UI-TARS-desktop/blob/3ac2cb8d946d78d5ff92ad17b318eaafa18c178c/apps/ui-tars/images/mac_app.png"
+    credit: "UI-TARS Desktop contributors"
+    license: "Apache-2.0 (repository license); upstream project screenshot, trademarks retained"
 ---
 
 UI-TARS Desktop is a computer-use agent. You type an instruction, the app takes screenshots, a vision-language model works out where to click and what to type, and the app moves the mouse and keyboard to carry it out. It can drive the local desktop or a Chrome, Edge or Firefox browser.

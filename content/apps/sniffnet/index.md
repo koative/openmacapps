@@ -26,11 +26,20 @@ sources:
 - https://sniffnet.app
 - https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/README.md
 - https://github.com/GyulyVGC/sniffnet/releases/tag/v1.5.1
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Sniffnet overview with a traffic rate chart and tables of network hosts, services and programs."
+    source: "https://github.com/GyulyVGC/sniffnet/blob/4b57a71586c60cf780ead00b9f87e42ef1f6e6e1/resources/repository/pages/overview.png"
+    credit: "Sniffnet contributors"
 assets:
 - path: ./assets/icon.png
   source: https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/packaging/macos/graphics/sniffnet.icns
   credit: Giuliano Bellini and Sniffnet contributors
   license: MIT OR Apache-2.0; upstream project asset, trademarks retained
+- path: ./assets/screenshot.webp
+  source: "https://github.com/GyulyVGC/sniffnet/blob/4b57a71586c60cf780ead00b9f87e42ef1f6e6e1/resources/repository/pages/overview.png"
+  credit: "Sniffnet contributors"
+  license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Sniffnet shows what your computer is sending and receiving over the network. You choose a network adapter, optionally set filters, and the app turns the traffic into overall statistics and real-time charts of its intensity, along with a list of connections you can search and inspect as they happen.

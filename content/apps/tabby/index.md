@@ -20,7 +20,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/Eugeny/tabby", "https://github.com/Eugeny/tabby/blob/master/LICENSE", "https://github.com/Eugeny/tabby/releases", "https://raw.githubusercontent.com/Eugeny/tabby/master/README.md", "https://github.com/Eugeny/tabby/releases/tag/v1.0.238", "https://www.chiark.greenend.org.uk/~sgtatham/putty/", "https://mobaxterm.mobatek.net/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/Eugeny/tabby/blob/master/build/icons/256x256.png", "credit": "Tabby contributors", "license": "MIT; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Tabby window split into panes with a file listing, a JSON file in an editor and a process monitor."
+    source: "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/docs/readme-terminal.png"
+    credit: "Tabby contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/Eugeny/tabby/blob/master/build/icons/256x256.png", "credit": "Tabby contributors", "license": "MIT; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/docs/readme-terminal.png", "credit": "Tabby contributors", "license": "MIT (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

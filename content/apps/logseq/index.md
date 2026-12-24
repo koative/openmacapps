@@ -17,9 +17,13 @@ homebrew: "logseq"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-screenshots: []
 sources: ["https://github.com/logseq/logseq", "https://github.com/logseq/logseq/blob/master/LICENSE.md", "https://github.com/logseq/logseq/blob/master/README.md", "https://github.com/logseq/logseq/releases", "https://raw.githubusercontent.com/logseq/logseq/master/README.md", "https://github.com/logseq/docs/blob/master/db-version.md", "https://github.com/logseq/logseq/releases/tag/2.0.2", "https://logseq.com", "https://obsidian.md/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/logseq/logseq/blob/master/resources/icon.png", "credit": "Logseq contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Logseq showing an outlined note titled Embracing Imperfection with a linked reference below it."
+    source: "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif"
+    credit: "Logseq contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/logseq/logseq/blob/master/resources/icon.png", "credit": "Logseq contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}, {"path": "./assets/screenshot.webp", "source": "https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif", "credit": "Logseq contributors", "license": "AGPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

@@ -18,8 +18,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/vorssaint/vorssaint-utils", "https://github.com/vorssaint/vorssaint-utils/blob/main/LICENSE", "https://github.com/vorssaint/vorssaint-utils/releases", "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/README.md", "https://github.com/vorssaint/vorssaint-utils/releases/tag/v3.4.3"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/Resources/Brand/AppIcon-Default.png", "credit": "Vorssaint contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}]
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Vorssaint settings window on the Features tab, listing feature bundles and window and Dock tools."
+    source: "https://github.com/vorssaint/vorssaint-utils/blob/21781eed37f3344795974cf7c8a3cfc9eccc7e5a/docs/assets/readme/features-hub.png"
+    credit: "Vorssaint contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/vorssaint/vorssaint-utils/main/Resources/Brand/AppIcon-Default.png", "credit": "Vorssaint contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/vorssaint/vorssaint-utils/blob/21781eed37f3344795974cf7c8a3cfc9eccc7e5a/docs/assets/readme/features-hub.png", "credit": "Vorssaint contributors", "license": "GPL-3.0-or-later (repository license); upstream README screenshot, trademarks retained"}]
 ---
 
 Vorssaint puts a long list of small Mac utilities behind one menu bar icon, and you pick which ones to install. Start from a preset or choose features one by one. A removed feature stops loading and vanishes from the interface, and reinstalling it brings its settings back.

@@ -27,11 +27,20 @@ sources:
   - https://raw.githubusercontent.com/barry-ran/QtScrcpy/dev/README.md
   - https://github.com/barry-ran/QtScrcpy/releases/tag/v4.2.1
   - https://www.vysor.io/
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "QtScrcpy on a Mac desktop, with its control panel and two mirrored Android phone screens."
+    source: "https://github.com/barry-ran/QtScrcpy/blob/b018bec82cc32113cfd13e4ca7e0f198d71c69ef/screenshot/mac-en.png"
+    credit: "QtScrcpy contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/barry-ran/QtScrcpy/dev/QtScrcpy/res/QtScrcpy.icns
     credit: "Barry and QtScrcpy contributors"
     license: "Apache-2.0 repository asset; name and logo retained by the project"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/barry-ran/QtScrcpy/blob/b018bec82cc32113cfd13e4ca7e0f198d71c69ef/screenshot/mac-en.png"
+    credit: "QtScrcpy contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 QtScrcpy puts an Android phone's screen in a window on your Mac, and your mouse and keyboard drive the phone from there. Turn on USB debugging, plug the phone in, click USB connect, then start the service. The phone needs Android 5.0 or later, and it does not need root.

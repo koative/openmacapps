@@ -29,11 +29,20 @@ sources:
   - https://raw.githubusercontent.com/lutzroeder/netron/main/source/view.js
   - https://netron.app
   - https://raw.githubusercontent.com/lutzroeder/netron/main/package.json
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Netron showing a neural network graph with the documentation panel open for a Conv operator."
+    source: "https://github.com/lutzroeder/netron/blob/4b95996db08f5862168c0dd3615e28a8c6f5d0a3/.github/screenshot.png"
+    credit: "Netron contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/lutzroeder/netron/main/publish/icon.icns
     credit: "Lutz Roeder"
     license: "MIT; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/lutzroeder/netron/blob/4b95996db08f5862168c0dd3615e28a8c6f5d0a3/.github/screenshot.png"
+    credit: "Netron contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Netron opens a trained model file and draws its architecture as a graph of layers and operations. Click a node to see its attributes, inputs, outputs and tensor shapes. Weights can be inspected, and the graph can be exported as a PNG or SVG image.

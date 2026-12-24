@@ -18,7 +18,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/sqlitebrowser/sqlitebrowser", "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/LICENSE", "https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/master/README.md", "https://sqlitebrowser.org/dl/#macos", "https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1", "https://sqlite.org/serverless.html"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/images/logo.png", "credit": "DB Browser for SQLite contributors", "license": "MPL-2.0 OR GPL-3.0-or-later; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "DB Browser for SQLite showing the table structure of a bike station database and the SQL log."
+    source: "https://github.com/sqlitebrowser/sqlitebrowser/blob/07f6b3a3385bbcee1c80d21ab9de486560f345b1/images/sqlitebrowser.png"
+    credit: "DB Browser for SQLite contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/images/logo.png", "credit": "DB Browser for SQLite contributors", "license": "MPL-2.0 OR GPL-3.0-or-later; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/sqlitebrowser/sqlitebrowser/blob/07f6b3a3385bbcee1c80d21ab9de486560f345b1/images/sqlitebrowser.png", "credit": "DB Browser for SQLite contributors", "license": "MPL-2.0 OR GPL-3.0-or-later (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

@@ -25,11 +25,20 @@ sources:
   - https://github.com/yetone/magpie/blob/main/LICENSE
   - https://github.com/yetone/magpie/releases
   - https://usemagpie.ai
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "magpie listing coding agents such as Claude Code and Codex, each with a model picker and an on switch."
+    source: "https://github.com/yetone/magpie/blob/65b739ae0658d685a2584e8bd0c729d5220d0d11/site/public/img/agents-light.png"
+    credit: "magpie contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/yetone/magpie/main/build/darwin/magpie.icns
     credit: "yetone (magpie)"
     license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/yetone/magpie/blob/65b739ae0658d685a2584e8bd0c729d5220d0d11/site/public/img/agents-light.png"
+    credit: "magpie contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 magpie lets you choose which model each coding agent uses, such as Claude Code, Codex, Gemini CLI or OpenCode, from one list in the menu bar. It edits the relevant setting in each agent's own config and runs a local gateway that translates between the OpenAI, Anthropic and Gemini APIs, so an agent can run on another vendor's model, a local model or a subscription you are signed in to elsewhere.

@@ -37,11 +37,20 @@ sources:
 - https://raw.githubusercontent.com/super-productivity/super-productivity/master/README.md
 - https://github.com/super-productivity/super-productivity/releases/tag/v20.0.0
 - https://www.todoist.com/
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Super Productivity showing three tasks for today with the detail panel open for one of them."
+    source: "https://github.com/super-productivity/super-productivity/blob/1b826fbf1d240c24dc60c0fa564ebedf459f7f0c/docs/wiki/assets/1.01-First-Steps-task-details-1.png"
+    credit: "Super Productivity contributors"
 assets:
 - path: ./assets/icon.png
   source: https://raw.githubusercontent.com/super-productivity/super-productivity/master/build/icons/512x512.png
   credit: Johannes Millan and Super Productivity contributors
   license: MIT; upstream project asset, trademarks retained
+- path: ./assets/screenshot.webp
+  source: "https://github.com/super-productivity/super-productivity/blob/1b826fbf1d240c24dc60c0fa564ebedf459f7f0c/docs/wiki/assets/1.01-First-Steps-task-details-1.png"
+  credit: "Super Productivity contributors"
+  license: "MIT (repository license); upstream project screenshot, trademarks retained"
 ---
 
 Super Productivity keeps your to-do list and your working day in one place. You break tasks into sub-tasks, sort them into projects and tags, then drag them onto a schedule timeline that sits next to your calendar events. You can timebox each task and track the time you spend on it.

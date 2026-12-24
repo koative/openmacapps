@@ -18,7 +18,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/HandBrake/HandBrake", "https://github.com/HandBrake/HandBrake/blob/master/LICENSE", "https://handbrake.fr", "https://handbrake.fr/downloads.php", "https://handbrake.fr/features.php", "https://raw.githubusercontent.com/HandBrake/HandBrake/master/README.markdown", "https://github.com/HandBrake/HandBrake/releases/tag/1.11.2"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/HandBrake/HandBrake/master/graphics/Logo/HandBrake-v1-128x128.png", "credit": "Copyright HandBrake Team <https://handbrake.fr>", "license": "CC-BY-SA-4.0; https://creativecommons.org/licenses/by-sa/4.0/"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "HandBrake with the film Tears of Steel open, showing its Summary tab, a preset menu and a preview frame."
+    source: "https://github.com/HandBrake/HandBrake-docs/blob/ad8a18756f99367b24e9c827221efe910be1b77c/source/docs/en/images/mac/open-source-success-1.1.0-original@2x.png"
+    credit: "HandBrake contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/HandBrake/HandBrake/master/graphics/Logo/HandBrake-v1-128x128.png", "credit": "Copyright HandBrake Team <https://handbrake.fr>", "license": "CC-BY-SA-4.0; https://creativecommons.org/licenses/by-sa/4.0/"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/HandBrake/HandBrake-docs/blob/ad8a18756f99367b24e9c827221efe910be1b77c/source/docs/en/images/mac/open-source-success-1.1.0-original@2x.png", "credit": "HandBrake contributors", "license": "CC-BY-SA-4.0; HandBrake documentation screenshot, trademarks retained"}]
 ---
 
 HandBrake takes a video you already have and encodes a new copy for a phone, a TV box, a game console or the web. Open a file or a disc, pick a preset for the target device, and add the job to the queue.

@@ -18,7 +18,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/janhq/jan", "https://github.com/janhq/jan/blob/main/LICENSE", "https://jan.ai/download", "https://raw.githubusercontent.com/janhq/jan/main/README.md", "https://jan.ai", "https://jan.ai/docs/desktop/mac", "https://github.com/janhq/jan/releases/tag/v0.8.8"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/janhq/jan/blob/main/src-tauri/icons/icon.png", "credit": "Jan contributors", "license": "Apache-2.0; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Jan window with projects and past chats in the sidebar and an empty prompt box in the middle."
+    source: "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/docs/src/assets/landing/app-jan.png"
+    credit: "Jan contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/janhq/jan/blob/main/src-tauri/icons/icon.png", "credit": "Jan contributors", "license": "Apache-2.0; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/docs/src/assets/landing/app-jan.png", "credit": "Jan contributors", "license": "Apache-2.0 (repository license); upstream project screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

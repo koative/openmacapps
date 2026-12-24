@@ -30,11 +30,20 @@ sources:
   - "https://github.com/storytold/photocraft/releases/tag/v0.23.1"
   - "https://getartcraft.com/apps/photocraft"
   - "https://www.adobe.com/products/photoshop.html"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "PhotoCraft editing a landscape painting with a Sierra Nevada headline, with type settings and layers on the right."
+    source: "https://github.com/storytold/photocraft/blob/ebc0248071b1adb0dfb0f55b3c7d8c0f34a99e3a/docs/images/photocraft-type.jpg"
+    credit: "PhotoCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/photocraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/photocraft/blob/ebc0248071b1adb0dfb0f55b3c7d8c0f34a99e3a/docs/images/photocraft-type.jpg"
+    credit: "PhotoCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

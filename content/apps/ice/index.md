@@ -19,7 +19,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/jordanbaird/Ice", "https://github.com/jordanbaird/Ice/blob/main/LICENSE", "https://icemenubar.app", "https://github.com/jordanbaird/Ice/blob/main/README.md", "https://github.com/jordanbaird/Ice/releases/tag/0.11.12", "https://github.com/jordanbaird/Ice/releases/tag/0.11.13-dev.2"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/jordanbaird/Ice/main/Ice/Assets.xcassets/AppIcon.appiconset/icon_256x256.png", "credit": "Ice contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Ice settings on Menu Bar Layout, with menu bar items sorted into visible and hidden sections."
+    source: "https://github.com/user-attachments/assets/095442ba-f2d0-4bb4-9632-91e26ef8d45b"
+    credit: "Ice contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/jordanbaird/Ice/main/Ice/Assets.xcassets/AppIcon.appiconset/icon_256x256.png", "credit": "Ice contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/user-attachments/assets/095442ba-f2d0-4bb4-9632-91e26ef8d45b", "credit": "Ice contributors", "license": "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 ---
 
 Ice hides menu bar items you do not need all the time and shows them again when you ask. Items go into a visible section, a hidden section or an always-hidden section, and you arrange them with drag and drop. Hover over the menu bar, click an empty part of it, scroll or swipe on it, or press a hotkey to bring hidden items back. They can also hide again on their own.
