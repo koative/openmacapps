@@ -1,6 +1,6 @@
 ---
 name: "LTX Video Generator"
-summary: "Generate video clips from text or images on your own Mac with LTX and MiniMax H3 models, plus a queue and history."
+summary: "Generates video clips from text or images on your own Mac with LTX and MiniMax H3 models, plus a queue and history."
 category: "AI"
 tags:
   - video
@@ -16,12 +16,13 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/james-see/ltx-video-mac
   - https://github.com/james-see/ltx-video-mac/blob/main/LICENSE
   - https://github.com/james-see/ltx-video-mac/releases
+  - https://james-see.github.io/ltx-video-mac/
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/james-see/ltx-video-mac/main/LTXVideoGenerator/Assets.xcassets/AppIcon.appiconset/icon_256x256.png
@@ -29,6 +30,10 @@ assets:
     license: "MIT; upstream project icon, trademarks retained"
 ---
 
-LTX Video Generator is a SwiftUI front end for running open video models locally through MLX. It turns text prompts or still images into short clips, can generate a synchronized soundtrack with the audio-capable LTX models, and keeps a queue of jobs, a browsable history and reusable parameter presets. A local REST API accepts generation requests from other tools.
+Type a prompt or pick a still image and LTX Video Generator renders a short video clip on your Mac. It runs LTX-2, LTX-2.3 and LTX-2.5 through MLX, and also supports MiniMax H3. Jobs wait in a queue, finished clips go into a history, and presets save your settings.
 
-Missing Python packages can be installed from inside the app. Voiceover narration can use local MLX audio or ElevenLabs, while background music relies on the ElevenLabs API. The project requires an Apple silicon Mac with macOS 14 or later and at least 32 GB of memory.
+The audio-capable LTX models generate a synchronized soundtrack. You can add narration with local MLX-Audio or with ElevenLabs. Background music needs an ElevenLabs API key, so that text goes to their cloud service. A REST API, off until you enable it, takes generation requests on `127.0.0.1`.
+
+Plan for large downloads. The app needs Python 3.10 or later and offers to install missing packages. Model weights come from Hugging Face on first use: the default LTX-2.3 model is about 22 GB, while LTX-2.5 and MiniMax H3 can exceed 90 GB. MiniMax H3 also asks you to accept its own license. Its `h3` program is not in the download, so you have to build it yourself.
+
+The requirements are an Apple silicon Mac, macOS 14 or later and 32 GB of memory, with 64 GB or more recommended for larger models and resolutions. The app is free and MIT licensed.

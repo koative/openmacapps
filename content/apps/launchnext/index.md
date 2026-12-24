@@ -27,11 +27,20 @@ sources:
   - https://raw.githubusercontent.com/RoversX/LaunchNext/main/README.md
   - https://closex.org/launchnext/
   - https://github.com/RoversX/LaunchNext/releases/tag/2.4.2
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "LaunchNext showing a grid of app icons and folders with a search field at the top."
+    source: "https://github.com/RoversX/LaunchNext/blob/f5fb3f315acebc668aaa3d88d65c342b263a5c58/public/setting1.webp"
+    credit: "LaunchNext contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/RoversX/LaunchNext/releases/download/2.4.2/LaunchNext2.4.2.zip
     credit: "RoversX"
     license: "GPL-3.0; icon extracted unmodified from the official 2.4.2 release bundle, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/RoversX/LaunchNext/blob/f5fb3f315acebc668aaa3d88d65c342b263a5c58/public/setting1.webp"
+    credit: "LaunchNext contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 LaunchNext brings back a full-screen grid of apps on macOS 26 Tahoe, which removed Launchpad. It scans your installed apps on first launch. Import Launchpad in Settings reads the old Launchpad database and rebuilds your folders and icon positions.

@@ -29,11 +29,20 @@ sources:
   - "https://github.com/storytold/gridcraft/blob/main/ROADMAP.md"
   - "https://github.com/storytold/gridcraft/releases/tag/v0.20.0"
   - "https://getartcraft.com/apps/gridcraft"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "GridCraft showing a quarterly sales sheet with a table, a bar chart and a pie chart under a ribbon toolbar."
+    source: "https://github.com/storytold/gridcraft/blob/75bd528a468fd42a1ad2855fd82a1d691c35bcec/docs/images/hero-sales.png"
+    credit: "GridCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/gridcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.gridcraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/gridcraft/blob/75bd528a468fd42a1ad2855fd82a1d691c35bcec/docs/images/hero-sales.png"
+    credit: "GridCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

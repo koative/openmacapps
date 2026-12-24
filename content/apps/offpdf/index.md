@@ -18,17 +18,19 @@ license: MIT
 licenseUrl: https://github.com/McanKul/offpdf/blob/main/LICENSE
 download: https://github.com/McanKul/offpdf/releases
 macos: "11"
-arch: both
+arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/McanKul/offpdf
   - https://github.com/McanKul/offpdf/blob/main/LICENSE
   - https://github.com/McanKul/offpdf/releases
   - https://offpdf.com
+  - https://github.com/McanKul/offpdf/blob/main/PRIVACY.md
+  - https://github.com/McanKul/offpdf/releases/tag/v0.6.0
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/McanKul/offpdf/main/src-tauri/icons/icon.icns
@@ -36,6 +38,15 @@ assets:
     license: MIT repository asset; OffPDF name and icon retained by the project
 ---
 
-OffPDF collects the everyday jobs of online PDF sites into a desktop app that never sends documents anywhere. Its tools cover merging, splitting and reordering pages, page numbers and watermarks, compression, password protection and repair, conversion to and from images and Office formats, and OCR that makes scans searchable. An editing workspace adds text, images, shapes, annotations and signatures and can fill existing form fields.
+Drop a PDF into OffPDF to merge, split, reorder, crop or compress it without sending it to a website. Every job writes a new file and leaves the original untouched.
 
-Every operation writes a new file and leaves the original alone, and the app has no accounts or telemetry. The macOS download is a signed Apple silicon build for macOS 11 or later that bundles qpdf, Poppler and Tesseract; LibreOffice is needed only for the Office and PDF/A conversions. Intel Macs currently have to build from source.
+- Convert Office files and HTML to PDF, or export a PDF as images, text or Office documents.
+- Make scans searchable with OCR.
+- Add or remove password protection, repair damaged files and edit metadata.
+- Stamp, sign, watermark, number pages, compare two PDFs or lay them out as booklets.
+
+The editing canvas lets you change existing paragraphs, move and resize photos, fill form fields and add notes or highlights. It refuses edits it cannot verify, including text in scanned, signed or encrypted PDFs. XFA forms are unsupported, and covering text with an image does not redact it.
+
+If you are leaving Adobe Acrobat, note that OffPDF has no account and no cloud component. The developer says nothing is tracked. Recent job details, output paths and preferences are kept on your Mac, and you can clear temporary files from Settings.
+
+The Mac download is signed, notarized and built for Apple silicon on macOS 11 or later. It includes qpdf, Poppler and Tesseract. Install LibreOffice separately if you want the Office or PDF/A conversions. Intel Macs have no published package and need a build from source. The desktop app is free and MIT licensed; the separate iPhone app is proprietary.

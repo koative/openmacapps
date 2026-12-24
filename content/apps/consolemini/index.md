@@ -26,11 +26,20 @@ sources:
 - https://raw.githubusercontent.com/momenbasel/ConsoleMini/main/README.md
 - https://github.com/momenbasel/ConsoleMini/releases/tag/v0.1.3
 - https://www.moamenbasel.com/ConsoleMini/
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "ConsoleMini library with a sidebar of game systems and hardware cards for PlayStation consoles."
+    source: "https://github.com/momenbasel/ConsoleMini/blob/f91a9b85cdeab3f34387b98e515ded060351b254/screenshots/01-library.png"
+    credit: "ConsoleMini contributors"
 assets:
 - path: ./assets/icon.png
   source: https://raw.githubusercontent.com/momenbasel/ConsoleMini/main/build/icon.icns
   credit: ConsoleMini contributors
   license: MIT-licensed repository asset; no separate icon terms stated
+- path: ./assets/screenshot.webp
+  source: "https://github.com/momenbasel/ConsoleMini/blob/f91a9b85cdeab3f34387b98e515ded060351b254/screenshots/01-library.png"
+  credit: "ConsoleMini contributors"
+  license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 ConsoleMini puts a full-screen game library on a Mac hooked up to a TV. You pick a system with a controller, choose a game, and ConsoleMini starts it in the matching emulator. The emulators do the actual playing, and they handle in-game controller input themselves.

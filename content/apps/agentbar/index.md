@@ -23,11 +23,20 @@ sources:
   - "https://github.com/michalstrnadel/AgentBar"
   - "https://github.com/michalstrnadel/AgentBar/blob/main/LICENSE"
   - "https://github.com/michalstrnadel/AgentBar/releases"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "AgentBar panel listing three coding agent sessions, one of them waiting for approval to run a command."
+    source: "https://github.com/michalstrnadel/AgentBar/blob/6d9299914836c484496c876e9671e578651ff434/docs/assets/conductor.png"
+    credit: "AgentBar contributors"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/michalstrnadel/AgentBar/main/Resources/AppIcon.icns"
     credit: "Michal Strnadel"
     license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/michalstrnadel/AgentBar/blob/6d9299914836c484496c876e9671e578651ff434/docs/assets/conductor.png"
+    credit: "AgentBar contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 AgentBar collects permission requests from coding agents such as Claude Code, Codex, Copilot and Gemini CLI into one queue. You can allow or deny a command from the menu bar or from the notch, or deny it with a note that the agent reads. It records what you decided, counted per repository, and shows session status and quota meters. Rules are the only thing it answers on its own, and only rules you typed yourself. It is for developers who run several agent sessions at once.

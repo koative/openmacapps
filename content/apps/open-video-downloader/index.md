@@ -32,11 +32,20 @@ sources:
   - https://jely2002.github.io/youtube-dl-gui/
   - https://github.com/jely2002/youtube-dl-gui/releases/tag/app-v3.2.1
   - https://www.4kdownload.com/products/videodownloader-42
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Open Video Downloader with two videos queued, each showing format, resolution, duration and size above a Download button."
+    source: "https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/docs/img/screenshot.png"
+    credit: "Open Video Downloader contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/jely2002/youtube-dl-gui/main/src-tauri/icons/icon.icns
     credit: "Jelle Glebbeek and Open Video Downloader contributors"
     license: "AGPL-3.0 repository asset; name and logo retained by the project"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/jely2002/youtube-dl-gui/blob/c402ee39c0eabab68934c48f8b787ff37a1577b0/docs/img/screenshot.png"
+    credit: "Open Video Downloader contributors"
+    license: "AGPL-3.0 (repository license); upstream project screenshot, trademarks retained"
 ---
 
 Open Video Downloader, still named youtube-dl-gui on GitHub, puts a window in front of yt-dlp. Add a video or playlist link, choose the resolution, frame rate and a format such as MP4 or MKV, and queue it. Progress and errors for each download appear in the app.

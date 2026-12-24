@@ -20,11 +20,20 @@ added: '2026-10-17'
 verified: "2026-11-08"
 sources: ["https://github.com/AerialScreensaver/Aerial", "https://github.com/AerialScreensaver/Aerial/blob/main/LICENSE", "https://github.com/AerialScreensaver/Aerial/releases", "https://raw.githubusercontent.com/AerialScreensaver/Aerial/main/README.md", "https://aerialscreensaver.github.io", "https://aerialscreensaver.github.io/download/", "https://github.com/AerialScreensaver/Aerial/releases/tag/v4.1.10"]
 icon: ./assets/icon.png
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Aerial playing a sunset lake video with weather, clock and now playing overlays on top."
+    source: "https://github.com/AerialScreensaver/Aerial/blob/fbc199a9f4c72806c4427b21b60210f576283803/screenshot.webp"
+    credit: "Aerial contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/AerialScreensaver/Aerial/main/Aerial/Resources/Assets.xcassets/AppIcon.appiconset/icon-color-1-1024x1024-transparent.png"
     credit: "Guillaume Louel, John Coates, and Aerial contributors"
     license: "MIT; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/AerialScreensaver/Aerial/blob/fbc199a9f4c72806c4427b21b60210f576283803/screenshot.webp"
+    credit: "Aerial contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Aerial plays Apple's aerial footage, the city, desert and space station shots made for Apple TV, as your Mac's screen saver and, if you want, as a moving desktop wallpaper. You drag Aerial.app into Applications and open it. A setup assistant asks whether you want a screen saver only, a still wallpaper or a live one, which overlay style to use, and whether the app lives in the menu bar or the Dock.

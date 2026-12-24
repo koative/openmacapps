@@ -24,6 +24,16 @@ sources:
   - "https://github.com/Tiwari1999/Agent-Island/blob/main/LICENSE"
   - "https://github.com/Tiwari1999/Agent-Island/releases"
   - "https://agentisland.in"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Agent Island panel listing three coding agent sessions with their status, context use and remaining quota."
+    source: "https://github.com/Tiwari1999/Agent-Island/blob/9c011ce981695fd900ce91604495fa184af41e81/docs/screenshots/01-agents-running.png"
+    credit: "Agent Island contributors"
+assets:
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/Tiwari1999/Agent-Island/blob/9c011ce981695fd900ce91604495fa184af41e81/docs/screenshots/01-agents-running.png"
+    credit: "Agent Island contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Agent Island turns the MacBook notch into a panel that lists the coding agents you run: Claude Code, Codex, Cursor, Gemini CLI and OpenCode. Each row shows status, current task, context pressure and the remaining limit windows. You can allow or deny permission prompts and answer agent questions from the notch, and clicking a row jumps to that agent's exact terminal tab in Warp, iTerm2, Terminal.app, kitty, WezTerm and others. It is for developers who run several agents at once. The README says it reads only what the agents already write to your disk, with no server, telemetry or API key.

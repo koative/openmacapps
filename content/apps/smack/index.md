@@ -31,11 +31,20 @@ sources:
   - "https://github.com/alvagante/smack/blob/v1.3.0/.github/workflows/release.yml"
   - "https://github.com/alvagante/smack/blob/v1.3.0/Sources/Smack/IPLookup.swift"
   - "https://github.com/alvagante/homebrew-tap/blob/main/Casks/smack.rb"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Smack summary window with CPU, GPU, memory, network and disk activity graphs for a Mac mini."
+    source: "https://github.com/alvagante/smack/blob/fd58ecae7c9e1bce2434820bf0f00ab8bb29374b/docs/Smack.png"
+    credit: "Smack contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/alvagante/smack/releases/download/v1.3.0/Smack-v1.3.0-macOS-arm64.zip
     credit: Smack contributors
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/alvagante/smack/blob/fd58ecae7c9e1bce2434820bf0f00ab8bb29374b/docs/Smack.png"
+    credit: "Smack contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

@@ -18,8 +18,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/milanvarady/Applite", "https://github.com/milanvarady/Applite/blob/main/LICENSE.txt", "https://raw.githubusercontent.com/milanvarady/Applite/main/README.md", "https://applite.app", "https://github.com/milanvarady/Applite/releases", "https://github.com/milanvarady/Applite/releases/tag/v1.4.2"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/milanvarady/Applite/main/Applite/AppIcon.icon/Assets/apple-touch-icon-hollow.svg", "credit": "Milán Várady and Applite contributors", "license": "MIT; upstream project asset, trademarks retained; rendered from the upstream SVG"}]
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Applite Discover page listing web browsers and AI apps with Open and Install buttons beside a category sidebar."
+    source: "https://github.com/milanvarady/Applite/blob/cf9712ae57a23628f4946389192959eb7079c6be/docs/screenshots/discover-dark.png"
+    credit: "Applite contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/milanvarady/Applite/main/Applite/AppIcon.icon/Assets/apple-touch-icon-hollow.svg", "credit": "Milán Várady and Applite contributors", "license": "MIT; upstream project asset, trademarks retained; rendered from the upstream SVG"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/milanvarady/Applite/blob/cf9712ae57a23628f4946389192959eb7079c6be/docs/screenshots/discover-dark.png", "credit": "Applite contributors", "license": "MIT (repository license); upstream README screenshot, trademarks retained"}]
 ---
 
 Applite works like an app store for Mac software that is not in the Mac App Store. You browse by category or search the whole Homebrew Cask catalog, click Install, and the app lands in place without a disk image to drag. One Update All button updates everything it manages.

@@ -30,11 +30,20 @@ sources:
   - https://github.com/open-pencil/open-pencil/blob/master/LICENSE
   - https://github.com/open-pencil/open-pencil/releases
   - https://openpencil.dev/overview/privacy
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "OpenPencil editing mobile app screens on a canvas, with the layers list on the left and design properties on the right."
+    source: "https://github.com/open-pencil/open-pencil/blob/adb01fe78c116e9e8b61d425e38c6bd8942c66ad/packages/docs/public/screenshot.png"
+    credit: "OpenPencil contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/open-pencil/open-pencil/releases/download/v0.16.0/OpenPencil_0.16.0_aarch64.dmg
     credit: "Danila Poyarkov and OpenPencil contributors"
     license: "MIT; app icon from the official release bundle, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/open-pencil/open-pencil/blob/adb01fe78c116e9e8b61d425e38c6bd8942c66ad/packages/docs/public/screenshot.png"
+    credit: "OpenPencil contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 OpenPencil is a design editor for interface work. It reads and writes Figma `.fig` files as well as Pencil `.pen` documents, and supports components and variants, flex and grid auto layout, and export to images, SVG, PDF and code such as JSX with Tailwind. Live collaboration works peer to peer over WebRTC without an account, and teams can optionally keep documents on a self-hosted OpenPencil Cloud server.

@@ -19,7 +19,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/coteditor/CotEditor", "https://github.com/coteditor/CotEditor/blob/main/LICENSE", "https://raw.githubusercontent.com/coteditor/CotEditor/main/README.md", "https://coteditor.com", "https://coteditor.com/archives", "https://github.com/coteditor/CotEditor/releases", "https://github.com/coteditor/CotEditor/releases/tag/7.1.3", "https://apps.apple.com/app/coteditor/id1024640650", "https://notepad-plus-plus.org/"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://coteditor.com/img/appicon/512@2x.png", "credit": "CotEditor Project", "license": "CC BY-NC-ND 4.0 (CotEditor image resources; unmodified, resized only); used only to identify the app in a non-commercial directory"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "CotEditor editing an SVG file with syntax highlighting and the Find and Replace window open."
+    source: "https://github.com/coteditor/CotEditor/blob/7c1a05f5c2a5b49af8413fda41501697d1cc7720/screenshot%402x.png"
+    credit: "CotEditor contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://coteditor.com/img/appicon/512@2x.png", "credit": "CotEditor Project", "license": "CC BY-NC-ND 4.0 (CotEditor image resources; unmodified, resized only); used only to identify the app in a non-commercial directory"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/coteditor/CotEditor/blob/7c1a05f5c2a5b49af8413fda41501697d1cc7720/screenshot%402x.png", "credit": "CotEditor contributors", "license": "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"}]
 ---
 
 CotEditor opens any plain-text file, from a quick note to a config file or a Python script, in an ordinary Mac document window. It starts fast enough for a one-line fix.
