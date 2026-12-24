@@ -1,4 +1,5 @@
 import {
+  ago,
   brewCommand,
   commandParts,
   esc,
@@ -8,6 +9,7 @@ import {
   type App,
   type Catalog,
 } from './catalog';
+import { kitNews, markUpdated } from './releases';
 import { appRow } from './rows';
 import { say, syncKit } from './site';
 import { getKit, parseKit, setKit } from './store';
@@ -43,7 +45,26 @@ function render() {
     apps.map((app) => appRow(app)).join('') ||
     '<p class="muted" style="padding:0 12px">Nothing here yet. Press + on any app to add it.</p>';
   output(apps);
+  news(!!visiting.length);
   syncKit();
+}
+
+function news(visiting: boolean) {
+  const updates = visiting
+    ? []
+    : kitNews().flatMap(({ slug, from }) => {
+        const app = catalog.bySlug.get(slug);
+        return app?.release ? [{ app, from, release: app.release }] : [];
+      });
+  $('#releases').hidden = !updates.length;
+  $('#releases-title').textContent =
+    `${updates.length} ${updates.length === 1 ? 'app has' : 'apps have'} a new release`;
+  $('#releases-list').innerHTML = updates
+    .map(
+      ({ app, from, release: [tag, date] }) =>
+        `<li><a href="${esc(`${app.repository}/releases/tag/${encodeURIComponent(tag)}`)}">${iconHtml(app, 34)}<span><b>${esc(app.name)}</b><small>${esc(from)} to ${esc(tag)}, ${ago(date)}</small></span></a></li>`,
+    )
+    .join('');
 }
 
 function output(apps: App[]) {
@@ -122,6 +143,11 @@ $('#own').addEventListener('click', (event) => {
   history.pushState(null, '', location.pathname);
   render();
 });
+$('#releases-done').addEventListener('click', async () => {
+  await markUpdated();
+  $('#kit-title').focus();
+  say('Marked as updated');
+});
 $('#brewfile').addEventListener('click', () => {
   const link = document.createElement('a');
   link.href = URL.createObjectURL(new Blob([brewfile], { type: 'text/plain' }));
@@ -135,6 +161,7 @@ addEventListener('hashchange', () => {
 });
 addEventListener('popstate', render);
 document.addEventListener('kit', render);
+document.addEventListener('releases', render);
 
 loadCatalog().then(
   (loaded) => {

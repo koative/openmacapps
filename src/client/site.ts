@@ -1,5 +1,6 @@
 // Loaded up front: an iPhone shows the keyboard only for a field focused during the tap itself.
 import { openPalette } from './palette';
+import { checkReleases, kitNews } from './releases';
 import {
   detectMac,
   fits,
@@ -25,6 +26,7 @@ export function say(message: string) {
 /* Kit buttons and the count in the header. */
 export function syncKit() {
   const kit = getKit();
+  const news = kitNews().length;
   for (const button of document.querySelectorAll<HTMLElement>('[data-kit]')) {
     const kept = kit.includes(button.dataset.kit!);
     button.setAttribute('aria-pressed', String(kept));
@@ -36,10 +38,22 @@ export function syncKit() {
   )) {
     count.textContent = String(kit.length);
     count.hidden = !kit.length;
+    count.toggleAttribute('data-news', !!news);
+    count.title = news
+      ? `${news} new ${news === 1 ? 'release' : 'releases'} in your kit`
+      : '';
   }
 }
-document.addEventListener('kit', syncKit);
+document.addEventListener('releases', syncKit);
+document.addEventListener('kit', () => {
+  syncKit();
+  checkReleases().catch(() => {});
+});
 syncKit();
+// After the page itself: the catalog is a large file, and most visits need it for nothing else.
+addEventListener('load', () =>
+  setTimeout(() => checkReleases().catch(() => {}), 1500),
+);
 
 /* Requirements checked against the visitor's Mac, wherever a page states them. */
 const archBits: Record<string, number> = {

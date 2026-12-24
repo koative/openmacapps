@@ -22,7 +22,9 @@ const appsOf = (slugs: readonly string[]): CatalogApp[] =>
 >
   <div class="wrap">
     <header class="page-head">
-      <h1 id="kit-title">Your kit</h1>
+      <h1 id="kit-title" tabindex="-1">
+        Your kit
+      </h1>
       <p id="kit-lede">
         Collect apps as you browse, then install them together or send the whole
         setup to someone as a link.
@@ -46,6 +48,28 @@ const appsOf = (slugs: readonly string[]): CatalogApp[] =>
     </header>
 
     <div class="kit-out" id="out" hidden>
+      <section
+        class="panel"
+        id="releases"
+        aria-labelledby="releases-title"
+        hidden
+      >
+        <h2 id="releases-title" style="margin:0"></h2>
+        <ul class="links" id="releases-list"></ul>
+        <div class="band-actions">
+          <button
+            class="button button-quiet button-small"
+            type="button"
+            id="releases-done"
+          >
+            <Check size={16} /> Mark as updated
+          </button>
+          <span class="muted" style="font-size:14.5px">
+            Counted from when you added or last marked them. We can’t see which
+            version you have.
+          </span>
+        </div>
+      </section>
       <section class="panel" id="brew" aria-labelledby="brew-title">
         <h2 id="brew-title" style="margin:0"></h2>
         <div class="command">
