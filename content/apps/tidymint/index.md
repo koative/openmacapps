@@ -33,11 +33,20 @@ sources:
   - "https://github.com/HaiTrung-Workspace/tidymint/blob/main/PRIVACY.md"
   - "https://github.com/HaiTrung-Workspace/homebrew-tidymint/blob/main/Casks/tidymint.rb"
   - "https://github.com/koative/openmacapps/issues/85"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Tidymint reporting 18 GB safe to clean, with cards for caches, log files, developer junk and old downloads."
+    source: "https://github.com/HaiTrung-Workspace/tidymint/blob/4b6c9e2f72397fd5406b4f1dbfcea1778eb87761/docs/smart.jpg"
+    credit: "Tidymint contributors"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/HaiTrung-Workspace/tidymint/main/Resources/AppIcon.png"
     credit: "Tidymint contributors"
     license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/HaiTrung-Workspace/tidymint/blob/4b6c9e2f72397fd5406b4f1dbfcea1778eb87761/docs/smart.jpg"
+    credit: "Tidymint contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Tidymint is a free Mac cleaner in the spirit of CleanMyMac. It scans for caches, logs, old installers, large files, duplicates and the leftovers of removed apps, explains what each group is, and marks it as safe, to review or locked, so risky items are never selected for you. Every clean moves files to the Trash, and the Trash page can put the last run back. Before removing duplicates it can check the project folders you name for scripts that still reference a file.

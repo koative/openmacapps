@@ -24,11 +24,20 @@ sources:
   - "https://github.com/MidZai/aman_check/blob/main/LICENSE"
   - "https://github.com/MidZai/aman_check/releases"
   - "https://midzai.github.io/aman_check/"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Aman Check report for a MacBook Pro showing hardware details, battery and SSD health and lock status."
+    source: "https://github.com/MidZai/aman_check/blob/db18023fbb9319f1c2e05cb345d108a976d873c8/docs/screenshots/app.png"
+    credit: "Aman Check contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/MidZai/aman_check/releases/download/v1.1.3/Aman-Check-1.1.3.dmg
     credit: Aman Check contributors
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/MidZai/aman_check/blob/db18023fbb9319f1c2e05cb345d108a976d873c8/docs/screenshots/app.png"
+    credit: "Aman Check contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

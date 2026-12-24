@@ -26,11 +26,20 @@ sources:
   - https://ralph.github.io/Spotifly/
   - https://raw.githubusercontent.com/ralph/Spotifly/main/README.md
   - https://github.com/ralph/Spotifly/releases/tag/v1.4.0
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Spotifly start page showing recently played albums, top tracks, top artists and a floating playback bar."
+    source: "https://github.com/ralph/Spotifly/blob/914fecfc8fd3b076b37e02f6fe9de86d7cd53bde/images/screenshots/home-light.webp"
+    credit: "Spotifly contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/ralph/Spotifly/releases/download/v1.4.0/Spotifly-1.4.0.zip
     credit: Spotifly contributors
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/ralph/Spotifly/blob/914fecfc8fd3b076b37e02f6fe9de86d7cd53bde/images/screenshots/home-light.webp"
+    credit: "Spotifly contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

@@ -23,11 +23,20 @@ sources:
   - "https://github.com/MidZai/aman_disk"
   - "https://github.com/MidZai/aman_disk/blob/main/LICENSE"
   - "https://github.com/MidZai/aman_disk/releases"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Aman Disk showing a healthy internal SSD with its temperature, data written, temperature history and SMART attributes."
+    source: "https://github.com/MidZai/aman_disk/blob/35af98480e1e3c85dce419fd36c307e4c01751e9/docs/screenshots/health.png"
+    credit: "Aman Disk contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/MidZai/aman_disk/releases/download/v1.0.2/Aman-Disk-1.0.2.dmg
     credit: Aman Disk contributors
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/MidZai/aman_disk/blob/35af98480e1e3c85dce419fd36c307e4c01751e9/docs/screenshots/health.png"
+    credit: "Aman Disk contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

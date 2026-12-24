@@ -28,11 +28,20 @@ sources:
   - "https://github.com/sarthakguptadev/AppuBot/blob/main/LICENSE"
   - "https://github.com/sarthakguptadev/AppuBot/releases/tag/v2026.1203.2"
   - "https://appubot.com"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "AppuBot showing a team chat where several bots report progress on a Friday launch, with the bot list in the sidebar."
+    source: "https://github.com/sarthakguptadev/AppuBot/blob/7b9038b81671227d3a05e0d224d21ea70fcb4a3c/assets/readme/app-dark.webp"
+    credit: "AppuBot contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/sarthakguptadev/AppuBot/blob/main/apps/desktop/resources/icon.png
     credit: AppuBot contributors
     license: Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/sarthakguptadev/AppuBot/blob/7b9038b81671227d3a05e0d224d21ea70fcb4a3c/assets/readme/app-dark.webp"
+    credit: "AppuBot contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

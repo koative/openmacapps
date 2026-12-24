@@ -26,11 +26,20 @@ sources:
   - "https://github.com/ericwang915/agent-hive/blob/main/LICENSE"
   - "https://github.com/ericwang915/agent-hive/releases/latest"
   - "https://github.com/ericwang915/homebrew-tap"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Agent Hive showing agent squads as honeycomb cells, with a sidebar of chats and a detail card for the selected agent."
+    source: "https://github.com/ericwang915/agent-hive/blob/aa05098b0e3c8669b4db3d7cc0ff454a8fed38dc/docs/honeycomb.png"
+    credit: "Agent Hive contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/ericwang915/agent-hive/blob/main/icon.png
     credit: Agent Hive contributors
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/ericwang915/agent-hive/blob/aa05098b0e3c8669b4db3d7cc0ff454a8fed38dc/docs/honeycomb.png"
+    credit: "Agent Hive contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

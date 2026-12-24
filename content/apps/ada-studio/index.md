@@ -12,16 +12,23 @@ website: "https://adaengine.org"
 license: "MIT"
 licenseUrl: "https://github.com/AdaEngine/Ada/blob/main/LICENSE"
 download: "https://github.com/AdaEngine/Ada/releases/latest"
+macos: "15"
+arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/AdaEngine/Ada"
   - "https://github.com/AdaEngine/Ada/blob/main/LICENSE"
   - "https://github.com/AdaEngine/Ada/releases/tag/editor-v1.0.0-20261013"
   - "https://adaengine.org"
+  - "https://github.com/AdaEngine/Ada/releases/tag/v1.1.0"
+  - "https://github.com/AdaEngine/Ada/blob/main/Sources/AdaEngine/AdaEngine.docc/Articles/Studio/StudioGuide.md"
+  - "https://github.com/AdaEngine/Ada/blob/main/Sources/AdaEngine/AdaEngine.docc/Articles/Studio/StudioCLI.md"
+  - "https://github.com/AdaEngine/Ada/blob/main/Sources/AdaEngine/AdaEngine.docc/Articles/Studio/StudioCloudAI.md"
+  - "https://github.com/AdaEngine/Ada/blob/v1.1.0/Editor/project.yml"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/AdaEngine/Ada/releases/download/editor-v1.0.0-20261013/AdaEngine-1.0.0-20261013-macOS.zip
@@ -30,6 +37,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Ada Studio is the companion editor for AdaEngine, an open-source game engine written in Swift for 2D and 3D games and user interfaces. It creates projects, edits code and scenes, and runs games from a desktop or mobile workspace. The engine is a Swift package for developers; the macOS download in the editor release is the Studio app.
+Ada Studio is where you put together a game for AdaEngine, the Swift engine for 2D and 3D titles. You create or open a project, arrange scenes in a viewport with a hierarchy and Inspector, write code and run the game. Scripted projects use AdaScript, the engine's own language, while projects with native Swift code also use Swift Package Manager.
 
-The README does not state a macOS version or describe how the release build is signed or notarized, so this entry does not claim either. Building the editor from source needs Xcode and XcodeGen, and the README also describes a Python helper that installs a Release build.
+The 1.1.0 release added more authoring tools:
+
+- 3D level building with CSG solids and cuts, terrain sculpting and decals.
+- A Shader Graph for materials and an editor for 2D particle effects.
+- Skeletal animation on a timeline and animation graph, with full-body IK.
+
+An AI agent can work on the project. Ada Cloud Pro is an optional subscription that includes monthly AI credits, and prompts sent to it go through Ada's servers. Projects with older custom Metal or GLSL shaders have to move them to WESL.
+
+The current Mac download is for Apple silicon only and needs macOS 15 or later. Its release labels the archive as notarized. Exporting games and building Swift code rely on tools installed separately, such as Xcode and Python 3. The bundled `adastudio` command can validate, test and package projects from Terminal.

@@ -25,11 +25,20 @@ sources:
   - "https://github.com/Zer0codestuff/OpenNaga"
   - "https://github.com/Zer0codestuff/OpenNaga/blob/main/LICENSE"
   - "https://github.com/Zer0codestuff/OpenNaga/releases"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "OpenNaga assigning a keyboard shortcut to a mouse side button, with a picture of the mouse and a list of all twelve buttons."
+    source: "https://github.com/Zer0codestuff/OpenNaga/blob/10d1a953ca49832fbeda74b55a9c78266c0959d6/Documentation/screenshot-light.png"
+    credit: "OpenNaga contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/Zer0codestuff/OpenNaga/releases/download/v2.8.0/OpenNaga-v2.8.0.dmg
     credit: OpenNaga contributors
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/Zer0codestuff/OpenNaga/blob/10d1a953ca49832fbeda74b55a9c78266c0959d6/Documentation/screenshot-light.png"
+    credit: "OpenNaga contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

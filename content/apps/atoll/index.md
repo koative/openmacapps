@@ -32,12 +32,20 @@ sources:
   - https://github.com/Ebullioscopic/Atoll/releases/tag/v2.3.3
   - https://lo.cafe/notchnook
 icon: ./assets/icon.png
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Atoll expanded notch panel with a countdown timer set to ten minutes and presets for focus, break and deep work."
+    source: "https://github.com/Ebullioscopic/Atoll/blob/fa4d6d909eb4eb963499224f335ea1d83c829c4e/.github/assets/readme/timer.png"
+    credit: "Atoll contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/Ebullioscopic/Atoll/dev/DynamicIsland/Assets.xcassets/AppIcon.appiconset/Atoll_1024%20(2).png
     credit: Atoll contributors
     license: GPL-3.0; upstream project asset, trademarks retained
-screenshots: []
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/Ebullioscopic/Atoll/blob/fa4d6d909eb4eb963499224f335ea1d83c829c4e/.github/assets/readme/timer.png"
+    credit: "Atoll contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Atoll turns the space around a MacBook's notch into a panel that stays small until you hover near it, then expands; click in and tabs lead to media, stats, timers, clipboard history and more. With hover-to-open turned off, a two-finger swipe down opens it and a swipe up closes it. Where NotchNook centres on media, a file tray and the calendar, Atoll adds a Stats tab for system load.

@@ -27,11 +27,20 @@ sources:
   - "https://github.com/Atoll92/agent-standup/blob/main/LICENSE"
   - "https://github.com/Atoll92/agent-standup/releases/tag/v1.54.0"
   - "https://agent-standup.com"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Agent Standup showing coding agents as cartoon characters on a video call, with an agent list and a replay timeline."
+    source: "https://github.com/Atoll92/agent-standup/blob/15689e2d26a852c1dd8924cf939063eee8b2ccd7/docs/media/hero.jpg"
+    credit: "Agent Standup contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/Atoll92/agent-standup/blob/main/desktop/icon.icns
     credit: Atoll92
     license: MIT; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/Atoll92/agent-standup/blob/15689e2d26a852c1dd8924cf939063eee8b2ccd7/docs/media/hero.jpg"
+    credit: "Agent Standup contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

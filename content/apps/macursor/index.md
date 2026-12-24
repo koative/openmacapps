@@ -26,11 +26,20 @@ sources:
   - "https://github.com/writronic/MaCursor/releases"
   - "https://raw.githubusercontent.com/writronic/MaCursor/main/README.md"
   - "https://github.com/writronic/MaCursor/releases/tag/v2.7.5"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "MaCursor overview window with the applied cursor theme and toggles for cursor control features and tools."
+    source: "https://github.com/writronic/MaCursor/blob/13ca32156212f6e683e8c347541513116f2cf108/docs/media/readme/screenshot.png"
+    credit: "MaCursor contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/writronic/MaCursor/main/MaCursor/Images.xcassets/AppIcon.appiconset/icon_256x256.png"
     credit: "Writronic"
     license: "GPL-3.0; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/writronic/MaCursor/blob/13ca32156212f6e683e8c347541513116f2cf108/docs/media/readme/screenshot.png"
+    credit: "MaCursor contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 MaCursor replaces the pointers macOS draws with artwork you make or with themes from its gallery of more than 80. Double-click a `.cursor` file to import it, apply it from the library, and the Restore button puts the stock arrow back.

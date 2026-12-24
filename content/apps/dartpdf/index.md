@@ -24,11 +24,20 @@ sources:
   - "https://github.com/koative/openmacapps/issues/121"
   - "https://dart-pdf.com"
   - "https://www.adobe.com/acrobat.html"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "DartPDF viewing a page of vector graphics with page thumbnails on the side and drawing tools at the bottom."
+    source: "https://github.com/ben-milanko/dart-pdf/blob/0753397357c8b101fcd109518a116bb663b782e8/doc/dart_pdf_editor_example.jpg"
+    credit: "DartPDF contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/ben-milanko/dart-pdf/blob/main/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
     credit: DartPDF contributors
     license: Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/ben-milanko/dart-pdf/blob/0753397357c8b101fcd109518a116bb663b782e8/doc/dart_pdf_editor_example.jpg"
+    credit: "DartPDF contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

@@ -30,11 +30,20 @@ sources:
   - "https://github.com/storytold/cadcraft/blob/main/ROADMAP.md"
   - "https://github.com/storytold/cadcraft/releases/tag/v0.21.0"
   - "https://getartcraft.com/apps/cadcraft"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "CADCraft editing an apartment floor plan, with drafting tools on the left and layer properties on the right."
+    source: "https://github.com/storytold/cadcraft/blob/aca7c15b442a4aa14cc85645340fefdd07db8722/docs/images/ui-apartment.png"
+    credit: "CADCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/cadcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.cadcraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/cadcraft/blob/aca7c15b442a4aa14cc85645340fefdd07db8722/docs/images/ui-apartment.png"
+    credit: "CADCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

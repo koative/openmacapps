@@ -20,12 +20,14 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Wooden-Robot/ActionHalo"
   - "https://github.com/Wooden-Robot/ActionHalo/blob/main/LICENSE"
   - "https://github.com/Wooden-Robot/ActionHalo/releases/latest"
+  - "https://www.popclip.app/guide/"
+  - "https://www.popclip.app/guide/actions"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/Wooden-Robot/ActionHalo/main/Sources/App/Resources/AppIcon.icns"
@@ -33,6 +35,16 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ActionHalo opens a circular menu over selected text. After you select text and release the mouse, the wheel appears: click a slice to run an action, or press again, drag to a slice and release. Built-in actions copy, cut, delete, search, translate, open links and reveal paths in Finder, and plugins can add URL, shell, AppleScript or key-combo actions. It suits people who select text often and want an action wheel instead of the context menu.
+Select some text, release the mouse, and ActionHalo draws a ring of actions around it. Click a slice, or press again, drag to one and let go. A hotkey can also open the ring, which you then steer with the arrow keys and Return.
 
-It needs macOS 12 or later and runs as a universal build for Apple silicon and Intel. The README says community builds are ad-hoc signed and not notarized, so macOS may block the first launch until you choose Open Anyway. It needs Accessibility permission to read text selections. Updates are signed with the project's own Ed25519 key rather than an Apple Developer ID.
+Built-in actions copy, cut, delete, search the web, translate, look words up in Dictionary, open links and reveal file paths in Finder. Plugins add more:
+
+- Bundled searches for Google, GitHub, Telegram and others
+- Your own URL, key-combo, AppleScript or shell actions, made in a visual editor
+- Shell and iTerm2 runners, which are disabled until you turn them on
+
+You can set how many slices a page holds, change the ring's opacity, pick a heavier GTA-style look and list apps where it should stay away. Web searches send the selected text to the site you choose.
+
+PopClip shows its actions as a bar over the selection, while ActionHalo arranges them in a circle built around the press-and-drag motion.
+
+It runs on macOS 12 or later, on Apple silicon and Intel. Grant Accessibility access so it can read selections. In apps that hide selected text from Accessibility, it sends Command-C and then restores your clipboard. Community builds are not notarized, so you may need Open Anyway in Privacy & Security, and permissions can need granting again after an update.

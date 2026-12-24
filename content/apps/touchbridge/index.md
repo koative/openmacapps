@@ -1,6 +1,6 @@
 ---
 name: "TouchBridge"
-summary: "Approve sudo prompts on your Mac with your iPhone; a PAM module checks the phone's signature before allowing it."
+summary: "Lets your iPhone approve sudo prompts on your Mac, after a PAM module verifies the phone's signature."
 category: "Privacy & security"
 tags:
   - security
@@ -17,12 +17,17 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/HMAKT99/UnTouchID"
   - "https://github.com/HMAKT99/UnTouchID/blob/main/LICENSE"
   - "https://github.com/HMAKT99/UnTouchID/releases"
   - "https://hmakt99.github.io/UnTouchID/"
+  - "https://github.com/HMAKT99/UnTouchID/blob/main/docs/setup.md"
+  - "https://github.com/HMAKT99/UnTouchID/blob/main/docs/limitations.md"
+  - "https://github.com/HMAKT99/UnTouchID/blob/main/SECURITY.md"
+  - "https://github.com/HMAKT99/UnTouchID/blob/main/homebrew/touchbridge.rb"
+  - "https://github.com/HMAKT99/UnTouchID/blob/main/installer/build-release.sh"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/HMAKT99/UnTouchID/blob/main/assets/icon.png
@@ -31,6 +36,12 @@ assets:
 icon: ./assets/icon.png
 ---
 
-TouchBridge lets an iPhone approve authentication for sudo on your Mac. A menu bar app and a background daemon handle pairing and transport, while a PAM module on the Mac checks the phone's signature over each request. You pair by scanning a QR code with the iPhone app. Version 2 is a breaking security release: upgrading from 1.x means rebuilding the iPhone app, re-pairing and enrolling again.
+Run a sudo command on the Mac and TouchBridge sends the request to your iPhone, where Face ID or Touch ID approves it. A PAM module on the Mac checks the phone's signature over each request. Unknown, failed or timed-out answers fall back to your password.
 
-The release has a DMG and a PKG installer. The menu bar app is an arm64-only binary and requires macOS 13 or later. It is not notarized and Gatekeeper rejects it, so the first launch must be allowed in System Settings. Setup needs administrator rights, and the iPhone companion has to be built from source in Xcode with your own signing team. The release notes say unlock at the lock screen is not supported on macOS 27.
+Setup takes some work. You install the Mac tools, build the iPhone app in Xcode with your own signing team, pair by scanning a QR code, compare key fingerprints and enroll the phone as an administrator. Homebrew installs from the project's own tap and does not include the iPhone app. After each Homebrew upgrade, you have to reactivate the sudo hook.
+
+Know the limits before installing. Unlocking at the lock screen does not work on macOS 27. FileVault preboot, Apple Pay and hardware-bound Keychain items are out of scope. Each phone pairs with one Mac at a time, and Android, Watch and browser modes cannot approve sudo.
+
+Version 2 fixed a flaw in 1.x that let processes running as your user get sudo without the phone. Upgrading means rebuilding the iPhone app and pairing again. Keep a separate password or administrator recovery route, because a broken PAM setup can lock you out of sudo.
+
+The Mac needs macOS 13 or later. The download is not notarized, so Gatekeeper may block the first launch until you allow it.

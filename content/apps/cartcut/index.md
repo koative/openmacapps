@@ -31,11 +31,20 @@ sources:
   - "https://raw.githubusercontent.com/cartesiancs/cartcut/main/README.md"
   - "https://github.com/cartesiancs/cartcut/releases/tag/v0.6.1"
   - "https://www.apple.com/final-cut-pro/"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "CartCut editing a video, with the effects panel, a preview reading Motion, clip properties and a multitrack timeline."
+    source: "https://github.com/cartesiancs/cartcut/blob/d1aea264d0b13a92f5c821abe314604116710805/.github/screenshotv5.webp"
+    credit: "CartCut contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/cartesiancs/cartcut/main/assets/icons/mac/icon.icns"
     credit: "cartesiancs"
     license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/cartesiancs/cartcut/blob/d1aea264d0b13a92f5c821abe314604116710805/.github/screenshotv5.webp"
+    credit: "CartCut contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 ---
 
 CartCut edits video on layers instead of tracks, which makes it easier to stack several effects on one asset, and a project can hold as many layers as you need. You cut footage, animate position, scale, opacity and rotation with keyframes, mix audio, and render the result with FFmpeg.

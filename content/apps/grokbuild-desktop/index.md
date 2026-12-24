@@ -1,6 +1,6 @@
 ---
 name: "GrokBuild Desktop"
-summary: "Native macOS window for the grok agent CLI, with project workspaces, resumable sessions and custom model settings."
+summary: "Wraps the grok agent CLI in a Mac window with project workspaces, resumable sessions and custom model settings."
 category: "Developer tools"
 tags:
   - coding-agents
@@ -16,7 +16,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/rimusz/grok-build-desktop"
@@ -30,6 +30,13 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-GrokBuild Desktop is a SwiftUI window for the grok command-line agent. It groups work into project folders, runs each project's agent sessions in tabs that can be resumed later, and shows tool calls, permission prompts and diffs inside the app. A settings page can also add OpenAI-compatible models to the grok configuration file without opening a project. The project is independent and is not affiliated with xAI.
+Add a project folder, start a session and GrokBuild Desktop runs the grok command-line agent for it, showing replies, tool calls, permission prompts and diffs in a window. The CLI still does the reasoning, so its skills, MCP servers, permissions and `AGENTS.md` files keep working.
 
-It needs macOS 26 or later and the grok CLI installed. Agent sessions need a signed-in CLI, so run `grok login` once in Terminal; the model settings work without it. Releases are notarized, so the first launch needs no workaround. Browser and computer-use features are off until you enable them, and computer use also needs the Accessibility permission. Tools the agent should find, such as `gh` or `uv`, must be on your login-shell PATH.
+- Parallel sessions sit in tabs, with a status for each in the sidebar and a notification when one finishes or needs input.
+- You can steer a running turn, queue follow-up prompts or rewind the chat to an earlier message.
+- Git branches and worktrees are managed from the project sidebar.
+- Saved agents and roles keep instructions for recurring jobs such as research or review.
+
+Settings can also add OpenAI-compatible models to `~/.grok/config.toml`, which the grok terminal interface then uses too. That part needs no project or login. Cursor models work through a local bridge that requires Node 22.13 or later and your Cursor API key. The key is stored in Application Support, not in the Keychain.
+
+You need macOS 26 or later and the grok CLI. Run `grok login` in Terminal before your first session. Tools such as `gh` or `uv` must be on your login shell's PATH. Browser and computer use stay off until you enable them in Settings. Releases are signed and notarized. The project is independent and Apache-2.0 licensed.

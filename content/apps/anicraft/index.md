@@ -29,11 +29,20 @@ sources:
   - "https://github.com/storytold/anicraft/releases/tag/v0.3.0"
   - "https://getartcraft.com/apps/anicraft"
   - "https://www.adobe.com/products/animate.html"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "AniCraft with an animation scene on the stage, a layered timeline below and a properties panel on the right."
+    source: "https://github.com/storytold/anicraft/blob/b7c4984d8405c4acc3a69d625372a918288a9334/docs/images/shot-1-stage.png"
+    credit: "AniCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/anicraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.anicraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/anicraft/blob/b7c4984d8405c4acc3a69d625372a918288a9334/docs/images/shot-1-stage.png"
+    credit: "AniCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

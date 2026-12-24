@@ -17,12 +17,15 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/zorth64/ClearMenuBar"
   - "https://github.com/zorth64/ClearMenuBar/blob/main/LICENSE"
   - "https://github.com/zorth64/ClearMenuBar/releases"
+  - "https://github.com/zorth64/ClearMenuBar/blob/main/ClearMenuBar/AppDelegate.swift"
+  - "https://github.com/zorth64/ClearMenuBar/blob/main/ClearMenuBar/PreferencesView.swift"
+  - "https://github.com/zorth64/ClearMenuBar/blob/main/ClearMenuBar/BackdropLayer/BackdropLayerView.swift"
 assets:
   - path: "./assets/icon.png"
     source: "https://github.com/zorth64/ClearMenuBar/releases/download/v1.2/ClearMenuBar-v1.2.dmg"
@@ -30,6 +33,16 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Clear Menu Bar makes the menu bar look transparent by adjusting the wallpaper that sits under it. It handles one JPG or PNG wallpaper. With Reduce Transparency turned on, it can also use several images from a folder, in light and dark mode. It suits people who want a clean desktop and use a static image as the wallpaper.
+Clear Menu Bar makes the menu bar look see-through by painting the matching strip of your wallpaper behind it. You keep a still image as the desktop picture, and the app lines up the part under the menu bar. It follows light and dark mode.
 
-It runs on Apple silicon and Intel. The README says it needs macOS 14 Sonoma or later, and the app bundle declares 13.0 as its minimum. The README also says Reduce Transparency must be enabled under Accessibility for the app to work as expected, that the wallpaper must be set to Fill Screen, and that dynamic, aerial and motion wallpapers are not supported. The DMG is not notarized, so the first launch has to be allowed in System Settings.
+How well it works depends on the Reduce Transparency setting under Accessibility:
+
+- With the setting on, it handles a single JPG or PNG wallpaper or a folder of several.
+- With the setting off, only a single image is supported, through an experimental option in the app's settings.
+- Dynamic, aerial and motion wallpapers do not work in either case.
+
+The experimental option changes your desktop. It makes a copy of the wallpaper with a black band across the menu bar area and sets that copy as the desktop picture. If anything looks wrong, the app's own advice is to switch the option off and turn Reduce Transparency back on.
+
+Set the wallpaper to Fill Screen, since that is the only placement the project supports. The overlay is built for the main display, so do not count on it for a second monitor. The app sits in the menu bar, where you open its settings.
+
+Version 1.2 requires macOS 14 Sonoma or later. The project says support for Ventura is planned for a future update.
