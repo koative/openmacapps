@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test';
+import { newReleases } from '../src/client/releases.ts';
 import { score, terms, type App, type Catalog } from '../src/client/catalog.ts';
 import { match, normalize, readList } from '../src/client/scan-match.ts';
 import { arrange, type Row } from '../src/client/wall-layout.ts';
@@ -119,4 +120,36 @@ test('text on every colour field keeps 5:1 contrast', () => {
         (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05),
       ).toBeGreaterThanOrEqual(4.9);
     }
+});
+
+test('a kit reports newer releases and starts quietly for a new app', () => {
+  const v1 = ['v1', '2026-12-01'] as const;
+  const v2 = ['v2', '2026-12-10'] as const;
+  const apps = [
+    { slug: 'updated', release: v2 },
+    { slug: 'same', release: v1 },
+    { slug: 'just-added', release: v2 },
+    { slug: 'pulled-back', release: v1 },
+    { slug: 'release-gone', release: null },
+    { slug: 'no-releases', release: null },
+  ];
+  const seen = {
+    updated: v1,
+    same: v1,
+    'pulled-back': v2,
+    'release-gone': v1,
+    'left-the-kit': v1,
+  };
+  const first = newReleases(apps, seen);
+  expect(first.fresh).toEqual(['updated']);
+  expect(first.seen).toEqual({
+    updated: v1,
+    same: v1,
+    'just-added': v2,
+    'pulled-back': v2,
+    'release-gone': v1,
+    'no-releases': null,
+  });
+  // The news stays until the visitor marks it.
+  expect(newReleases(apps, first.seen).fresh).toEqual(['updated']);
 });

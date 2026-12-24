@@ -30,7 +30,7 @@
 - **Official downloads only.** The Download button goes to the project's own release page or website. A Homebrew command is shown only when the cask installs from that same source. Nothing is mirrored or repackaged.
 - **Status you can see.** When a project stops (no release or meaningful commit for about two years, or its README says so), the app carries an Unmaintained label instead of disappearing.
 - **A swap list for your Mac.** [Scan](https://openmacapps.com/scan/) compares the names in your Applications folder with the catalog and shows an open replacement for each closed app. The list never leaves your browser.
-- **A whole setup in one command.** Collect apps in a [kit](https://openmacapps.com/kit/), then install them with one Homebrew command, a Brewfile or a link you can share.
+- **A whole setup in one command.** Collect apps in a [kit](https://openmacapps.com/kit/), then install them with one Homebrew command, a Brewfile or a link you can share. When you come back, the kit shows which of its apps have a new release.
 - **Apps side by side.** [Compare](https://openmacapps.com/compare/) puts up to four apps next to each other: license, macOS and chip, latest release, notarization and Homebrew.
 - **A checker for your own app.** [Add an app](https://openmacapps.com/submit/) reads a GitHub repository, says what a listing still needs and drafts the record.
 

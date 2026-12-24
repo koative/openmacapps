@@ -1,14 +1,14 @@
 import { macosRank } from '../lib/collections';
 
 /** localStorage that survives private windows and full disks by forgetting instead of throwing. */
-function readJson<T>(key: string, fallback: T): T {
+export function readJson<T>(key: string, fallback: T): T {
   try {
     return JSON.parse(localStorage.getItem(key) ?? '') ?? fallback;
   } catch {
     return fallback;
   }
 }
-function writeJson(key: string, value: unknown) {
+export function writeJson(key: string, value: unknown) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {

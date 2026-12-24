@@ -16,6 +16,7 @@ The browser side is plain TypeScript in `src/client/`, with no framework:
 - `wall.json` and `wall.webp` feed the wall on the home page: where each icon goes, and all icons on one sheet. `src/client/wall-layout.ts` places them by colour, stars or date added, and `scripts/brand.ts` reuses it for the social card.
 - `src/lib/tone.ts` reads one colour from each icon and turns it into a page colour whose text keeps at least 5:1 contrast.
 - `src/client/store.ts` keeps the visitor's kit and Mac in `localStorage`. Nothing a visitor enters is sent to us.
+- `src/client/releases.ts` tells a visitor which apps in their kit have a new release. The browser keeps the release each app had when it was added and compares it once a day with `apps.json`.
 - `src/client/repo-check.ts` holds the rules of Add an app: what counts as a Mac build, what is missing, and the drafted record. The visitor's browser asks the public GitHub API itself, so no token or server is involved and GitHub's hourly limit per address applies.
 - `src/lib/card.ts` draws the 1200 × 630 share image of every app and alternatives page (`card.jpg`). Its letters are outlines in `design/letters.json`, made from Mona Sans by `uv run design/outline.py`, because image libraries ignore a font that is not installed. Finished cards are kept in `node_modules/.cache/cards`.
 - `src/lib/licenses.ts` says in one sentence what a license asks. Combined and unusual licenses get no sentence.

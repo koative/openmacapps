@@ -437,6 +437,9 @@ textarea {
   line-height: 20px;
   text-align: center;
 }
+.count-badge[data-news] {
+  background: var(--good);
+}
 [data-theme-toggle] svg {
   display: none;
 }
@@ -2656,6 +2659,9 @@ dialog[open] {
     color: #111214;
     font-size: 11px;
     line-height: 17px;
+  }
+  .tabbar .count-badge[data-news] {
+    background: #5fd881;
   }
   .toast {
     bottom: calc(96px + env(safe-area-inset-bottom));
