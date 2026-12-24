@@ -1,6 +1,6 @@
 ---
 name: "Apple Notes Exporter"
-summary: "Bulk-export Apple Notes, including iCloud notes, to Markdown, HTML, PDF and other formats with folders intact."
+summary: "Exports Apple Notes libraries, including iCloud notes, to Markdown, HTML, PDF, and other formats with folders intact."
 category: "Productivity"
 tags:
   - notes
@@ -16,7 +16,7 @@ macos: "11"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/kzaremski/apple-notes-exporter
@@ -29,6 +29,10 @@ assets:
     license: "GPL-3.0 repository asset"
 ---
 
-Apple Notes has no way to export a whole library, so this app reads the Notes database directly and writes every note out while keeping the folder structure. Output formats include HTML, PDF, Markdown, LaTeX, DOCX, ODT, EPUB and Evernote's ENEX, and an export can be delivered as a folder tree, a ZIP or TAR archive, or one combined file.
+You can pull an entire Apple Notes library, including iCloud notes, out of the app with its folder tree intact. Export options cover Markdown, HTML, PDF, DOCX, ODT, RTF, LaTeX, EPUB, ENEX, Anytype, plain text, and structured formats like JSON, CSV, and Org. Vector PDF redraws Apple Pencil strokes as sharp vector paths. Output lands in a folder, a ZIP or TAR archive, or one combined file.
 
-Recent versions also offer incremental sync runs, a command-line tool, Shortcuts actions and an MCP server for AI assistants. The app needs Full Disk Access to read the Notes data, requires macOS 11 or later, and is published as a zip on GitHub.
+Incremental sync works only with a folder destination, because the sync manifest must persist between runs. Archives and single files hide that option in the app, and the CLI and MCP server reject it. Single-file output excludes PDF, Vector PDF, DOCX, ODT, EPUB, and Anytype. Vector PDF keeps only handwriting and drops typed text, inline images, and other attachments, though notes without handwriting export as regular PDFs. Recently Deleted and hidden folders stay excluded unless you enable them.
+
+Beyond the GUI, it ships the `notes-export` command-line tool, Shortcuts actions, and an MCP server. A progress tree tracks each note, letting you retry failures or filter to problems. The app remembers your format, options, reachable destination, and selection between launches. Upgrading from 2.1 requires a manual download once.
+
+The app needs Full Disk Access to read your notes. Sparkle update checks run at most once a day and only with your permission. No note data is sent during those checks, and you can turn them off under Apple Notes Exporter > Automatically Check for Updates.

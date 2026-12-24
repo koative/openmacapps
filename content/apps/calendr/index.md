@@ -16,7 +16,7 @@ freeDownload: true
 homebrew: "calendr"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/pakerwreah/Calendr
@@ -30,6 +30,13 @@ assets:
     license: 'MIT repository asset; project name and icon retained by the author'
 ---
 
-Calendr adds a calendar to the menu bar that opens to a month view with your upcoming events. New events can be typed as a single line, such as a title followed by "next Friday from 10 to 12", and the app fills in the date, time, duration and target calendar while you type; English and Czech phrasing are understood.
+Type a line like "Pickleball next Friday from 10 to 12 /sport" and Calendr fills in the date, time, duration, and calendar as you type. It highlights recognized text and removes it from the saved title.
 
-Less obvious features include extra time zones in the menu bar item, set through its date format, and a `calendr://` URL scheme for jumping to a date. Releases are published on GitHub as a zipped app, and the author also maintains a Homebrew tap.
+The parser supports English and Czech automatically and can be turned off in Settings. Other localizations can opt into English parsing. Calendr is an open-source, MIT-licensed alternative to Fantastical.
+
+- Enter dates and durations with phrases like `tomorrow`, `in 3 days`, `at 2pm`, `for 30 minutes`, or `all day`.
+- Type `/` plus part of a calendar name, such as `/sport`, to fuzzy-match it.
+- Show extra time zones in the menu bar using `HH:mm | HH:mm@GMT+2 'LT'`.
+- Jump to a date with `calendr://date/` links like `calendr://date/feb%2010%202025`.
+
+The URL scheme relies on `NSDataDetector`, so it handles `today`, `yesterday`, and `tomorrow`, but not `next week` or `last month`. Numeric dates follow your locale order, and the first word is always kept as the title.

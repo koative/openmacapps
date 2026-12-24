@@ -1,6 +1,6 @@
 ---
 name: "HiPixel"
-summary: "Upscale images on your Mac with Upscayl AI models, using drag and drop, batches, watched folders or Shortcuts."
+summary: "Upscales images on your Mac with Upscayl AI models, via drag and drop, batches, watched folders, or Shortcuts."
 category: "AI"
 tags:
   - image-upscaling
@@ -18,7 +18,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/okooo5km/HiPixel"
@@ -32,6 +32,13 @@ assets:
     license: "AGPL-3.0 repository asset; app name and icon retained by 5KM Software Tech Co., Ltd."
 ---
 
-HiPixel is a Mac front end for image super-resolution built on Upscayl's upscaling binary and models. Drop images onto it and they are processed automatically, either one by one or in batches, with several bundled models for photos, fast results or digital art, and support for loading custom models from a folder. A comparison view lets you zoom into the result before saving. Topaz Gigapixel offers cloud rendering next to local work, whereas HiPixel runs its models on the Mac.
+Drop one or more images into the HiPixel window and it upscales them automatically with Upscayl AI models. It handles single files or batches, and lets you save manually or automatically.
 
-It can also watch folders and upscale new images as they arrive, and exposes its options through a URL scheme and an Apple Shortcuts action. To keep the download small, the upscaling engine and models are fetched on first launch. The project lists macOS 13 or later and publishes disk images on GitHub releases and its website.
+Choose from Standard, Lite, High Fidelity, or Digital Art, or load custom ncnn `.bin` and `.param` model pairs from a local folder; custom models take precedence. You can pick a specific GPU and custom tile size. A comparison viewer provides 1x to 5x zoom, panning, and one-click reprocessing before export to PNG, JPG, WebP, or the original format.
+
+- Double processing runs two upscale passes, and optional Test-Time Augmentation slows work for higher quality.
+- Watched folders process new images automatically, and EXIF camera and orientation data stays intact.
+- A `hipixel://` URL scheme and the "Upscale Images" Shortcuts action expose settings to scripts.
+- Menu bar access includes optional Dock icon hiding, and optional Zipic integration (requiring Zipic installed) compresses finished images.
+
+HiPixel needs macOS 13 or later. On first launch, it downloads `upscayl-bin` and the AI models, checks their SHA-256 hashes, and stores them in `~/Library/Application Support/hipixel/`. It checks for updates at launch via Sparkle. Unlike Topaz Gigapixel, HiPixel is open source under AGPL-3.0.

@@ -16,7 +16,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/samzong/ConfigForge"
@@ -29,6 +29,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ConfigForge gives you a window for the SSH host entries in ~/.ssh/config and the cluster contexts in your Kubernetes config, so you do not have to edit those text files by hand. It supports the common OpenSSH host directives and detects existing entries, and it keeps each kubeconfig file separate instead of merging clusters. A companion cf command connects to hosts and switches configs from the terminal. It suits developers who maintain many hosts or clusters.
+Edit your SSH host entries and Kubernetes cluster configs in a desktop window instead of hand-editing `~/.ssh/config` and `~/.kube/config`.
 
-It needs macOS 10.15 or later and is distributed as a DMG for Intel and Apple silicon Macs, or through the Homebrew tap named in the README. The README gives a quarantine-removal command for when the app will not open. It does not say whether the builds are notarized.
+You can install it through the `samzong/tap` Homebrew tap, which adds `cf` to your PATH automatically, or download a DMG for Intel or Apple silicon Macs. If macOS refuses to open the app, the README instructs you to clear the quarantine attribute with `xattr -dr com.apple.quarantine /Applications/ConfigForge.app`.
+
+- Reads existing host entries from `~/.ssh/config` automatically.
+- Supports standard OpenSSH directives such as `HostName`, `User`, `Port`, `IdentityFile`, `ProxyJump`, and port forwarding.
+- Manages multiple kubeconfig files separately in `.kube/configs` without merging clusters.
+- Connects to hosts and switches configs from the terminal with the bundled `cf` command-line tool.
+
+ConfigForge requires macOS 10.15 or later and runs on both Intel and Apple silicon Macs. It works on your local SSH and Kubernetes configuration files and is licensed under the MIT License.

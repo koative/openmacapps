@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/weiykong/ClipHistory"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ClipHistory keeps a searchable history of the text and images you copy. A hotkey, Option-V by default, opens a popup at the cursor, where you can filter items, pin favourites and see which app each copy came from. Clipboard history is written to disk encrypted with AES-256-GCM, with the key kept in the Keychain. Items that password managers mark as concealed are skipped, and you can exclude any app from being recorded.
+Hit Command-Shift-V from any app to pull up copied text and images right at your cursor without stealing focus. ClipHistory stores plain text and full-resolution images up to 4096 pixels on the longest side and 5 MB per clip. Re-copying an existing item moves it back to the top instead of creating duplicates.
 
-It suits people who want a fast, single-purpose clipboard manager without a subscription or telemetry. It needs macOS 14 or later and the Accessibility permission, which the onboarding screen asks for. The app is not notarized: its DMG is only ad hoc signed, so the first launch has to be allowed in System Settings, or the quarantine attribute removed as the README describes.
+- Search filters entries by content and source app name, and each row shows the source app icon.
+- Pinned clips stay at the top ahead of unpinned history unless pinned items exceed your Max Items limit.
+- Items marked concealed, transient, or auto-generated are skipped before recording, and you can exclude specific apps from launch onward.
+- Disk storage uses AES-256-GCM encryption with a device-only key kept in the macOS Keychain.
+
+Unlike Paste, ClipHistory does not sync history through iCloud and is marked feature-complete in maintenance-only mode. The app needs macOS 14 or later and Accessibility permission during onboarding. There is no analytics SDK, though Check for Updates is enabled by default and queries the public GitHub Releases API at launch without sending clipboard data. You can turn that check off in Settings.
+
+The release DMG is ad-hoc signed without an Apple Developer ID, so Gatekeeper blocks the first launch. Run `xattr -d com.apple.quarantine /Applications/ClipHistory.app` in Terminal before opening it.

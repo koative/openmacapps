@@ -1,6 +1,6 @@
 ---
 name: "codexU"
-summary: "Menu bar and desktop widget for OpenAI Codex and Claude Code usage: quota windows, token totals and a daily task board."
+summary: "Tracks Codex, Claude Code, and Google Antigravity quotas, token totals, inference metrics, and daily tasks on your Mac."
 category: "AI"
 tags:
   - usage-tracking
@@ -17,7 +17,7 @@ arch: both
 notarized: false
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/shanggqm/codexU"
   - "https://github.com/shanggqm/codexU/blob/main/LICENSE"
@@ -31,6 +31,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-codexU reads the usage data that Codex and Claude Code keep on your Mac and shows your five-hour and seven-day quota windows, reset times, token totals and today's tasks. It also includes a model usage trend, a project ranking and tool and skill counts. It suits developers who use Codex or Claude Code every day and want quota status without opening a terminal or a browser. The README says the data is processed locally and not uploaded.
+Press Command + U to pull up quota windows, token totals, and daily tasks for OpenAI Codex, Claude Code, and Google Antigravity. It is written in Swift. Both the menu bar and desktop views gather data from the tools already installed on your Mac.
 
-It requires macOS 13 or later. Quota figures need the Codex app installed and signed in; Claude Code statistics are optional. The release has separate DMGs for Apple silicon and Intel. It is not on the Mac App Store and is not notarized, so the first launch needs approval under Privacy & Security, Open Anyway. codexU is an unofficial tool and is not affiliated with OpenAI.
+- Tracks 5-hour, 7-day, and monthly quota windows with reset counts, token totals, and cache hit rates.
+- Scores agent activity, concurrency, and work hours into a local AI leadership view.
+- Diagnoses Codex latency, throughput, thinking-token share, hourly trends, and context cache hit rates.
+- Organizes daily tasks by status or project, with project, tool, and skill rankings.
+- Offers built-in Liquid Glass themes, font sliders, and optional theme switching for Codex Reader.
+
+It requires macOS 13 or later, with separate DMGs for Apple silicon and Intel Macs. Quota figures need Codex signed in, while Claude Code and Antigravity tracking are optional. Optional reading styles use `@easyuseai/codex-md-reader`, and external CLI installs run in Terminal only after you approve them in a prompt.
+
+This unofficial tool is not affiliated with OpenAI, Anthropic, or Google. Data stays on your Mac without reading OAuth tokens, Keychain entries, prompts, or replies, and only automatic update checks contact GitHub Releases for public metadata. You can disable them. Because releases skip the Mac App Store, macOS may block first launch until you click Open Anyway in Privacy & Security.

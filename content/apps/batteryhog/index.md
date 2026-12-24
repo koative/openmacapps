@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/luke-fairbanks/BatteryHog"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Battery Hog shows what is draining your Mac's battery. It displays live system power and memory use, ranks apps by a relative CPU and memory impact, keeps a real charge history, and suggests likely causes of fast drain. The per-app figure is a comparison aid, not a measurement in watts. Monitoring reads only from built-in macOS tools and uploads nothing. It suits anyone who wants to see what is using their battery.
+Track what drains your Mac's battery with live power draw in watts, memory pressure, and a charge history pulled from system logs. A native Swift monitor feeds a bundled WebKit window and menu bar item without Electron, Python, or a local server.
 
-It needs macOS 11 or later on Apple silicon. The README says release builds are signed and notarized, so they open with a double-click. Update checks stay off until you opt in, and alerts are opt-in too. Two features are optional: Agent Mode, which queues heavy builds while on battery, and a helper that allows Low Power Mode changes without an admin password, which otherwise asks for one each time.
+Per-app rankings use Estimated Impact, a relative score from current CPU and memory use rather than per-app watts. You can sort and quit apps while system processes stay protected, and choose which stats appear in the menu bar.
+
+- Workloads groups short-lived Node, Rust, Gradle, test, and compiler tasks by project, including the coding agent that launched them.
+- Insights tracks drain rate, projected runtime, charge sessions, and overnight wake-ups, while Battery shows 24-hour and 10-day charge charts and Sleep blockers flags idle-sleep assertions.
+- Optional Agent Mode queues heavy commands on battery through `batteryhog-gate` and runs them unrestricted on AC power.
+- An optional `enable-no-password.sh` script installs a scoped `sudoers` rule so toggling Low Power Mode skips admin prompts.
+
+Battery Hog requires macOS 11 or later on Apple silicon. Monitoring reads only built-in macOS tools with no analytics or uploads. Its only network request checks GitHub's signed update feed manually or on an opt-in daily schedule, while Homebrew installs stay managed by `brew upgrade`. The build is notarized, so macOS opens it normally.

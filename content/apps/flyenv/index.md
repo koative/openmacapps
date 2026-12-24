@@ -19,7 +19,7 @@ freeDownload: true
 homebrew: "flyenv"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/xpf0000/FlyEnv
@@ -35,6 +35,14 @@ assets:
     license: "BSD-3-Clause repository asset; FlyEnv name and logo retained by the developer"
 ---
 
-FlyEnv installs and runs the pieces of a local development environment directly on the Mac, without containers: language runtimes such as PHP, Node.js and Python, databases like MySQL and PostgreSQL, web servers including Nginx and Caddy, plus caches, queues, search engines and object storage. Versions can be pinned per project, and local sites get custom domains with certificates.
+Set up local development stacks directly on your Mac without configuring containers for everyday projects. Unlike Laravel Herd, FlyEnv extends beyond PHP and Laravel to manage multiple languages, databases, web servers, and infrastructure services in one desktop app.
 
-It is aimed at the same job as MAMP or Laravel Herd, across more languages, and also manages AI coding CLIs and a built-in MCP server. Core use needs no licence; some premium tools have evaluation limits that a one-time paid licence removes. Builds are offered for Apple silicon and Intel Macs, Windows and Linux.
+- Run PHP, Node.js, Python, Java, Go, Ruby, Rust, .NET, Bun, and Deno, pinning different versions per project.
+- Start Nginx, Apache, Caddy, FrankenPHP, or Tomcat alongside databases such as MySQL, MariaDB, PostgreSQL, and MongoDB, plus Redis.
+- Assign custom local domains, enable HTTPS certificates through MkCert, and save project dependencies into reusable Startup Groups.
+- Connect coding agents through the built-in MCP server to inspect services, sites, configs, and logs, with optional always-allow approvals.
+- Add extras such as Kafka, OpenSearch, AI Memory, or frp tunnels through the Plugin Market.
+
+FlyEnv runs on both Apple silicon and Intel Macs, plus Windows and Linux. It is not a drop-in replacement for Docker, so use containers when production parity or strict reproducibility matters.
+
+The core source code uses the BSD-3-Clause license, but installing and updating plugins through the Plugin Market requires an active FlyEnv license. With AI Memory enabled, agents read and write local project memories through MCP only according to their configured tool calls. When upgrading runtimes through Homebrew, you can choose whether to keep old formula versions.

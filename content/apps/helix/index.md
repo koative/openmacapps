@@ -10,7 +10,7 @@ tags:
   - statistics
 repository: "https://github.com/mickaphd/Helix"
 website: "https://www.helix-desktop.com"
-license: "GPL-3.0-or-later"
+license: "AGPL-3.0"
 licenseUrl: "https://github.com/mickaphd/Helix/blob/main/LICENSE"
 download: "https://github.com/mickaphd/Helix/releases"
 macos: "13.3"
@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/mickaphd/Helix"
@@ -33,6 +33,8 @@ assets:
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
 ---
 
-Helix is a desktop app for scientific data: enter or import a table, run analyses on it, and turn the results into publication-style graphs. It is meant as a free, open-source replacement for GraphPad Prism for researchers who want their data to stay on their own computer. Statistics run through R compiled to WebAssembly (webR), and graphs are drawn with Plotly, so the work happens locally. Its README says the app has no telemetry; the only outside connection is a daily check on GitHub for a newer version.
+You enter lab data in column, XY, grouped, survival, or contingency tables, or paste rows from Excel, and Helix updates every linked analysis and graph whenever a value changes. It also accepts mean, SD, and N directly without raw replicates. Statistics run through R via webR, and results start with plain-word summaries followed by effect sizes, 95% confidence intervals, and P values. You can build box, violin, volcano, heatmap, and multi-panel figures with Plotly.js, then export them as PDF, SVG, PNG, or 600 DPI TIFF.
 
-It requires macOS 13.3 or later, and the releases include separate DMGs for Apple silicon and Intel Macs. The builds are signed and notarized by Apple, so they open like any other app after the download. The project is free and licensed under GPL-3.0 or later, with no paid tier.
+Cox and logistic regressions that cannot be estimated report the failure instead of showing extreme numbers. Graphs also flag survival codes other than 0 and 1, or negative slices, instead of drawing them wrong. If you build from source, you need Node.js 24 or later, Rust, and the Xcode Command Line Tools. The project is licensed under AGPL-3.0.
+
+Separate macOS builds are available for Apple silicon (M1 and later) and Intel Macs. They are signed and notarized by Apple and update themselves. Helix works offline with no account and no tracking. Your projects are stored as documented plain JSON files, and the app includes a sample project under Help.

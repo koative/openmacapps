@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/fanbuz/codesucker
@@ -29,6 +29,10 @@ assets:
     license: "Apache-2.0; upstream project asset, trademarks retained"
 ---
 
-CodeSucker addresses a narrow but tedious job: preparing the source program material for a software copyright application in China, which expects a fixed number of pages, lines per page and a header with the software name and version. A step-by-step wizard scans a project, lets you pick folders and file types, strips comments, masks secrets such as API keys, and paginates the result.
+Drop a local project folder into CodeSucker and walk through a five-step wizard to assemble source-code registration documents. It scans UTF-8, GBK, GB18030, and UTF-16 files up to 2 MiB each, respects your `.gitignore`, and reports skipped or binary files instead of hiding them.
 
-Exports are Word and plain-text documents, and a pre-export check flags problems like short pages or inconsistent headers. Everything runs locally. The interface and documentation are in Chinese; unsigned Mac builds for Apple silicon and Intel are on GitHub releases.
+The macOS builds for Apple silicon and Intel use ad hoc signatures without Developer ID notarization, so Gatekeeper may block first launch. It cannot verify the publisher. Check `SHA256SUMS.txt` before opening the app, and allow it in System Settings under Privacy and Security if blocked. If macOS reports the app as damaged, the README documents removing its quarantine flag with `xattr -rd com.apple.quarantine`.
+
+A character-by-character parser strips comments without breaking strings, drops blank lines, converts tabs to spaces, and masks API keys, passwords, internal IPs, and phone numbers. It trims projects past 3,000 lines to the first and last 1,500 lines, paginates every 50 lines, and exports Word and text files plus a third-party clues summary. A pre-export check flags short pages, header mismatches, and author conflicts as warnings or rejection risks.
+
+Scanning, cleaning, pagination, and export run offline on your Mac without any local or cloud LLM. Startup update checks fetch public GitHub release metadata only. Downloading an update never sends source code, paths, or project settings.

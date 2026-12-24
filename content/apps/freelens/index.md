@@ -15,12 +15,21 @@ homebrew: "freelens"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 sources: ["https://github.com/freelensapp/freelens", "https://github.com/freelensapp/freelens/blob/main/LICENSE", "https://github.com/freelensapp/freelens/releases"]
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/freelensapp/freelens/blob/main/freelens/build/icon.icns", "credit": "Freelens Authors", "license": "MIT; upstream project asset, trademarks retained"}]
 ---
 
-Freelens is a graphical client for Kubernetes. It reads your kubeconfig, lets you switch between clusters, and shows pods, deployments, services, nodes and other resources in tables you can filter. From there you can follow logs, open a shell in a container, and edit or delete resources without typing `kubectl` commands.
+Switch between Kubernetes clusters with color-coded windows so a production context never looks like a test one. Freelens opens as a standalone desktop client for managing cluster workloads, nodes, storage, and extensions without living in a terminal.
 
-The project continues the open-source line of the Lens desktop app as an independent community effort, and it can be extended with plugins. The macOS build needs macOS 13 or later and is offered as a DMG or PKG for both Apple silicon and Intel. Clusters older than Kubernetes 1.22 fall back to a bundled `kubectl` that may not work fully.
+- Install, update, and remove extensions in one click from the built-in marketplace, which verifies the marketplace list's Sigstore signature and each version's sha256 digest.
+- Inspect Pods, containers, workloads, storage, VolumeAttachments, and CertificateSigningRequests with details covering Kubernetes up to 1.38.
+- Page through large cluster lists without freezing, jump to pages using `kubectl` short names in the command palette, and keep back and forward history inside the active cluster.
+- Assign a separate `kubectl` and `helm` binary per cluster, view node images, and cordon or drain nodes without opening a shell.
+
+Forked from Open Lens, Freelens carries forward the open-source line of Lens Desktop under the MIT license.
+
+Freelens requires macOS 13 or later and ships PKG and DMG downloads for both Apple silicon and Intel Macs. Packages are built on macOS 15. You can also install it with Homebrew.
+
+For clusters older than Kubernetes 1.22, Freelens falls back to a bundled `kubectl` that may not behave properly, though you can choose a different binary in Preferences.

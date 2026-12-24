@@ -1,5 +1,15 @@
 # Release verification
 
+## Short pages rewritten, first part — 2026-12-24
+
+App pages under 150 words are being rewritten from the current README, release notes and project site. This part covers 273 of them.
+
+- **Three passes.** One model wrote the draft from the sources. A second pass had to quote the source for every sentence and corrected the ones it could not prove. A third read each page from start to end for clarity.
+- **Earlier checks kept.** Signing, notarization and chip facts that an earlier review had established on the downloaded build were compared with the new text and put back where a draft had dropped them. No app was downloaded for this pass.
+- **Requirements.** Minimum macOS and chip were added or corrected where the current README states them.
+- **Licenses.** Byakugan Scan and NetworkMonitor moved from MIT to Apache-2.0, Shiyin from MIT and Helix from GPL-3.0 to AGPL-3.0.
+- **Icons.** JASP showed a wordmark, and Clementine, Stellarium and TeXstudio had 64-pixel icons. All four now use the project's full-size icon.
+
 ## Moved, ended and closed projects — 2026-12-24
 
 Every repository, release, license file, website, source link and image in the catalog was requested once, and the live site's pages were crawled. The live site had no broken page and every image decodes. Links to other sites had these faults, all fixed here:

@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/nathan-poncet/whisk"
@@ -34,6 +34,14 @@ assets:
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
 ---
 
-Whisk keeps a history of what you copy, including text, links, images, files and colours, and shows it in a Paste-style panel at the bottom of the screen. Pins, search and filters by source app and content type narrow the list, and clicking a card copies it back. History is stored on your Mac. It is for people who want a clipboard history they can read and modify, since the source is public.
+Press Shift-Command-V to open a bottom panel holding text, links, images, files, and colors you copied earlier. Click a card to copy it back, and it pastes directly when Accessibility access is granted. Press Option-Return to paste as plain text. The panel follows the style of Paste, while keeping the source code open under GPL-3.0.
 
-It requires macOS 14 or later; the Liquid Glass look needs macOS 26 and earlier systems get a material fallback. The app is a universal build and is notarized by Apple. macOS can ask apps for permission to read the clipboard, and Whisk asks once; until you allow it, nothing is recorded. Pasting directly into the active app needs Accessibility access.
+- Search filters by content or source app, combining operators like `app:safari`, `type:link`, and `pinned` with app and category chips.
+- Pins (`Command-P`) survive clearing and expiration, and `Command-Z` undoes up to twenty edits, deletions, or clears.
+- A paste stack queues cards with Shift-Return and pops them in order anywhere with Option-Command-V.
+- Cards support previews (`Command-Y`), inline edits (`Command-E`), drag and drop, and right-click text rewrites such as case changes or formatted JSON.
+- Retention expires history after 24 hours, 7 days, 30 days, or never, alongside pause controls and per-app exclusions.
+
+Whisk runs on macOS 14 or later as a universal build for Apple silicon and Intel Macs. The Liquid Glass panel requires macOS 26, with translucent materials on older systems. Direct pasting needs Accessibility permission; without it, selecting a card still copies it to the clipboard. Where macOS asks before apps read the clipboard, Whisk opens a Clipboard Access window at every launch until you allow it, and records nothing until then. Releases are signed with a Developer ID and notarized.
+
+History stays locally in a SQLite file under Application Support, and concealed password-manager entries are never recorded. Two optional features use the network, each with a Settings switch: link previews fetch URL metadata once, and update checks query GitHub releases.

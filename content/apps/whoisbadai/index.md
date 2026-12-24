@@ -16,13 +16,15 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/pavloshargan/whoisbadai"
   - "https://github.com/pavloshargan/whoisbadai/blob/main/LICENSE"
   - "https://github.com/pavloshargan/whoisbadai/releases"
 ---
 
-whoisbadai reads the motion sensor in your left AirPod. When you crack it like a whip, it draws a rope-physics whip across the screen with a sound, then fades the whip out. The whip is drawn in code with no image assets, and the README credits OpenWhip, a mouse-driven project, as its inspiration. It is a novelty for anyone who wants a playful desk toy rather than a serious tool.
+Hold your left AirPod in one hand and flick it like a whip to crack an animated whip across the screen. Using Core Motion to read the accelerometer and gyroscope, the app plays a sound and draws a rope-physics whip over a transparent, click-through overlay before fading it out. The whip is drawn in code with no images or third-party dependencies, and closing the window leaves it running in the menu bar.
 
-It needs macOS 14 or later and AirPods Pro, AirPods 3rd generation, AirPods Max or Beats Fit Pro. In Bluetooth settings you turn off Automatic Ear Detection and set the microphone to always use the left AirPod, and on first launch you approve Motion & Fitness. The build is unsigned, so it is not notarized, and you must remove the quarantine flag with `xattr` before macOS will open it.
+It requires macOS 14 or later plus AirPods Pro, AirPods 3rd generation, AirPods Max, or Beats Fit Pro. To keep the sensor active in your hand, open Bluetooth settings, turn off Automatic Ear Detection, and set Microphone to Always Left AirPod. On first launch, approve Motion & Fitness access and check Enable.
+
+The prebuilt release is unsigned and not notarized, so macOS may report it as damaged. The README says right-click Open will not work, though the release notes suggest it. Clearing the quarantine flag with `xattr -dr com.apple.quarantine /Applications/whoisbadai.app` lets it launch, and a SHA-256 checksum file accompanies the download. You can also build from `whoisbadai.xcodeproj`.

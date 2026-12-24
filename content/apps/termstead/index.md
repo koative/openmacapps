@@ -1,6 +1,6 @@
 ---
 name: "Termstead"
-summary: "Mac SSH, SFTP, RDP and Telnet client with a session tree, jump hosts and Keychain-stored passwords."
+summary: "Connects over SSH, SFTP, S3, RDP, VNC and Telnet with a session tree, jump hosts and Keychain passwords."
 category: "Developer tools"
 tags:
   - ssh
@@ -18,7 +18,7 @@ macos: "14"
 arch: both
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/pkhorenyan/termstead"
@@ -31,6 +31,8 @@ assets:
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
 ---
 
-Termstead is a Mac client for SSH, SFTP, RDP and Telnet, built for people who manage many servers and are coming from MobaXterm. Sessions sit in a tree with jump hosts, split panes, broadcast input and snippets, and an SFTP tab browses the server over the connection already open. Each SSH tab runs the system OpenSSH, so your agent, `~/.ssh/config` and `ProxyJump` behave as they do in Terminal, and passwords are kept in the login Keychain.
+Organize servers in a color-coded tree, press Return to connect, and open SFTP right beside the shell. Termstead brings MobaXterm's tabbed workflow to a native Mac app. It runs the system OpenSSH, so your agent, SSH config and ProxyJump rules behave as in Terminal. You can split windows into two or four panes, broadcast input to visible panes, save workspaces, run snippets and open a local shell tab.
 
-It needs macOS 14 Sonoma or later and is universal, running on Apple silicon and Intel. You can install it with Homebrew or from the DMG on the releases page, and it checks for updates against a signed feed. The README says there are no accounts and no analytics. Remote desktop (RDP) and Telnet are built in alongside SSH.
+Beyond SSH and standalone SFTP, tabs handle Telnet, RDP, VNC and S3-compatible storage such as AWS S3 and MinIO. You can chain jump hosts, forward local, remote and SOCKS ports, and monitor live Linux CPU, memory, disk and network load in the status bar. Remote SFTP and S3 files open in Mac apps for editing, while S3 adds versioning, presigned download URLs and anonymous public-bucket access.
+
+Termstead requires macOS 14 Sonoma or later on Apple silicon or Intel, and it is licensed under GPL-3.0. You can install it with Homebrew or the signed, notarized DMG. Passwords, passphrases and S3 secrets stay in the macOS Keychain. It checks for updates once a day and verifies each update against its signing key.

@@ -18,7 +18,7 @@ homebrew: "ganttproject"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/bardsoftware/ganttproject
@@ -32,8 +32,8 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-GanttProject plans projects on a Gantt chart. You build a task hierarchy, link tasks with dependencies, mark milestones, assign people and see their workload on a resource chart, and compare progress against saved baselines. It can also generate a PERT chart and calculate task costs.
+Plan a project schedule by organizing tasks into a hierarchy with dependencies, milestones, and saved baselines on a Gantt chart. You can generate a PERT chart from the schedule, check assignments on a resource load chart, and calculate task costs. Write custom filters with SQL expressions, display custom column values beside task bars, and follow web links directly from the task table. The app can also reopen your last project on startup.
 
-Projects can be exported to PDF, HTML and PNG, and exchanged with Microsoft Project and spreadsheet apps. The Microsoft Project desktop program runs only on Windows, while GanttProject runs on the Mac, Windows and Linux. Files can be shared over WebDAV, and the developers also run a separate paid collaboration service, GanttProject Cloud; the desktop app itself is free.
+Export schedules to PDF, HTML, and PNG and open the output straight from the export dialog. You can import several `.gan` files into one project at once, and GanttProject exchanges files with Microsoft Project and spreadsheet apps. It is open source under GPL-3.0. For shared work, GanttProject uses WebDAV or the commercial GanttProject Cloud service; sign-in supports pasting an access token manually if your browser cannot reach the app.
 
-macOS builds come as separate DMGs for Apple silicon and Intel. Version 3.3 from January 2024 is the newest one with a Mac build: 3.4 came out in November 2026 without a Mac disk image.
+The latest release ships no macOS disk image or installer among its release files, though you can build and run the full app on macOS with Gradle using `gradle runapp` or `gradle distbin`. A known macOS issue places the main menu inside the app window instead of the system menu bar.

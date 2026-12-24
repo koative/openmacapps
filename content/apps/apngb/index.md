@@ -19,7 +19,7 @@ maintenance: unmaintained
 maintenanceNote: "No release since November 2017."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/shgodoroja/APNGb"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-APNGb assembles a series of PNG frames into one animated PNG, with options to change the frame delay for all or selected frames, playback controls, and optimisation and compression. It can also split an APNG back into its frames. The app is built on Max Stepin's APNG Assembler and Disassembler, which ship inside it under the zlib license.
+Turn a sequence of PNG images into an animated PNG, or break an APNG file back into separate frames. APNGb wraps two executables by Max Stepin, APNG Assembler and APNG Disassembler, in a macOS interface. When you build an animation, you can adjust the frame delay for every frame or only the ones you select, then check the result with playback options.
 
-The app bundle declares macOS 10.11 or later and is an Intel-only (x86_64) build. The zip is signed with a Developer ID certificate but not notarized, so the first launch must be allowed in System Settings. The project has had no release since November 2017.
+The main catch is age and platform support. APNGb is an Intel-only build that runs on macOS 10.11 or later, and the last release shipped in November 2017. Repository activity stopped in November 2019. The download is signed with a Developer ID certificate but not notarized, so macOS makes you approve the first launch in System Settings.
+
+To keep output files small, the assembler applies inter-frame alpha-blend and dispose operations, trimmed subframes, dirty transparency, and color type or palette tuning. You can pick zlib, 7zip, or Zopfli compression. The resulting animations keep 24-bit color and 8-bit transparency while remaining compatible with static PNG viewers.
+
+When splitting a file, the disassembler parses its APNG chunks, remuxes them into static PNG data, and decodes them with unpatched libpng. After processing blend and dispose operations, it outputs full-size 32 bpp frames. APNGb itself uses the MIT License, while the bundled assembler and disassembler ship under the zlib/libpng license.

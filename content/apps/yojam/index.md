@@ -17,7 +17,7 @@ freeDownload: true
 homebrew: "yojam"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/fluffypony/yojam
@@ -32,6 +32,14 @@ assets:
     license: "BSD-3-Clause (repository license); upstream project asset"
 ---
 
-Yojam sets itself as the default browser and decides where every link should go. Rules can match a domain, URL prefix, regular expression or the app the link came from, and send it to a particular browser, a named profile in Chrome, Firefox, Edge and other browsers, a private window, a specific display, or a native app. When no rule applies, a small picker appears at the cursor.
+Click a link in Slack and Yojam sends it to the right browser, profile, or app, or shows a picker. Hold Shift until the picker appears to choose by hand.
 
-It also strips common tracking parameters, can rewrite URLs, handles `mailto:` links, and offers to import setups from Bumpr, Choosy or Finicky. Settings are mirrored to an editable JSON file and can sync between Macs through iCloud. It runs from the menu bar and is distributed as a DMG and through Homebrew.
+- Match links by domain, URL prefix, regex, or source app, then send them to a browser, named profile, private window, specific display, or container.
+- Strip common tracking parameters like `utm_source`, `fbclid`, and `gclid` before the target opens, except on `mailto:` links.
+- Transform URLs with regex find-and-replace rules, globally or per browser.
+- Receive links from Handoff, AirDrop, Finder shortcut files, the Share menu, Services, `yojam://` URLs, and browser extensions.
+- Sync rules across Macs with iCloud, or edit the live JSON file at `~/Library/Application Support/Yojam/config.json`.
+
+Yojam runs in the menu bar with no Dock icon and requires macOS 14 or later. For sign-in windows using `ASWebAuthenticationSession`, Yojam only forwards the first URL, so apps relying solely on the session callback can hang after you log in. In Firefox, keep the optional Always Route mode off because returning a link to Firefox can loop. The Chrome extension routes via toolbar, context menu, or Option+Shift+Y, and its store listing is awaiting Google review.
+
+Yojam checks yoj.am every hour for updates via Sparkle, while Firefox users update the browser extension separately. Clipboard monitoring is optional. The privacy policy covers local URL handling, saved history, and optional network requests. Yojam is also on Homebrew, and it imports setups from Bumpr, Choosy, or Finicky on first launch.

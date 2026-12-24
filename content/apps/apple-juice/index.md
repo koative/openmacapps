@@ -15,7 +15,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since April 2021 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -30,6 +30,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Apple Juice is a battery gauge for macOS. It estimates how much battery time remains and sends a notification when the charge reaches percentages you pick, and a Today widget shows the battery stats at a glance. It suits people who want detailed battery information that feels like part of macOS, without a full system monitor.
+Check how long your Mac battery will last and get alerts at charge levels you pick. Apple Juice shows estimated remaining time in its SwiftUI menu view. Extra details stay hidden until needed.
 
-The README says the app is not signed with a paid Apple Developer account and describes Gatekeeper workarounds, so you must allow the first launch yourself under System Settings > Privacy & Security. The README does not state a macOS version. The latest release is 2020.12.0, and the last commit is from April 2021.
+A Today Widget puts your current battery status where you can glance at it without crowding your screen. Apple Juice uses the MIT license.
+
+- Trigger notifications at several charge percentages you choose.
+- Install via Homebrew with `brew install --cask apple-juice`, or build the source yourself with Carthage and `carthage bootstrap`.
+- Allow the unsigned app on first launch because the developer lacks a paid Apple Developer account.
+
+The last release came out in December 2020, and the repository's last push was August 2022. Avoid the README advice to run `sudo spctl --master-disable`, which weakens Gatekeeper for your whole Mac, and clear the quarantine flag with `xattr -cr` on the app bundle instead so it targets only Apple Juice.

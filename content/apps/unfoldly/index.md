@@ -14,7 +14,7 @@ download: "https://github.com/Unary-Works/Unfoldly/releases/latest"
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Unary-Works/Unfoldly"
@@ -28,6 +28,13 @@ assets:
     license: "Apache-2.0; upstream app icon (converted from .icns, resized), trademarks retained"
 ---
 
-Unfoldly indexes the folders you choose (documents, spreadsheets, slides, images, audio, video and notes) and lets you search them by description rather than by file name. You can ask follow-up questions about a file it finds, such as summarising a document or asking about a recording. It is aimed at people with large, messy folders who remember what a file was about but not what it was called.
+When you remember what a file was about but forgot its name, describe the content. Unfoldly then searches the folders you select. It indexes documents, spreadsheets, slides, images, audio, video, and structured files such as JSONL or YAML. It extracts text, visual signals, transcripts, and embeddings so searches match meaning and visual content.
 
-The README describes the current public build as a signed, notarized macOS app. It does not state a minimum macOS version, and it describes the app as early beta. Indexes, downloaded models, chat history and logs stay in the app's local data folder; the app may still go online to download models or releases. Uninstalling removes indexes, models and settings through a script in the repository, and leaves your original files in place.
+Once you find a file or a video moment, ask follow-up questions while the source stays in context. You can summarize documents, ask about recordings, or compare notes without an account.
+
+- Indexing covers only the folders and files you explicitly pick.
+- Local retrieval runs on ChromaDB with BGE-family embedding and reranking models.
+- Model options include local GGUF text and vision-language models from families such as Gemma, Qwen, and Llama.
+- An included script (`scripts/uninstall-mac.sh`) deletes indexes, models, logs, and app bundles after confirmation, leaving original files intact.
+
+This macOS-only build is labeled early beta and is signed and notarized, so Gatekeeper lets it open normally. Result quality varies with file structure, size, parser availability, and model choice, and indexes, downloaded models, chat history, preferences, and logs live in the local app data directory. The app may go online for models or updates, though the developer says file contents are not uploaded.

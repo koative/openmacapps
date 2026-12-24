@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/zorth64/FloatTranslator"
@@ -30,6 +30,13 @@ assets:
     license: "GPL-3.0-only; upstream app icon, trademarks retained"
 ---
 
-Float Translator is a small translation window that stays above other apps, including full-screen ones. It can read the clipboard each time the window opens, translate automatically when you copy text, and hide once you copy the translation. It uses the translation service that ships with macOS, so it suits quick translations of snippets while you work in other apps.
+Translate a snippet while reading or writing in another app by summoning a small window that stays above normal and full-screen windows. Float Translator lives in the menu bar with no Dock icon, so it stays out of your way until you trigger it.
 
-It requires macOS 14 or later and is a universal build that runs on Apple silicon and Intel. The DMG is not notarized, so the first launch has to be allowed in System Settings. The code is GPL-3.0, so modified copies you distribute must also be released under GPL-3.0. The README is short and lists no other requirements.
+You assign a keyboard shortcut to summon or hide the window from anywhere. Translation runs through the service built into macOS.
+
+- Open the window with a keyboard shortcut you configure, and hide it again the same way.
+- Optionally read the current clipboard contents into the input field every time the window opens.
+- Optionally translate copied text automatically whenever the window appears.
+- Dismiss the window automatically when you copy the translated result to your clipboard.
+
+Float Translator requires macOS 14 Sonoma or later. It is a universal build for Apple silicon and Intel Macs. The source code is licensed under GPL-3.0. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

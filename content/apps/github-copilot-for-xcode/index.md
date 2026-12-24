@@ -16,7 +16,7 @@ homebrew: "github-copilot-for-xcode"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/github/CopilotForXcode
@@ -29,6 +29,13 @@ assets:
     license: "MIT code license; GitHub and Copilot names and logos are trademarks of GitHub, Inc. and are not covered by the code license"
 ---
 
-GitHub Copilot for Xcode brings GitHub's AI coding assistant into Apple's IDE. It suggests code inline as you type, offers a chat panel for questions about your project, and has an agent mode that can edit files, search the codebase and run terminal commands. It also provides code review suggestions. It works through an Xcode Source Editor Extension together with a companion app that runs in the background.
+Press Tab in Xcode to accept the first line of an AI code suggestion, or Option + Tab for the full block. GitHub Copilot for Xcode puts completion, chat, and agent workflows inside Apple's IDE for Swift and Objective-C work.
 
-It needs macOS 13 or later, Xcode 14 or later and a GitHub account with access to GitHub Copilot. Requests go to GitHub's Copilot service and count toward that account's Copilot plan. Setup asks for Accessibility permission, a background item, and for the Copilot extension to be switched on under Xcode Source Editor in System Settings. The app installs its own updates, and Xcode must be restarted after each one.
+- Code completion triggers as you type or from a natural language comment, and holding Option previews the full suggestion.
+- Chat opens from the Xcode Editor menu or the companion app menu for task-specific coding help.
+- Agent Mode edits project files, creates files and directories, searches your codebase, runs terminal commands, and calls configured MCP tools.
+- Additional features include Code Review, Next Edit Suggestions, MCP Registry, and Copilot Vision.
+
+You need macOS 13 or later, Xcode 14 or later, and a GitHub account. First launch usually adds a background item automatically and requests Accessibility permission, while you must enable the Xcode Source Editor Extension manually. Signing in opens a browser window and copies an authorization code to your clipboard. Turn off Xcode's Predictive code completion in Text Editing preferences to avoid conflicting suggestions.
+
+Use version 0.50.0 or later to stay compatible with usage-based billing in the usage panel and model picker. Install via Homebrew or the DMG. Update inside the app or from a new DMG. Restart Xcode after each update.

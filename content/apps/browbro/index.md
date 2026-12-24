@@ -1,6 +1,6 @@
 ---
 name: "BrowBro"
-summary: "Choose which installed browser opens each link you click on your Mac."
+summary: "Lets you pick which installed browser opens each link you click on your Mac."
 category: "Internet"
 tags:
   - browser
@@ -16,7 +16,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/tiagomoraes/browbro"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-BrowBro lets you choose which installed browser opens a link you click, which helps when you use more than one browser or several Chrome profiles for different accounts. To find the Chrome profiles it reads Chrome's data, and macOS asks you to allow that once. It is for people who want links to land in the right browser without copying them by hand.
+Click a link and BrowBro lets you choose which installed browser opens it. It also finds your Chrome profiles after macOS asks once for permission to read other apps' data.
 
-It requires macOS 14 or later. The DMG from GitHub is signed with a Developer ID and notarized, so it opens on first launch without a warning, and it updates itself with Sparkle. A separate Mac App Store build is sandboxed and updated by the store; for Chrome profiles it asks you to pick Chrome's folder once, and switching between the two builds starts settings and permissions over.
+BrowBro requires macOS 14 or later. The DMG on GitHub is signed with an Apple Developer ID and notarized, so it opens without a Gatekeeper warning. You can also install it through Homebrew. That build updates itself in place using Sparkle, with options in Settings to check manually or automatically, plus a menu bar item.
+
+A separate Mac App Store build is sandboxed, leaves out Sparkle, and updates through the store instead. In that sandboxed version, finding Chrome profiles requires selecting Chrome's folder once in an open panel. Switching between the GitHub and Mac App Store builds works, though your settings and permissions start over.

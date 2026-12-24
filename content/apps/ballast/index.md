@@ -1,6 +1,6 @@
 ---
 name: "Ballast"
-summary: "Menu bar app that shows the Docker containers on a Synology NAS over SSH and can start, stop or restart them."
+summary: "Lists Docker containers on a Synology NAS over SSH and starts, stops, or restarts them from the menu bar."
 category: "Developer tools"
 tags:
   - docker
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/bryanmanio/ballast"
@@ -32,6 +32,8 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Ballast is a menu bar app for people who run Docker on a Synology NAS. It lists the containers on the NAS, shows whether each one is up using Docker's own state and healthchecks, opens a container's web interface from the menu, and can start, stop or restart one. It reports image updates by asking each image's registry, but it never installs them.
+Click any Docker container on your Synology NAS to open its web interface in a browser, or hover to start, stop, or restart it. Ballast reads Docker's state and healthchecks, logs exits, crashes, restarts, and updates in a history view, and opens from anywhere with `⌥⌘B`. You can filter with `⌘F`, refresh with `⌘R`, and enable crash notifications in Settings.
 
-It requires macOS 26 or later; the universal build is signed and notarized. Setup needs SSH enabled on the NAS, a key without a passphrase, and a small root-owned helper script on the NAS, all described in the README. The app stores no credentials and checks GitHub once a day for new app versions. DSM updates can reset `sshd_config`, in which case the key deployment has to be run again.
+Unlike Container Manager, Ballast queries each image's own registry to flag available updates with a blue arrow. It never installs updates itself. Instead, you copy the update command for compose containers and run it over SSH. Labels in your compose files let you set custom URLs, ports, paths, display names, groups, and hidden containers.
+
+Setup requires macOS 26 or later, SSH enabled with an admin-group NAS account, a passphrase-free SSH key, and a root-owned helper script allowed to run with sudo. The app connects over SSH using `~/.ssh/config`, keeps the Docker socket unexposed, and never stores credentials. Releases are signed and notarized. The app checks GitHub once a day for new versions. Synology DSM updates can reset `sshd_config`, requiring you to rerun `deploy-key.sh`.

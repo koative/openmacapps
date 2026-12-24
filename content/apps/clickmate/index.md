@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Funnyrz/ClickMate"
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ClickMate adds everyday file tools to Finder's context menu. You can create files from templates, copy paths in several formats, open a folder in your editor, compress a selection, and edit text inside ZIP and JAR archives. Optional shortcuts add Finder Cut, which moves files with Command-X and Command-V, and a screenshot tool with annotation and scrolling capture. It suits people who handle files in Finder all day and want those steps in one menu.
+Right-click a file or blank space in Finder to create files from templates, copy formatted paths, or open that folder in your editor. ClickMate also adds timestamped duplicates, Finder aliases, recursive ZIP compression, and a UTF-8 text editor for ZIP and JAR entries. Changing a signed JAR invalidates its signature. The editor does not handle binary content.
 
-It needs macOS 14 or later and has builds for Apple silicon and Intel. The README says the release DMG is unsigned, so you run the `xattr` command it gives before opening the app. You must also enable the ClickMate Finder extension in System Settings and authorize the folders you use. Shortcuts need Accessibility or Screen Recording permission for the background service, and unsigned builds run that service only for the current session.
+Optional global shortcuts run through a background service after you quit the main app, and Command-X and Command-V move Finder files when focus sits outside a text field. Control-Command-S captures a region, the current display, or a scrolling view, with basic annotations and PNG export.
+
+- Finder actions need the extension turned on in System Settings plus authorization for each folder you monitor.
+- Finder Cut requires Accessibility permission, while screenshots need Screen Recording permission for the background service.
+- Using Finder actions alone skips Screen Recording permission, and notifications stay optional.
+- Templates store literal text without variables or scripts, and task history clears when the session ends.
+
+ClickMate needs macOS 14 or later on Apple silicon or Intel Macs. The release DMG is unsigned with local ad-hoc signing, so run `xattr -dr com.apple.quarantine /Applications/ClickMate.app` before opening it. Unsigned builds run the shortcut service for the current session only, so reopen ClickMate after restarting. Exported JSON settings include your paths and template text.

@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/sozercan/ayna"
@@ -34,6 +34,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Ayna is a chat client for OpenAI, Anthropic and Azure OpenAI models, and for any OpenAI-compatible endpoint, including local servers such as Ollama. You can send one prompt to several models at once and compare the answers. It also has web and MCP tools with per-tool permissions, image generation, a memory feature, and export of conversations to Markdown or PDF. API keys are stored in the Keychain and conversations are encrypted on disk. The README says the app has no telemetry.
+Send a single prompt to several AI models at once and compare their streamed answers side by side. Built with SwiftUI for macOS, iOS, and watchOS, Ayna connects to OpenAI, Anthropic, Azure OpenAI, Apple Intelligence, and OpenAI-compatible servers including local Ollama instances.
 
-It needs macOS 26 or newer; the macOS download is built for both Apple silicon and Intel. You bring your own provider keys, so hosted models cost whatever your provider charges, while local models need no key. The release is not notarized, so the first launch has to be allowed in System Settings.
+Unlike ChatGPT, Ayna is open source under the MIT license and works with local endpoints without an API key. Built-in web search uses DuckDuckGo when Tavily is unconfigured and falls back to it if Tavily fails.
+
+- Model Context Protocol (MCP) tools expand what models can do, with agent permissions controlling access.
+- A memory feature stores facts across chats using natural language, and conversations export to Markdown or PDF.
+- Image generation works with models like `gpt-image-1`, alongside an Apple Watch companion that syncs conversations.
+- Keyboard shortcuts cover daily navigation, with `Cmd+N` for a new chat and `Enter` to send.
+
+Ayna requires macOS 26.0 or newer. It runs on both Apple silicon and Intel Macs. You need an API key for OpenAI, Anthropic, or Azure OpenAI, while local models run without a key. Keys stay in the system Keychain, conversations are encrypted on disk, and the developer says there is no telemetry. Direct downloads are not notarized, so clear quarantine with `xattr -dr com.apple.quarantine /Applications/Ayna.app` or install via Homebrew.

@@ -15,7 +15,7 @@ download: "https://github.com/hgayan7/gearbox/releases/latest"
 macos: "13"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/hgayan7/gearbox"
@@ -28,6 +28,14 @@ assets:
     license: "Apache-2.0 (repository); upstream app icon, trademarks retained"
 ---
 
-Gearbox runs local tasks on a schedule written in plain language or cron syntax, or whenever files in a folder change. Tasks can have timeouts, retries with backoff, AC-power-only conditions, sleep prevention, and on-success or on-failure chaining. Run history is kept in a local SQLite database. The menu bar app is SwiftUI, and a CLI and a loopback webhook on 127.0.0.1 let scripts and launchers trigger tasks. Tasks can be exported to and applied from a YAML file. It suits people who would otherwise write cron jobs or launchd plists by hand.
+Schedule local commands with plain-language timing, five-part cron syntax, or folder watchers instead of writing launchd plists by hand. Gearbox pairs a SwiftUI menu bar app with a command-line tool and manages background jobs through launchd.
 
-The README gives macOS 13 or later as the requirement. It does not say whether the release build is notarized, and its install notes say macOS may ask for approval on first launch, under Privacy & Security. Keep-awake only applies to tasks where you turn on prevent-sleep.
+- Timeouts stop hung processes after a set limit, retries use exponential backoff, and follow-up tasks can chain on success or failure.
+- Power flags skip jobs on battery via pmset or wrap runs in caffeinate to keep your Mac awake until a task finishes.
+- Export tasks to YAML or JSON, apply a Gearboxfile with pruning, and sync dotfiles with the gearbox CLI.
+- Trigger, pause, or resume jobs from Apple Shortcuts or the loopback API on 127.0.0.1:43272, and trigger runs from gearbox://run URLs or failure notification actions.
+- Run gearbox doctor to catch orphaned LaunchAgents, permission issues, and PATH traps, with --fix to repair them.
+
+A rotating menu bar icon marks active runs, a countdown tracks the next job, and a red dot flags recent failures. It requires macOS 13 or later. Building from source also needs Python 3.9 or later and Xcode Command Line Tools. You can also install the app with Homebrew, though Gatekeeper may ask you to click Open Anyway in Privacy & Security on first launch.
+
+All metadata, configurations, and run history stay in a local SQLite database at ~/.gearbox/gearbox.db. The developer says there is no cloud dependency, and the webhook server binds only to loopback.

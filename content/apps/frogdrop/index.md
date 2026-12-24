@@ -1,6 +1,6 @@
 ---
 name: "FrogDrop"
-summary: "Menu bar app combining clipboard history, a drag-and-drop file shelf, image tools and a Pomodoro timer."
+summary: "Collects clipboard history, a drag-and-drop file shelf, image tools and a Pomodoro timer in the menu bar."
 category: "Productivity"
 tags:
   - clipboard
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/sarthak-SyntaxSamurai/FrogDrop"
   - "https://github.com/sarthak-SyntaxSamurai/FrogDrop/blob/main/LICENSE"
@@ -31,6 +31,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-FrogDrop puts several small utilities behind one menu bar icon. It keeps a searchable clipboard history with per-app ignore rules, offers a file shelf that appears when you shake the cursor during a drag, and converts or strips metadata from images. It also does on-device text recognition, merges PDFs, and has a Pomodoro timer with ambient sounds and a short task list. It suits people who want these tools in one app instead of several separate ones.
+Wiggle the cursor while dragging a file to summon a floating shelf under your pointer. Press Space for QuickLook, stack files to drag as a batch, merge PDFs or images into one document, or pin folders for quick routing. An animated frog in the menu bar opens the other tools.
 
-Requires macOS 14.0 or later, on Apple silicon or Intel. The DMG is not signed with a paid Developer ID or notarized, so the first launch needs the Open Anyway step or the `xattr` command in the README. Clipboard history and settings stay in Application Support on your Mac. Network use happens only when you trigger it, such as an upload, a link shortener or a manual update check.
+FrogDrop keeps a searchable clipboard history with a hover preview and an in-place editor, detecting links, file paths, and color codes. You can pin clips, set expiration times, and ignore copies from 1Password, Bitwarden, KeePassXC, and Apple Keychain. A quick task checklist sits in the same popover.
+
+- Converts PNG and JPG to AVIF or WebP, compresses losslessly, and strips EXIF camera and GPS metadata.
+- Extracts text from screenshots and photos using on-device Apple Vision OCR.
+- Runs Pomodoro timers with a floating pill over full-screen apps and offline procedural ambient sounds.
+- Samples screen pixels with an eyedropper to copy HEX or RGB codes.
+
+It requires macOS 14.0 or later, and building from source needs Xcode Command Line Tools. Because the DMG lacks a paid Apple Developer signature, Gatekeeper warns on manual downloads unless you install via Homebrew or clear quarantine with `xattr -cr`. History stays in `~/Library/Application Support/FrogDrop/history.json`. Network access happens only when you trigger AirDrop, Imgur uploads, TinyURL links, or manual update checks.

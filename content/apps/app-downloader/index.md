@@ -14,7 +14,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-10-17"
-verified: "2026-11-08"
+verified: "2026-12-24"
 maintenance: "unmaintained"
 maintenanceNote: "No release or commit since March 2023."
 sources: ["https://github.com/yep/app-downloader", "https://github.com/yep/app-downloader/blob/master/LICENSE", "https://raw.githubusercontent.com/yep/app-downloader/master/README.md", "https://github.com/yep/app-downloader/releases", "https://github.com/yep/app-downloader/releases/tag/v1.0.5", "https://github.com/yep/app-downloader/commits/master"]
@@ -23,10 +23,10 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-App Downloader looks up Mac apps in the Homebrew Cask catalogue. Type a name into its search window, and each matching app is listed with the download address its publisher uses. Click the address and the file downloads in your web browser.
+Type a Mac app's name into App Downloader to look it up in the Homebrew Cask catalog. Each result shows the original download URL. Clicking it starts the browser download.
 
-The addresses come from Homebrew Cask, where contributors keep them current. You get the installer straight from the publisher's server.
+Search uses the Homebrew Cask JSON feed instead of the GitHub API, and Homebrew Cask contributors maintain those links so you fetch each installer straight from its publisher.
 
-The 1.0.5 ZIP holds a Universal app for Apple silicon and Intel that declares macOS 10.13 or later. It is signed with a Developer ID and notarized, and the code is under GPL version 3 or later.
+A few items remain open on the project's to-do list. The settings window still needs a fix, downloaded files get no SHA-256 hash check, and Command-F search is not built yet. If you want to verify an installer's integrity, check its hash yourself after your browser saves it.
 
-That release came out in March 2023, and the repository has had no commits since. Its open list of planned work still names a broken settings window, SHA-256 checks of downloaded files and searching with Command-F.
+The app runs on macOS 10.13 or later, supports both Apple silicon and Intel Macs, and uses the GPL-3.0-or-later license. Its latest release shipped in March 2023. The repository had a push in January 2026 without a newer packaged build. Releases are signed with a Developer ID and notarized.

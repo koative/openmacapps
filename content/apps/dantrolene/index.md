@@ -16,7 +16,7 @@ macos: "26"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/kageroumado/dantrolene
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Dantrolene lives in the menu bar and holds off the screen lock while the Mac is connected to a network you mark as home, with Always On and Off modes as alternatives. The display still dims after inactivity, and leaving the trusted network restores normal locking. The project notes that the Wi-Fi name is not authenticated, so a network copying that name would also trigger the hold.
+When your Mac connects to a Wi-Fi network you mark as home, Dantrolene keeps it from locking while still dimming the display during inactivity. Leaving that network restores normal locking. You select the home network from the menu bar house icon, or switch between Always On and Off modes. It can also launch at login.
 
-It needs macOS 26 or later and Location Services permission to read the network name. The GitHub edition controls the real backlight and can work with Adrafinil for closed-lid holds; a sandboxed Mac App Store edition dims with overlay windows instead. A Homebrew cask is offered through the developer's tap.
+The main limit is that Dantrolene matches the Wi-Fi name without authenticating it. Another network copying that name will also keep your Mac unlocked. It needs macOS 26 or later and Location Services permission to read the network name.
+
+Two editions exist with different dimming behavior. The GitHub release adjusts the real display and keyboard backlight and supports closed-lid holds through Adrafinil. It is signed with a Developer ID, notarized by Apple, and available through Homebrew from the developer's tap. The sandboxed Mac App Store edition draws black overlay windows instead, so the panel stays lit.

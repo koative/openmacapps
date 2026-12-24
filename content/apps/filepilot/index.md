@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/birdyzzz/FilePilot"
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-FilePilot shows which app opens each file extension and URL scheme, and lets you search and change those defaults, including the default browser and mail client. It lists installed apps with the file types and schemes they declare, checks for missing apps or invalid handlers and offers repairs, and can export or import associations as JSON. It suits anyone who regularly fixes files that open in the wrong app. The project says the app works entirely on the Mac and makes no network requests.
+Stop files from opening in the wrong app by viewing and changing macOS defaults through Launch Services. FilePilot covers file extensions, URL schemes, and default browser and mail settings in one window.
 
-Requires macOS 15 or later. Building from source needs Xcode 16 or later. The 1.0.0 release is unsigned and not notarized, so the first launch needs approval under System Settings › Privacy & Security. Changing a handler goes through Launch Services, so macOS may show its own confirmation dialogs; import skips entries that already match the system to avoid repeated prompts.
+- Search (`⌘F`), filter, and sort default handlers by extension, or switch sidebar views with `⌘⇧1-6`.
+- Inspect installed apps in `/Applications` with their declared file types and URL schemes.
+- Run diagnostics to find missing apps or invalid handlers and trigger one-click repairs.
+- Export (`⌘E`) and import (`⌘I`) associations as JSON; import skips unchanged defaults to avoid repeated macOS confirmation prompts.
+
+FilePilot requires macOS 15 or later, and building from source needs Xcode 16 or later. The release is unsigned, so first launch requires choosing Open Anyway in System Settings under Privacy & Security. The app is localized in English and Simplified Chinese.
+
+Everything runs on your Mac. The developer says FilePilot collects no data and makes no network requests.

@@ -1,6 +1,6 @@
 ---
 name: "Dopamine"
-summary: "Keep-awake menu bar app for Apple silicon Macs that can also switch off the closed-lid display backlight."
+summary: "Keeps a Mac awake from the menu bar and switches off the internal display backlight when the lid closes."
 category: "Utilities"
 tags:
   - sleep
@@ -14,12 +14,12 @@ website: "https://dopamine.33rd.pro"
 license: "MIT"
 licenseUrl: "https://github.com/UniversalSDK/Dopamine/blob/main/LICENSE"
 download: "https://github.com/UniversalSDK/Dopamine/releases/latest"
-arch: apple-silicon
+arch: both
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/UniversalSDK/Dopamine"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Dopamine keeps a Mac awake from the menu bar, either indefinitely or for a set time, and can stop when the battery falls below a threshold you choose. Its main difference from older keep-awake tools is an option to switch off the closed-lid display backlight while the Mac keeps working, which lets long builds, renders or downloads run with the lid shut. The project positions it as a successor to Amphetamine and Caffeine. The project's 0.0-nit figure is its own claim.
+Close your MacBook lid during a long compile, render, or download while keeping the screen dark. Dopamine holds your Mac awake from the menu bar. It uses DisplayServices and IOKit calls that the developer says drop the internal display backlight to 0.0 nits when the lid shuts.
 
-The download is labeled for Apple silicon and the project lists macOS 12 through 15. The DMG is signed with a Developer ID and notarized, and the project says it has no telemetry without consent. A PKG installer is also published.
+Unlike Amphetamine, which leaves the screen powered on behind a closed lid, Dopamine shuts the backlight off. Lifting the lid restores brightness right away. You can pick from six SF Symbols menu bar icons, and the timer stays responsive while menus or notification sheets are open.
+
+- Keep the Mac awake indefinitely, for 15, 30, or 45 minutes, for one or two hours, or for a custom time.
+- Set a battery threshold so the app drops its sleep assertion when charge gets low.
+- Switch between eleven translated languages covering timer pickers, badges, extenders, and auto-quit prompts.
+- Install via the Homebrew cask in the project tap, or build it from source with the included scripts.
+
+Releases are signed with an Apple Developer ID, notarized by Apple, and built with the Hardened Runtime. The developer states the app uses no telemetry without consent and has zero idle CPU overhead. The README targets Apple Silicon Macs, while the latest release notes list both Apple Silicon and Intel.

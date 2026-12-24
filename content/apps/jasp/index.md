@@ -19,8 +19,8 @@ added: "2026-10-17"
 verified: "2026-11-08"
 screenshots: []
 sources: ["https://github.com/jasp-stats/jasp-desktop", "https://github.com/jasp-stats/jasp-desktop/blob/development/COPYING.txt", "https://github.com/jasp-stats/jasp-desktop/blob/development/README.md", "https://github.com/jasp-stats/jasp-desktop/releases", "https://github.com/jasp-stats/jasp-desktop/blob/development/Docs/development/jasp-licensing.md", "https://jasp-stats.org/", "https://jasp-stats.org/download/", "https://jasp-stats.org/features/", "https://jasp-stats.org/faq/"]
-assets: [{"path": "./assets/icon.svg", "source": "https://github.com/jasp-stats/jasp-desktop/blob/development/Desktop/html/img/jasp-logo.svg", "credit": "JASP contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}]
-icon: "./assets/icon.svg"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/jasp-stats/jasp-desktop/blob/development/Desktop/icon-jasp.ico", "credit": "JASP contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}]
+icon: "./assets/icon.png"
 ---
 
 JASP runs statistical analyses without asking you to write code. You open a data set in a spreadsheet layout, pick an analysis such as a t-test or a regression, drag variables into place and set its options, and JASP produces the tables and plots. Change a setting and the results update.

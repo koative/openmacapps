@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/fwdai/fletch
@@ -32,6 +32,13 @@ assets:
     license: "AGPL-3.0 repository asset; Fletch name and icon retained by the project"
 ---
 
-Fletch is a desktop workspace for supervising AI coding agents such as Claude Code, Codex, Cursor and OpenCode. Each agent works in its own clone of your repository inside a macOS sandbox, or optionally a Docker container, so it cannot touch your checkout; an index of the codebase's symbols and call graph is served to every agent, and live diffs and approval gates sit between their work and a merge.
+When you want coding agents without risking your checkout, point Fletch at your repository. Each agent runs in an isolated clone using your existing Claude Code, Codex, Cursor Agent, OpenCode, Pi, or experimental Antigravity CLI.
 
-Repeatable jobs can be defined as workflows of plan, build, review and test steps with custom agent roles, where a step finishes only when a checkable condition holds. Fletch drives the command-line tools and subscriptions you already have rather than its own service. The project's releases include a universal, signed DMG, and the README lists macOS 13 or later.
+- Isolate each workspace in a Linux micro-VM or macOS Seatbelt so agents cannot write outside their clone or into your repository's .git folder.
+- Chain plan, build, review, and test steps in YAML workflows with loop limits, token budgets, and checkable gates.
+- Serve a local symbol and call-graph index via MCP, built in a mirror clone away from your repo.
+- Watch live diffs and transcripts, define custom roles, and pull unresolved PR comments into an agent's chat.
+
+Fletch needs macOS 13 or later, `git`, GitHub access, and an agent CLI, and ships as a signed, notarized universal binary. Until the background Linux VM downloads, or for macOS builds and Antigravity, agents run under Seatbelt, which blocks external writes but keeps read and network access.
+
+Code and transcripts stay local with no Fletch server or proxy. The VM routes traffic through a logging proxy that defaults to open unless you choose ask-first or an allow-list. Agents can publish their own branch under your GitHub identity without asking unless you enable "Ask before publishing" in Git settings.

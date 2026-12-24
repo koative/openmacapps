@@ -15,7 +15,7 @@ macos: "14.6"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/tracebar-app/tracebar"
@@ -29,6 +29,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-TraceBar keeps a continuous traceroute running from the menu bar. It shows latency and loss for each hop, a sparkline in the menu bar, and a scrolling heatmap of earlier runs. Probing speeds up while the panel is open and slows when it is closed. It is for anyone who wants mtr-style path history one click away.
+When a connection starts dropping packets, open TraceBar from the menu bar to watch a live traceroute without firing up a terminal. It keeps probing in the background like mtr and shows how each hop behaves over time.
 
-It requires macOS 14.6 or later; building from source needs Xcode 15 or later. The app runs sandboxed and uses unprivileged ICMP sockets, so it needs no root helper. It is also listed on the Mac App Store, which the README links. The upstream materials do not say whether the DMG is notarized.
+- Measures per-hop latency, packet loss, and hostnames continuously.
+- Draws a live latency sparkline right in the menu bar.
+- Plots earlier runs on a scrolling, time-normalized heatmap with selectable color schemes.
+- Speeds up probing while the panel is open and slows down when idle.
+- Lets you tune probe intervals, history window, max hops, DNS resolution, and color schemes.
+
+TraceBar runs as a single-process, sandboxed SwiftUI app. It uses unprivileged ICMP sockets, so it needs no root privileges or separate helper daemon.
+
+You need macOS 14.6 or later to run it, and Xcode 15 or later if you build from source. Besides the GitHub release download, TraceBar is on the Mac App Store and installs via Homebrew cask from the project's tap.

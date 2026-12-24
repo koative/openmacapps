@@ -16,7 +16,7 @@ freeDownload: true
 homebrew: "zerobranestudio"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/pkulchenko/ZeroBraneStudio
@@ -29,6 +29,13 @@ assets:
     license: "MIT repository asset; trademarks retained"
 ---
 
-ZeroBrane Studio is a compact IDE for Lua with syntax highlighting, code completion, a static analyser, live coding and a debugger that can attach to local or remote programs. It supports Lua 5.1 to 5.4 and LuaJIT, and has debugging guides for engines and frameworks such as LÖVE, Gideros, Corona, Cocos2d-x and OpenResty.
+Pass a folder or file name to `zbstudio` from Terminal to open a Lua project, jump to a line, or override settings for that session. ZeroBrane Studio is a Lua IDE written in Lua for Lua 5.1 through 5.4, LuaJIT, and engines including LÖVE, Gideros, Corona, Cocos2d-x, OpenResty, and Redis.
 
-The latest version is 2.01 from September 2023, which fixed launching on macOS Sonoma; the official site offers it as a macOS disk image alongside Windows and Linux builds. Its own sources are MIT-licensed, while bundled components such as wxLua, Lua and Scintilla keep the licenses listed in the same file.
+It ships with luasocket, luafilesystem, lpeg, and luasec compiled for supported Lua versions. You get an auto-refreshing project view, fuzzy file and symbol search, go to definition, multi-cursor editing, and multi-file find and replace with preview and undo.
+
+- Local and remote debugging for Lua interpreters and supported game or server engines.
+- Live coding with Lua, LÖVE, Gideros, Moai, Corona SDK, and GSL-shell.
+- Scope-aware variable indicators, code completion, and static analysis for errors and typos.
+- Extensions through Lua packages in `packages/`, translations in `cfg/i18n/`, and settings in `cfg/`.
+
+Command-line overrides passed with `-cfg` last only for the current session. Only one instance runs by default, and a second launch forwards its paths to the open window. You can run a release snapshot or cloned repository via `./zbstudio.sh` without compiling, though `build/` includes scripts to build required libraries.

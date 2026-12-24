@@ -16,7 +16,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/baahaus/flock"
@@ -30,6 +30,13 @@ assets:
     license: "MIT repository asset; app name and icon retained by Brandon Anderson (baahaus)"
 ---
 
-flock is a single-window workspace for running many Claude Code sessions at once. Panes tile automatically as you open them, and each one is either a Claude Code session with a status indicator for thinking, working or waiting, a regular shell, or an editable Markdown file that saves back to disk.
+Tile several Claude Code sessions, shell terminals, and editable Markdown files inside one window without juggling separate terminal tabs. Panes rearrange automatically as you split horizontally, split vertically, or maximize a single view, and your layout, panes, and working directories come back when you reopen the app.
 
-A command palette, broadcast mode for sending the same input to every pane, and search across all open panes keep larger setups manageable, and an optional status bar tracks token usage. Claude panes run full Claude Code sessions, so it is only useful alongside Claude Code. flock is distributed as a package installer or zip archive on GitHub releases; the project lists macOS 13 or later.
+Each pane is a Claude Code session with thinking, working, waiting, or idle indicators, a shell terminal with autosuggestions, or an autosaving Markdown editor. A global hotkey (Control-backtick) shows or hides the window, and external Markdown edits open a conflict dialog.
+
+- Press `Command-K` for the fuzzy command palette, `Command-Shift-B` to broadcast one message to every pane, or `Command-Shift-L` to inspect a Claude pane's file and command change log.
+- Search inside one terminal with `Command-F` or across every open terminal and Markdown pane with `Command-Shift-F`.
+- Turn on optional `wren` prompt compression in preferences to shorten pasted terminal prompts on Apple Silicon using MLX.
+- Enable the status bar to monitor daily token usage, estimated costs, and Anthropic plan limits across all Claude sessions.
+
+flock requires macOS 13 or later, and the prompt-compression feature uses an Apple Silicon MLX model. Usage tracking reads plan limits from the Anthropic API, and the auto-updater checks for new versions on launch unless you turn it off. Building from source requires Xcode with Swift 5.9 or newer.

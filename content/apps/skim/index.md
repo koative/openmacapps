@@ -21,9 +21,10 @@ homebrew: "skim"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
+  - https://sourceforge.net/p/skim-app/wiki/FAQ/
   - https://sourceforge.net/p/skim-app/code/HEAD/tree/trunk/
   - https://sourceforge.net/p/skim-app/code/HEAD/tree/trunk/LICENSE
   - https://skim-app.sourceforge.io
@@ -35,6 +36,14 @@ assets:
     license: "BSD-3-Clause; upstream project asset, trademarks retained"
 ---
 
-Skim is a native PDF reader built for working through papers and long documents. You can highlight text, add notes and underlines, take snapshots of passages for reference, and review every annotation in a side panel or export them as text. It also runs full-screen presentations with transitions and offers a reading bar and magnifier.
+Read a paper in Skim, drag over the lines that matter, and every highlight, underline and note lands in a side panel you can search and jump through. Snapshots keep a figure or table open in its own small window while you read on.
 
-It suits academic and LaTeX workflows: SyncTeX and PDFSync link the PDF back to the source in your editor, and it works with BibDesk and AppleScript. Skim focuses on reading and annotating rather than editing page content. The current release needs macOS 10.13 or later and is distributed through SourceForge.
+One thing to know before you share a file: Skim does not write notes into the PDF. It keeps them in the file's extended attributes, so they disappear when you email the document or sync it with Git or Dropbox. The File menu can save an archived copy that keeps them, and notes also export as text. PDF-XChange Editor, a Windows program, covers far more editing work; Skim leaves the page content alone.
+
+- A reading bar and a magnifier help you focus on dense pages.
+- Hovering over an internal link previews its target.
+- Full-screen mode and built-in transitions turn a PDF into a presentation.
+- SyncTeX and PDFSync connect the PDF to its LaTeX source in your editor.
+- AppleScript, BibDesk and Spotlight can all reach your notes.
+
+Skim runs on macOS 10.13 or later, and an older build is offered for macOS 10.12. Downloads come from SourceForge. The code is under a BSD license.

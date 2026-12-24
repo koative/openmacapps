@@ -14,11 +14,12 @@ website: "https://github.com/panbanda/higgs"
 license: "MIT"
 licenseUrl: "https://github.com/panbanda/higgs/blob/main/LICENSE"
 download: "https://github.com/panbanda/higgs/releases"
+arch: apple-silicon
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/panbanda/higgs"
@@ -31,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Higgs runs open-weight models from Hugging Face on your Mac using Apple's MLX framework and serves them through one local endpoint. It can also proxy to remote providers such as OpenAI, Anthropic and Ollama, and it translates between the OpenAI and Anthropic request formats, so tools such as Claude Code and Aider can point at it. The desktop app shows the server's request rate, cache hits and token speed, and includes a chat view. It suits people who want a local model server behind their own coding tools.
+Point Claude Code, Aider, or an OpenAI or Anthropic client at localhost port 8000, and Higgs serves local MLX models alongside remote providers through one endpoint. If you are weighing it against LM Studio, Higgs is MIT-licensed and ships as a single Rust binary with no Python runtime.
 
-It is built for Apple silicon; the README does not give a minimum macOS version. The project says the release disk image is unsigned, so the first launch has to be allowed by right-clicking the app and choosing Open.
+Higgs runs on Apple silicon Macs only. Prebuilt releases do not support Intel. The desktop app bundle is not notarized, so right-click and choose Open on first launch, or clear its quarantine flag. Unless you install via the Homebrew CLI formula, you must install the separate hf CLI to download Hugging Face models. Note also that routing does not fail over or retry requests if a remote provider goes down.
+
+The server exposes OpenAI chat, completions, Responses, and embeddings endpoints plus Anthropic messages, translating between formats. It supports continuous batching, prefix KV caching, tool calling, JSON schema or regex constraints, and MCP servers over stdio or Streamable HTTP. You can load models on demand, pin key ones, set idle timeouts, and enforce memory guards.
+
+You can keep inference local. You can also configure remote provider routes, download models with hf, and enable the optional web search and fetch endpoints, which are off by default. Source builds need Rust 1.91 or later and the Xcode Command Line Tools.

@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/jolleyDesign/clipfield"
@@ -33,6 +33,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Clipfield is a clipboard manager that keeps a searchable history of text, styled text, images, files and links. A Shift-Command-V picker opens over the current app and pastes the chosen item into it. Items can be pinned, moved into folders and reused as snippets with fill-in fields. It ignores copies that password managers mark as private, lets you exclude apps, and can encrypt stored clips with a key kept in the Keychain. It suits people who copy and paste the same material many times a day.
+Press Shift-Command-V over any app to open a searchable clipboard picker and paste directly where you were typing. Clipfield lives in the menu bar and tracks text, styled text, images, files, and links. It tags entries on your Mac as emails, links, phone numbers, dates, colors, or code, and lets you filter search by type. You can pin items, organize folders, paste several entries as a stack, and store snippets with `{{placeholder}}` fields.
 
-It needs macOS 14 or later and is built for Apple silicon only. The release disk image is signed with a Developer ID and notarized, although the repository's build notes still describe an ad-hoc build. Auto-paste needs Accessibility permission. The README says clips stay on the device and asks contributors to keep the app free of network calls, analytics and telemetry.
+Clipfield runs only on Apple silicon Macs with macOS 14 or later. The global shortcut needs no permission. Auto-paste requires Accessibility permission. Until you grant it, choosing an item copies it to the clipboard so you can press Command-V yourself.
+
+Entries marked private by password managers are ignored, and you can exclude specific apps in Settings. Optional encryption at rest seals clip and snippet contents with AES-GCM using a 256-bit key in the macOS Keychain. Metadata such as timestamps, source app, tags, and a content hash stays unencrypted so search and deduplication continue to work. That key is device-local and never syncs across Macs.
+
+As an open-source alternative to Paste under the MIT License, Clipfield keeps your history on the Mac. The developer says nothing leaves your machine and asks contributors to avoid network code, analytics, and telemetry. The release DMG is signed with a Developer ID and notarized.

@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No release since July 2020 and no commit since August 2020, as checked on 2026-11-06."
 icon: "./assets/icon.png"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; app icon from the v0.7.0 release, trademarks retained"
 ---
 
-GitBlamePR shows, next to each line of a file, the pull request that last changed it. It is written in SwiftUI and bundles an Xcode Source Editor extension, so a file open in Xcode can be opened in GitBlamePR, and it defines a gitblamepr:// URL scheme for opening a file from the command line. It fits developers who want to see which pull request introduced a line, and who work in Xcode.
+When you need to trace a line of code back to its pull request, open the file in GitBlamePR. It displays the pull request that last modified each line.
 
-It requires macOS 10.15 Catalina or later. The release contains only an Intel (x86_64) build. The app is signed with a Developer ID and notarized by Apple, so it opens without an override. The project has not been updated since 2020, so it may not work well with recent macOS releases.
+GitBlamePR is built in SwiftUI and pairs with Xcode. You can jump straight from a file open in Xcode into the app, or launch it from Terminal.
+
+- The bundled Xcode Source Editor extension opens the current Xcode file in GitBlamePR.
+- Setting a key binding for the extension command speeds up jumping between Xcode and GitBlamePR.
+- The `gitblamepr://{fileFullPath}` URL scheme opens any file by its full path from the command line.
+- URL-encoding the path lets you pass filenames with special characters to the `open` command.
+
+The app requires macOS 10.15 Catalina or later and ships as an Intel build. The latest release is from July 2020, though the repository received a push in September 2024 without a newer release. Releases are signed with a Developer ID and notarized. Apple silicon Macs run this Intel app through Rosetta 2.

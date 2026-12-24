@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/chengffei/uptick"
@@ -30,6 +30,10 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Uptick reads the version of every app in Applications and asks each app's own update channel whether a newer release exists: the Mac App Store, Sparkle appcasts, Electron feeds or Homebrew casks. When a source numbers versions differently from the app, Uptick asks you to verify the download instead of guessing. Updates are installed by replacing the old app after the new copy's signature and developer are checked. App Store apps open their store page instead. It suits people who want one place to see which Mac apps are behind, whatever installed them.
+Scan `/Applications` and `~/Applications` in Uptick to check for updates across the Mac App Store, Sparkle feeds, Electron feeds, and Homebrew casks. For other apps, it downloads a shared recipe list of GitHub releases and Installomator labels before each check. When a source numbers versions differently from the app, Uptick flags the result for review instead of guessing.
 
-Uptick requires macOS 14 or later. The README says it is signed but not notarized, so the first launch has to be allowed under System Settings, Privacy & Security; its install script avoids that prompt. The project describes itself as early, and the interface is in English and Simplified Chinese.
+Uptick requires macOS 14 or later and is marked as early software. Builds are signed but not notarized, so macOS blocks the first launch from a disk image until you click Open Anyway in System Settings under Privacy & Security. Installing via Homebrew or its curl install script avoids that warning.
+
+Pressing Update checks the package signature and developer, quits the app, trashes the old copy, and installs the replacement. App Store apps open their store page, and `.pkg` installers save to Downloads. You can skip versions, ignore apps, add local sources, or move stale apps to the Trash with optional Pearcleaner or AppCleaner handoff.
+
+The first replacement may trigger an App Management permission prompt, and a CLI tool shares the same engine. Background checks stay off by default; enabling daily or weekly runs registers a bundled LaunchAgent that notifies you and quits. Lookups query Apple's public lookup API, Homebrew's cask list, app feeds, and GitHub.

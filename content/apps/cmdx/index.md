@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/YONN2222/cmdX"
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-cmdX lets you cut files in Finder with Cmd+X and paste them with Cmd+V, so the paste moves the item instead of copying it. Without it, macOS needs the Cmd+C then Cmd+Option+V sequence. The app is a universal build for Intel and Apple silicon, and the README says it has no tracking, no analytics and no account. It suits anyone who moves files in Finder often.
+Select a file in Finder and press Command+X to cut it. Then press Command+V in another folder to move it instead of copying. It replaces the usual Command+C and Command+Option+V sequence. Command+X still works as text cut inside Finder's rename and search fields.
 
-It requires macOS 14.6 or later, as declared in the app bundle, and Accessibility permission under System Settings > Privacy & Security > Accessibility. The DMG is not notarized: the app is signed with an Apple Development certificate, so the first launch has to be allowed in System Settings.
+- Sound feedback: play a chosen macOS system sound once Command+X finishes copying your files.
+- Hideable icon: hide the menu bar icon while cmdX keeps running, then reopen the app from Applications or Spotlight to show it again.
+- Permission status: check in the menu whether Accessibility access is granted; cmdX starts working without a relaunch once you enable it.
+- Update schedule: check GitHub Releases for updates hourly, daily, weekly, or never.
+
+cmdX requires macOS 14.6 or later and runs natively on both Apple silicon and Intel Macs. You need to grant Accessibility permission under System Settings > Privacy & Security > Accessibility. You can install it through the official Homebrew tap, which tracks releases more closely than the community tap. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.
+
+It watches for shortcuts only while Finder is frontmost, without installing global hooks elsewhere. The README says there are no accounts, tracking, analytics, or data collection, and your files never leave your Mac.

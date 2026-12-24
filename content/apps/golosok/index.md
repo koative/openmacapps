@@ -14,12 +14,12 @@ website: "https://golosok.space/en/"
 license: "MIT"
 licenseUrl: "https://github.com/Berliner187/Golosok/blob/main/LICENSE"
 download: "https://github.com/Berliner187/Golosok/releases/latest"
-macos: "13"
+macos: "14"
 arch: apple-silicon
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Berliner187/Golosok"
   - "https://github.com/Berliner187/Golosok/blob/main/LICENSE"
@@ -27,6 +27,13 @@ sources:
   - "https://golosok.space/en/"
 ---
 
-Golosok is a dictation app for macOS that runs its speech model on the Mac. Press Option+Space to start recording and press it again to stop, or hold the key for push-to-talk; the transcript is pasted into whatever field has the cursor. It can also transcribe audio and video files such as MP3, WAV, M4A, MP4 and WebM. The README says inference runs locally and audio never leaves the Mac. It suits people who dictate in Russian, English or a mix of both and do not want a cloud service.
+Dictate Russian, English, or mixed speech into any focused text field by pressing Option+Space, then press again to paste the transcript at your cursor. You can also enable hold-to-talk in Settings, press Escape to cancel without pasting or saving, or transcribe audio and video files offline. Compared with Wispr Flow, Golosok runs its speech model locally on your Mac with no cloud service.
 
-It requires an Apple silicon Mac running macOS 13 or later, and the Microphone and Accessibility permissions. The README says the project is distributed without a paid Apple Developer ID and gives `xattr -cr` as the way past Gatekeeper's first-launch block, or Control-click › Open. The disk image is about 260 MB.
+- Uses GigaAM v4 RNN-T or Whisper Large v3, with execution offloaded to CoreML and the Apple Neural Engine.
+- Transcribe MP3, WAV, M4A, MP4, and WebM files of any length without uploading them.
+- Browse recent dictation history, copy entries to the clipboard, sort notes by duration or character count, and filter with tags from the menu bar.
+- Check for updates from the app menu or turn on automatic updates on quit in Settings.
+
+The README says inference runs completely locally and audio never leaves your Mac. You need an Apple silicon Mac (M1 through M5) running macOS 14 or later, plus Microphone and Accessibility permissions for recording and pasting text.
+
+Golosok ships without a paid Apple Developer ID, so Gatekeeper blocks the first launch. Control-click the app and choose Open, or run `xattr -cr /Applications/Golosok.app` (the latest release notes also suggest `sudo xattr -rd com.apple.quarantine /Applications/Golosok.app`).

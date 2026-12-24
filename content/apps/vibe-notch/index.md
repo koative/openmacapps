@@ -16,7 +16,7 @@ freeDownload: true
 homebrew: "vibe-notch"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/farouqaldori/vibe-notch
@@ -30,6 +30,8 @@ assets:
     license: "Apache-2.0 repository asset; trademarks retained"
 ---
 
-Vibe Notch follows Claude Code command-line sessions and surfaces them in an animated panel that expands from the MacBook notch. It tracks several sessions at once, shows each conversation with Markdown rendering, and puts approve and deny buttons in the notch when Claude asks to run a tool, so there is no need to switch back to the terminal.
+When Claude Code asks to run a tool, an animated overlay expands from your MacBook notch with approve and deny buttons. You answer there without switching to the terminal. The app tracks multiple Claude Code CLI sessions live and renders full chat histories with Markdown.
 
-On first launch it installs hooks into Claude Code's configuration folder that report session state to the app over a local socket. It requires macOS 15.6 or later and, according to the project, sends anonymous launch and session events to Mixpanel without conversation content. Earlier builds were released as Claude Island; current disk images are on GitHub releases and in Homebrew.
+On first launch, Vibe Notch installs hooks into `~/.claude/hooks/` that send session state back to the app over a local Unix socket. After installation, it checks for updates automatically. You need macOS 15.6 or later and the Claude Code CLI. Earlier releases used the name Claude Island, and building from source still uses the `ClaudeIsland` Xcode scheme.
+
+Vibe Notch sends anonymous usage events to Mixpanel for app launches and new sessions. Launch events include app version, build number, and macOS version. The developer says no personal data or conversation content is collected.

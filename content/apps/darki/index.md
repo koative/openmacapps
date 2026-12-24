@@ -1,6 +1,6 @@
 ---
 name: "Darki"
-summary: "Menu bar app that switches macOS between Light and Dark mode on a schedule, with a manual toggle and launch at login."
+summary: "Switches macOS between Light and Dark mode on a schedule, with a manual menu bar toggle and launch at login."
 category: "Utilities"
 tags:
   - menu-bar
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Kitround/Darki"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Darki is a small menu bar app for people who want the Mac's appearance to follow the time of day. You can switch between Light and Dark mode from the menu bar, or set hours during which Dark mode turns on automatically. It can start at login and is translated into eight languages. It suits anyone who wants a scheduled appearance change without a larger utility.
+Click the menu bar icon to flip macOS between Light and Dark mode. You can also set hours for automatic switching. After a restart, Darki applies Dark mode when the Mac boots during the scheduled dark hours. It offers a launch-at-login option, and the SwiftUI interface is translated into English, French, Spanish, Italian, German, Simplified Chinese, Japanese, and Korean.
 
-It needs macOS 14.6 or later, which is the minimum set in the Xcode project; the README says 14.0. The release is not notarized by Apple and is signed with a development certificate, so the first launch has to be allowed under System Settings > Privacy & Security with Open Anyway. Darki also needs Automation permission for System Events to change the appearance. If no permission prompt appears on first launch, enable System Events under Privacy & Security > Automation.
+Darki requires macOS 14.6 or later. Because Darki comes from outside the App Store, macOS may block the first launch, so go to Security & Privacy settings and click Open Anyway next to the Darki prompt.
+
+Darki needs Automation permission for System Events. That lets it change system appearance. If no prompt appears at first launch, enable System Events for Darki in the Automation list under Privacy settings. Without that permission, Darki cannot toggle Light or Dark mode.

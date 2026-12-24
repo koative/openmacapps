@@ -1,6 +1,6 @@
 ---
 name: "ContainerUtility"
-summary: "Native SwiftUI app and menu bar extra for managing Apple's container CLI: machines, containers, images, networks and volumes."
+summary: "Manages Apple's container CLI machines, containers, images, networks, and volumes from a SwiftUI app and menu bar extra."
 category: "Developer tools"
 tags:
   - containers
@@ -16,7 +16,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/erdaltoprak/ContainerUtility"
@@ -29,6 +29,14 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-ContainerUtility is a SwiftUI workspace for Apple's `container` command-line tool. It shows runtime health and has views for machines, containers, images, networks, volumes and registry logins, along with an activity list for running operations and a diagnostics export that redacts sensitive values. A menu bar extra gives quick status and a way back to the main window. It suits people who run Apple's container runtime and prefer a window to the terminal.
+Keep Apple's `container` runtime reachable from the menu bar, then open a full workspace when you need to manage machines, containers, images, networks, or volumes. On first launch, onboarding sets up the app and optional login-item behavior, and a runtime dashboard runs preflight and compatibility checks.
 
-It requires macOS 26.2 or later, the app's declared minimum, and Apple's `container` CLI 1.0.0 or newer on the `PATH`. The release ZIP is Developer ID signed and notarized. Updates arrive through Sparkle.
+- Manage `container machine` lifecycles, including create, configure, inspect, logs, set-default, run, stop, and delete.
+- Inspect containers with logs, stats, exec, file copy, and filesystem export.
+- Pull, build, tag, push, import, export, and clean up images alongside builder status and controls.
+- Review networks and volumes with usage relationships, network pruning, and DNS helpers, plus registry sessions that pass passwords on stdin.
+- Monitor queued, running, failed, and completed jobs in the activity center, and export redacted diagnostics bundles.
+
+ContainerUtility requires macOS 26.2 or later and Apple's `container` CLI 1.0.0 or newer in the 1.x line on `PATH`. Confirm that `container --version` and `container system version --format json` work in Terminal before launching. Custom kernel and nested virtualization controls appear only when your installed CLI advertises support.
+
+Release builds install as a ZIP or via Homebrew (after tapping and trusting `erdaltoprak/tap`) and update through Sparkle. Update status stays visible in the main toolbar, menu bar dashboard, and Settings > About. It ships as a menu bar utility, so the Dock icon can hide when you return to menu-bar-only mode. The build is notarized, so macOS opens it normally.

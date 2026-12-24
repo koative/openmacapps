@@ -18,7 +18,7 @@ arch: apple-silicon
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/thisisommore/viewio"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-viewio records a display or a single window and then edits the take. The editor adds automatic zoom around clicks, a redrawn cursor with click effects, motion blur on cursor and zoom moves, and a camera picture-in-picture overlay. Backgrounds, trimming and speed changes are available before export. It suits people who make product demos or tutorials and want polished results without a separate editor.
+Press Return on the start screen to record a display or single window through ScreenCaptureKit, then edit the take inside viewio. You pick a capture resolution up to 4K without upscaling past your display, set a frame rate, and toggle system audio, microphone, or a corner-snapped camera overlay independently. A menu bar control lets you stop or discard a take without returning to the main window.
 
-It needs macOS 26 or later, the deployment target the project uses, and runs on Apple silicon only; the release disk image is arm64. The disk image is signed and notarized. Recording needs Screen Recording permission, and the optional microphone and camera need their own permissions. Hiding the cursor while typing needs Input Monitoring and is only in the direct build. The project's website did not resolve when checked, so the repository is linked.
+Press Command-E to export after trimming and retiming clips, or Command-N to start a new recording. Auto zoom groups clicks and pauses into focus scenes, much like Screen Studio, but viewio is open source under the MIT license.
+
+- Adjusts manual zoom ranges with custom depth, entry and exit easing, and fixed or cursor-following focus.
+- Redraws the pointer with native or custom styles, click effects, and adjustable size and motion.
+- Adds motion blur trails on cursor and zoom camera moves.
+- Places bundled wallpapers, a custom image, or a solid color behind the recording, fitted to an exact output resolution.
+
+You need macOS 26 or later and an Apple silicon Mac for the signed, notarized arm64 release disk image. Screen Recording permission is required, while camera and microphone access are used only when enabled. Hiding the cursor while typing requires Input Monitoring, which is only in the direct build because Mac App Store rules forbid it. viewio reads only the timing of your typing and never stores which keys you press.

@@ -11,7 +11,7 @@ alternativeTo:
   - granola
 repository: https://github.com/juinwei7/Shiyin
 website: https://shiyin.weibuilds.com/en/
-license: "MIT"
+license: "AGPL-3.0"
 licenseUrl: https://github.com/juinwei7/Shiyin/blob/main/LICENSE
 download: https://github.com/juinwei7/Shiyin/releases
 arch: apple-silicon

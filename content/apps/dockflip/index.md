@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/geezery/DockFlip"
@@ -32,6 +32,10 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-DockFlip adds Windows-style window handling to the macOS Dock: the Dock lists each app's windows, a Flip 3D Command-Tab switches between windows rather than apps, and window snapping works with a Snap Assist step. The real Dock stays in place and the features are added beside it. It suits people who juggle many windows and want Windows-like control, and it needs only one permission, Accessibility, with no screen recording.
+Press Command+Tab to flip through individual windows instead of whole apps, using a 3D stack or a grid view. Hold Command and type to filter by title or app name. Hover a Dock icon to see its windows alongside tabs from browsers, Finder, and Terminal, leaving the real macOS Dock in place.
 
-It requires macOS 26 or later and runs on Apple silicon and Intel. The app is not notarized, so the first launch and every update need Open Anyway under System Settings, Privacy & Security. The README says it has no networking code, analytics, crash reporter or update check. A build from source is signed with a different identity from the release, so macOS asks for Accessibility again when you switch between them.
+DockFlip requires macOS 26 or later on Apple silicon or Intel. The app is not notarized. That means macOS blocks the first launch and every update until you click Open Anyway under System Settings, Privacy & Security. It needs Accessibility permission to work, and macOS's built-in Command+Tab turns off while DockFlip runs, returning when you quit.
+
+Window snapping works by dragging to screen edges or the top snap layouts bar, or by pressing Control+Option with arrow keys for halves, quarters, and maximizing. Snap Assist shows your other windows in the remaining space so you can pick one to fill it. Reconnecting an external display returns windows to their previous spots, and clicking an active app's Dock icon minimizes its window.
+
+The developer says DockFlip contains no networking code, analytics, crash reporter, or update check, and relies on Apple frameworks only. Window thumbnails are opt-in and require Screen Recording; they stay in memory only while open and skip password managers, System Settings, and active password fields. Switching between a source build and the release requires granting Accessibility again because they use different signing identities.

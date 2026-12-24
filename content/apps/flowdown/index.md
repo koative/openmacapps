@@ -1,6 +1,6 @@
 ---
 name: 'FlowDown'
-summary: 'A native AI chat client for Mac, iPhone and iPad that works with local MLX models or OpenAI-compatible providers.'
+summary: "Chats with local MLX models or OpenAI-compatible providers on Mac, iPhone and iPad."
 category: 'AI'
 tags:
   - chat
@@ -20,7 +20,7 @@ freeDownload: true
 homebrew: "flowdown"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Lakr233/FlowDown
@@ -36,6 +36,10 @@ assets:
     license: 'AGPL-3.0 repository asset; FlowDown name and icon retained by the project'
 ---
 
-FlowDown is a chat front end for language models on Apple devices. It can use Apple Intelligence where available, download and run MLX models locally, or connect to any OpenAI-compatible service, including self-hosted servers such as Ollama or LM Studio. Conversations render Markdown with syntax highlighting and accept images, audio and file attachments.
+Run local MLX models or connect your own OpenAI-compatible server to chat with language models on Mac, iPhone, and iPad. Apple Intelligence works when available, and self-hosted tools such as Ollama, LM Studio, and LocalAI connect through the standard chat completion API. Unlike ChatGPT, FlowDown is open source under AGPL-3.0.
 
-Other features include web search for the model, reusable prompt templates, and syncing of conversations and settings through your own iCloud account; the developers state that they collect no usage data. The Mac version is a paid App Store download, and the project also publishes macOS builds on GitHub, which the `flowdown` Homebrew cask installs.
+You configure and test every model yourself. FlowDown supplies the interface and tools, not prebuilt setups, because model behavior depends on your hardware and deployment. You can script `.fdmodel` configuration files to import or export setups in bulk.
+
+Conversations render Markdown with syntax highlighting and accept vision images, audio messages, and file attachments. You can save reusable prompt templates, automate tasks through Shortcuts, and set FlowDown as your default translation app. While the source code is AGPL-3.0, the FlowDown name, icon, and artwork remain proprietary. The README notes a planned shift to free pricing, with subscription fees reserved for future personalization options.
+
+Your conversations, settings, and custom models stay on your device or sync through your private iCloud account. The developer says the app collects no personal information, usage data, telemetry, or crash reports. FlowDown's website does use anonymous analytics and Cloudflare security protection. Any messages sent to an external API leave your Mac for that provider.

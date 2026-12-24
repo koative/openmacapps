@@ -1,6 +1,6 @@
 ---
 name: "Tequila"
-summary: "Native macOS workspace with daily focus planning, timers, a calendar, multi-account mail and notes in one window."
+summary: "Combines daily focus planning, timers, a calendar, multi-account mail and notes in one macOS workspace."
 category: "Productivity"
 tags:
   - planning
@@ -17,13 +17,20 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/caiyuyou1227-glitch/tequila"
   - "https://github.com/caiyuyou1227-glitch/tequila/blob/main/LICENSE"
   - "https://github.com/caiyuyou1227-glitch/tequila/releases"
 ---
 
-Tequila is a personal workspace for macOS that puts six everyday tools in one window. Focus holds the day's tasks and priorities, with weekly recurring plans and separate progress for each selected date. Timer offers count-up and countdown timing, Calendar shows the schedule, Mail brings several email accounts together, and Logs keeps notes and research. Settings covers the interface. It is built with Swift, SwiftUI and AppKit, and the project describes it as an independent effort rather than a company product.
+Plan your day, time a work block, check your calendar and read email without switching between separate Mac apps. Tequila brings six modules into one native SwiftUI and AppKit window, with adjustable backgrounds, colors and typography.
 
-The app bundle declares macOS 15.2 or later. The download is not notarized by Apple, so macOS may block the first launch; the README asks users to check the source before allowing it under System Settings > Privacy & Security. The README does not state a minimum macOS version, and the requirement above comes from the app bundle itself.
+Focus tracks tasks, subtasks and priorities with progress stored separately for each selected date, so checking off a recurring item today leaves other days untouched. You can set all-day or weekday-fixed schedules, track days elapsed and remaining for deadlines, hide tasks without deleting them, and export daily task lists.
+
+- Timer runs count-up and countdown sessions organized inside custom project folders.
+- Calendar lets you adjust colors, typography and highlights, then export monthly views.
+- Mail unifies multiple inboxes, including Gmail, Outlook, iCloud Mail, Proton Mail, Yahoo Mail, 163 Mail and QQ Mail.
+- Logs stores notes and research in folders, combining text with images and tables.
+
+Tequila requires macOS 15.2 or later, and the project uses the MIT license. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings.

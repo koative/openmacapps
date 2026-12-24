@@ -1,6 +1,6 @@
 ---
 name: "ThinkWatch Lite"
-summary: "A local gateway for Claude Code, Codex and other AI clients that routes upstreams, logs costs and filters risky replies."
+summary: "Routes Claude Code, Codex and other AI clients through a local gateway that logs costs and filters risky replies."
 category: "AI"
 tags:
   - coding-agents
@@ -13,11 +13,12 @@ website: https://thinkwat.ch/lite/
 license: "MIT"
 licenseUrl: https://github.com/ThinkWatchProject/ThinkWatch-Lite/blob/main/LICENSE
 download: https://github.com/ThinkWatchProject/ThinkWatch-Lite/releases
+macos: "12"
 arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/ThinkWatchProject/ThinkWatch-Lite
@@ -30,6 +31,10 @@ assets:
     license: "MIT; upstream project icon, trademarks retained"
 ---
 
-ThinkWatch Lite runs on your machine between AI coding clients and the model providers they call. Each client is pointed at the gateway once, with its original configuration backed up; after that, upstreams, models and routing rules change in the gateway alone, with failover when a provider errors and a searchable log of every request and its cost.
+Before an AI coding client sends a prompt to a relay or model provider, you can route it through ThinkWatch Lite on your Mac. You connect clients such as Claude Code, Codex, Zed, or Aider once, with the original config backed up and restorable, and switch upstreams or models inside the gateway.
 
-It can also swap secrets for placeholders before a request leaves, strip hidden instructions, block answers that try to run dangerous commands, compare relays serving the same model, and scan client MCP servers, skills and hooks. The macOS release is an Apple silicon disk image; Windows and Linux builds are also published.
+The Mac release runs only on Apple silicon Macs with macOS 12 or later. The binary is not signed by Apple, so your first launch requires an extra step to open it.
+
+Routing rules match on model, tools, images, or extended thinking, with automatic failover before a reply starts and session stickiness for prompt caching. Every request is logged with its route, API format conversion, and calculated cost, and you can replay a request against another upstream to compare outputs.
+
+Security filters start in monitor mode and can swap API keys, private keys, or JWTs for placeholders before requests leave. They also cut off tool calls that download code or read credentials, strip hidden instructions, and scan MCP servers, skills, and hooks. The developer says no telemetry is sent. Requests go only to your configured upstreams, and the app can also connect to a remote Linux core over an encrypted channel.

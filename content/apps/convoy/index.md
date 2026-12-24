@@ -1,6 +1,6 @@
 ---
 name: "Convoy"
-summary: "Native download manager that splits files into parallel connections and takes downloads from browsers."
+summary: "Splits downloads across parallel connections, handles video streams and torrents, and integrates with browsers."
 category: "Internet"
 tags:
   - download-manager
@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/TheDynamicPunk/Convoy"
@@ -33,6 +33,12 @@ assets:
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
 ---
 
-Convoy downloads each file over several connections at once, from one to sixteen, and can pause and resume transfers, including after you quit. Its browser extensions for Chromium and Firefox send downloads to the app and add a button over videos on a page. It also handles HLS and DASH video streams and, through yt-dlp, YouTube. It suits people who download large files or video and want a native alternative to the browser's own downloader.
+When you pull large files, video streams, or torrents off the web, Convoy splits files across parallel connections and resumes them after a quit. It is inspired by Internet Download Manager and licensed under GPL-3.0-or-later.
 
-It needs macOS 14 or later and runs on Apple silicon and Intel. Convoy is not notarized, so macOS asks you to approve it once under System Settings, Privacy & Security, with Open Anyway. Safari is not supported, and the README notes the Mac App Store does not allow apps in this category.
+- Downloads use 1 to 16 connections at once, falling back to one if the server lacks range support.
+- Chromium and Firefox extensions intercept downloads, pass page cookies for logged-in sites, and add video download buttons.
+- HLS and DASH streams merge separate audio and video with AVFoundation; YouTube uses yt-dlp and torrents use rqbit, installed on request.
+- Rules sort non-torrent files into folders by type or site; the queue filters transfers, and Storage cleanup in Settings clears leftover files.
+- Your Mac stays awake during active downloads by default, including torrents still searching for peers.
+
+Convoy runs on macOS 14 or later for Apple silicon and Intel, and the Firefox extension needs Firefox 140 or later. Safari is not supported. Update checks run at launch and every six hours, though you can disable them in Settings. Because the app is not notarized, approve the first launch with Open Anyway under System Settings, Privacy and Security. While downloading a torrent, peers see your IP address; seeding stops by default once finished.

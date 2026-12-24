@@ -1,6 +1,6 @@
 ---
 name: "FlowPeek"
-summary: "Menu-bar app that draws the Mermaid diagram you point at in terminals, editors and docs, without leaving the page."
+summary: "Draws Mermaid diagrams you point at in terminals, editors, and docs without leaving the page."
 category: "Developer tools"
 tags:
   - diagrams
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/FlowPeek/flowpeek"
   - "https://github.com/FlowPeek/flowpeek/blob/main/LICENSE"
@@ -32,6 +32,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-FlowPeek sits in the menu bar and turns a Mermaid code block into a drawn diagram. Option-click or a shortcut over a block in Terminal, VS Code or a documentation page renders it in place, and a badge appears when a diagram is on the clipboard. An optional AI helper can write a diagram from selected text if you add your own provider key. It is for developers who write Mermaid in docs, code or chat logs. AI context leaves the Mac only when you press Generate.
+Hold Option and point at a Mermaid code block, then press Space to see the drawn diagram over the page. That gesture stays off until you enable it after granting Accessibility permission. Copying a diagram raises a menu-bar badge, selecting text shows a button, and `.mmd` or `.mermaid` files open in Quick Look.
 
-The app runs on macOS 14 or later on Apple silicon and Intel. Its only required permission is Accessibility, which it uses to read the text under the pointer. The README says each release DMG is built, signed and notarized by the project's release workflow, and that the bundled Mermaid and other third-party components are MIT licensed.
+In Terminal, iTerm2, and Ghostty, FlowPeek frames printed diagrams and rejoins wrapped lines from coding agents like Claude Code or Codex. Ghostty full-screen apps like vim or `less` work too. VS Code and its forks need `editor.accessibilitySupport` set to `on`, and Sublime Text needs an optional plugin. You can zoom, pan, copy images, or export PNG, PDF, and SVG files.
+
+Press Option-Shift-Command-H to search past diagrams saved locally in Application Support. When exact text misses, the macOS language model finds the three closest matches on your Mac.
+
+FlowPeek runs on macOS 14 or later on Apple silicon or Intel. Accessibility is the only requested permission; without it, copying diagrams still works. Mermaid is bundled locally, so rendering sends no network requests. The optional AI generator stays off until you switch it on, and sends data only when you press Generate using your own key. The build is notarized, so macOS opens it normally.

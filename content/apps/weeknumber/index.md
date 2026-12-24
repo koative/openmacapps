@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/BaldrianSector/week-number"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-WeekNumber is a minimal menu bar app that shows the current week number, for example "Week 04" or "W 04". Its settings choose the label style, pad single digits with a leading zero, and switch to ISO-8601 week numbering, where weeks start on Monday and the week-year can differ near New Year. It suits people who plan by week number and want it visible without opening a calendar.
+Keep the current week number visible in your menu bar so you can check it without opening a calendar. Choose a label style such as a bare number, `W#`, `Week #`, `WEEK #`, `ISO`, or `x/y`. You can also pad single-digit weeks with a leading zero like `04`. Turning on ISO-8601 week rules starts each week on Monday and can change the week-year near New Year.
 
-It requires an Apple silicon Mac running macOS 13 or later. The README does not state a minimum version, but the release binary declares 13.0 and is arm64 only. The DMG is not notarized, so the first launch has to be approved under Privacy & Security. The app does not add itself to Login Items; you add it by hand if you want it to start at login.
+WeekNumber needs an Apple silicon Mac with macOS 13 or later. It does not start by itself. To launch it at startup, open System Settings, General, Login Items, click the plus button under Open at Login, and add `WeekNumber.app`.
+
+If macOS blocks the first launch, go to System Settings, Privacy & Security, scroll to the WeekNumber warning, and click Open Anyway. Click Open Anyway again in the confirmation dialog to run it.

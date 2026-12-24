@@ -21,7 +21,7 @@ freeDownload: true
 homebrew: "highball"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/gauthierpiarrette/highball
@@ -36,6 +36,10 @@ assets:
     license: GPL-3.0 repository asset; Highball name and logo retained by the project
 ---
 
-Highball prepares a Windows game environment on the Mac: it downloads a Wine-based engine, picks a graphics translation layer such as DXMT, DXVK or Apple's D3DMetal per game, and can install Steam or connect an Epic library. Its game verdicts come from a separate, openly licensed compatibility database that records which titles run, which renderer to use, and which games are blocked by kernel anti-cheat.
+Before you download a large Windows game, check Highball's open CC0 compatibility database for verified runs, renderer picks, and titles blocked by kernel anti-cheat. The app prepares a Wine environment, selects DXMT, DXVK, WineD3D, or Apple's D3DMetal per game, and maps Command to Ctrl and Option to Alt. You can turn off that key mapping per environment.
 
-The project targets Apple silicon Macs running macOS 14 or later and labels itself beta. The app is GPL-3.0; D3DMetal is not redistributed but downloaded separately under Apple's own license. Builds are on GitHub releases and in Homebrew as the `highball` cask.
+Steam and Epic (through Legendary) use the default engine, while GOG connects through gogdl and comet via browser sign-in because GOG Galaxy opens black. Rockstar and the EA app require Highball's separate Wine 11 engine, which Play offers when needed. From Settings, you can link the command-line tool for scripts and frontends like ES-DE.
+
+Highball is beta software for Apple silicon Macs running macOS 14 or later, and prompts for Rosetta 2. First setup downloads several hundred megabytes, and Steam's initial unpack under Rosetta can take 15 to 25 minutes. Unlike CrossOver, which is a paid and supported option, Highball is free GPL-3.0 software with no paid tier.
+
+Highball auto-updates and fetches checksum-verified engine files from its own mirror. Apple's non-commercial D3DMetal downloads separately only after you accept Apple's license. Epic checks for updates before launch with a 10-second timeout; offline launches skip checks and cloud saves.

@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/kouxing2000/hammerdeck"
@@ -32,6 +32,13 @@ assets:
     license: "GPL-3.0 code license; icon terms not stated upstream; trademarks retained"
 ---
 
-Hammerdeck is for people with an ultrawide or several displays, where macOS halves and quarters are not enough. It binds window placement to keys: grids where a window spans chosen cells, moves and swaps between displays, a keyboard layer for arranging windows by feel, and one-key undo. A rules engine can rearrange windows when a display connects or an app launches, and some actions can run on a schedule. Settings are generated from each feature, so no Lua is needed, although it is built on an embedded Lua engine.
+Press a hotkey or chord to place windows on built-in grids, throw them across displays, or swap two displays' windows. Hammerdeck embeds a Lua engine inside a Swift app, yet you configure every toggle, option, and trigger visually without writing code.
 
-The README lists macOS 13 or later, as a universal build. It says the app is signed with a Developer ID and notarized by Apple. Window features need Accessibility permission. Full Disk Access is needed only for the Empty the Trash rule, and an OpenAI key only for AI text actions. Automatic update checks ask before installing anything.
+The window suite, shortcut confirmation, and automated-run notifications start enabled; other features stay off until you turn them on. Beyond hotkeys, a rules engine reacts to connected displays, app launches, power changes, or light and dark mode to rearrange layouts or run macOS Shortcuts.
+
+- Grid, Snap, and Mode handle 2x2, 3x3, or 6-cell placement, saved rectangles, cross-display moves, and modal adjustments, with single-step undo.
+- Deck and Fan organize crowded screens so every window stays reachable, and a brief chip confirms each shortcut press.
+- Optional modules add a Command Palette, browser tab switchers, and Clipboard History that excludes password-manager entries.
+- Custom Lua extensions load from a folder, with an optional loopback-only MCP server for agent testing.
+
+Universal builds require macOS 13 or later and include Developer ID signing and notarization. Automatic updates prompt before installing. Window control needs Accessibility, browser features need Automation, and Full Disk Access is only for the Empty the Trash rule. No account, cloud, or subscription is required; logs stay local. Optional features like Bing Daily Wallpaper, Tab Switcher, Quick Sites, and AI Text Actions (using your own OpenAI key in Keychain) use the network, and Hammerdeck checks for updates.

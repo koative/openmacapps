@@ -1,6 +1,6 @@
 ---
 name: "App Reviews"
-summary: "Menu bar app that alerts you when new App Store reviews arrive for your iPhone apps."
+summary: "Notifies you from the status bar when new user reviews arrive for your iPhone apps."
 category: "Developer tools"
 tags:
   - menu-bar
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/knutigro/AppReviews"
@@ -31,6 +31,8 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-App Reviews runs in the status bar and notifies you when new user reviews arrive for your iPhone apps, so you can follow reviews without opening App Store Connect each time. It is aimed at developers who publish iPhone apps and want quick notice of new feedback.
+Check incoming user reviews for your iPhone apps right from the Mac status bar. The app watches for new reviews and alerts you as they arrive. You can resize the review window to fit your screen and move through entries with keyboard shortcuts. The project's README links to its website for the latest signed binary.
 
-The latest release, 0.0.32 from June 2015, is a Mac app that declares OS X 10.10 or later. Gatekeeper reports its Developer ID signature but does not report it as notarized, so macOS may need the first launch allowed in System Settings. The repository has had no commits since January 2016, and its source tree still includes the Crashlytics and Fabric frameworks. Expect no updates.
+The release is a zip archive signed with a Developer ID but not notarized, so macOS may block first launch, and its source tree still includes Crashlytics and Fabric. Written in Swift, the app is open source under the GPL-3.0 license.
+
+Expect no further maintenance. The repository is not archived, but it has had no commits since January 2016, and the last tagged release dates from June 2015. Because it targets Mac OS X from that era, test compatibility before relying on it for daily release monitoring.

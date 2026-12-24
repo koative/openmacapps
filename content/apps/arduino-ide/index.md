@@ -18,7 +18,7 @@ homebrew: "arduino-ide"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/arduino/arduino-ide
@@ -32,8 +32,13 @@ assets:
     license: "Arduino name and logo are trademarks of Arduino; not covered by the AGPL-3.0 code license"
 ---
 
-Arduino IDE 2 is the desktop editor the Arduino team publishes for programming Arduino and compatible microcontroller boards. You write a sketch, pick the board and port, and the IDE compiles and uploads it; a board manager and library manager install support for additional hardware and code libraries.
+Write a sketch, pick your board and port, and upload code directly to Arduino or compatible microcontroller boards. The Arduino team built this rewrite on Theia and Electron, aiming to preserve the same interface and user experience as the previous major version.
 
-The 2.x series is a rewrite of the classic Java IDE on top of the Theia framework and Electron, and it hands compiling and uploading to arduino-cli running in the background. It adds autocompletion, code navigation, a serial monitor and plotter, and a debugger for boards that support one. Signing in to sync sketches with Arduino Cloud is optional.
+Compilation and uploading run in the background through an arduino-cli daemon. The old Java editor shares no code with this app and lives in a separate repository if you still need it.
 
-Separate macOS downloads are offered for Apple silicon and Intel Macs, as a disk image or a zip.
+- It includes autocompletion and code navigation for editing sketches.
+- Board and library managers install support for extra hardware and code libraries.
+- A built-in debugger works with boards that support one.
+- Serial Monitor and plotter display board output, and in Serial Monitor select-all and copy grab the full output as plain text.
+
+Stable releases come as separate macOS downloads for Apple silicon and Intel Macs, and nightly builds are also available. Signing in to sync sketches with Arduino Cloud is optional. The app and its executables use the AGPL-3.0 license, with third-party code under compatible licenses including GPLv2, MIT, and BSD-3.

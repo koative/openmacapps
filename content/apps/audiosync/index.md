@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yassersutojoyo/audiosync"
@@ -31,6 +31,13 @@ assets:
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
 ---
 
-AudioSync sends your computer's sound to several speakers at the same time: AirPlay, Bluetooth and Google Cast speakers, plus other outputs the Mac can reach. It plays a delayed copy on each local speaker so the rooms line up. It is for people who want one soundtrack across a house or a room, and the project positions it as a free, open-source alternative to Airfoil. The README describes it as a beta, so expect rough edges.
+Send one soundtrack across rooms without echo. AudioSync captures your Mac's audio once, streams it to network speakers, and delays each local output to match. It runs in the menu bar with a main window and updates itself.
 
-The Mac version needs a Mac with Apple silicon and macOS 15 or later. The DMG is not notarized, so the first launch needs Open Anyway under System Settings, Privacy & Security. Google Cast speakers have no shared clock, so you set the offset for each one by ear and AudioSync remembers it. Audio is never written to disk. The same project also ships Windows and Linux builds.
+The Mac beta needs Apple silicon and macOS 15 or later. Launching the DMG needs Open Anyway in Privacy & Security, though the install script skips that step. Keep your Mac's output on a local device, not a HomePod.
+
+- Outputs: built-in, headphones, HDMI, USB, and Bluetooth devices, up to 16 AirPlay 2 speakers, and Google Cast speakers or groups.
+- Sync: delay local speakers from -2 to +20 seconds, or run Calibrate with Microphone to measure each speaker with a sweep.
+- Sources: all system audio, chosen apps, excluded apps, or an input; apps using the microphone stay out of whole-system streams.
+- Controls: per-speaker and master volume, 10-band EQ, zones, presets, and optional auto-disconnect for AirPlay and Cast after 1 to 240 silent minutes.
+
+Google Cast plays one speaker or group at a time without a shared clock, so you set its offset by ear once. Several Bluetooth outputs share one radio with Wi-Fi and may stutter. When another device takes over an AirPlay or Cast speaker, AudioSync releases it. The Web Remote uses plain HTTP, so keep it off shared networks.

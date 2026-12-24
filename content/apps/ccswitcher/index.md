@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/XueshiQiao/CCSwitcher"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-CCSwitcher is a menu bar app for developers who use several Claude Code accounts. It keeps a backup of each account's login and swaps the Claude Code keychain entry and the account block in `~/.claude.json` in one step, so you can switch back without signing in again. It also shows usage limits, daily cost and activity in the menu bar and in desktop widgets. When a token expires, it asks the official Claude CLI to refresh it.
+When you juggle several Claude Code accounts, clicking another one in the menu bar swaps your active login without forcing a new browser sign-in. CCSwitcher backs up each account's OAuth token and `oauthAccount` block from `~/.claude.json`, then replaces both when you switch. You can also add new accounts through a background browser OAuth flow without opening a terminal.
 
-The app needs macOS 14 or later. The DMG is signed with a Developer ID and notarized, and it updates itself with Sparkle. By default it sends one anonymous launch event to Aptabase; the switch is in Settings → About. The first time it reads the Claude Code keychain entry, macOS asks for permission, and choosing Always Allow avoids repeat prompts.
+Before switching, the app checks whether the target sign-in has ended or been refused, stopping the switch and asking you to re-authenticate. If saving your current login fails, nothing changes, and a partial keychain write rolls back. The menu bar dropdown and desktop widgets show 5-hour and weekly usage limits from the API, plus daily API-equivalent cost and activity stats from a local SQLite history. The interface obfuscates emails and account names in screenshots and updates itself with Sparkle.
+
+Open Claude Code sessions pick up the switched login on their next API call, so end any session that should stay on the old account. If an already-open session keeps using the previous account after a switch, remove or rename `~/.claude/.credentials.json`. When a token expires, CCSwitcher runs `claude auth status` so the official CLI refreshes it. The app requires macOS 14 or later, and the first keychain read asks for permission; Always Allow stops repeat prompts. By default, it sends an anonymous `app_launched` event with app and OS version metadata to Aptabase, without credentials or usage data. Turn it off in Settings → About. Releases are signed with a Developer ID and notarized.

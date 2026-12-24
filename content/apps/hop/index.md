@@ -18,7 +18,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/antonyshakirov/hop
@@ -32,6 +32,13 @@ assets:
     license: MIT repository asset; Hop name and logo retained by the project
 ---
 
-Hop gathers a set of small utilities behind a single menu bar icon: a Pomodoro timer and time tracker, a to-do list, keep-awake controls, a system monitor, clipboard history, a file converter, basic window arrangement, screenshots, text recognition and more. Each module can be turned on or off, and the enabled ones are spread across up to four tabs in the panel.
+When your menu bar gets crowded with single-purpose utilities, Hop puts them behind one icon and lets you switch each tool on or off.
 
-It suits people who would otherwise run several single-purpose menu bar apps. The project requires macOS 14 or later, states that it collects no analytics, and publishes its disk images, including a separate Intel build, on its GitHub releases page.
+Arrange enabled modules across up to four tabs in the panel. Turning a module off keeps its place and stops background work, with no keys or badges active.
+
+- Timer and time tracker with work-rest cycles, a stopwatch, CSV or JSON export, and a to-do list with repeating reminders.
+- System monitor with live load, memory, and battery charts, plus cooling controls where supported hardware exposes fans.
+- Clipboard history for the last 100 to 300 items, skipping passwords, plus window snapping and a local file converter.
+- Agent automation via a JSON task file, `hop://` links, and `hopctl mcp` for timers, tasks, and tracking.
+
+Hop requires macOS 14 or later, with separate builds for Apple silicon and Intel, and the developer says it collects no telemetry. Turning on torrents downloads a separate signature-verified engine (about 26 MB) that listens only on a local port. MKV and WebM conversion downloads a small helper once. Closed-lid keep-awake and manual fan control use an administrator-approved background service that restores sleep and fans at 10% battery on battery power, on overheating, or if Hop quits. Updates wait until those modes stop and are verified with Ed25519.

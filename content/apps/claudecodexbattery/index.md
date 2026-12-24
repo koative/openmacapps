@@ -15,7 +15,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/dennykim123/claude-codex-battery"
@@ -28,6 +28,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ClaudeCodexBattery shows what remains of your Claude Code and Codex usage limits as battery icons in the menu bar. The dropdown lists each limit window with its reset time, and an optional cost breakdown uses ccusage. It suits people who use both agents and do not want to type /usage to check. A SwiftBar plugin with the same display is also available.
+Stop typing `/usage` to check remaining Claude Code and Codex quota by keeping battery icons in your menu bar. Each battery shows remaining percentage: green at 50% or above, amber below 50%, and red below 20%. Click the icon for 5-hour, weekly, and top-model limits, reset times, and an optional `ccusage` cost breakdown.
 
-The README says the app is signed and notarized and needs no separate install. It reads your existing Claude Code and Codex logins to query Anthropic's and OpenAI's usage endpoints, and it checks GitHub once a day for updates. Claude limits need Claude Code logged in on the Mac. The README does not state a minimum macOS version.
+It reads only accounts signed in on your Mac, using existing Claude Code and Codex logins. Without a login, no quota data appears. Codex falls back to local session logs when offline. The native app tracks multiple Claude and Codex accounts, whereas the SwiftBar plugin reads only the default login.
+
+Choose the signed, notarized native app with no extra prerequisites, or the SwiftBar plugin, which needs SwiftBar and bun. Settings include multiple UI languages, an optional pixel mascot, and account switching, while native app updates check GitHub daily and verify the Developer ID signature before replacing the app.
+
+Claude OAuth tokens go only to `api.anthropic.com` and Codex tokens go only to `chatgpt.com`. No API keys or conversation text are read. No usage data is uploaded.

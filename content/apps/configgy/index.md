@@ -1,6 +1,6 @@
 ---
 name: "Configgy"
-summary: "Menu bar app that backs up and restores Zen Browser, Claude Code and chosen folders as dated zips in a cloud folder."
+summary: "Backs up and restores Zen Browser, Claude Code, and chosen folders as dated zips in a cloud folder."
 category: "Utilities"
 tags:
   - backup
@@ -18,7 +18,7 @@ macos: "14"
 notarized: false
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/rocavence/Configgy-app"
@@ -32,6 +32,10 @@ assets:
     license: "CC-BY-NC-SA-4.0; upstream app icon, trademarks retained"
 ---
 
-Configgy backs up and restores selected Mac settings: Zen Browser profile files, Claude Code settings, skills and memory, and any folders you choose. Each backup is a dated zip written to a cloud folder you already use, such as Dropbox, iCloud Drive or Google Drive. Backups are tested before they are moved into place, and a restore shows a preview and keeps a copy of anything it replaces. It suits people who move between Macs and want their tool setup back.
+Save Zen Browser profiles, Claude Code configs, and chosen folders as dated zips in Dropbox, iCloud Drive, Google Drive, or any folder you pick. Zen Browser backs up automatically when you quit it after changes, while Claude Code and custom folders back up on demand. A built-in command line supports backups, previews, restores, and secret scans.
 
-It requires macOS 14 or later. The release zip is self-signed and not notarized by Apple, so the first launch needs right-click and Open, or removal of the quarantine attribute. Some folders may need Full Disk Access. Logins, tokens, keys and similar secrets are excluded by design, but check what each target copies before you rely on it. The licence is noncommercial share-alike.
+The release zip is self-signed and not notarized by Apple, so the first launch needs right-click and Open or quarantine removal. Installing through Homebrew handles that step. Configgy requires macOS 14 or later, may need Full Disk Access for your backup folder, and uses a noncommercial CC BY-NC-SA 4.0 license.
+
+Every target uses an explicit allowlist, and a shared filter blocks logins, tokens, keys, cookies, saved passwords, session dumps, and virtual environments. A scan finds older backups containing secrets so you can remove those files or delete the backup. Zips are built and tested locally before moving into the cloud folder under a temporary name. Retention keeps 10 snapshots per target per Mac by default without deleting another Mac's backups.
+
+Restores preview every change first and save a checked backup of current files. Folder targets write only inside their relative home paths, and Zen is never closed without asking. Logs go to `~/Library/Logs/Configgy/configgy.log`, and the app checks daily for updates.

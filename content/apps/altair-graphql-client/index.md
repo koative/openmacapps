@@ -18,7 +18,7 @@ homebrew: "altair-graphql-client"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/altair-graphql/altair
@@ -33,8 +33,8 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Altair is a desktop client for working with GraphQL APIs. You point it at an endpoint, write queries and mutations with schema-aware autocompletion, set variables and headers, and read the response alongside generated documentation for the schema. It also handles GraphQL subscriptions and file uploads.
+Write and debug GraphQL queries against an API, then inspect responses beside the generated schema documentation. You can add variables and headers, run mutations with schema-aware autocompletion, and test both subscriptions and file uploads in the same workspace.
 
-Requests can be grouped into windows and saved collections, environments hold values such as tokens or base URLs, and pre-request and post-request scripts automate steps like fetching an auth token. Plugins and themes extend the interface.
+Organize related requests into separate windows and saved collections. Environments hold reusable values like base URLs or tokens, while pre-request and post-request scripts automate steps such as fetching an auth token. Plugins and themes let you extend and adjust the interface.
 
-The macOS app is built with Electron and has separate Apple silicon and Intel downloads; the same client is also published as Chrome and Firefox extensions. Syncing collections through Altair GraphQL Cloud needs an account, with a free tier and paid team plans; the desktop client works without it.
+On macOS, Altair GraphQL Client ships separate downloads for Apple silicon and Intel Macs as both DMG and ZIP archives. The project is MIT-licensed and actively updated, with Windows and Linux builds alongside the Mac release. You can also run it as a Chrome or Firefox extension, install it from Snapcraft, or add its Express middleware from npm. Documentation lives on the project site, community help is on Discord and in the repository guide, and the backend API can be built from the Dockerfile.

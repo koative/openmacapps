@@ -1,6 +1,6 @@
 ---
 name: "Ghbdtn"
-summary: "Menu bar app that converts text typed in the wrong keyboard layout between English and Russian with a shortcut."
+summary: "Converts text typed in the wrong English or Russian layout when you tap ⌥⌘, and switches the active input source."
 category: "Utilities"
 tags:
   - keyboard
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/achubnet/Ghbdtn"
   - "https://github.com/achubnet/Ghbdtn/blob/main/LICENSE"
@@ -30,6 +30,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Ghbdtn sits in the menu bar and fixes text typed with the wrong keyboard layout. You type the words, press ⌥⌘, and the text is rewritten in the other layout while the input source switches to match. The key map comes from the layouts enabled in macOS, so the ones you already use are the ones it converts. The author describes it as a free, open-source alternative to Punto Switcher for people who switch between Latin and Cyrillic layouts.
+Tap ⌥⌘ after typing in the wrong keyboard layout to rewrite English as Russian or Russian as English without deleting your words. Ghbdtn converts the current selection, or the last word before the cursor including symbols, and switches the active layout to match the last converted letter.
 
-Requires macOS 13 or later, one Latin and one Cyrillic layout enabled, and Accessibility permission, which the app needs to watch the shortcut and send ⌘C and ⌘V. The release is not notarized, so the first launch is blocked until you choose Open Anyway under Privacy & Security.
+Because it flips each character individually, mixed Latin and Cyrillic text converts while keeping letter case intact, and the key map comes from the layouts already enabled in macOS via UCKeyTranslate. Your clipboard is restored after each paste. In menu bar apps without Edit menus, it falls back to reading and writing the text field through the Accessibility API. Launch at login is enabled by default. The app is event-driven, using 0% CPU when idle and about 20 MB of RAM.
+
+Ghbdtn requires macOS 13 or later. You need one Latin and one Cyrillic keyboard layout enabled. It also needs Accessibility permission to watch the global hotkey and send ⌘C and ⌘V. If you build from source with ad-hoc signing, macOS resets that permission after each rebuild.
+
+The release binary is not notarized by Apple, so macOS blocks the first launch until you click Open Anyway in Privacy & Security.

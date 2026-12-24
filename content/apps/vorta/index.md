@@ -19,7 +19,7 @@ homebrew: "vorta"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/borgbase/vorta
@@ -34,6 +34,10 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Vorta is a graphical front end for BorgBackup. You set up profiles that pair source folders with a Borg repository and a schedule, and it runs encrypted, compressed and deduplicated backups in the background from the menu bar. Past archives can be browsed, compared and pruned, and single files restored. Backblaze chooses the files and stores them itself; in Vorta both are up to you.
+Pair your source folders with a destination and a schedule to run encrypted, compressed, and deduplicated backups through BorgBackup. Vorta organizes those settings into profiles, runs on macOS and Linux, and lets you browse point-in-time archives and restore single files from one window. Unlike Backblaze, it does not come with its own storage service, so you choose where the backups go.
 
-A repository can live on a local or external drive, on any server you can reach over SSH, or on BorgBase, a paid Borg hosting service from the same team. The macOS downloads come as separate Apple silicon and Intel disk images that include Borg; the project notes the direct download usually works only on the latest macOS. Mounting an archive as a drive needs macFUSE installed separately.
+Vorta is a desktop client for BorgBackup, so your archives use Borg's format. There is no Windows version.
+
+On macOS, GitHub releases provide separate disk images for Apple silicon and Intel Macs, and the README also links to a Homebrew cask. Developers can run the latest version directly with `uvx` instead of cloning the repository.
+
+Vorta is licensed under GPL-3.0. Backups go wherever you point the repository: a local or external drive, your own server, or BorgBase, a paid hosting service for Borg backups.

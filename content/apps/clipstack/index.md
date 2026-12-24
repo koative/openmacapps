@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/chiranjeebhub/ClipStack"
   - "https://github.com/chiranjeebhub/ClipStack/blob/main/LICENSE"
@@ -33,6 +33,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-ClipStack is a native clipboard manager that records what you copy and opens the history from a floating panel with Shift-Command-V. You can search, filter by text, links, images, files or pinned items, and paste with Return or as plain text. Pinned items are kept when history limits apply. Items that password managers mark as concealed are not saved. Optional iCloud sync moves history, pins and settings through your own private iCloud database. It suits anyone who wants clipboard history without an account.
+Search what you copied earlier and paste it back into your current app with Shift-Command-V. ClipStack opens a floating panel without taking focus from the window underneath, records each item's source app, and lets you set a custom shortcut.
 
-Requires macOS 14 Sonoma or later. The direct download is signed with a Developer ID, notarized and updates itself. The README says a Mac App Store version is in review; that build cannot paste for you, so you press Command-V after choosing an item. The direct download, Homebrew and App Store builds share history and settings, so install only one.
+- Filter history by Text, Links, Images, Files or Pinned, with previews for code, links, images, files and colors.
+- Read text inside copied images on your Mac, so screenshots turn up in search.
+- Paste plain text with Option-Return, edit text with Command-E, or trigger top rows using Command-1 through Command-9.
+- Pin entries with Command-P so history limits never drop them, and paste pinned items from the menu bar menu with Option-1 through Option-9.
+- Pause recording from the menu bar or list apps whose copies should never be saved.
+
+Requires macOS 14 or later. The direct download is signed with a Developer ID, notarized by Apple, and updates itself. The Mac App Store build is in review and cannot type Command-V for you; there, picking an item only copies it. Direct and Homebrew builds paste automatically once you grant Accessibility permission. All editions share history and settings, so install only one.
+
+History stays on your Mac with no account and no analytics, and concealed or transient password-manager copies are skipped. Optional iCloud sync is off by default and uses your own private iCloud database. Compared with Paste, ClipStack is MIT-licensed open source.

@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/happyjake/ClipZilla"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ClipZilla opens the image on your clipboard in a small editor. You can add rectangles, arrows, freehand strokes and text, undo and redo, and delete a selected mark. Enter or Done copies the annotated picture back to the clipboard, ready to paste into a chat, bug report or document. The `clipzilla://annotate` URL opens the editor directly. It is for people who mark up screenshots often and want a short step between copying and pasting.
+Copy a screenshot to your clipboard, open ClipZilla, and mark it up before putting the edited image back on the clipboard. The editor provides four tools: rectangles, arrows, freehand drawing, and text. When you finish, click Done or press Enter to copy the result back.
 
-Requires macOS 13 or later. The v0.2.0 DMG is ad-hoc signed and not notarized, so the first launch has to be allowed under System Settings > Privacy & Security.
+ClipZilla requires macOS 13.0 or later. It works around the clipboard instead of opening image files directly, so take a screenshot to the clipboard first, for instance with Command-Shift-4 and Control. Pressing Enter saves and quits, and pressing Esc quits without saving. macOS blocks the first launch because the app is not notarized; you can allow it in System Settings.
+
+Automation tools or launchers can open the editor with the `clipzilla://annotate` URL scheme. Inside the editor, Command-Z undoes, Command-Shift-Z redoes, and Delete removes the selected annotation. Text boxes cap their width, accept Command-V pasting, and close when you switch tools. Clicking elsewhere on the canvas returns to the select tool.

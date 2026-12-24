@@ -14,7 +14,7 @@ download: https://adguard.com/en/adguard-mini-mac/overview.html
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/AdguardTeam/AdGuardMiniForMac
@@ -29,6 +29,14 @@ assets:
     license: 'Official app icon from the App Store listing; AdGuard name and logo are trademarks of Adguard Software Limited, not covered by the GPL'
 ---
 
-AdGuard Mini, formerly AdGuard for Safari, is a Mac app that installs Safari content-blocking extensions and manages them. It removes ads, trackers and annoyances such as cookie notices and social widgets, lets you choose filter lists or write your own rules, and adds a Safari toolbar control for pausing protection, allowlisting a site or picking an element to hide.
+Click the AdGuard Mini icon in Safari's toolbar to pause blocking, allowlist a site, pick an element to hide, or report a broken page. Formerly named AdGuard for Safari, this open-source Safari extension handles core ad blocking for free, under the GPL-3.0-or-later license.
 
-The source code is GPL-3.0-or-later. Some advanced features, including blocking outside Safari, are unlocked with a paid AdGuard license or in-app purchase. Download it from AdGuard's website or the Mac App Store; AdGuard's separate full AdGuard for Mac product is not covered by this listing.
+- Blocks banners, popups, video ads, autoplay videos, and overlays in Safari.
+- Stops trackers and analytics beacons to limit unwanted data collection.
+- Hides cookie notices, social widgets, assistant windows, and sticky bars.
+- Loads popular filter lists or your own custom lists, with a rule editor for writing rules directly.
+- Lets you select any page element in Safari and block it manually.
+
+Several features require an optional AdGuard Ad Blocker license from the AdGuard website or an in-app purchase. Those include system-wide blocking in supported browsers and apps, real-time filter updates, AdGuard Extra for anti-adblock scripts, advanced custom filters, and Apple Mail tracking protection. Because AdGuard Mini works within browser API restrictions, it has a limit on filtering rules, unlike the separate AdGuard for Mac app.
+
+You can report missed ads or false positives from the Safari toolbar menu, from the app's Support settings, or through AdGuard's web reporting tool. Beta builds are available through TestFlight or a standalone beta channel.

@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yurirxmos/feather"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Feather is a writing assistant. Press a shortcut, describe what you want, and it drafts text from the window you are in, the focused field and optionally a screenshot. The reply can be pasted into the field, copied, or refined with follow-up instructions. It suits people who write many chat messages, emails or forms and want to use their own OpenAI, Claude or OpenCode Go key.
+Press `⌥ Space` in any app, describe what you want to say, and draft text from the focused field, selected text, window text, and optionally a screenshot. Press `Return` to insert the reply, `⌘ Return` to copy it, or keep typing to refine it. Feather never pastes into password fields and copies the text instead. It keeps your last 5 instructions and replies on disk for recall with `↑`, without saving screen context.
 
-Requires macOS 14 or later, with separate Apple silicon and Intel DMGs. The Mac builds are signed with a Developer ID and notarized by Apple, which we checked on the arm64 DMG of v1.0.14. It needs Accessibility and Screen Recording permissions, and Screen Recording is required even when screenshots are switched off. Feather Plus is an optional paid hosted tier that sends requests through the author's server to the model provider. Bringing your own key stays free.
+Use your own OpenAI, Claude, or OpenCode Go API key, stored in the macOS Keychain, or subscribe to Feather Plus, an optional paid hosted plan that needs no key. An optional free account signed in via email link syncs reply settings across computers.
+
+Feather requires macOS 14 or later, with separate signed and notarized builds for Apple silicon and Intel. You must grant both Accessibility and Screen Recording permissions, and Screen Recording is required even when screenshots are off; relaunch after granting it.
+
+Screen context is captured only on shortcut press and sent solely to your chosen provider. On Feather Plus, requests include your operating system and pass through the author's server without storing prompts, context, or replies. Only your email, reply settings, plan, operating system, and request, token, and cost counts are kept. Updates check GitHub Releases; release notes say the Mac app installs them on the next quit without asking, while documentation says it asks first. Optional feedback sends your message, optional email, and app and system versions.

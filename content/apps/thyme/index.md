@@ -14,7 +14,7 @@ download: "https://github.com/joaomoreno/thyme/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since January 2020 (checked 2026-11-06)."
 sources:
@@ -30,6 +30,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Thyme is a minimal timer for OS X. You start it to see how long each task takes. The README describes it as nothing more than a timer, so it suits anyone who wants a simple per-task clock rather than automatic time tracking. A web version exists for people who are not on a Mac.
+Press start and Thyme counts how long you spend on a task. It keeps a record of the time you logged, so you can look back later without writing anything down. There are no projects, reports or accounts around it.
 
-The current release is 0.5.1. The README gives no macOS version and says nothing about signing or notarization, so if macOS blocks the first launch, allow it in System Settings yourself. The last commit is from January 2020, so the app has not been updated in years.
+The timer can pause by itself when the Mac sleeps, the screen saver starts or the screen locks. That keeps a coffee break out of the total. Your data exports to JSON.
+
+Thyme also responds to AppleScript with four commands: start, stop, pause and toggle. A script or a launcher can therefore control the timer without opening its menu.
+
+The project is finished rather than active. Version 0.5.1 is the last release, and the code has not changed since January 2020. The project does not name a minimum macOS version, and macOS may ask you to approve the first launch in System Settings. The source is under the MIT license, and the same author runs Thyme Web for people who are not on a Mac.

@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Blave-TW/blave-agent"
   - "https://github.com/Blave-TW/blave-agent/blob/main/LICENSE"
@@ -33,6 +33,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Blave Agent is a workspace for trading strategies. You describe an idea to Claude Code, Codex, a DeepSeek key or Blave's own AI, and the agent writes the strategy, backtests it with fees included and checks the result for overfitting. Strategies can run in paper trading without keys, or be connected to supported exchanges for live orders. It suits traders who want an AI coding agent to do the scripting and testing work.
+Describe a trading idea to an AI agent, and Blave turns it into a strategy you can test and run on your Mac. Pick Claude Code, Codex, a DeepSeek key, or Blave AI. The workspace holds trades, parameter scans, and saved versions. Each new strategy gets look-ahead, parameter-plateau, walk-forward, and single-symbol MCPT p-value checks, with real fees enabled by default.
 
-The macOS build is a universal app that requires macOS 13 or later. The README says the macOS build is signed and notarized by Blave. Trading can lose all of your money, and a backtest only describes the past. The cloud plan that keeps strategies running with your computer off is paid; the desktop app is free and open source under Apache-2.0. "Blave" is a trademark, so forks must be renamed.
+Backtests only describe the past, and live trading can lose all of your money. Only you can allocate funds or resume trading; the agent can only stop it. Every order is checked with the exchange and logged to `state/audit.jsonl`. Limit chase and split orders halt when a fill cannot be confirmed, and Blave asks before installing a shared strategy.
+
+Paper trading requires no keys. Live orders connect to Binance, OKX, Bybit, BingX, Gate.io, Bitget, StockCoin, Bitunix, and Hyperliquid; Hyperliquid uses MetaMask in your browser for approval. For Taiwan index futures on macOS, only SinoPac Futures is supported; Capital Futures and President Futures require Windows.
+
+The universal macOS build requires macOS 13 or later and is signed and notarized by Blave. Installed versions prompt you to update. Keeping strategies running with your Mac off via web or Telegram requires a paid cloud plan. The Blave name is a trademark, so forks must rename it.

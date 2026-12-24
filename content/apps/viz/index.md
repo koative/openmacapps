@@ -19,7 +19,7 @@ notarized: true
 homebrew: "viz"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "Development on hold; no release since October 2025 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -34,6 +34,10 @@ assets:
     license: "Apache-2.0 WITH Commons-Clause; upstream app icon, trademarks retained"
 ---
 
-Viz reads text from a snippet of the screen, using Apple's Vision framework, and copies it to the clipboard. It also recognises QR codes, barcodes and colours, and it can run a shell command on each capture with the captured text passed in. Captures are kept in a history that survives restarts, with optional iCloud Drive sync, and several snippets can be appended to the clipboard. It suits people who often need text from images, videos or screenshots that cannot be selected.
+Select any region of your screen to grab text from images or videos, decode QR codes and barcodes, or pick a color straight to your clipboard. Using Apple's Vision framework, Viz lets you balance extraction speed against accuracy and limit recognition to a chosen language. You can toggle line breaks, show the result in a floating window that auto-hides, or turn on Append mode to collect several snippets on the clipboard at once.
 
-Viz runs on macOS 13 or later as a universal build, and the release is notarized. It is source-available rather than open source, because of the Commons Clause. The author has put development on hold: the README says issues, pull requests and releases are not being handled for now, and the last release is from October 2025.
+Customizable hotkeys trigger the main actions, and an optional launch-at-login setting keeps the tool ready. For automation, you can run a shell command after each capture with the recognized text passed through the `[ocr]` token. Captures are saved in a history that persists across restarts.
+
+Viz requires macOS 13 or later, and release builds ship for both Intel and Apple silicon Macs. You can also install it with `brew install viz`. It uses Apache 2.0 with the Commons Clause, so it is source-available rather than open source: you can read and modify the source, but any monetization of Viz or modified versions is prohibited. Releases are signed with a Developer ID and notarized.
+
+Development is on hold indefinitely. The developer explains they no longer have time or a personal Mac to build, test, or ship updates, so issues, pull requests, and releases are paused. For network activity, enabling history sync writes captures to iCloud Drive, and the built-in auto-updater fetches release notes and binaries from GitHub Releases.

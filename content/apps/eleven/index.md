@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Zfinix/eleven"
@@ -33,6 +33,10 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Eleven opens Mach-O, ELF and PE binaries, Android APKs and GPU kernels, and shows pseudocode, assembly, cross-references and strings. An agent that speaks the Agent Client Protocol works in the same window: it can open functions, rename them, add notes and propose byte patches, which you accept or decline. Disassembly comes from Ghidra through REA, or from Rizin. IDA Pro relies on Hex-Rays' own disassembler and decompilers instead, and has no need of the extra tools. It suits reverse engineers who want an agent in the loop.
+Drop a Mach-O, ELF, or PE binary, an Android APK, a GPU kernel, a shader, or an ML model into Eleven to inspect it beside an AI coding agent. You bring any agent that speaks the Agent Client Protocol, such as Claude, Codex, Gemini, Cursor, or OpenCode. Through built-in MCP tools, the agent opens functions, renames them, adds notes, changes types, and proposes patches; you can also select lines to ask about or explain.
 
-The README gives macOS 14 or later on Apple silicon as the requirement and says the app is signed and notarized by Apple. On first run it installs or reuses Rizin, Ghidra 12.x with Java 21, and an agent adapter as needed, so you need an agent such as Claude, Codex or Gemini. The README says Eleven is free and accepts sponsorship.
+Native code uses Rizin for quick opens or Ghidra 12.x with Java 21 through REA for clearer pseudocode, while Android APKs use jadx and optional apktool. You can inspect pseudocode, assembly, control-flow graphs, cross-references, and strings, diff two builds, or debug under LLDB. Every change logs its author and can be undone. Patches write to a copy, leaving the original untouched, and Cmd+S saves everything into one `.eleven` file.
+
+Unlike IDA Pro, Eleven is open source under Apache 2.0 and pairs external analysis engines with your own agent. It requires macOS 14 or later on Apple silicon and is signed and notarized by Apple.
+
+The installer is a shell script, and first launch downloads or reuses Rizin, Ghidra 12.x with Java 21, and needed agent adapters. Android analysis also needs jadx.

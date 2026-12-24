@@ -1,6 +1,6 @@
 ---
 name: "Deskset"
-summary: "Native desktop widgets for macOS that can also load Rainmeter skins, with clocks, weather and system monitors."
+summary: "Puts desktop widgets, a notch Dynamic Island, Widget Studio, and a Rainmeter skin engine on your Mac."
 category: "Utilities"
 tags:
   - widgets
@@ -13,13 +13,13 @@ website: "https://ideskset.com"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/jokyme/Deskset/blob/main/LICENSE"
 download: "https://github.com/jokyme/Deskset/releases"
-macos: "13"
+macos: "14"
 arch: both
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/jokyme/Deskset"
@@ -33,6 +33,13 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Deskset draws desktop widgets with native macOS panels instead of web views. It ships a Stationery collection of clocks, weather, music and system monitors, and it can load Rainmeter `.rmskin` packages, skin folders and `.ini` or Lua skins. Windows-only DLL plugins and Windows programs do not run. Skin Studio edits skin code beside a live preview. It suits people who like Rainmeter-style desktops and want them built from native macOS parts.
+Place live clocks, calendars, weather, and system monitors directly on your desktop, drawn with SwiftUI and AppKit rather than web views. Deskset keeps its Rainmeter skin engine, core widgets, basic Dynamic Island, and manual Widget Studio free forever. Optional Deskset Pro adds extra widgets, iCloud sync, Touch ID lock, multi-layouts, an expanded Dynamic Island toolbox, and AI authoring tools, starting with a 14-day trial without a credit card.
 
-It needs macOS 13 Ventura or later, with separate Apple silicon and Intel downloads. The Apple silicon build is notarized; this was checked on that build. Some widgets ask for permissions: audio visualizers need System Audio Recording, Music and Spotify controls need automation access, and Wi-Fi or location-based weather needs Location Services. Weather data comes from MET Norway under CC BY 4.0.
+Unlike Rainmeter on Windows, Deskset runs skins natively on macOS, though Windows-only DLL plugins and executables cannot run.
+
+- Native desktop widgets snap to a 16 pt grid in three sizes with Glass and Minimal appearances and multi-display position memory.
+- The Rainmeter engine loads `.rmskin`, `.zip`, `.ini`, and folder skins with Lua 5.1.5 scripts and macOS hardware sensors.
+- Dynamic Island tucks media controls, volume and brightness HUDs, alerts, and a three-item file shelf around the notch, hiding automatically in full screen.
+- Widget Studio edits `.deskpack` TSX code alongside a live SwiftUI preview with hot reload.
+
+Deskset needs macOS 14 Sonoma or later on Apple silicon or Intel Macs. Audio Spectrum and `AudioLevel` require macOS 14.2+, and offline Translate requires macOS 15+. It requests permissions only on demand. Community `.deskpack` widgets run in isolated JavaScriptCore realms without file, Keychain, clipboard, mail, or TOTP access. Rainmeter skins can run Lua scripts, fetch web pages, and execute commands, so load only trusted skins. Releases are signed with a Developer ID and notarized.

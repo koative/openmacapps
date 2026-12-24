@@ -1,6 +1,6 @@
 ---
 name: "HoldMac"
-summary: "Menu bar app that shows a temporary shelf while you drag files in Finder, so you can gather files before moving them."
+summary: "Shows a temporary floating shelf during Finder drags so you can gather files before copying or moving them."
 category: "Utilities"
 tags:
   - drag-and-drop
@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Funnyrz/HoldMac"
@@ -29,6 +29,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-HoldMac adds a temporary hold area for files you drag in Finder. When a Finder drag starts, a floating panel appears near the top of the screen. Drop the selection there, browse to another folder, and drag the items back out to copy or move them. It keeps file references rather than duplicate copies. It is for people who often move files between folders that are far apart.
+Start dragging files in Finder and HoldMac opens a floating shelf near the top of the screen. Drop items there, switch to another folder, and drag them back out.
 
-It requires macOS 14 or later. The DMG is not notarized, and the release notes say to remove the quarantine attribute with `xattr` before the app runs. macOS has no public API for this signal, so the app uses a drag heuristic and can occasionally show the panel for a Finder drag that carries no files. The interface is available in English and Simplified Chinese.
+- Stores temporary file URLs in memory without duplicating file contents.
+- Appears on the active display without adding a Dock icon.
+- Supports drag or shake triggers, a global shortcut, auto-hide delay, and sensitivity settings.
+- Keeps copied items and removes moved ones, letting Finder decide the final copy or move.
+- Provides English and Simplified Chinese interfaces.
+
+HoldMac requires macOS 14 or later. The release notes instruct you to clear Gatekeeper's quarantine attribute with `xattr -dr com.apple.quarantine "/Applications/文件中转桶.app"` after installation. Because macOS has no public API for Finder file drags, the app triggers on mouse drags while Finder is frontmost. That avoids Accessibility permission prompts, though non-file drags can occasionally open the shelf.
+
+Everything stays in memory for the session; HoldMac uploads nothing, copies no file data, and needs no server.

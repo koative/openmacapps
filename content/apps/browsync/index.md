@@ -14,7 +14,7 @@ download: "https://github.com/chentao1006/BrowSync/releases/latest"
 macos: "14"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/chentao1006/BrowSync"
   - "https://github.com/chentao1006/BrowSync/blob/main/LICENSE"
@@ -28,6 +28,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-BrowSync can be set as the default browser on a Mac. It opens each link in Safari, a Chromium-based browser or Firefox, chosen by domain, URL pattern, source app or time of day. It also syncs bookmarks, cookies, local storage and open tabs between those browsers. It suits people who move between several browsers and want their data kept in step.
+Move between Safari, Firefox, and Chromium browsers on one Mac while keeping bookmarks, logins, and tabs in step. BrowSync acts as your default browser to route links by domain, URL pattern, query string, source app, or time of day. It recognizes major browsers including Arc, Brave, Chrome, Edge, and Vivaldi, and lets you add custom Chromium apps.
 
-The README asks for macOS 14.0 or later. Sync runs through a local WebSocket listener on 127.0.0.1 with no external servers, and Chrome and Firefox connections must be approved in the app. Routing rules and settings can also sync through iCloud. The app is on the Mac App Store as well. The README does not say whether the DMG is notarized, so the first launch may need to be allowed in System Settings.
+You install companion extensions from the Chrome Web Store or Firefox Add-ons, while the Safari extension ships inside the app. Chrome and Firefox browsers need one-time approval in the main app before syncing, and you can reset approvals in General Settings. BrowSync is also available on the Mac App Store.
+
+- Bookmarks sync into a dedicated folder per browser, leaving your other folders untouched.
+- Cookies, localStorage, and sessionStorage sync across browsers to keep you signed in.
+- Active tabs appear across browsers with incognito tabs, non-HTTP pages, and duplicate URLs filtered out.
+- Sync strategies cover one-way master-slave, last-write-wins, and two-way merging, with whitelist and blacklist rules per site.
+
+BrowSync requires macOS 14 or later; building from source also needs Xcode 15+, Swift 5.10+, and XcodeGen 2.40+. Browsing data stays local through a WebSocket listener on `127.0.0.1:62333` and `[::1]:62333`, with no external servers. Local native programs can forge an extension Origin, and registration uses a self-reported browser ID. Routing rules and settings sync across Macs through iCloud.

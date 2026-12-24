@@ -1,6 +1,6 @@
 ---
 name: "BerryDB"
-summary: "Native database client for PostgreSQL, MySQL, SQLite, SQL Server, Redis and MongoDB, with an optional AI assistant."
+summary: "Connects to PostgreSQL, MySQL, SQLite, SQL Server, Redis, MongoDB, and more, with an optional AI assistant."
 category: "Developer tools"
 tags:
   - database-client
@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/berry-apps/berrydb-desktop"
@@ -33,6 +33,14 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-BerryDB is a native macOS client for working with databases. It connects to nine engines, including PostgreSQL, MySQL and MariaDB, SQLite, SQL Server, Redis and MongoDB, and shows results in an AppKit table view. Passwords and API keys are kept in the Keychain, and an optional assistant can explain queries, suggest indexes and draw schema diagrams. It suits developers and DBAs who switch between several database engines in one day.
+Inspect PostgreSQL tables, Redis keys, and local SQLite files inside one AppKit data grid with no Electron runtime. Compared with TablePlus, BerryDB is Apache 2.0 open source.
 
-It needs macOS 15 or later and runs on Apple silicon only, according to its README. The disk image is signed and notarized. Local database work is free. The AI assistant has a cloud mode that is free for a trial and then paid; in that mode, your questions, schema names and up to 100 rows of query results per query are sent to BerryDB's service. Live reads by the AI agent are off by default.
+- Connects to PostgreSQL, MySQL, MariaDB, SQLite, libSQL, SQL Server 2012 or later, Redis, Valkey, MongoDB, DynamoDB, Elasticsearch, and Qdrant.
+- Streams query results in batches, caps output at 1,000 rows by default, and supports inline editing when a primary key exists.
+- Stores passwords and API keys in the macOS Keychain, with built-in SSH tunneling and jump hosts.
+- Explains queries, suggests indexes, and draws Mermaid ER diagrams via an optional AI assistant.
+- Shares cached schemas with Claude Code, Codex, and Antigravity over a local MCP helper; live reads start off.
+
+BerryDB requires macOS 15 or later on Apple silicon only. It refuses SQL Server 2008 R2 and older, libSQL lacks SSH tunneling, and SSH certificates or hardware keys are unsupported. Building from source requires FreeTDS from Homebrew.
+
+Cloud AI mode offers a free trial then prepaid credit, sending your questions, database type, schema names, and up to 100 rows per query to BerryDB's service. On macOS 26 with Apple Intelligence, an on-device model is free and keeps turns off that service. MCP tool output goes to your agent's model provider. The download is signed and notarized by Apple.

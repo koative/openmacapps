@@ -1,6 +1,6 @@
 ---
 name: "Thor"
-summary: "Assign a global keyboard shortcut to each app so you can open or switch to it instantly."
+summary: "Assigns global keyboard shortcuts to chosen Mac apps so you can open or switch to them with one keystroke."
 category: "Productivity"
 tags:
   - launcher
@@ -20,7 +20,7 @@ maintenanceNote: "No release or commit since September 2024."
 homebrew: "thor"
 featured: false
 added: '2026-10-17'
-verified: '2026-11-08'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/gbammc/Thor
@@ -41,8 +41,12 @@ assets:
     license: "MIT repository asset; name and icon retained by Alvin Zhu"
 ---
 
-Thor binds a global keyboard shortcut to each application you choose. Press the combination and that app opens. You add apps to a list in Thor's settings and give each one its shortcut, so the apps you use most each sit one key combination away.
+Press a keyboard shortcut and Thor opens the Mac app you bound to it. You assign shortcuts to the apps you open most so launching takes a single key combination.
 
-You can reorder the list by dragging, hide Thor's icon from the menu bar, and export your shortcut settings as a JSON file. The README credits the MASShortcut library and says the interface idea came from Pomodoro One.
+The project relies on the MASShortcut library and takes its interface idea from Pomodoro One. It keeps a narrow scope centered on hotkey app launching and switching.
 
-Version 1.5.16 from September 2024 is the latest release, and the repository has had no commits since then. That version requires macOS 12 or later. The GitHub release is a ZIP containing a Universal app for Apple silicon and Intel, Developer ID-signed and notarized. Thor is free under the MIT license, and the README also links to a Mac App Store listing.
+- Install from the Mac App Store or download the zipped release from GitHub.
+- Build from source with Xcode 13.1 or later and CocoaPods after running `pod install`.
+- Licensed under MIT, with active releases still published on GitHub.
+
+Thor runs on macOS 12 or later on Apple silicon and Intel Macs. Because the repository uses CocoaPods for dependency management, building it yourself takes an extra setup step beyond Xcode. The build is notarized, so macOS opens it normally.

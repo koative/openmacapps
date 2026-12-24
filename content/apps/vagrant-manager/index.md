@@ -1,6 +1,6 @@
 ---
 name: "Vagrant Manager"
-summary: "Menu bar app that lists and manages your Vagrant virtual machines from one place."
+summary: "Lists and manages Vagrant virtual machines from the menu bar."
 category: "Developer tools"
 tags:
   - virtual-machines
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/lanayotech/vagrant-manager"
@@ -31,6 +31,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Vagrant Manager is an OS X menu bar app that lists your Vagrant machines in one place so you can manage them from there. It detects machines that have already been set up with vagrant init. You can bookmark a machine so it stays listed after it is destroyed, or add one by pointing to its Vagrantfile. It suits developers who run several Vagrant machines.
+Check and control multiple Vagrant virtual machines from one status bar menu instead of switching between project folders. Vagrant Manager automatically finds most machines once you initialize them with `vagrant init`.
 
-The README requires OS X 10.8 Mountain Lion or later, with VirtualBox and Vagrant installed and their commands on your PATH. Parallels users also need prlctl on the PATH. The build is Intel only (x86_64) and is ad-hoc signed rather than notarized, so macOS blocks it by default; allow the first launch in System Settings. The latest release is from December 2019.
+If a machine is not detected, create a manual bookmark that points to its Vagrantfile. Bookmarking any machine you already see also keeps it listed in the menu after you destroy it, so you can track it across rebuilds.
+
+- Needs VirtualBox and Vagrant installed, with both `VBoxManage` and `vagrant` available on your PATH.
+- Requires `prlctl` on your PATH if you manage machines with Parallels.
+- Supports Dark Mode.
+
+The app targets OS X 10.8 Mountain Lion or later and runs on Intel Macs only. It is released under the MIT license. Its latest release shipped in December 2019, and the last repository push was in May 2020, with no updates since. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings. Apple silicon Macs run this Intel app through Rosetta 2.

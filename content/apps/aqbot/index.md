@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/AQBot-Desktop/AQBot
@@ -31,6 +31,12 @@ assets:
     license: "AGPL-3.0 repository asset; trademarks retained"
 ---
 
-AQBot is a chat client for many model providers at once: OpenAI, Claude, Gemini, DeepSeek, Qwen and any OpenAI-compatible endpoint, with model lists, per-model settings, branching conversations and side-by-side answers from several models. Saved roles, memory and knowledge bases sit alongside the chats.
+Connect OpenAI, Claude, Gemini, DeepSeek, Qwen, or OpenAI-compatible endpoints to compare replies side by side, branch threads, and keep multiple message versions. You can set base URLs, headers, and proxy rules per provider, and import data from ChatGPT exports, Cherry Studio, or Kelivo backups.
 
-It also works as an agent workbench. A conversation can switch into an agent mode that reads and edits files in a chosen folder with per-action approvals, and external coding agents can run through the Agent Client Protocol. A built-in gateway exposes the configured providers as a local API. Releases include macOS disk images for Apple silicon and Intel, plus Windows and Linux builds.
+Switch any chat into agent mode to read and edit files or run commands in a chosen folder. That folder is only a starting directory, not a filesystem sandbox, so ask-each-time approval is safer than auto-accept or full access. A separate workbench runs external coding agents over the Agent Client Protocol, including Codex, Claude Agent, Gemini CLI, Cline, and OpenCode.
+
+Local features include a sqlite-vec knowledge base, reusable roles, and skills across AQBot, Codex, Claude, and Agents folders. AQBot runs Model Context Protocol servers over stdio, SSE, or StreamableHTTP, plus built-in fetch and file-search tools. Its local API gateway exposes configured providers as OpenAI, Claude, or Gemini endpoints with keys, TLS, and request logs.
+
+Mac builds ship for Apple silicon and Intel. They are signed and notarized with Apple Developer ID. The text-selection toolbar needs Accessibility access in System Settings.
+
+State lives in `~/.aqbot/` and files in `~/Documents/aqbot/`. API keys are encrypted using AES-256 and a local master key. Backups use a local folder, WebDAV, or S3-compatible storage, while requests to model providers, search tools, role or skill marketplaces, and update checks go over the network.
