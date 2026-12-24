@@ -38,7 +38,7 @@ Hold the Right Option key, speak, and release to insert your words at the cursor
 
 - Warm inference takes roughly 90 to 150 ms, and audio is discarded from memory after transcription.
 - Modes include hold-to-talk or press-to-toggle, custom hotkeys, local correction rules, text shortcuts, spoken formatting, and filler-word removal.
-- It auto-detects 25 European languages, without AI rewriting or meeting notes.
+- It auto-detects 25 European languages and does no AI rewriting or meeting notes.
 - When you switch windows or a browser hides the target field, it copies text for manual paste; same-window moves may go undetected.
 - Setup asks for Microphone, Accessibility, and Input Monitoring permissions to record, paste, and detect the hotkey.
 

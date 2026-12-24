@@ -30,7 +30,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-With no animation, Cmd+Option+Left or Right snaps to a half, Up maximizes or takes a top quarter from a half, and Down restores, minimizes, or takes a bottom quarter. After a snap, Snap Assist offers your other windows for the empty space. Hovering the green button opens Snap Layouts, and dragging a title bar to an edge snaps it too. Cmd+Tab switches between individual windows with thumbnails instead of apps. Hovering a Dock icon previews that app's windows, while Finder gains Explorer keys like Enter to open, Delete to trash, and Cmd+X then Cmd+V to move files. Cmd+Option+Ctrl+T pins a window on top using a live copy.
+mFix brings Windows 11 window management to your Mac. With no animation, Cmd+Option+Left or Right snaps to a half, Up maximizes or takes a top quarter from a half, and Down restores, minimizes, or takes a bottom quarter. After a snap, Snap Assist offers your other windows for the empty space. Hovering the green button opens Snap Layouts, and dragging a title bar to an edge snaps it too. Cmd+Tab switches between individual windows with thumbnails instead of apps. Hovering a Dock icon previews that app's windows, while Finder gains Explorer keys like Enter to open, Delete to trash, and Cmd+X then Cmd+V to move files. Cmd+Option+Ctrl+T pins a window on top using a live copy.
 
 The app requires macOS 26 (Tahoe) or later and is not notarized. Gatekeeper blocks the first launch until you click Open Anyway in Privacy & Security or clear the quarantine attribute with xattr. Quit Rectangle, AltTab, or other window managers first, since they compete for the same shortcuts. The app also uses private macOS functions, so a future system update can break some features.
 

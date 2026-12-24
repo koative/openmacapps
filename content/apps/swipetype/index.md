@@ -25,11 +25,10 @@ sources:
   - "https://swipetype.zimengxiong.com"
 ---
 
-You can test swipe typing on a QWERTY keyboard or inspect the matching engine behind it inside one repository. The app pairs a Rust library with a Mac app and a web interface, turning a traced path across key coordinates into ranked word predictions.
+Draw a pattern across the keys of your keyboard, as you would on a phone, and swipeType suggests the five words that fit it best. Start the next pattern or press Return to accept the first word, or press a number to pick another one. Spaces are added for you, and Backspace undoes a word.
 
-- Matches each swipe path against pre-computed word coordinates using dynamic time warping to score similarity.
-- Constrains alignment to a diagonal Sakoe-Chiba band and keeps two matrix rows in memory to stay fast across dictionaries over 300,000 words.
-- Filters candidate words by first and last character before scoring to skip unnecessary comparisons.
-- Compiles the Rust engine as a native library, a WebAssembly module for the web interface, or a static library for the Mac app.
+The engine behind it is written in Rust. It compares your path with the stored path of every candidate word, using a method called dynamic time warping. Words with a different first or last letter are skipped early, which keeps it fast with a dictionary of more than 300,000 words.
 
-The DMG is not notarized, so macOS blocks the first launch until you allow it in System Settings. It uses an MIT license, and you can install it with `brew install zimengxiong/tools/swipetype` or build the DMG yourself with `make mac-dmg`. The repository also lets you build and serve the web interface locally with `make web-build` and `make web-serve`.
+The same engine runs in a web page, and developers can reuse it in their own projects under the MIT license.
+
+The Mac app needs macOS 13 or later and runs on Apple silicon only. The DMG is signed ad hoc and not notarized, so macOS blocks the first launch until you allow it in System Settings. You can also install it with `brew install zimengxiong/tools/swipetype`. The latest release, v0.1.4, dates from February 2026.

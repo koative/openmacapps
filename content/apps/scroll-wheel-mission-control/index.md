@@ -32,7 +32,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-With any USB or Bluetooth mouse that has a clickable wheel, holding it and dragging switches desktops and opens Mission Control. Each drag triggers one action using standard macOS shortcuts, while a plain click stays a middle click.
+With any USB or Bluetooth mouse that has a clickable wheel, holding the wheel and dragging switches desktops and opens Mission Control. Each drag triggers one action using standard macOS shortcuts, while a plain click stays a middle click.
 
 - Horizontal drags move one desktop left or right using natural or standard direction past a tunable drag threshold.
 - Up and down drags default to Mission Control and App Exposé, or can switch to Show Desktop or nothing.

@@ -20,8 +20,8 @@ assets: [{"path": "./assets/icon.png", "source": "https://github.com/ProtonMail/
 
 To read a Proton Mail account inside Apple Mail, Outlook, or Thunderbird, you run Proton Mail Bridge to host local IMAP and SMTP servers. Sign in to Bridge with your Proton Mail credentials, then add the settings shown in its window to your email client.
 
-Your mail client syncs only while Bridge is running. It enables launch at startup by default and keeps running in the background when you close the main window. It also depends on the macOS Keychain to store credentials.
+Your mail client syncs only while Bridge is running. Bridge enables launch at startup by default and keeps running in the background when you close the main window. It also depends on the macOS Keychain to store credentials.
 
-Official builds include a launcher installed in an admin-protected area. That launcher checks the app signature against a hardcoded public key, enabling automatic signed updates without asking for your password. It runs on both Apple silicon and Intel Macs under GPL-3.0.
+Official builds include a launcher installed in an admin-protected area. That launcher checks the app signature against a hardcoded public key, enabling automatic signed updates without asking for your password. Bridge runs on both Apple silicon and Intel Macs under GPL-3.0.
 
 Settings, the encrypted vault, logs, and message data live in `~/Library/Application Support/protonmail/bridge-v3`, while `~/Library/Caches/protonmail/bridge-v3` stores lock files. The app uses Sentry for crash reports unless you run with `PROTONMAIL_ENV=dev`. The download is free, but Bridge only works with a paid Proton plan that includes Proton Mail.

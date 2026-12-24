@@ -39,4 +39,4 @@ Open a full-screen grid of your installed Mac apps from a hotkey or the status b
 - Keeps only the current page and one page on each side resident in low-memory mode.
 - Provides Bun developer scripts to export, validate, and import grid order, folders, and hidden apps as JSON.
 
-Quality-first mode uses more than three times as much memory (baseline not stated), keeping float16 4x supersampled textures for all pages. The README is in Chinese. Building from source requires Xcode, the macOS 14 SDK or later, and Bun.
+Quality-first mode uses more than three times as much memory, keeping float16 4x supersampled textures for all pages. The README is in Chinese. Building from source requires Xcode, the macOS 14 SDK or later, and Bun.

@@ -27,7 +27,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Station gathers your web apps and chat services as tabs in one window. A setting lets you always open links in your default browser, and recent updates fix Google Drive, Google Keep, and Google Calendar.
+Station gathers your web apps and chat services as tabs in one window. A setting lets you always open links in your default browser.
 
 - Inactive tabs are checked on a timer and closed after a wait period you can adjust with environment variables.
 - Update checks run unless you set `STATION_NO_CHECK_FOR_UPDATE` when running from source.

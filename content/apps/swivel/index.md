@@ -30,7 +30,7 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Start dragging files in Finder or on the desktop, tap Shift, Command, or Control, and drop them onto the radial menu. Convert handles images, video, audio, documents, and archives. Tools resizes, crops, rotates, compresses, removes metadata, recognizes text, and merges or splits PDFs. Actions shares files, shows metadata, copies paths, or opens Terminal. Scroll or tap another key to switch rings. You can also use the menu bar icon, Quick Action, Shortcuts, or the `swivel` CLI.
+Start dragging files in Finder or on the desktop, tap Shift, Command, or Control, and drop them onto the radial menu. The Convert ring handles images, video, audio, documents, and archives. The Tools ring resizes, crops, rotates, compresses, removes metadata, recognizes text, and merges or splits PDFs. The Actions ring shares files, shows metadata, copies paths, or opens Terminal. Scroll or tap another key to switch rings. You can also use the menu bar icon, Quick Action, Shortcuts, or the `swivel` CLI.
 
 Swivel only writes formats that macOS encodes natively, so it cannot export WebP, JPEG XL, MP3, Ogg, WebM, or MKV. It can read WebP, EXR, and SVG. Background removal requires macOS 14 or later. The app runs on Apple silicon with macOS 13 Ventura or later and is tested on macOS 26.
 

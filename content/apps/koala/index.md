@@ -29,8 +29,12 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Point Koala at a project's Less, Sass, Compass, CoffeeScript, or Dust files, and it recompiles them in the background whenever they change. You can set compilation options per file, compress output automatically after compilation, and receive notifications when an error occurs.
+Compile Less, Sass, Compass and CoffeeScript files without typing commands. Point Koala at a project folder, and it recompiles each file in the background whenever you save a change.
 
-The author stopped maintaining Koala, calling it outdated and noting that better alternatives exist in the open-source community. The last release shipped in November 2017 with bundled tools from that era, including Sass, CoffeeScript, and PostCSS, and the repository received its last push in March 2022. The repository is not archived on GitHub, and the author invited anyone continuing maintenance to create a new project.
+You can set the compiler options for each file, compress the output after compiling, and get a notification when a file has an error.
 
-Koala runs on macOS, Windows, and Linux and is built on `node-webkit`, which wraps Chromium and Node.js. Running it from source on macOS requires running `./install.sh` and copying prebuilt `node-webkit.app` binaries into place, relying on the system Ruby. Its code is licensed under Apache 2.0.
+The author has stopped the project. The README calls Koala outdated and points readers to newer tools from the open-source community. The last release is from November 2017, and it comes with the compilers of that time. Newer Sass features are therefore missing. It makes sense for an old project that still depends on those versions, and not for a new one.
+
+Koala also runs on Windows and Linux. It is built on `node-webkit`, which wraps an old version of Chromium. Open only your own project files in it.
+
+The code refers to the Apache License 2.0. Download the app from the GitHub releases page, because the certificate of the project's website is not valid.

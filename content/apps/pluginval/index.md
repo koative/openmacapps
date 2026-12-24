@@ -35,4 +35,4 @@ If you build pluginval yourself from source, VST2 testing is disabled out of the
 
 In GUI mode, you pick a plugin, press Test Selected, and inspect the output in the Console tab to share with a developer. In headless mode, you pass a plugin path and an optional strictness level from 1 to 10 on the command line. Level 5 is the common baseline for host compatibility, while higher levels run slower checks such as parameter fuzzing and repeated state restores. The command exits with 0 when all tests pass and 1 on any failure for CI automation.
 
-It limits auval stress tests to 20 seconds instead of 600 and adds a CMake module for CTest. Building from source downloads JUCE and other dependencies during configuration.
+Building from source downloads JUCE and other dependencies during configuration.

@@ -32,7 +32,7 @@ assets:
 
 Paste a post URL into schlonk-pad and press Enter, or drop a link onto the window, to save videos from Bluesky, X, TikTok, LinkedIn, and Facebook through yt-dlp. Once the download finishes, drag the thumbnail straight into a chat app, a browser composer, or any folder. Saved files go to ~/Downloads/schlonk-pad/.
 
-The main trade-offs involve security and media handling. The App Sandbox is disabled, so schlonk-pad has full access to your file system and network. It also ships without ffmpeg, which means videos that need separate audio and video streams merged may download at lower quality or fail.
+The App Sandbox is disabled, so schlonk-pad has full access to your file system and network. It also ships without ffmpeg, which means videos that need separate audio and video streams merged may download at lower quality or fail.
 
 First-time manual launches trigger a Gatekeeper warning because the project deliberately skips Apple notarization. On macOS 15 or later, allow it under System Settings, Privacy & Security, Open Anyway. On macOS 14 and earlier, right-click the app in Finder and choose Open. Installing through the Homebrew cask (crux/tap/schlonk-pad) strips the quarantine attribute automatically, and a separate dev channel cask installs alongside the stable app.
 

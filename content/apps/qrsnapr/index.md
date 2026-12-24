@@ -33,7 +33,7 @@ assets:
 
 When you receive a QR code as an image file, QrSnapr reads it and puts the web address on your clipboard. You can paste the link straight into a browser instead of reaching for your phone.
 
-QrSnapr sits in the menu bar and is built with SwiftUI. It relies on the Keyboard Shortcuts package. The README notes that it turns QR code images into URLs on your computer. The repository also includes GitHub Actions workflows that compile unsigned copies without an Apple Developer account and package them as zip and DMG files.
+QrSnapr sits in the menu bar and is built with SwiftUI. It relies on the Keyboard Shortcuts package. It turns QR code images into URLs on your computer. The repository also includes GitHub Actions workflows that compile unsigned copies without an Apple Developer account and package them as zip and DMG files.
 
 QrSnapr needs macOS 13.5 or later, and the release ships separate zip archives for Apple silicon and Intel Macs. The build is neither signed nor notarized. macOS Gatekeeper blocks the first launch. Right-click or Control-click the app, pick Open, and confirm in the dialog; after that, QrSnapr opens normally.
 

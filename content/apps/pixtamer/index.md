@@ -39,6 +39,6 @@ Drop a folder of oversized photos into Pixtamer to make smaller, web-ready files
 - Keeps source files untouched, avoids overwriting unless you allow it, and isolates bad files so the rest of the batch finishes.
 - Flattens JPEG transparency onto white, outputs PNG losslessly only, and strips metadata and color profiles from WebP.
 
-Pixtamer reads common formats that macOS handles, including JPEG, PNG, HEIC, WebP, AVIF, TIFF, BMP, JPEG XL, and the first frame of GIFs. Pixtamer exports 16-bit and HDR sources as 8-bit. RAW and PSD files are rejected. It requires macOS 14 or later on Apple silicon or Intel Macs. AVIF encoding is verified on macOS 27 only, and macOS 14, macOS 15, VoiceOver, and very large batches are not yet verified. The download is signed and notarized by Apple.
+Pixtamer reads common formats that macOS handles, including JPEG, PNG, HEIC, WebP, AVIF, TIFF, BMP, JPEG XL, and the first frame of GIFs. It exports 16-bit and HDR sources as 8-bit. RAW and PSD files are rejected. It requires macOS 14 or later on Apple silicon or Intel Macs. AVIF encoding is verified on macOS 27 only, and macOS 14, macOS 15, VoiceOver, and very large batches are not yet verified. The download is signed and notarized by Apple.
 
 Everything runs inside the App Sandbox. Pixtamer needs no account, upload, or network. If you file a bug report, the Help menu can copy diagnostics with versions, format support, and error codes, omitting images and full file paths.

@@ -33,6 +33,6 @@ Press Space on a Markdown file in Finder and read a formatted page instead of ra
 - Displays pluginkit status, optional Launch at Login, and a Quick Look restart action.
 - Keeps PreviewMarkdown's Settings window for overriding fonts, sizes, colors, margins, and line spacing.
 
-Press Space twice after toggling. Quick Look caches the prior view. Thumbnails look plainer than previews, and tables with six or more columns still wrap poorly inside the column width.
+After toggling, press Space twice, because Quick Look caches the prior view. Thumbnails look plainer than previews, and tables with six or more columns still wrap poorly inside the column width.
 
 It requires macOS 13 or later on Apple silicon or Intel. Builds are ad-hoc signed and not notarized. The quarantine flag must be cleared before macOS loads the extensions. You can run the README's curl-to-bash install script (read it first) or build with full Xcode and network access for Swift packages. The wrapper is MIT licensed; PreviewMarkdown uses its own upstream license.

@@ -33,8 +33,8 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Tune your headphones across most Mac apps without installing a virtual audio driver. Lurar captures system audio through Core Audio's Process Tap API, runs it through a 10-band parametric equalizer, and outputs to the device you choose. Lurar ships with a Flat preset. Lurar also browses the AutoEq catalog for headphone measurements. The editor supports live band tweaks, forked copies of built-in presets with a reference curve, and custom presets from scratch.
+Tune your headphones across most Mac apps without installing a virtual audio driver. Lurar captures system audio through Core Audio's Process Tap API, runs it through a 10-band parametric equalizer, and outputs to the device you choose. It ships with a Flat preset. You can also browse the AutoEq catalog for headphone measurements. The editor supports live band tweaks, forked copies of built-in presets with a reference curve, and custom presets from scratch.
 
-Apps using exclusive HAL hog mode bypass Core Audio's mixer and cannot be equalized unless you disable exclusive mode. Third-party HAL drivers such as Rogue Amoeba's ARK can also intercept tap data and cause silence. Lurar requires macOS 14.2 or later and Audio Capture permission on first engine start. Even so, it does not trigger the orange microphone indicator.
+Apps using exclusive HAL hog mode bypass Core Audio's mixer and cannot be equalized unless you disable exclusive mode. Third-party HAL drivers such as Rogue Amoeba's ARK can also intercept tap data and cause silence. Lurar requires macOS 14.2 or later and Audio Capture permission on first engine start. Even so, the orange microphone indicator stays off.
 
 User presets live in a JSON file under Application Support that Lurar watches and reloads on save. It caches the AutoEq index and hydrated presets locally after fetching them. Lurar fills a similar role to Equalizer APO, running from the Mac menu bar with no virtual driver. Signed, notarized builds come from GitHub releases, the project site, or its Homebrew tap.

@@ -39,4 +39,4 @@ Every action set lives in a local JSON config file created on first launch, and 
 - Show toast notifications (including terminal command outputs and errors), visual overlays, or play sound effects when a trigger fires.
 - Adjust corner and zone sensitivity separately, and set trigger delay in 0.1-second steps from 0 to 5 seconds.
 
-SuperCorners requires macOS 13 or later. Certain system actions need Accessibility permission. The app is not signed. Because the app is not signed, macOS may warn on first launch; click Done and choose Open Anyway in System Settings under Privacy & Security. The project also offers a Homebrew cask from its own tap, whose instructions include removing the macOS quarantine attribute.
+SuperCorners requires macOS 13 or later. Certain system actions need Accessibility permission. Because the app is not signed, macOS may warn on first launch; click Done and choose Open Anyway in System Settings under Privacy & Security. The project also offers a Homebrew cask from its own tap, whose instructions include removing the macOS quarantine attribute.

@@ -37,4 +37,4 @@ When you want to move a CocoaPods dependency to a specific release, Pods Updater
 - Use Make Compatible to read exact installed versions from Podfile.lock and save a rewritten Podfile when yours omits versions or uses operators.
 - Get a notification if a search finishes while the app is behind other windows.
 
-Each pod must specify an exact version, such as `pod 'RxSwift', '4.1.1'`, before searches work. The local repository update warning interval is 4 hours, changed from 10 minutes. You can download the app zip from GitHub releases or build it in Xcode. The last push was in March 2019.
+Each pod must specify an exact version, such as `pod 'RxSwift', '4.1.1'`, before searches work. You can download the app zip from GitHub releases or build it in Xcode. The last push was in March 2019.

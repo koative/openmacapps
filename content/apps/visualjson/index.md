@@ -29,10 +29,12 @@ maintenance: unmaintained
 maintenanceNote: "No release since December 2013 and no commit since April 2016, checked 2026-11-06."
 ---
 
-VisualJSON presents JSON documents as a pretty-printed view on the Mac. Its README points you to the Mac App Store as the main download, or to a GitHub downloads page for previews.
+Open a JSON document, and VisualJSON lays it out with indentation, so nested objects and arrays are easier to follow. The README calls it a simple viewer, so do not expect to edit the document.
 
-The repository has not received a push since April 2016, and its last GitHub release is a `.pkg` installer from December 2013. The project is not archived on GitHub, but the README calls it a viewer for Mac OS X and no release since 2013 is documented as tested on current macOS. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings.
+The app is old. Its last GitHub release, version 1.6.0, is from December 2013, and the repository has not changed since April 2016. Nothing says that it was tested on a current version of macOS.
 
-To build from source instead, clone the repository, initialize its git submodules, run `pod install`, and open `VisualJSON.xcworkspace`.
+The README names the Mac App Store as the main way to get it. The file on GitHub is a `.pkg` installer whose signing certificate has expired, and Apple has not notarized it. macOS blocks it until you allow it in System Settings.
 
-Reporting issues requires a GitHub account on the repository issue tracker. The README also lists a help wiki and an IRC channel on Freenode, which requires an IRC client such as XChat Azure.
+You can also build the app from source with Xcode and CocoaPods. Expect to fix a few things first, given the age of the project.
+
+For a file you only want to glance at, a browser such as Firefox shows formatted JSON without another app.

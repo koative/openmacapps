@@ -36,4 +36,4 @@ Launch apps, open files, or simulate keyboard shortcuts from a pie menu under th
 
 You can control Kando with a mouse, stylus, touch input, game controller, or keyboard alone. It runs on macOS, Windows, and Linux, with separate macOS builds for arm64 and x64 processors packaged as DMG installers and zip archives.
 
-Building from source is available if you want unreleased features or plan to contribute. The README credits SignPath for free code-signing certificates on Windows installers and links to a code-signing policy page for details. Kando carries an MIT license in its record, while GitHub reports NOASSERTION and the repository tracks file licenses through REUSE. Discussions, bug reports, and changelogs live on Discord and GitHub.
+Building from source is available if you want unreleased features or plan to contribute. The README credits SignPath for free code-signing certificates on Windows installers and links to a code-signing policy page for details. Kando is MIT licensed, and the repository tracks file licenses through REUSE. Discussions, bug reports, and changelogs live on Discord and GitHub.

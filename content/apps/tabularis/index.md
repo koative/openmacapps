@@ -35,7 +35,7 @@ assets:
     license: "Apache-2.0; upstream project asset, trademarks retained"
 ---
 
-Connect to MySQL, MariaDB, SQLite, and PostgreSQL to browse schemas, run queries, and inspect results in a data grid. Tabularis ships with PostgreSQL installed as its official plugin and offers additional driver plugins for databases such as ClickHouse, DuckDB, MongoDB, Oracle, Redis, and SQL Server. Plugins speak JSON-RPC over stdio, so they can be written in any language.
+Connect to MySQL, MariaDB, SQLite, and PostgreSQL to browse schemas, run queries, and inspect results in a data grid. It installs the official PostgreSQL plugin by default and offers additional driver plugins for databases such as ClickHouse, DuckDB, MongoDB, Oracle, Redis, and SQL Server. Plugins speak JSON-RPC over stdio, so they can be written in any language.
 
 Beyond the SQL editor and data grid, Tabularis includes SQL notebooks that combine SQL cells, Markdown cells, cross-cell variables, and charts. You can also build queries visually, inspect interactive EXPLAIN plan graphs, and trace blocking chains in Server Sessions. Optional AI text-to-SQL works with local models in Ollama, and a built-in MCP server lets AI agents read schemas and run queries, with write approval required by default.
 

@@ -33,7 +33,7 @@ Click the menu bar icon to capture, sort, and check off tasks without keeping a 
 
 - Add tasks with Enter, rename them inline, drag to reorder, and undo accidental deletes with Command-Z.
 - Assign Low, Medium, High, or Critical priorities with color indicators and set a default priority for new items.
-- Tasks group automatically into Overdue, Today, Upcoming, and No Due Date; a quick date picker sets due dates, and overdue tasks turn red.
+- Group tasks automatically into Overdue, Today, Upcoming, and No Due Date; a quick date picker sets due dates, and overdue tasks turn red.
 - Keep finished tasks in place, move them to the bottom, or hide them immediately, with an optional completion sound.
 - Customize the menu bar icon style, add a completed/total counter, and enable Launch at Startup.
 

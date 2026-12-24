@@ -42,4 +42,4 @@ Move your pointer to the screen edge and your sticky notes fan out as vertical t
 
 Noty builds for both Apple silicon and Intel Macs, and you can install it via a Homebrew tap as well. It is ad-hoc signed, so the first launch needs right-click and Open. Updates arrive in-app.
 
-Notes stay on your Mac by default, with encrypted note bodies per the repository description. Optional iCloud Drive sync starts off.
+Notes stay on your Mac by default, with encrypted note bodies. Optional iCloud Drive sync starts off.

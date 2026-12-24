@@ -39,4 +39,4 @@ Playlists auto-save between launches and export as JSON for moving shows between
 - Pause rows stop playback and can loop a bed track toggled with the B key.
 - A timestamped play log exports to CSV for music-licensing reports.
 
-Requires macOS 26 (Tahoe) or later. Loudness normalization targets -23 dBFS RMS during playback, boosting quiet tracks only up to a 0 dB ceiling. The play log clears on quit, so export it before closing. Segue is not notarized; on first launch, right-click the app and choose Open. The developer says it was built entirely with Claude Code and is provided as-is.
+Segue requires macOS 26 (Tahoe) or later. Loudness normalization targets -23 dBFS RMS during playback, boosting quiet tracks only up to a 0 dB ceiling. The play log clears on quit, so export it before closing. Segue is not notarized; on first launch, right-click the app and choose Open. The developer says it was built entirely with Claude Code and is provided as-is.

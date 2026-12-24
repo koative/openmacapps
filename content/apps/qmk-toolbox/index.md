@@ -42,4 +42,4 @@ The app bundles its command-line flashing tools, so you do not have to install t
 - Includes AVRISP, USBasp, and USBTiny ISP programmers.
 - Shows HID debug console output on usage page 0xFF31 and usage 0x0074 when a keyboard enables CONSOLE_ENABLE in rules.mk.
 
-QMK Toolbox requires macOS 13 (Ventura) or later and runs natively on Apple silicon and Intel without Rosetta. The older .pkg installer is gone, and settings from 0.3.x, including Auto-Flash, selected MCU, and recent files, do not carry over.
+QMK Toolbox requires macOS 13 (Ventura) or later and runs natively on Apple silicon and Intel without Rosetta.

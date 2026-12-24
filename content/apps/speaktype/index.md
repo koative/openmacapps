@@ -34,7 +34,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Hold the fn key on your Mac, say what you want to write, and release so SpeakType types the words straight into your active app.
+Hold the fn key on your Mac, say what you want to write, and release, and SpeakType types the words straight into your active app.
 
 - Downloads one speech model from 75 MB to 1.6 GB the first time you set it up, and lets you swap models later.
 - Offers fast Parakeet models for English and other European languages on Apple silicon, plus Whisper models for broader language coverage.

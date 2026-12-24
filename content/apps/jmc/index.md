@@ -33,7 +33,7 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-When your music library outgrows Apple Music, jmc lets you organize and play tracks without random scrolling or multi-second pause delays. It keeps keyboard controls consistent no matter how you browse your collection.
+When your music library outgrows Apple Music, jmc lets you organize and play your tracks. The list does not scroll away on its own, and pausing a large library has no multi-second delay. It keeps keyboard controls consistent no matter how you browse your collection.
 
 - Keep album artwork, PDFs, logs, and cue sheets linked with each record, and choose whether adding files moves them, copies them, or leaves folders untouched.
 - Track media stored across external drives; the sidebar marks available and unavailable volumes and filters your library accordingly.
@@ -41,4 +41,4 @@ When your music library outgrows Apple Music, jmc lets you organize and play tra
 - Filter by custom criteria in advanced search to build smart playlists, or import an existing iTunes library from its XML file.
 - Connect to nearby jmc clients over Ethernet, Wi-Fi, or peer-to-peer Wi-Fi to stream tracks or drag and drop transfers.
 
-Built in Swift, jmc runs on macOS 10.15 or later and can be compiled from source. The latest published release is a beta archive from December 2017 that adds Sparkle automatic updates, and repository updates stopped in August 2022.
+Built in Swift, jmc runs on macOS 10.15 or later and can be compiled from source. The latest published release is a beta archive from December 2017, and repository updates stopped in August 2022.

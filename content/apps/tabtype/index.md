@@ -34,6 +34,6 @@ As you write in almost any Mac app, TabType shows dimmed ghost-text predictions 
 
 TabType reads text above your field with on-device OCR, falling back to the accessibility tree. Token healing finishes partial words, and a text mirror covers apps where inline placement fails. Suggestions appear in terminal AI agent prompts like Claude Code, Codex, and Gemini CLI, never at the shell, and only in chat panels inside code editors. It also adds `/macros`, `:emoji`, and local autocorrect.
 
-It needs macOS 14 or later on Apple silicon under the MIT license. The README flags it as an early alpha built with heavy AI assistance and notes it is not notarized. Password fields, password managers, and small search boxes are skipped.
+It needs macOS 14 or later on Apple silicon and uses the MIT license. The README flags it as an early alpha built with heavy AI assistance and notes it is not notarized. Password fields, password managers, and small search boxes are skipped.
 
 The developer says inference stays on-device with no cloud, account, subscription, or telemetry. Network requests cover only SHA-256-verified model downloads, the public model list, and GitHub update checks. Optional writing history is AES-GCM encrypted locally, optional sync uses passphrase-encrypted iCloud Drive, and logs cap at 5 MB.

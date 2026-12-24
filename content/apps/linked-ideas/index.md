@@ -36,8 +36,8 @@ assets:
 
 Drop concepts anywhere on a free-form canvas and connect them with labeled links, including loops and separate groups. Unlike Xmind, Linked Ideas does not force a tree around one central topic. You can zoom, pan, add, edit, or remove concepts, and let main ideas emerge from the connections.
 
-Development has stalled: the latest release shipped in September 2017, and the repository saw its last push in July 2021. The Intel build targets macOS 10.11 or later. It is signed with a Developer ID certificate but not notarized, so allow the first launch in System Settings. Apple silicon Macs run this Intel app through Rosetta 2.
-
 Keyboard shortcuts handle formatting and layout. Press Shift-Return to drop a new concept on the canvas. Select concepts to strike through, bold, resize text, or apply seven preset colors. Control shortcuts align concepts vertically or horizontally, and one equalizes vertical spacing.
 
-Documents store in iCloud for sharing across Macs, and the project includes an iOS companion app for reading them.
+Development has stalled: the latest release shipped in September 2017, and the repository saw its last push in July 2021. The Intel build targets macOS 10.11 or later. It is signed with a Developer ID certificate but not notarized, so allow the first launch in System Settings. Apple silicon Macs run this Intel app through Rosetta 2.
+
+Documents are stored in iCloud for sharing across Macs, and the project includes an iOS companion app for reading them.

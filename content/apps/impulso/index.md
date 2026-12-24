@@ -32,6 +32,6 @@ assets:
 
 Hit Cmd-N to add a task, then rate it on impact, fun, momentum, alignment, and effort so a calculated score sets its priority badge. Impulso groups tasks into Active, Completed, and Backlog views, with drag-and-drop reordering, context menu actions, and options to focus, complete, or move tasks to the backlog. Press Cmd-K for the command palette, and switch between dark and light modes as needed.
 
-Automatic backups run daily, weekly, or monthly, while Cmd-B creates a manual snapshot. You can browse backup history, restore earlier states, and move task data in or out as JSON. Cmd-U checks for updates, though the last release arrived in November 2024.
+Automatic backups run daily, weekly, or monthly, while Cmd-B creates a manual snapshot. You can browse backup history, restore earlier states, and move task data in or out as JSON. Cmd-U checks for updates.
 
-Impulso requires macOS 14.5 or later and is built with SwiftUI under the MIT license. The repository links to placeholder GitHub URLs in its README and has seen no updates since late 2024, so treat it as unmaintained.
+Impulso requires macOS 14.5 or later and is built with SwiftUI under the MIT license. The last release arrived in November 2024 and the repository has seen no updates since late 2024, so treat it as unmaintained.

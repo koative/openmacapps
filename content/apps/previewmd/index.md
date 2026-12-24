@@ -37,4 +37,4 @@ Quick Look shows the first 2 MB of a file, displays wikilinks as text, and does 
 
 It requires macOS 13 or later on Apple silicon or Intel, and the release download is notarized. Source builds are ad-hoc signed. If you use Homebrew 7 or later, install with the full cask name `ychani/tap/previewmd`.
 
-Documents render locally with no accounts, telemetry, or automatic update checks. Quick Look always blocks remote images, and the app blocks them until you load them for the current document. Read Aloud sends text to the separate Univocal app over a local Unix socket once you allow access. Clicking the Get Univocal link in that menu lets the developer count visits on the Univocal website.
+Documents render locally with no accounts, telemetry, or automatic update checks. Quick Look always blocks remote images, and the app blocks them until you load them for the current document. Read Aloud sends text to the separate Univocal app over a local Unix socket once you allow access. Clicking the Get Univocal link lets the developer count visits on the Univocal website.

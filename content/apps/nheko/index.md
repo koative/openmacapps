@@ -32,10 +32,10 @@ assets:
     license: "GPL-3.0-or-later; upstream project asset, trademarks retained"
 ---
 
-Press Ctrl+K to jump between Matrix chat rooms in a C++ and Qt client built to feel like a mainstream messenger rather than an IRC window. Nheko handles creating, joining, and leaving rooms, invites, user registration, and basic communities. Messages support replies with inline images, audio, and files, plus custom stickers and emoji organized into private or room-wide image packs.
+Chat on Matrix, the open and federated messaging network, in an app that feels like a mainstream messenger. A press of Ctrl+K jumps between rooms, and the interface is written in C++ with Qt, not with web technology. Nheko handles creating, joining, and leaving rooms, invites, user registration, and basic communities. Messages support replies with inline images, audio, and files, plus custom stickers and emoji organized into private or room-wide image packs.
 
 Conversations include typing notifications, username auto-completion, read receipts, message redaction, mention notifications, and light, dark, or system themes. You can run separate profiles from the command line with the -p flag, and ban, unban, kick, or redact by replying. Voice and video calls are included, though call support varies by platform.
 
 End-to-end encryption is available, though it has never been audited and carries no security guarantees. The D-Bus plugin API does not work on macOS. You need a Matrix account, and presence or status messages require server support. Some image formats such as WebP may need extra Qt image plugins.
 
-The README lists macOS 10.14 or later, with separate disk images for Apple silicon and Intel Macs, plus Homebrew installation. Releases are infrequent; the latest stable build here is from August 2025. Building from source needs Xcode 10.2 or later and dependencies such as Qt6, CMake, LMDB, and libolm.
+The README lists macOS 10.14 or later, with separate disk images for Apple silicon and Intel Macs, plus Homebrew installation. Releases are infrequent; the latest stable build is from August 2025.

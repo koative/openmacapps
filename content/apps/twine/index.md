@@ -30,10 +30,12 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Map out branching scenes and link them together to build interactive stories. Twine runs as an Electron desktop app on macOS, Windows, and Linux, or in a browser at twinery.org.
+Write interactive fiction and other stories with branches. A story in Twine is a map of passages on a canvas. You link one passage to another, and Twine draws the connections, so the structure stays visible as the story grows. A simple story needs no code at all.
 
-- Harlowe, SugarCube, Snowman, and Paperthin ship as minified story formats, each maintained in its own repository.
-- Binary packages on the Releases tab cover macOS, Windows, and Linux, and community builds exist in places such as the Snap Store and Arch User Repository.
-- Building from source uses Node.js commands, and editing documentation separately requires installing mdbook.
+When you want more, the story format you choose adds variables, conditional text, styling and JavaScript. Twine comes with Harlowe, SugarCube, Chapbook and Snowman, each with its own syntax and documentation.
 
-Release builds post an autoupdater file to twinery.org for version checks. If a macOS build skips notarization because Apple credentials were omitted, you must right-click the app to open it manually. Running the Electron development build from source can damage your Twine stories folder, so back it up first.
+A finished story is published as a single HTML file that runs in any browser. The project states that whatever you make with it is yours to use, commercially or not.
+
+The desktop app is built with Electron and saves each story as a file in a Twine folder on your Mac. Back up that folder from time to time, since the stories exist only there. The same editor also runs in a browser at twinery.org.
+
+Get the Mac app from the releases page on GitHub or through the `twine-app` Homebrew cask. The license is GPL-3.0.

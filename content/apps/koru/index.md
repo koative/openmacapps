@@ -39,7 +39,7 @@ Write notes, track tasks, and keep files offline without creating an account. Ko
 
 Import existing notes from Evernote, OneNote, Notion, Google Docs, Markdown, or TextBundle, and export documents anytime as Markdown or TextBundle. Keep everything on one device, sync directly between linked devices with iroh, or sign in to optional Koru Cloud.
 
-- Tasks inside documents appear in the Today view as two views of the same underlying node.
+- Tasks inside documents also appear in the Today view, and both show the same underlying item.
 - A built-in MCP server connects Claude Code, Codex, and Ollama so agents can read and edit your workspace.
 - Bots run scheduled routines, such as checking open tasks every Friday and flagging overdue items.
 - Koru Free removes the note count limit for cloud sync and gives hosted MCP assistants 500 daily actions; local MCP stays unlimited.

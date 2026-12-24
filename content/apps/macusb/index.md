@@ -34,7 +34,7 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Pick a local image or fetch an installer from Apple, and macUSB guides you through creating a bootable USB drive or SD card. For macOS it reads `.dmg`, `.cdr`, `.iso`, and `.app` files; for Windows and Linux it reads `.iso` files, and it checks SHA-256 checksums on supported sources. Linux and raw image writes are verified afterward with SHA-256. The built-in downloader connects to Apple servers, checks free space first, and optionally includes Public Beta releases. Unlike Rufus, it runs on a Mac with that built-in Apple installer downloader.
+Pick a local image or fetch an installer from Apple, and macUSB guides you through creating a bootable USB drive or SD card. For macOS it reads `.dmg`, `.cdr`, `.iso`, and `.app` files; for Windows and Linux it reads `.iso` files, and it checks SHA-256 checksums on supported sources. Linux and raw image writes are verified afterward with SHA-256. The built-in downloader connects to Apple servers, checks free space first, and optionally includes Public Beta releases. Unlike Rufus, macUSB runs on a Mac and has that Apple installer downloader built in.
 
 macOS coverage spans Mac OS X Tiger 10.4 through macOS Golden Gate 27. Creating Golden Gate 27 media requires an Apple silicon Mac, and only 10.12.6 is supported for Sierra. On Golden Gate, Yosemite through Catalina installers with an Intel-only `createinstallmedia` tool need Rosetta, which the app offers to install. Hold Option while choosing a target to erase and write Lion 10.7 or later to an existing HFS+ volume on a GPT drive without repartitioning.
 

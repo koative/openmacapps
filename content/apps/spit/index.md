@@ -34,7 +34,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Tap the Globe key to start and stop recording, or hold it for push-to-talk, and Spit inserts the transcript at your cursor through the Accessibility API. When an app rejects direct insertion, it falls back to pasting with Command-V. While you speak, a live preview streams words on screen using Apple's SFSpeechRecognizer.
+Tap the Globe key to start and stop recording, or hold it for push-to-talk, and Spit inserts the transcript at your cursor through the Accessibility API. When an app rejects direct insertion, Spit falls back to pasting with Command-V. While you speak, a live preview streams words on screen using Apple's SFSpeechRecognizer.
 
 Spit requires Apple silicon (M1 or newer) and macOS 14 or later, so Intel Macs cannot run it. Post-transcription auto-translate needs macOS 15 or later because it relies on the system Translation API. Building the app from source also requires Xcode 15 or later. The build is notarized, so macOS opens it normally.
 

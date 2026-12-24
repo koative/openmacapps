@@ -30,7 +30,7 @@ assets:
     license: "GPL-3.0 repository asset; name and icon retained by Ryan-the-hito"
 ---
 
-Click the Dock icon to spread your installed apps across a blurred copy of your wallpaper, then sort them into groups you control. Unlike Launchpad, which required dragging one icon onto another to make a group, you can organize apps from a right-click menu. You can also drag icons onto side lists or manage the whole grid from the keyboard. Filter apps by name, swap icons, flip pages, and rename or hide apps without deleting them. It indexes apps on first launch without relying on Spotlight and tracks additions and removals afterward.
+Click the Dock icon to spread your installed apps across a blurred copy of your wallpaper, then sort them into groups you control. Launchpad made you drag one icon onto another to form a group, while Raspberry also lets you organize apps from a right-click menu. You can also drag icons onto side lists or manage the whole grid from the keyboard. Filter apps by name, swap icons, flip pages, and rename or hide apps without deleting them. It indexes apps on first launch without relying on Spotlight and tracks additions and removals afterward.
 
 Earlier versions split features between Free and Pro editions, but they are now merged into one download with backups, Launchpad import, aliases, and drag sorting included. To import existing Launchpad groups, run that step on macOS 15 before upgrading to macOS 26.
 

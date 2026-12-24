@@ -19,8 +19,12 @@ icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/home-assistant/iOS/blob/main/Sources/App/Resources/Assets.xcassets/AppIcon.appiconset/1024-mac.png", "credit": "Home Assistant", "license": "Apache-2.0 code license; Home Assistant name and logo are trademarks, rights retained"}]
 ---
 
-Connect your Mac to a Home Assistant server to view your dashboards, run widget actions, and chat with Assist as responses stream in. Built from the shared Apple platforms repository, the app receives notifications and reports Mac sensors such as Focus status and available storage back to your server. A calendar widget displays your events.
+Open your Home Assistant dashboards in their own Mac window and control your home without a browser tab. The app receives the notifications your automations send, and you can chat with the Assist voice assistant.
 
-The app requires macOS 13.3 or later and depends on a Home Assistant server to function.
+It also works in the other direction. The app can report details about the Mac back to your server as sensors, such as the active network connection, the free storage or whether a Focus mode is on. An automation can react to them, for example by dimming the lights when you start a Focus. Not every sensor is enabled at the start.
 
-You can get the app from the App Store or download `home-assistant-mac.zip` from GitHub releases. Mac Developer ID builds are also attached to every `master` build, and a TestFlight beta is open if you want early versions. The repository is licensed under Apache-2.0. Building from source requires Xcode 27.0 or later, Ruby with Bundler, Swift Package Manager, and your own Apple Developer team ID for entitlements.
+There are widgets that run actions, and a customizable toolbar to which you can add buttons for your own entities.
+
+You need a Home Assistant server of your own, because the app does nothing by itself. It requires macOS 13.3 or later.
+
+The app is free on the Mac App Store. Matching builds are attached to the GitHub releases, and there is a `home-assistant` Homebrew cask. It is built from the same Apache-2.0 project as the iPhone and iPad apps.

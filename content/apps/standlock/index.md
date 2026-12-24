@@ -30,7 +30,7 @@ assets:
     license: "MIT repository asset; trademarks retained"
 ---
 
-In Strict mode StandLock covers every display and blocks your keyboard and mouse. Hold Ctrl+Option+Command to exit the break early. Schedules pick one of three levels: Gentle lets you skip with a click, Firm requires waiting and typing a phrase, and Strict locks input. Optional escalation makes each skipped break harder until you complete one.
+StandLock sits in your menu bar and covers your screens at break time until you stand up. Schedules pick one of three levels: Gentle lets you skip with a click, Firm requires waiting and typing a phrase, and Strict blocks your keyboard and mouse. In Strict mode, hold Ctrl+Option+Command to exit the break early. Optional escalation makes each skipped break harder until you complete one.
 
 Breaks pause for meetings, screen recordings, screen sharing, and calendar events. If you were already away from your desk, the break counts as done. If you walk away during a break and miss its end, the next countdown can wait until you return. The app handles alternating intervals such as sitting and standing, Pomodoro rounds, and 20-second eye breaks.
 

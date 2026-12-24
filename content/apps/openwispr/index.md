@@ -28,7 +28,7 @@ sources:
   - "https://seeknull.github.io/openwispr/"
 ---
 
-Press Fn and Option, dictate your note, and press them again to drop the text where your cursor sits. OpenWispr runs the Moonshine speech model locally on the CPU, so your voice works offline in editors, terminals, and chat apps. OpenWispr is MIT-licensed. Unlike Wispr Flow, OpenWispr requires no account and keeps its dictation path free of network calls.
+Press Fn and Option, dictate your note, and press them again to drop the text where your cursor sits. OpenWispr runs the Moonshine speech model locally on the CPU, so your voice works offline in editors, terminals, and chat apps. OpenWispr is MIT-licensed and, unlike Wispr Flow, requires no account and keeps its dictation path free of network calls.
 
 The release build is unsigned. Because the build is not notarized, Gatekeeper asks you to right-click and choose Open on the first launch. Because the signature changes per build, you may need to re-grant permissions after updating.
 
@@ -37,4 +37,4 @@ The release build is unsigned. Because the build is not notarized, Gatekeeper as
 - Pure Swift build with no Electron or Python runtime, roughly 50 MB without the model or 280 MB bundled.
 - Settings footer showing the running version, build timestamp, and git commit for bug reports.
 
-OpenWispr requires macOS 13 or later and an Apple silicon Mac, with Microphone and Accessibility permissions granted, and the transcription engine has no telemetry, analytics SDK, or networking code. The project provides a grep command to verify that yourself. At v0.1, it lacks hotkey rebinding, launch at login, and notarized builds.
+OpenWispr requires macOS 13 or later and an Apple silicon Mac, with Microphone and Accessibility permissions granted. The transcription engine has no telemetry, analytics SDK, or networking code. The project provides a grep command to verify that yourself. At v0.1, it lacks hotkey rebinding, launch at login, and notarized builds.

@@ -34,7 +34,7 @@ assets:
 
 Watch Vercel deployments, Cloudflare Workers Builds, and GitHub Actions runs build, succeed, or fail right from your menu bar. The icon tracks a running build or the latest deploy, showing the project name and elapsed time while a build runs. Recent entries merge all connected providers newest first with environment badges and branch names, while Projects groups each project's latest production deploy and history. Clicking any row opens it in its provider.
 
-You can filter by environment, state, and git branch, pick specific projects or workflows, and toggle opening at login. By default, GitHub watches workflows with "deploy" in the name or path; a queued run shows "Stuck in queue" after a newer run of that workflow or one day.
+You can filter by environment, state, and git branch, pick specific projects or workflows, and toggle opening at login. By default, GitHub watches workflows with "deploy" in the name or path; a queued run shows "Stuck in queue" after a newer run of that workflow starts, or after one day.
 
 The app requires macOS 13 or later on an Apple silicon Mac and is code-signed and notarized. Cloudflare support covers only Workers Builds linked to GitHub or GitLab, not Pages projects or direct Wrangler deploys, and needs a user API token rather than an account-owned one. GitHub monitoring covers up to 30 workflows, and Cloudflare checks up to 20 Workers per request.
 

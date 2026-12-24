@@ -33,7 +33,7 @@ icon: ./assets/icon.png
 
 Keep a live shell, log stream, or dev server floating over other apps inside borderless windows managed from the menu bar. Each window runs its own pseudo-terminal using Ghostty's libghostty engine with no Dock icon.
 
-By default, PinTerm inherits your local Ghostty configuration and switches light or dark themes with macOS appearance. You can override the config globally or per window. By default, it skips tmux commands in Ghostty config files, though not in shell scripts or explicit window commands.
+By default, PinTerm inherits your local Ghostty configuration and switches light or dark themes with macOS appearance. You can override the config globally or per window. It also skips tmux commands in Ghostty config files by default, though not in shell scripts or explicit window commands.
 
 - Create custom windows with Command-N or launch presets for btop, htop, and cal; those tools must already be installed.
 - Hold Command-Shift and drag inside a terminal to move it, or drag any edge or corner without modifiers to resize.

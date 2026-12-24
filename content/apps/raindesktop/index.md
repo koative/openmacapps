@@ -38,6 +38,6 @@ Leave your Mac idle for a while and RainDesktop slowly floods the screen behind 
 - Turn on Mafia mode, off by default, for cartoon fights with no blood that replace the umbrella figures.
 - Run the Metal-rendered simulation at 60 fps, dropping to 30 fps in Low Power Mode.
 
-RainDesktop requires macOS 14 Sonoma or later on Apple silicon or Intel. RainDesktop supports English and Spanish. The release app is not notarized by Apple, so macOS blocks the first launch until you click Open Anyway in System Settings or remove the quarantine attribute. Building from source requires Xcode Command Line Tools, and an app built on your own Mac opens without a Gatekeeper warning.
+RainDesktop requires macOS 14 Sonoma or later on Apple silicon or Intel. It supports English and Spanish. The release app is not notarized by Apple, so macOS blocks the first launch until you click Open Anyway in System Settings or remove the quarantine attribute. Building from source requires Xcode Command Line Tools, and an app built on your own Mac opens without a Gatekeeper warning.
 
-The app asks for no permissions. The app runs inside Apple's App Sandbox and checks only window outlines, idle time since the last input, and whether another app holds the microphone. Its only network request is a daily GitHub API update check, which you can disable.
+The app asks for no permissions. It runs inside Apple's App Sandbox and checks only window outlines, idle time since the last input, and whether another app holds the microphone. Its only network request is a daily GitHub API update check, which you can disable.

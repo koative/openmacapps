@@ -40,4 +40,4 @@ A status pill called the Island stays quiet at the edge of the screen until a wo
 - A control CLI lets scripts and agents list, read, split, or run commands in panes and wait for status changes.
 - In-app summaries track Claude and Codex token and quota usage.
 
-Requires macOS 14.0 or later, with Apple silicon and Intel zips on GitHub Releases. Builds are notarized only when repository signing secrets are set; otherwise macOS requires clearing the quarantine flag on first launch. The developer says nearly every line was written by coding agents and not reviewed diff by diff.
+Seahelm requires macOS 14.0 or later, with Apple silicon and Intel zips on GitHub Releases. Builds are notarized only when repository signing secrets are set; otherwise macOS requires clearing the quarantine flag on first launch. The developer says nearly every line was written by coding agents and not reviewed diff by diff.

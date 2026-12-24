@@ -37,12 +37,12 @@ assets:
     license: "Nextcloud trademark (LicenseRef-NextcloudTrademarks); not covered by the GPL-2.0-or-later code license"
 ---
 
-When your files live on a Nextcloud server, Nextcloud Desktop keeps chosen folders on your Mac matched with that server. The client runs on macOS, Windows, and Linux, and unlike Dropbox, it is open source under the GPL-2.0-or-later license.
+Pick folders on a Nextcloud server and keep them in step with your Mac. The client uploads your changes and pulls in the edits made on other devices or by people you share with, and it leaves you with local copies you can open offline.
 
-The repository links installers from nextcloud.com, full releases on the separate nextcloud-releases repository, and daily builds from Nextcloud's download server. Manuals for users, admins, and developers live on the Nextcloud docs site.
+It does nothing without an account on a Nextcloud server. That can be a server you run yourself or one from a hosting provider. Files you put in a synced folder leave your Mac for that server, so it matters who operates it.
 
-- Requires a Nextcloud server to sync with; the README includes a Docker command for running a local test server.
-- Uses Xcode, CMake, Qt6, OpenSSL, QtKeychain, and SQLite if you build it from source.
-- Supports running a development build beside an installed copy with the NEXTCLOUD_DEV CMake flag.
+Unlike Dropbox, both the client and the server software are open source, and you choose where the files are stored. The same client exists for Windows and Linux.
 
-Nextcloud Desktop requires macOS 13 Ventura or newer. Releases on this repository carry no installer files directly, so download binaries from nextcloud.com instead. Because it syncs chosen folders to your server, files you place in those folders leave your Mac for that server.
+The current release needs macOS 13 or later. For older systems, Nextcloud lists a legacy build that runs on macOS 11 and up.
+
+Download the installer from nextcloud.com or use the `nextcloud` Homebrew cask. The code repository on GitHub carries no installers itself. The app is free and licensed under GPL-2.0-or-later.

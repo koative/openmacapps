@@ -39,7 +39,7 @@ Press Alt+Space to open SuperCmd, run Raycast extensions, dictate text, or launc
 
 Unlike Raycast, SuperCmd is open source under the MIT license while running `@raycast/api` and `@raycast/utils` extensions from the Raycast store. You can also import encrypted `.rayconfig` backups locally, though AI chats, clipboard history, and MCP server configs are skipped.
 
-- Hold-to-speak dictation runs on-device with Whisper, Parakeet, or native macOS speech recognition, while read-aloud text-to-speech uses Edge TTS or ElevenLabs, which are not described as local.
+- Hold-to-speak dictation runs on-device with Whisper, Parakeet, or native macOS speech recognition, while read-aloud text-to-speech uses Edge TTS or ElevenLabs, which are online services.
 - AI chat and inline cursor prompts work with OpenAI, Anthropic, Gemini, OpenAI-compatible endpoints, or local Ollama models.
 - Built-in tools cover clipboard history with Cmd+1 to 9 paste, snippets, quick links, file search, notes, calendar events, and a Caps Lock hyper key.
 - Window tiling commands reposition and resize windows across halves, thirds, and quarters.

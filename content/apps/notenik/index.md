@@ -31,10 +31,10 @@ assets:
     license: MIT repository asset; Notenik name and logo retained by the author
 ---
 
-Open folders of Markdown notes as Notenik Collections, including the project's own documentation and website source files. You can also follow an introductory YouTube video or ask questions on the Notenik Discourse forum.
+Keep notes as plain-text files that you can still read when you stop using the app. In Notenik each note is one file, and a folder of notes forms a Collection. The folder can live anywhere, including one that a cloud service syncs.
 
-GitHub provides no downloadable release builds for Notenik. To get a working copy on your Mac, install it from the Mac App Store or visit notenik.app for more information.
+A note starts with a title and a Markdown body. Each Collection can add its own fields, tags and structure, so the same app can hold a journal, a reading list and a set of reference pages.
 
-The Mac interface is written in Swift with AppKit and Cocoa. Active development moved from the older `notenik-swift` repository to `Notenik-25` in 2025, while earlier Java repositories remain inactive.
+Notenik can also organize and publish what you write. The documentation and the website of the project are Collections themselves, which makes them a useful example to open and study. That range takes some time to learn; the project offers an introductory video and a forum for questions.
 
-All of Notenik's Swift code carries the MIT License across several repositories, including its custom Markdown parser, a core library without Cocoa, and a basic, incomplete Textile parser. Third-party packages it pulls in, such as cmark, CoreXLSX, MathJax, and ZIPFoundation, carry their own separate licenses.
+The app is distributed through the Mac App Store, and there are no builds on GitHub. The interface is written in Swift with AppKit. Its code moved to a new repository, Notenik-25, in 2025, next to separate libraries. All of them are under the MIT license.

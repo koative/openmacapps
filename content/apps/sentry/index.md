@@ -37,4 +37,4 @@ You can buy it on the Mac App Store or build it free from source under the MIT l
 - Sound alarms play if the Mac detects a change.
 - Push notifications go out through Bark to alert you remotely.
 
-Requires macOS 13.0 or later and camera access permission. If someone shuts the lid quickly, macOS can sleep before an alarm or notification fires. To prevent that, the README suggests installing SleepHoldService via a curl-to-shell script or running sudo pmset -a disablesleep 1, then turning sleep back on with disablesleep 0. The download is signed and notarized by Apple.
+Sentry requires macOS 13.0 or later and camera access permission. If someone shuts the lid quickly, macOS can sleep before an alarm or notification fires. To prevent that, the README suggests installing SleepHoldService via a curl-to-shell script or running sudo pmset -a disablesleep 1, then turning sleep back on with disablesleep 0. The download is signed and notarized by Apple.

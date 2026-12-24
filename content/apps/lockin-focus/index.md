@@ -38,4 +38,4 @@ Because it runs in user space, Lockin avoids installing a root daemon or local p
 - Shortcut interception swallows `Cmd + Q` and disables the red window close button while a session is locked.
 - Direct process and Apple Event blocking works alongside VPNs and encrypted DNS.
 
-The prebuilt release zip supports Apple silicon only; Intel Macs require compiling from source with `swiftc`. To get past Gatekeeper on the release build, the notes instruct you to strip quarantine attributes with `xattr -cr /Applications/Lockin.app`.
+The prebuilt release zip supports Apple silicon only; Intel Macs require compiling from source with `swiftc`. To get past Gatekeeper on the release build, the release notes instruct you to strip quarantine attributes with `xattr -cr /Applications/Lockin.app`.

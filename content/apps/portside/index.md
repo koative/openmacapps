@@ -33,7 +33,7 @@ assets:
 
 When several local dev servers pile up on different ports, Portside groups them in the menu bar by repository and linked git worktree. Each row shows the port, the git branch, uptime, and the underlying tool such as Vite, Next, or Wrangler. You can open localhost, copy the URL, stop with SIGTERM, force quit with SIGKILL, or stop an entire worktree at once. It also jumps to the checkout in your installed editor or terminal, including VS Code, Cursor, Xcode, Ghostty, and iTerm.
 
-Portside is not notarized yet, so macOS blocks the first launch until you right-click the app and choose Open or remove the quarantine attribute. It also reads only your own processes, and it requires macOS 14 or later on Apple silicon or Intel.
+Portside is not notarized yet, so macOS blocks the first launch until you right-click the app and choose Open or remove the quarantine attribute. It reads only your own processes and requires macOS 14 or later on Apple silicon or Intel.
 
 Docker and OrbStack containers appear by name. Containers from a Compose or Supabase project inside a git checkout sit under that repository, while other containers get their own section. Stopping or killing a container runs docker stop or docker kill. Unrelated listeners such as AirPlay and Spotify stay separate under Other listeners.
 

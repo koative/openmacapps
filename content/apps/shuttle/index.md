@@ -35,7 +35,7 @@ When you run the same commands or SSH targets repeatedly, edit a JSON file in yo
 The app reads its configuration from that file instead of a built-in settings window, and its documentation lives on the GitHub wiki. The default JSON includes a bash script that writes a command into Terminal without executing it.
 
 - Ships with English as the default language, plus Chinese and Spanish menu translations.
-- Supports Terminal tabs and iTerm, with fixes for character escapes and config file edits.
+- Supports Terminal tabs and iTerm.
 - Leaves out a preferences panel, keyboard hotkeys, update notifications, and cloud hosting API imports, which remain roadmap items.
 
 Shuttle has not seen a release since October 2016, when version 1.2.9 was tested against macOS 10.12.1 beta and iTerm 3.0.10. Its last repository push was in December 2021, and the app lacks a usable code signature, so Gatekeeper blocks first launch until you allow it in System Settings.

@@ -32,4 +32,4 @@ Type part of an app's name to jump straight to it from a list or radial view ins
 
 Sxitch uses an Apache-2.0 license. Full features require a paid Pro plan alongside a reduced free tier. Window picking, window previews, blacklists, key overrides, app-specific hotkeys, hiding and quitting modes, multi-open, and advanced icon settings all require Pro, which costs $2 per month or $10 once. After five consecutive monthly payments, the developer sends a 100% off code. Contributors who reach three PRs with a reasonable bug fix or feature can get Sxitch for free.
 
-Pro checks status over the network, though a recent fix stops the app from dropping into free mode when opened offline. Automatic updates through Sparkle are planned on the roadmap. Sparkle updates have not shipped yet.
+Pro checks status over the network. Automatic updates through Sparkle are on the roadmap but have not shipped yet.

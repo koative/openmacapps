@@ -35,6 +35,6 @@ Point phones, TVs, or game consoles at your Mac to route their traffic through a
 
 The release installers are unsigned packages for Apple silicon and Intel Macs, so Gatekeeper asks for confirmation first. Verify the SHA-256 checksums and GitHub build provenance before opening the package, and keep Gatekeeper enabled. Apple silicon builds need macOS 13 or later.
 
-Import an existing mihomo profile or build rules in the web interface, with live per-device traffic and egress chains. Downstream IPv6 takeover is experimental. That takeover uses a patched mihomo packet listener. If the proxy engine exits, OpenSurge attempts up to three automatic restarts; repeated failures let you switch manually to gVisor. An optional Tailscale outbound connects to a tailnet or exit node without exposing your LAN.
+Import an existing mihomo profile or build rules in the web interface, with live per-device traffic and egress chains. Downstream IPv6 takeover is experimental and uses a patched mihomo packet listener. If the proxy engine exits, OpenSurge attempts up to three automatic restarts; repeated failures let you switch manually to gVisor. An optional Tailscale outbound connects to a tailnet or exit node without exposing your LAN.
 
-The control service listens on `127.0.0.1`. A root helper manages networking. Turn on LAN management only on a trusted network. The gateway stays stopped after install until you start it.
+The control service listens on `127.0.0.1`, and a root helper manages networking. Turn on LAN management only on a trusted network. The gateway stays stopped after install until you start it.

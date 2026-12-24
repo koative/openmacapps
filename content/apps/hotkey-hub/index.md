@@ -38,6 +38,6 @@ Press Control-1 through Control-0 to launch or focus your first ten Dock apps wi
 - Flags clashes by name while you record, including conflicts with system Screenshot shortcuts.
 - Provides a manual refresh button to update Dock-order bindings after you rearrange apps in the Dock.
 
-HotKey Hub requires macOS 13 or later. HotKey Hub runs on Apple silicon only. There is no Intel build. Control-1 through Control-3 can clash with Spaces desktop switching shortcuts, so rebind them if needed, and global hotkeys require Accessibility permission in System Settings. The menu-bar interface supports five languages, English, German, Japanese, and both Chinese scripts, and can launch at login.
+HotKey Hub requires macOS 13 or later and runs on Apple silicon only. There is no Intel build. Control-1 through Control-3 can clash with Spaces desktop switching shortcuts, so rebind them if needed, and global hotkeys require Accessibility permission in System Settings. The menu-bar interface supports five languages, English, German, Japanese, and both Chinese scripts, and can launch at login.
 
 Because the app is not notarized by Apple, Gatekeeper blocks the first launch. Right-click the app and choose Open once, or run `xattr -dr com.apple.quarantine /Applications/MACKey.app` in Terminal. The developer says the app runs entirely locally, with no network use, no tracking, and nothing leaving your Mac. Optional donation links for Ko-fi and PayPal sit in the menu.

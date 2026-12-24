@@ -31,8 +31,15 @@ assets:
     license: "Apache-2.0 repository asset; Rclone UI name and logo retained by the project"
 ---
 
-Manage rclone remotes, mounts, and S3 storage transfers from a desktop window instead of typing commands. Rclone UI sits on top of rclone and lets you run, schedule, and monitor transfer tasks with a focused set of controls.
+Manage cloud storage through rclone without typing its commands. Rclone UI works with every remote you set up there, such as S3-compatible buckets, Backblaze or Cloudflare storage.
 
-Rclone UI 3 does not update itself to version 4. If you run version 3, you have to download the new release manually. If you already have a beta of Rclone UI 4 installed, you can update from the Settings menu. The project keeps its feature set narrow and points organizations and heavy setups to self-hosted Rclone Cloud instead.
+- Mounts a remote as a drive and can mount it again at login.
+- Runs copy, sync and move jobs and shows their progress.
+- Schedules tasks once or on a repeating plan.
+- Controls rclone on a server or in a Docker container from the same window.
 
-Both Apple Silicon and Intel Mac builds ship as disk images and compressed app archives under the Apache-2.0 license. The repository covers macOS, Linux, and Windows. Community translations can be submitted without cloning the source, and the README lists a curl-to-shell install script, though you can download the release files directly from GitHub instead.
+Be careful with sync jobs. A sync makes the target match the source, so files that exist only on the target are deleted.
+
+The app is free to use. The developer sells an optional lifetime license that unlocks extra features, and the code for that license check is part of the published source. The license is Apache-2.0.
+
+Version 3 does not update itself to version 4, so you have to download the new release by hand. Builds for Apple silicon and Intel are on GitHub, and there is a Homebrew cask. The app also runs on Windows and Linux.

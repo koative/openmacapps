@@ -29,8 +29,8 @@ assets:
 
 Paste a hex or base64 string of BER-TLV EMV card payment data into JustTags to break it into a readable list of tags. You can inspect each tag's name, description, source, format, and kernel, with byte values separated by spaces. You can filter the list by tag, name, or description, rename window tabs, and copy selected tags out as hex.
 
-Releases ship as a zip archive on GitHub, while the repository instructions show cloning the project, opening it in Xcode, and building it with Command + R. The app is licensed under GPL-3.0.
-
 You can edit tag values directly by toggling bits, picking known mappings, or entering ASCII text, with modified tags highlighted. You can also add new tags, insert subtags inside constructed tags, and diff two tag lists. A Library decoder handles single tags without a full TLV string. Pasting AID or Kernel Identifier tags activates the matching kernel automatically.
 
 Right-click any tag to open it in a separate window, and all open windows restore on the next launch. From the terminal, pass data with the `justtags://main/` URL scheme or a small shell function.
+
+Releases ship as a zip archive on GitHub, while the repository instructions show cloning the project, opening it in Xcode, and building it with Command + R. The app is licensed under GPL-3.0.

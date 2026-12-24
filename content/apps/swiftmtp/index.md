@@ -38,7 +38,7 @@ Connect an Android phone or camera over USB and move files onto your Mac without
 - Drag and drop files in both directions, paste to import, select multiple items for export, and cancel active transfers.
 - Create folders, rename files, and delete items directly on the connected device, or bookmark folders as favorites.
 - Search with plain-language queries such as photos from last week, and review device info for hardware and connection insights.
-- Share files from Finder or script MTP tasks using the bundled swiftmtp-cli tool inside the app bundle.
+- Share files from Finder or script MTP tasks using the swiftmtp-cli tool inside the app bundle.
 - Install with Homebrew or a release download, or build from source in Xcode 15.0 or later.
 
 SwiftMTP needs macOS 12.0 or later. It lacks a paid Apple developer signature, so macOS blocks the first launch until you allow it in System Settings under Privacy and Security, or clear quarantine with `sudo xattr -rd com.apple.quarantine /Applications/SwiftMTP.app`. The README points to a separate privacy document for details on its AI features.

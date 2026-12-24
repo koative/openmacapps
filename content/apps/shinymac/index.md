@@ -33,7 +33,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ShinyMac clears caches, Xcode build data, and leftover app files after showing a review list. Every scan opens a review list first, followed by a confirmation showing item count and destination. ShinyMac targets system junk, browser history and cookies, Docker and package-manager caches, and old local cloud downloads, checking only files untouched for six months by default. Its uninstaller sweeps 22 Library locations, and a reset option keeps the app while wiping its data. You also get SHA-256 duplicate checks, a sunburst disk map, login items, app permissions, and hidden macOS settings.
+ShinyMac clears caches, Xcode build data, and leftover app files. Every scan opens a review list first, followed by a confirmation showing item count and destination. ShinyMac targets system junk, browser history and cookies, Docker and package-manager caches, and old local cloud downloads, checking only files untouched for six months by default. Its uninstaller sweeps 22 Library locations, and a reset option keeps the app while wiping its data. You also get SHA-256 duplicate checks, a sunburst disk map, login items, app permissions, and hidden macOS settings.
 
 Without Full Disk Access, macOS hides Safari data, Mail downloads, the Trash, and some caches from scans. Official releases are signed, notarized universal builds for Apple silicon and Intel. CI builds from `main` use ad-hoc signing, so the first launch needs right-click and Open. Building from source needs Xcode 26 or later.
 

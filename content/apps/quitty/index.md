@@ -31,6 +31,6 @@ Close the last window of a Mac app, and Quitty terminates that app for you after
 
 Because macOS apps handle windows in different ways, Quitty cannot guarantee accurate quitting for every app. The README recommends excluding IDEs such as Xcode and VS Code so builds or background tasks are not closed by mistake. Quitty ignores critical system processes like Finder, Dock, and Spotlight, and it aborts whenever the Accessibility API fails to return a valid window count.
 
-Quitty requires Accessibility permission to watch window-close events via raw Accessibility observers. Quitty targets macOS Tahoe. You can also install Quitty through Homebrew or build it from source with the included script. If the engine does not start, you can run a built-in diagnostic, and you can report misbehaving apps to help tune detection.
+Quitty requires Accessibility permission to watch window-close events via raw Accessibility observers. It targets macOS Tahoe, and you can also install it through Homebrew or build it from source with the included script. If the engine does not start, you can run a built-in diagnostic, and you can report misbehaving apps to help tune detection.
 
 Anonymous usage analytics run by default, sending events such as launches and auto-quits over HTTPS to the developer's AppStats server, or Aptabase on older builds. The developer says no personally identifiable information is collected, and you can turn sharing off under Settings > General.

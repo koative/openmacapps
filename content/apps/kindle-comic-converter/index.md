@@ -32,7 +32,7 @@ assets:
     license: "ISC; upstream project asset, trademarks retained"
 ---
 
-Drop a comic archive, image folder, or PDF into Kindle Comic Converter to fit manga or comics to an e-ink screen, targeting Kindle, Kobo, and reMarkable readers. Kindle Comic Converter resizes pages to the device's resolution. No extra margins are added.
+Drop a comic archive, image folder, or PDF into Kindle Comic Converter to fit manga or comics to an e-ink screen, targeting Kindle, Kobo, and reMarkable readers. Kindle Comic Converter resizes pages to the device's resolution without adding extra margins.
 
 - Reads PNG, JPG, GIF, or WebP folders, PDFs, and CBZ, CBR, CB7, ZIP, RAR, or 7Z archives.
 - Outputs dual MOBI/AZW3, EPUB, Kobo KEPUB, CBZ, PDF, or image folders.

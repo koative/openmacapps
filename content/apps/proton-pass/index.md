@@ -35,11 +35,15 @@ assets:
     license: "GPL-3.0; upstream project asset, Proton AG trademarks retained"
 ---
 
-Managing logins, passkeys, notes, and cards through Proton Pass keeps them end-to-end encrypted with email aliases and sync. Unlike 1Password, its code is open source under the GPL-3.0 license.
+Keep your logins, passkeys, secure notes and cards in end-to-end encrypted vaults, and let the app generate a strong password for each site. Proton Pass syncs them with your other devices and browsers.
 
-- Covers logins, passkeys, notes, cards, email aliases, and sync across devices.
-- Shares the `ProtonMail/WebClients` monorepo with Proton Mail, Calendar, Drive, Account, VPN, Wallet, Lumo, and Meet.
-- Uses pnpm workspaces with unified versioning and a shared dependency catalog across packages.
-- Starts from source with `pnpm install` and `pnpm --filter`, requiring Node.js, pnpm, and Git.
+- Creates hide-my-email aliases, so a site never sees your real address.
+- Flags passwords that are weak or used more than once.
+- Keeps the vault available on the Mac when you are offline.
+- Unlocks with biometrics.
 
-This GitHub repository hosts the web client source code and tooling rather than a standalone Mac installer. Its latest published release is `proton-authenticator@1.1.7` (`proton-authenticator-dist-1.1.7.tar.gz`). Installing packages enforces Node.js and pnpm version floors via `engine-strict=true` in `.npmrc`, with `.node-version` and `.nvmrc` for version managers, and the project invites translations through Proton's translation community. The free plan includes unlimited logins and devices, while features such as more aliases and the built-in authenticator belong to paid plans.
+You need a Proton account, and the encrypted vault is stored on Proton's servers. You cannot point the app at a server of your own.
+
+The free plan includes unlimited logins and devices, while features such as more aliases and the built-in authenticator belong to paid plans.
+
+Unlike 1Password, the app publishes its code under the GPL-3.0 license. The source of the desktop app is in Proton's WebClients repository, next to Proton Mail, Calendar and Drive, under `applications/pass-desktop`. That repository has no Mac installer. Download the app from proton.me or install the `proton-pass` Homebrew cask.

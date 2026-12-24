@@ -35,13 +35,10 @@ assets:
     license: "GPL-3.0; app icon from the official release bundle, trademarks retained"
 ---
 
-You use Passepartout to connect your Mac to OpenVPN or WireGuard VPN servers using provider presets or your own setup. It also runs on iPhone, iPad, and Apple TV, with iCloud support and Shortcuts actions for automation.
+Connect your Mac to an OpenVPN or WireGuard server with your own configuration file or with a preset for one of many VPN providers. Passepartout is only the client, so you bring your own server or a VPN account.
 
-The OpenVPN engine includes the Tunnelblick XOR patch for obfuscation. It is built on Partout and runs without background activities. You can install the Mac app from Homebrew Cask or download disk images for Apple silicon and Intel from GitHub Releases.
+Its OpenVPN engine includes the Tunnelblick XOR patch, which scrambles the traffic to hide that it is OpenVPN. Shortcuts actions let you switch a connection as part of an automation. The app also runs on iPhone, iPad and Apple TV.
 
-- On-demand rules to manage when the VPN connects.
-- Custom routing across your tunnel.
-- Overrides for DNS and HTTP proxy settings.
-- Presets for multiple VPN providers.
+Know what is free before you start. On-demand rules, iCloud sync, encrypted DNS, custom routing, profile export and one-time-password logins are unlocked by in-app purchases in the Mac App Store version. The developer also publishes disk images for Apple silicon and Intel on GitHub, and those are currently limited to the free features.
 
-Passepartout requires macOS 14 or later. The GitHub disk images are currently limited to free features only, and the README recommends verifying their GPG signatures against the author's public key. Building from source requires Xcode 26, Swift 6, Git, Zig, Go, and CMake, plus matching developer account entitlements for the main app and tunnel extension. The README advises reading the project's disclaimer and privacy policy before use, and notes that contributing requires signing a CLA. The download is signed and notarized by Apple. On-demand rules, iCloud sync, encrypted DNS and custom routing are among the features unlocked by in-app purchases.
+The app needs macOS 14 or later. It installs a network system extension and has to run from the Applications folder. The disk images are signed and notarized, and you can check their GPG signatures against the developer's public key.

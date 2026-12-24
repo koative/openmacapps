@@ -37,7 +37,7 @@ assets:
     license: 'MIT repository asset; Purge name and icon retained by the project'
 ---
 
-Before you delete random folders to reclaim disk space, scan your Mac to see what each cache and build artifact actually is. Purge groups findings into App Caches, Dev Tools, Large Files, and an App Uninstaller, tagging each row as Safe to Clean or Check First with a plain-language note. Unlike CleanMyMac, Purge is free and open source. Folders it does not recognize never appear on the list.
+Before you delete random folders to reclaim disk space, scan your Mac to see what each cache and build artifact actually is. Purge groups findings into App Caches, Dev Tools, Large Files, and an App Uninstaller, tagging each row as Safe to Clean or Check First with a plain-language note. Folders it does not recognize never appear on the list. Unlike CleanMyMac, Purge is free and open source.
 
 Files and folders go to the Trash by default, and Purge never empties it. A few items are deleted permanently instead: iOS simulators, Xcode's Metal Toolchain, Time Machine local snapshots, Apple Intelligence models on macOS 27, and package-managed CLI tools. An optional Delete Now setting, which needs Full Disk Access, permanently removes only what that run trashed. Scheduled cleans handle Safe to Clean items the next time you open Purge, never in the background.
 

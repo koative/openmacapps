@@ -33,8 +33,12 @@ assets:
     license: "BSD-2-Clause; upstream project asset, trademarks retained"
 ---
 
-Play Old School RuneScape through a free, open-source client built around plugins. Alongside the base client, RuneLite offers GPU rendering, overlays, loot tracking, and a plugin hub. Its repository separates code into `cache` for reading and writing cache files and data, `runelite-api` for client interfaces, and `runelite-client` for the game client itself.
+Play Old School RuneScape in a third-party client that adds what the official one leaves out. RuneLite brings GPU rendering for higher frame rates and a longer draw distance, a loot tracker with drop prices, and Discord Rich Presence. Overlays show boosts, timers and enemy health.
 
-This repository publishes no prebuilt macOS download or GitHub release. To run RuneLite from these sources, open the folder in an IDE as a Gradle project and start the `RuneLite` class inside `runelite-client`.
+Every feature is a plugin you can switch on or off by itself. The Plugin Hub adds more of them, written by the community. You still need an Old School RuneScape account to play.
 
-Documentation lives on the RuneLite Wiki, which also hosts the Developer Guide for anyone contributing changes. The codebase uses the BSD-2-Clause license; check individual file headers to confirm licensing on specific files. For questions or help, use the `#runelite` IRC channel on `irc.rizon.net` or the project Discord server.
+The Mac app is a small launcher, with separate builds for Apple silicon and Intel. It downloads the client when it starts and keeps it up to date, so the first start needs an internet connection and some patience.
+
+Get the launcher from runelite.net or through the `runelite` Homebrew cask. Imitations of popular game clients exist, and a fake one could take your account, so check the address before you download.
+
+The launcher and the client live in two repositories, both under the BSD-2-Clause license. Guides for players and for plugin authors are on the RuneLite wiki.
