@@ -14,7 +14,7 @@ download: "https://github.com/lucasbento/menubar-brightness/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No release since November 2017."
 icon: "./assets/icon.png"
@@ -29,6 +29,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Menubar Brightness puts a screen brightness control in the Mac menu bar. Its preferences window, opened with Command-comma, lets you choose whether the app starts at login, and it can quit the app. The project is a small MIT-licensed utility, and its README thanks the Kap project for its source code.
+Change the brightness of your screen from the menu bar by clicking along a bar. Menubar Brightness does this one job and has only a small preferences window beside it.
 
-The README says the app is for macOS only and gives no minimum macOS version. It does not say whether the download is notarized, so check the signing status yourself before the first launch. The project's last release is version 0.0.2 from November 2017, and its last commit is from the same month, so it is unmaintained and may not behave as expected on current macOS releases.
+That window opens with Command and comma. In it you choose whether the app starts when you log in, and you can quit the app from there too. The code is under the MIT license, and the README thanks the Kap project for its source code.
+
+The project is unmaintained. Version 0.0.2 from November 2017 is the last release, and the last commit is from the same month. That release added clicking on the bar. The app may not behave as expected on a current version of macOS.
+
+The README gives no minimum macOS version and does not say whether the download is notarized. Check how the app is signed before you open it for the first time.

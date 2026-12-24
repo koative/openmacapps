@@ -1,6 +1,6 @@
 ---
 name: "Plainsay"
-summary: "Hold a key, speak, and the transcribed text lands at your cursor. Models run on your Mac; an optional paid cloud tier exists."
+summary: "Transcribes dictation directly to your cursor using on-device speech models, with an optional paid cloud tier."
 category: "Productivity"
 tags:
   - dictation
@@ -21,7 +21,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/conrader/plainsay"
@@ -35,6 +35,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Plainsay is a dictation app for macOS. You hold a shortcut, speak, and release it, and the transcribed text is typed at the cursor in whichever app is active. It can also correct the last dictation by voice and edit selected text. It suits people who dictate into many apps and want the audio to stay on their Mac, since local transcription uploads nothing.
+Hold a shortcut key, speak, and release to drop transcribed text at your cursor in many native apps, Electron apps, web views, and terminals. If the original window closes or loses focus before pasting, Plainsay holds the text on the clipboard instead.
 
-It needs macOS 14 or later on Apple silicon, and the README says the build is signed and notarized. The recommended multilingual models are separate one-time downloads of about 475 to 632 MB; English-only models start at about 150 MB. Local mode needs no account and is free. Plainsay Cloud is optional and paid: it sends recorded audio to the service and unlocks auto-translate and automatic email layout. Automatic checks for signed updates are on by default and can be turned off in Settings.
+You can also correct your last dictation with Control-Option-Command-R, undo the last verified change by voice, or edit selected text with Control-Option-Command-E. Unlike Wispr Flow, which uses cloud transcription, Plainsay's Local mode runs on your Mac with no account or word quota, up to 10 minutes per recording. It has no audio file import, so it handles live dictation only.
+
+It requires macOS 14 or newer on Apple silicon. Speech models download separately, with Parakeet Ultra as the default for its 25 supported European languages and Whisper or Cohere available as options. Recommended multilingual models take about 475 to 632 MB, while English-only options start near 150 MB. Editing selected text uses your configured polishing provider and accepts up to 12,000 characters of source text. Releases are signed with a Developer ID and notarized.
+
+In local mode with polishing off, audio stays on your Mac, and usage statistics remain off by default. Automatic checks for signed updates contact api.plainsay.app until you disable them in Settings. Optional Plainsay Cloud sends audio to hosted servers for US$4 per month with up to 900 transcription minutes in a rolling 30-day window. Local History keeps up to 100 transcripts for 30 days unless you clear or disable it.

@@ -1,6 +1,6 @@
 ---
 name: "Tapestry"
-summary: "Menu bar app that maps three- to five-finger trackpad taps, holds and swipes to keys, Shortcuts and apps."
+summary: "Maps three- to five-finger trackpad taps, holds, and swipes to key presses, Shortcuts, and apps."
 category: "Utilities"
 tags:
   - gestures
@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/HMDRAMS-DEV/tapestry"
@@ -33,6 +33,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Tapestry is a menu bar app that turns trackpad gestures into actions. A tap, hold or straight or diagonal swipe made with three, four or five fingers can press a key or shortcut, run a Shortcuts shortcut, or open an app or link. It suits people who want quick trackpad triggers, for example holding Option for push-to-talk dictation. Tapestry only listens to the trackpad, so macOS may also act on the same gesture unless you turn off the matching system gesture.
+Rest three fingers on your trackpad to hold Option for push-to-talk, or swipe four fingers diagonally to trigger a Shortcut. Tapestry sits in the menu bar and turns three-, four-, and five-finger trackpad motions into keyboard input, Shortcuts, or app launches without needing BetterTouchTool.
 
-It requires macOS 15 or later on Apple silicon, and the Accessibility permission to press keys. The DMG is signed with a Developer ID and notarized by Apple. It reads touches through Apple's private MultitouchSupport framework, which the README says could break in a future macOS update.
+- Taps lift within 0.6 seconds and ignore touches shorter than the adjustable tap press time (200 ms by default).
+- Holds keep a key pressed until you lift your fingers.
+- Swipes cover about a third of the trackpad height within one second, staying within 20 degrees for straight lines or 12 degrees for diagonals.
+- Record Gesture fills in the finger count and motion when you perform it on the trackpad, without running the action during setup.
+- Actions press any key or shortcut, run a Shortcuts.app shortcut by name, or open an app or link.
+
+Tapestry requires macOS 15 or later on Apple silicon and Accessibility permission to post key events. Because it only listens to the trackpad, macOS may act on the same gesture unless you turn off or remap conflicting gestures in System Settings.
+
+The release DMG is signed and notarized; building from source needs only the Xcode Command Line Tools, though ad-hoc rebuilds reset the Accessibility grant without a local signing certificate. Tapestry uses Apple's private MultitouchSupport framework, which future macOS updates could break. It has no network access, no analytics, and stores only your gestures.

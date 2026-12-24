@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/MystikoLab/rustcast"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-RustCast is a popup launcher. A shortcut opens a search box that finds and opens apps and files, evaluates calculations and unit conversions, searches emoji, and shows clipboard history. It can also control Spotify, run custom shell scripts, and send a query to Google when it ends with a question mark. Its config lives in ~/.config/rustcast/config.toml. The author built it to avoid paying for Raycast.
+Type a few letters in a popup box to launch installed apps, search local files through `mdfind`, run calculations, convert units, or look up emoji. You can navigate results with arrow keys or Ctrl+N and Ctrl+P.
 
-The README says the project is no longer maintained and points to other launchers, including the closed-source Tuna. Commits from other contributors still appear into November 2026. The DMG is a notarized universal build for Apple silicon and Intel, with a minimum of macOS 13.0.
+The author created RustCast as an open-source alternative to avoid paying for Raycast, and you can also install it with Homebrew from a custom tap. Its settings live in a local TOML file at `~/.config/rustcast/config.toml`, which the app creates automatically with default options.
+
+- Opens clipboard history, including rendered images, when you type `cbhist`.
+- Runs custom shell scripts with variable arguments and controls Spotify playback.
+- Sends a query to Google when you end it with `?` and press Enter.
+- Offers configurable themes, colors, and blurred or transparent backgrounds, plus a settings panel and tray icon.
+
+Development has stopped: the author calls the project retired and points users to Floe or Tourbillon instead, though repository commits still appeared in November 2026. Plugin support is only partially implemented, and planned features such as popup notes, a hyperkey, and browser tab switching remain unfinished. RustCast is a universal MIT-licensed build for Apple silicon and Intel Macs on macOS 13 or later. The build is notarized, so macOS opens it normally.

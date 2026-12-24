@@ -19,13 +19,17 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/CorvidLabs/MacNTop"
   - "https://github.com/CorvidLabs/MacNTop/blob/main/LICENSE"
   - "https://github.com/CorvidLabs/MacNTop/releases"
 ---
 
-MacNTop puts a live dashboard behind a menu bar icon: per-core CPU with sparklines, memory split into active, wired and compressed, network and disk speeds, and the top processes by CPU or memory. The dashboard can also detach into a floating window that stays on top. The look is a green-phosphor CRT with scanlines, and six themes include a light mode. The README says it runs entirely locally and collects no data. It suits people who want a quick view of a Mac's load in a retro style.
+Left-click the menu bar icon to inspect per-core CPU sparklines, upload and download rates, volume usage, disk I/O, and your top processes. Memory is broken into active, wired, and compressed segments, and a CPU or MEM toggle re-sorts the process list. Right-click to pick a CRT theme with phosphor glow and scanlines, choose light mode, or detach the dashboard into a floating window that stays on top across spaces. Open the context menu and press Command-W to toggle window mode or Command-Q to quit.
 
-It requires macOS 14 or later. The 0.1.0 zip is Developer ID signed and notarized. It is distributed outside the App Store because it uses restricted APIs, and disk I/O monitoring needs IOKit access. The project is still at version 0.1.0.
+MacNTop is distributed outside the Mac App Store because it uses restricted system APIs. Disk I/O monitoring requires IOKit access, and the process list covers only processes owned by the current user.
+
+Running it requires macOS 14 Sonoma or later. A prebuilt zip download is available, or you can run it from source with Swift. Building from source requires Swift 6.0 or Xcode 16 and uses the AppState dependency. Unlike iStat Menus, MacNTop is an MIT-licensed open source project. Releases are signed with a Developer ID and notarized.
+
+The developer states that MacNTop runs locally and neither collects nor transmits data. Your selected theme is persisted automatically in UserDefaults.

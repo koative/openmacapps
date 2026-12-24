@@ -22,7 +22,7 @@ homebrew: "seafile-client"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/haiwen/seafile-client
@@ -37,6 +37,12 @@ assets:
     license: "Apache-2.0; upstream project asset, trademarks retained"
 ---
 
-The Seafile client syncs files between a Mac and a Seafile server. Files on the server are organised into libraries, and you choose which ones to keep as local folders; the client then uploads your changes and downloads edits made on other devices or by people you share with.
+Keep folders on your Mac in step with a Seafile server. Files on the server are grouped into libraries, and you pick the ones you want as local folders. The client uploads your changes and downloads the edits made on other devices or by people you share with.
 
-It needs an account on a Seafile server, either one you deploy yourself or one provided by your organisation. The download page lists macOS 11 or later. The client interface is Apache-2.0 licensed, while the sync daemon bundled with it comes from the separate seafile repository under GPL-2.0. For browsing server files without syncing them, Seafile offers a separate drive client, SeaDrive.
+You need an account on a Seafile server before the app is of any use. Unlike Dropbox, that server can be one you run yourself; it can also belong to your company or school.
+
+The download page on seafile.com lists macOS 11 or later, and there is a `seafile-client` cask on Homebrew. Do not look for the Mac installer on GitHub, where recent releases carry only Linux files.
+
+Two licenses apply. The client you see is under Apache-2.0, while the sync daemon bundled with it comes from the separate seafile repository under GPL-2.0.
+
+If you only want to browse the files on a server without syncing them, Seafile offers another client for that, called SeaDrive.

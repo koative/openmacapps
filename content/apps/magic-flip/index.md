@@ -1,6 +1,6 @@
 ---
 name: "Magic Flip"
-summary: "Menu bar app that flips a Magic Trackpad's touch orientation 180 degrees when you use it upside down."
+summary: "Flips an external Apple Magic Trackpad's touch orientation 180 degrees so you can use it upside down."
 category: "Utilities"
 tags:
   - trackpad
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/svekl/magic-flip"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Magic Flip rotates the touch surface of an external Apple Magic Trackpad by 180 degrees, so cursor movement, scrolling and gestures match the trackpad when it is used upside down. The built-in trackpad and mice are not affected. It can start at login and runs from the menu bar. It is for people who prefer to use a Magic Trackpad flipped over.
+When you turn an external Apple Magic Trackpad upside down, Magic Flip rotates its touch surface 180 degrees so cursor movement, scrolling, and gestures follow the flipped layout. It leaves your built-in trackpad and mice unchanged by filtering for Apple vendor IDs, names containing Trackpad, and non-built-in devices. It detects hot-plugging over USB or Bluetooth, runs from the menu bar, offers Launch at Login, and restores normal orientation when you toggle inversion off or quit.
 
-It requires macOS 26 or later and an Apple Magic Trackpad of any generation, connected by USB or Bluetooth. The app and DMG are not signed or notarized, so approve the first launch by right-clicking the app and choosing Open, or in System Settings > Privacy & Security. It uses Apple's private `MultitouchSupport` framework, which the README says could break with future macOS updates. The app sandbox is disabled, so it cannot be distributed through the Mac App Store.
+You need macOS 26 (Tahoe) or later and any generation of Apple Magic Trackpad. It does not need Accessibility or Input Monitoring permissions. Because it loads Apple's private `MultitouchSupport.framework`, future macOS updates could break it. Using that framework and `IOHIDManager` requires disabling the sandbox, keeping it off the Mac App Store.
+
+The app and DMG are not signed or notarized, so Gatekeeper blocks the first launch. Right-click the app in Applications and choose Open, use Open Anyway under System Settings > Privacy & Security, or remove the quarantine attribute with `xattr -d com.apple.quarantine /Applications/MagicFlip.app`. If you build from source, use Xcode 26 or later.

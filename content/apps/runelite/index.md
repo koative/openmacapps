@@ -1,6 +1,6 @@
 ---
 name: "RuneLite"
-summary: "A widely used open-source client for Old School RuneScape with GPU rendering, overlays, loot tracking and a plugin hub."
+summary: "Runs Old School RuneScape using a free, open-source, plugin-based client."
 category: "Games"
 tags:
   - games
@@ -17,7 +17,7 @@ homebrew: "runelite"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/runelite/runelite
@@ -33,8 +33,12 @@ assets:
     license: "BSD-2-Clause; upstream project asset, trademarks retained"
 ---
 
-RuneLite is a third-party game client for Old School RuneScape, used instead of the official desktop client. It adds GPU rendering for higher frame rates and draw distance, overlays for boosts, timers and enemy health, a loot tracker with drop prices, and Discord Rich Presence.
+Play Old School RuneScape in a third-party client that adds what the official one leaves out. RuneLite brings GPU rendering for higher frame rates and a longer draw distance, a loot tracker with drop prices, and Discord Rich Presence. Overlays show boosts, timers and enemy health.
 
-Features are organised as plugins you can switch on individually, and the Plugin Hub adds more written by the community. You still need an Old School RuneScape account to play.
+Every feature is a plugin you can switch on or off by itself. The Plugin Hub adds more of them, written by the community. You still need an Old School RuneScape account to play.
 
-The macOS app is a small launcher, published separately for Apple silicon and Intel, that downloads and updates the client itself when it starts. The launcher and the client live in two repositories, both under the BSD-2-Clause license.
+The Mac app is a small launcher, with separate builds for Apple silicon and Intel. It downloads the client when it starts and keeps it up to date, so the first start needs an internet connection and some patience.
+
+Get the launcher from runelite.net or through the `runelite` Homebrew cask. Imitations of popular game clients exist, and a fake one could take your account, so check the address before you download.
+
+The launcher and the client live in two repositories, both under the BSD-2-Clause license. Guides for players and for plugin authors are on the RuneLite wiki.

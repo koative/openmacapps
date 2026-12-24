@@ -1,6 +1,6 @@
 ---
 name: "PsychoPy"
-summary: "Build and run precisely timed psychology and neuroscience experiments, visually or in Python, locally or online."
+summary: "Builds and runs timed psychology and neuroscience experiments visually or in Python, locally or in a browser."
 category: "Education"
 tags:
   - science
@@ -17,7 +17,7 @@ homebrew: "psychopy"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/psychopy/psychopy
@@ -33,8 +33,12 @@ assets:
     license: "MIT (psychopy-studio repository); PsychoPy is a registered trademark, trademarks retained"
 ---
 
-PsychoPy is a long-established package for creating experiments in the behavioural sciences, used both in research labs and for teaching. Its Builder lets you lay out an experiment as routines of stimuli and responses on a timeline without writing code, while the Coder view and the underlying Python library give full control when you need it.
+Build experiments for psychology and neuroscience, in a lab or in a classroom. In the Builder view you lay out an experiment as a timeline of stimuli and responses without writing code. The Coder view and the Python library behind it give you full control when you need it.
 
-It is designed for precise timing of visual and auditory stimuli and keyboard or device responses, and Builder experiments can also be exported to JavaScript and run online in a web browser through Pavlovia.
+PsychoPy is made for precise timing of pictures, sounds and key presses. An experiment from the Builder can also be exported to JavaScript and run in a web browser through Pavlovia, an online service.
 
-For macOS the project offers PsychoPy Standalone, the stable Python app, with Apple silicon and Intel builds, and PsychoPy Studio, a rebuilt Electron interface that is still in beta. The Standalone app and library are under GPL-3.0; the Studio interface code is under MIT.
+For the Mac there are two downloads, and the names are easy to confuse. PsychoPy Standalone is the stable app, with separate disk images for Apple silicon and Intel and for Python 3.10 or 3.11. PsychoPy Studio is the rebuilt interface, which is still in beta.
+
+If you choose the 2026.2.5 release of Standalone, take the files marked `post1`. They replace the first installers, which had a fault.
+
+The app and the library are under GPL-3.0, and the Studio interface is under the MIT license. Documentation and a user forum are linked from the project site.

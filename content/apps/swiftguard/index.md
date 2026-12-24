@@ -1,6 +1,6 @@
 ---
 name: "swiftGuard"
-summary: "Tray app that shuts down or hibernates the Mac when an unknown USB device connects or a connected one is unplugged."
+summary: "Monitors USB, Bluetooth, Wi-Fi, and power changes and runs a countdown to power down, alert, or shred files."
 category: "Privacy & security"
 tags:
   - usb
@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Lennolium/swiftGuard"
   - "https://github.com/Lennolium/swiftGuard/blob/main/LICENSE"
@@ -29,6 +29,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-swiftGuard watches the USB ports of a Mac. When an unknown device connects, or a connected device is unplugged, it shuts the Mac down or hibernates it after a countdown you set. You can whitelist devices, and you can defuse the alarm from the menu before the countdown ends. It is aimed at people who leave a Mac unattended in public places or want to prevent data being copied over USB.
+Leave a Mac unattended in a shared space, and swiftGuard watches its connections from the menu bar, starting a countdown when unapproved changes occur.
 
-The latest release is 0.0.2. It is distributed as one DMG for Apple silicon and one for Intel. The README says the app is not code-signed, so open it with right-click Open or choose Open Anyway under System Settings > Privacy & Security. The roadmap lists native Apple silicon support and code signing as planned work. The app connects to the internet only to check for updates at startup.
+- Monitor USB, Bluetooth, Wi-Fi, and power changes, approving only trusted devices and networks.
+- Use a trusted USB or Bluetooth device or a Wi-Fi network as a dead-man switch that starts a countdown on disconnect.
+- Trigger shut down or sleep through a privileged background helper.
+- Optionally shred selected files and folders, or send an email alert with a webcam photo through your SMTP server.
+- Defuse a countdown with the configured authentication method, if enabled; pausing protection does not cancel an active countdown.
+
+Separate `.pkg` installers ship for Apple silicon and Intel Macs alongside GPG-signed SHA-256 checksums. The app and helper are self-signed, not Apple Developer ID signed or notarized, so macOS may ask for separate Open Anyway approvals in Privacy & Security. USB identifiers can be spoofed, and devices without serial numbers may look identical, so keep FileVault and backups enabled.
+
+Automatic update checks are off by default, and no usage analytics or telemetry are collected. Each manual or enabled check sends one HTTPS request to GitHub's release API, exposing your IP address and a fixed User-Agent header, not your version or settings. Reading the Wi-Fi network name requires Location Services, without requesting coordinates or sending your location.

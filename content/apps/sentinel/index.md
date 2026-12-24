@@ -14,11 +14,13 @@ sourceAvailability: source-available
 licenseNotes: "Sentinel's license combines Apache 2.0 with the Commons Clause, which withholds the right to sell the software, including hosting or support services whose value comes substantially from it. That restriction makes it source available rather than open source."
 licenseUrl: https://github.com/alienator88/Sentinel/blob/main/LICENSE.md
 download: https://github.com/alienator88/Sentinel/releases
+macos: "13"
+arch: both
 freeDownload: true
 homebrew: "alienator88-sentinel"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/alienator88/Sentinel
@@ -31,6 +33,10 @@ assets:
     license: "Apache 2.0 with Commons Clause; trademarks retained"
 ---
 
-Sentinel puts a few Gatekeeper tasks behind buttons and a drop zone. Drop an app on its window to remove the quarantine attribute (and optionally launch it), or to replace its signature with an ad hoc one; a Finder extension adds unquarantining to the right-click menu, and Gatekeeper itself can be switched on or off from the main window.
+Drop an app onto Sentinel's window or Dock icon to remove its macOS quarantine flag, with an option to open it afterward. The same drop zone can replace an app's certificate with an ad-hoc self-signature. A Finder extension adds unquarantine to the right-click menu, and the main window toggles Gatekeeper.
 
-The author has put the project on hold since late 2025, and the latest release is 3.1.4 from November 2025. It comes from the developer of Pearcleaner and, like it, adds the Commons Clause to Apache 2.0, so this listing is classified as source available. Use it with care: it deliberately weakens a macOS security check for the apps you choose.
+Development is on hold indefinitely. Active work stopped at the end of 2025 after the developer changed jobs and lost access to a Mac for personal development. Issue replies, pull request reviews, and new releases are paused. Keep that in mind for a tool that weakens macOS security checks.
+
+It requires macOS 13.0 or later; earlier versions lack the needed Swift and SwiftUI APIs. Separate Intel and Apple silicon zips are published on GitHub Releases, and you can also install it with Homebrew. Move the app into /Applications to avoid permission errors.
+
+A custom auto-updater pulls release notes and binaries from GitHub Releases. Sentinel uses Apache 2.0 with the Commons Clause, so you can modify or share the code, but you may not monetize it or any modified version.

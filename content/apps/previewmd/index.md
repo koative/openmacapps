@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/ychani/PreviewMD"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-PreviewMD shows Markdown files as formatted pages when you press Space on them in Finder, with headings, tables, checklists, code and images. It also has a small native reader for browsing files and folders. It suits people who keep notes, READMEs or documentation as Markdown and want to read them without opening an editor. According to the README, documents are rendered locally and the app has no telemetry, accounts or automatic update checks.
+Select a Markdown file in Finder and press Space to read it formatted with headings, tables, task lists, front matter, and local images. Quick Look handles `.md`, `.markdown`, R Markdown, and Quarto files in light or dark mode. Open the PreviewMD app when you want to browse folders, follow Obsidian wikilinks, render Mermaid diagrams, or edit with Preview, Split, and Edit views.
 
-Requires macOS 13 or later and runs on Apple silicon and Intel. The README describes the release DMG as notarized. Quick Look needs the extension switched on: open the app once, then enable PreviewMD under Quick Look in System Settings (Login Items & Extensions on macOS 15, Privacy & Security on macOS 13 and 14). Builds from source are ad-hoc signed.
+Quick Look shows the first 2 MB of a file, displays wikilinks as text, and does not render Mermaid diagrams. It caps previews at 64 images, 4 MB per image, and 16 MB total. The app opens files over 5 MB read-only, and its folder tree skips hidden folders and `node_modules`. Launch PreviewMD once to register Quick Look, then enable it under Extensions in System Settings if Finder still shows plain text.
+
+It requires macOS 13 or later on Apple silicon or Intel, and the release download is notarized. Source builds are ad-hoc signed. If you use Homebrew 7 or later, install with the full cask name `ychani/tap/previewmd`.
+
+Documents render locally with no accounts, telemetry, or automatic update checks. Quick Look always blocks remote images, and the app blocks them until you load them for the current document. Read Aloud sends text to the separate Univocal app over a local Unix socket once you allow access. Clicking the Get Univocal link lets the developer count visits on the Univocal website.

@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/rcourtman/presspeech"
@@ -34,6 +34,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Presspeech turns speech into text at the cursor. You hold the Right Option key, speak, and release it to paste the sentence into the app you are using. Recognition runs on the Mac, so audio and transcripts stay on the machine, and the app has no account or subscription. It suits drafting email, messages or notes by voice.
+Hold the Right Option key, speak, and release to insert your words at the cursor. Presspeech runs speech recognition on the Apple Neural Engine using NVIDIA's Parakeet TDT v3 model through FluidAudio, with no account, subscription, or cloud transcription path. Unlike Wispr Flow, which sends audio to the cloud, Presspeech keeps dictation on your Mac.
 
-It requires an Apple silicon Mac running macOS 14 or later. The app is signed and notarized by Apple. On a clean install it asks before its first speech-model download; the README warns that an existing install with a missing model may download one at launch. If focus has moved to another window, it skips automatic paste and leaves the text on the clipboard for you to paste.
+- Warm inference takes roughly 90 to 150 ms, and audio is discarded from memory after transcription.
+- Modes include hold-to-talk or press-to-toggle, custom hotkeys, local correction rules, text shortcuts, spoken formatting, and filler-word removal.
+- It auto-detects 25 European languages and does no AI rewriting or meeting notes.
+- When you switch windows or a browser hides the target field, it copies text for manual paste; same-window moves may go undetected.
+- Setup asks for Microphone, Accessibility, and Input Monitoring permissions to record, paste, and detect the hotkey.
+
+Presspeech requires an Apple silicon Mac running macOS 14 or later. The release build is signed and notarized. On a clean install, Setup asks before downloading the 500 to 600 MB speech model from Hugging Face. Existing installs with a missing model may download at launch.
+
+Public model requests strip inherited Hugging Face account tokens and exclude audio and transcripts. Valid lowercase `https_proxy` or `http_proxy` variables still route requests, and malformed values stop the app from starting.

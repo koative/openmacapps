@@ -1,6 +1,6 @@
 ---
 name: "nCompHunt"
-summary: "Native macOS tracker for programming contests, CTFs, hackathons and design contests, with optional calendar sync."
+summary: "Tracks programming contests, CTFs, hackathons, and design competitions on macOS, with optional Apple Calendar sync."
 category: "Productivity"
 tags:
   - competitions
@@ -16,7 +16,7 @@ macos: "26"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/nhannht/ncomphunt"
@@ -31,6 +31,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-nCompHunt gathers open competitions from public sources into one native list: competitive programming rounds, AI challenges, CTFs, hackathons and design contests, with a focus on Vietnam as well as global events. You can filter by category and region, sort by deadline, get a notification for new finds, and optionally sync deadlines into a dedicated Apple Calendar. It suits people who follow contests and want their deadlines in one place. There is no account. Some sources need a free API key that you enter yourself; the keyless sources work out of the box.
+Check upcoming coding contests, AI challenges, CTFs, hackathons, and design competitions without bouncing between sites. The app gathers events from public sources into one window covering Vietnam and worldwide listings, deduplicates by link, and filters by category or region.
 
-It requires macOS 26 or later. The Mac App Store build is free. The direct DMG from the releases page is signed with a Developer ID and notarized by Apple, so macOS asks you once to confirm opening it; the App Store build skips that prompt.
+- A menu bar extra keeps upcoming deadlines and live countdowns one click away.
+- Optional sync mirrors deadlines into a dedicated Apple Calendar and updates event dates when organizers move them.
+- Optional background notifications alert you to new contests, and the daily summary waits until you return to your Mac.
+- Small and medium widgets show upcoming contests with live countdowns on the desktop or in Notification Center.
+- Optional YouTrack integration files a task per competition using a bearer token stored in the Keychain.
+
+There is no account. Keyless sources including CTFtime, Devpost, Codeforces, MLContests, ybox.vn, and Contest Watchers work right away, and the index stays in local storage on your Mac. Optional sources (clist.by, Brave Search, Google Programmable Search) need free API keys stored in the macOS Keychain.
+
+The app requires macOS 26 or later and is sandboxed in every build. The Mac App Store build is free and updates automatically; the Homebrew and direct download builds are signed and notarized, so macOS asks once to confirm opening them. Sentence search requires Apple Intelligence.

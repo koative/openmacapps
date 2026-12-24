@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/backnotprop/rig"
@@ -31,6 +31,13 @@ assets:
     license: "MIT OR Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Rig is a small macOS helper for Ghostty. It starts Ghostty sessions for the coding tools you configure, keeps their windows reachable from a floating side panel, switches to a session's Space, and arranges managed windows as a grid, cascade, side-by-side or full-screen layout. It also detects local servers started from a session and opens their URLs beside it. It is for developers who run coding agents across several projects in Ghostty.
+When you juggle coding agents across several projects, Rig sits beside Ghostty to launch, focus, and organize those terminal sessions.
 
-Rig needs Ghostty, plus Accessibility permission for window arrangement and Automation permission to control Ghostty. The app's Info.plist sets a minimum of macOS 26.0; the README does not state a version. The release is notarized. Session state is kept in memory, so window references are lost when Rig or Ghostty restarts. The code is dual-licensed under MIT and Apache-2.0.
+- Starts Ghostty sessions for the coding harnesses you configure.
+- Lists session windows in a floating side panel and switches straight to each session's Space.
+- Arranges managed Ghostty windows in grid, cascade, side-by-side, or fill-screen layouts.
+- Detects local servers started inside sessions and opens their clickable URLs beside the terminal on the current desktop.
+
+Rig controls real Ghostty windows through Ghostty AppleScript and macOS Accessibility APIs. You need Ghostty installed, Accessibility permission for arranging windows, and Automation permission to control Ghostty. Release builds preserve the Apple Events entitlement so macOS 26 prompts for Automation permission properly. The build is notarized, so macOS opens it normally.
+
+Runtime session state stays in memory, so Ghostty window IDs and Accessibility references do not persist if Rig or Ghostty restarts. The source is dual-licensed under MIT and Apache-2.0.

@@ -16,7 +16,7 @@ homebrew: "pluginval"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Tracktion/pluginval
@@ -29,8 +29,10 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-pluginval checks audio plugins for crashes and host-compatibility problems. You scan your plugin folders or drop a plugin onto the list, choose a strictness level, and it loads the plugin in a separate process and runs a series of tests: opening and closing editors, processing audio, changing parameters, and saving and restoring state. Results appear in a console log.
+Scan your audio plugin folders or drag a single plugin into pluginval to catch crashes and host-compatibility bugs before shipping or reporting an issue. It runs each VST, VST3, Audio Unit, or LV2 plugin in a separate process, so a bad plugin cannot crash the tester.
 
-It is aimed at plugin and host developers, but users can also run it to produce a detailed log when reporting a bug to a plugin maker. The same binary works headless from the command line and returns an exit code, which makes it easy to add to continuous integration.
+If you build pluginval yourself from source, VST2 testing is disabled out of the box because JUCE no longer includes the VST2 SDK. To enable VST2 testing locally, pass your VST2 SDK path via VST2_SDK_DIR when configuring CMake. Prebuilt release binaries include VST2 support already. Also, embedding pluginval as a CMake target inside an existing plugin project works only with JUCE 8 and 9.
 
-The pre-built releases for macOS, Windows and Linux include VST2 testing. The current stable version is 1.0.4 from December 2024; 2.0 betas are published as pre-releases.
+In GUI mode, you pick a plugin, press Test Selected, and inspect the output in the Console tab to share with a developer. In headless mode, you pass a plugin path and an optional strictness level from 1 to 10 on the command line. Level 5 is the common baseline for host compatibility, while higher levels run slower checks such as parameter fuzzing and repeated state restores. The command exits with 0 when all tests pass and 1 on any failure for CI automation.
+
+Building from source downloads JUCE and other dependencies during configuration.

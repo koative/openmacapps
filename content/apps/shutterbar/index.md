@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/mucahitimre/Shutterbar"
@@ -33,6 +33,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Shutterbar is a menu bar screenshot tool in the style of ShareX. Press ⌘⇧X, the screen freezes, and you select a region or a window. ⌘C copies the capture to the clipboard, or Enter runs the after-capture tasks you have set up. It also remembers the last region, captures scrolling pages and includes an annotation editor. The app was called MacShot before version 0.4.0. It suits people who came from ShareX and want the same workflow on a Mac.
+Press ⌘⇧X to freeze every display so menus, tooltips, and hover states stay put while you select a region or click a window. Hit ⌘C to put the image straight on the clipboard with no file or dialog, or press Enter to run your saved after-capture pipeline.
 
-Shutterbar requires macOS 14.0 or later. Releases from 0.3.2 on are signed with Developer ID and notarized, so version 0.4.0 opens with a normal double-click. On first launch it asks for Screen Recording permission, and the README says the app must be relaunched after you grant it. Automatic scrolling capture is in the GitHub build only; a future App Store build would be sandboxed and offer manual scrolling only.
+- Repeat your last drawn region across relaunches, previewed in the overlay, or press ⌥⇧5 to grab it again without opening the overlay.
+- Chain after-capture tasks in order, from the annotation editor to saving, copying, revealing in Finder, and showing a notification, with each failure isolated.
+- Stitch long pages into one image with scrolling capture, keeping sticky headers and footers once while cropping out a fixed sidebar.
+- Edit captures with arrows, rectangles, text, pixelation, and numbered badges, then undo, redo, copy, or share from the toolbar.
+- Use a five or ten second self-timer, magnifier, arrow-key nudging, and a floating thumbnail for dragging or annotation.
+
+Shutterbar brings ShareX-style clipboard copying and capture tasks to macOS and requires macOS 14.0 or later. Releases from 0.3.2 onward are signed and notarized, though you must relaunch after granting Screen Recording permission. If you used it under its former name, MacShot, macOS requires granting permissions again after updating to 0.4.0. Selections cannot span multiple displays, drawn annotations cannot be moved individually, and automatic scrolling requires Accessibility permission in the GitHub build only. The developer says no account or cloud is used and nothing leaves your Mac.

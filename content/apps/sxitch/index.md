@@ -1,6 +1,6 @@
 ---
 name: "Sxitch"
-summary: "Native macOS app switcher that finds apps and windows by name; the free plan covers core switching, Pro is paid."
+summary: "Switches macOS apps and windows by name from a list or radial view; the free plan omits Pro features."
 category: "Productivity"
 tags:
   - app-switcher
@@ -15,7 +15,7 @@ homebrew: "sxitch"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/MystikoLab/sxitch"
   - "https://github.com/MystikoLab/sxitch/blob/main/LICENSE.md"
@@ -28,6 +28,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Sxitch switches apps and windows by typing part of their name. It offers list and radial views, pinned apps, prefix stripping, app renames and custom modes that can launch apps or run shell commands. It suits people who switch between many apps and windows and prefer typing a name to cycling with Command-Tab.
+Type part of an app's name to jump straight to it from a list or radial view instead of cycling through icons. Sxitch lets you pin apps, rename entries, strip prefixes, adjust window position, and navigate with arrow keys or Tab. Custom modes can launch apps and run shell commands, and you can change icon size in the free plan.
 
-The README does not state a minimum macOS version or whether the build is notarized. The free plan covers core switching but leaves out features such as window picking, blacklists, key overrides and app-specific hotkeys, which are part of Pro at $2 a month or $10 as a one-time payment. The free plan is free to download; Pro is the paid upgrade. Auto-updates with Sparkle are on the roadmap and not yet shipped.
+Sxitch uses an Apache-2.0 license. Full features require a paid Pro plan alongside a reduced free tier. Window picking, window previews, blacklists, key overrides, app-specific hotkeys, hiding and quitting modes, multi-open, and advanced icon settings all require Pro, which costs $2 per month or $10 once. After five consecutive monthly payments, the developer sends a 100% off code. Contributors who reach three PRs with a reasonable bug fix or feature can get Sxitch for free.
+
+Pro checks status over the network. Automatic updates through Sparkle are on the roadmap but have not shipped yet.

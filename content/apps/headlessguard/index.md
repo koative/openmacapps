@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/study8677/HeadlessGuard"
   - "https://github.com/study8677/HeadlessGuard/blob/main/LICENSE"
@@ -31,6 +31,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Headless Guard looks for browsers that automation tools such as Playwright, Puppeteer, Selenium or Chrome-for-Testing launched and then left running after their task ended. It groups each browser's processes into one session, shows the evidence it found, and can stop the dedicated automation launcher first. It is observe-only by default, and it never touches ordinary Chrome windows or standard profiles. It is for developers and agents that drive browsers headlessly.
+When a Playwright, Puppeteer, Rod, WebDriver, or Selenium job leaves an invisible browser running, you open Headless Guard to inspect that tree and shut it down. It separates orphaned automation browsers from your normal Chrome session.
 
-It requires macOS 13 or later. The prebuilt release is an Apple Silicon archive; source builds work on the architecture your Swift toolchain provides. The release is ad-hoc signed and not notarized, so right-click the app and choose Open the first time. The README says it runs locally with no administrator access, no network requests and no telemetry, and cleanup happens only when you choose it.
+- Groups launchers, browser roots, renderers, GPU processes, and utilities into one session across Chrome, Chromium, Edge, Firefox, and WebKit.
+- Scores each session using visible signals like headless flags, isolated profiles, debugging pipes, parentage, and age.
+- Stays observe-only by default and hard-protects ordinary windows, standard profiles, extensions, and unrelated Node or Codex workers.
+- Stops confirmed trees in stages by sending SIGTERM to the launcher first, revalidating, and sending SIGKILL only to matching survivors.
+- Pairs its SwiftUI dashboard and menu bar status with a scriptable CLI for scan, JSON output, dry-run rescue, watch, and doctor.
+
+It requires macOS 13 or later. The prebuilt archive targets Apple Silicon, though source builds use your Swift toolchain's architecture. Because the release is ad-hoc signed and not Apple-notarized, right-click and choose Open on first launch. Check the download against SHA256SUMS.txt. Automatic cleanup is opt-in, and headed or single-signal sessions remain review-only.
+
+The developer says it runs locally without administrator access, Accessibility, Full Disk Access, or browser extensions. It makes no network requests, collects no telemetry, and never reads history, cookies, page contents, or credentials, leaving automation profiles untouched.

@@ -1,6 +1,6 @@
 ---
 name: "Pesto Clipboard"
-summary: "Menu bar clipboard history for text, images and files, with search and quick paste from the keyboard."
+summary: "Saves copied text, images, and files in a searchable menu bar history with keyboard-driven quick paste."
 category: "Productivity"
 tags:
   - clipboard-manager
@@ -18,7 +18,7 @@ macos: "14"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/matthewpick/pesto-clipboard"
@@ -32,6 +32,10 @@ assets:
     license: "MIT (repository); upstream app icon, trademarks retained"
 ---
 
-Pesto Clipboard keeps a history of what you copy, including text, images and files, and stores more than 500 items. A menu bar popover lists them with search. Cmd-Shift-V opens it, number keys or the arrows pick an item, and Shift-Return pastes it as plain text. Clipboard content from password managers is ignored by default. It suits people who copy a lot and want the earlier items a keystroke away.
+Press Cmd-Shift-V to pull up a searchable popover of text, images, and files you copied earlier. The menu bar app holds more than 500 items and lets you pick entries with arrow keys or number shortcuts. Press Return to paste the selection, Shift-Return to paste it as plain text, or Delete to remove it.
 
-It requires macOS 14.0 or later. The README does not say whether the release build is notarized. The app does not use the App Sandbox, and its history is an unencrypted Core Data SQLite file in `~/Library/Application Support/PestoClipboard`. The README relies on FileVault for encryption at rest and says deleting that folder clears the history.
+The app runs outside the macOS App Sandbox and stores your history in an unencrypted Core Data SQLite file under `~/Library/Application Support/PestoClipboard/`. It relies on macOS FileVault for encryption at rest, and you can delete that folder after quitting to clear saved items. macOS 14.0 or later is required.
+
+Clipboard items from password managers such as 1Password and Bitwarden are ignored by default through pasteboard markers, and you can toggle that behavior in Preferences. You can also change the global shortcut and turn on launch at login.
+
+Unlike Paste, Pesto Clipboard is open source under the MIT license. The source repository uses XcodeGen to generate its Xcode project if you prefer to build it yourself.

@@ -23,7 +23,7 @@ homebrew: "qdirstat"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/shundhammer/qdirstat
@@ -37,8 +37,10 @@ assets:
     license: "GPL-2.0; upstream project asset, trademarks retained"
 ---
 
-QDirStat scans a folder or a whole disk and shows where the space went in two linked views: a tree sorted by size, and a treemap where every file is a rectangle sized by how much it takes up and coloured by file type. Clicking a rectangle jumps to that file in the tree, and configurable cleanup actions can move items to the trash or run your own commands on them.
+Point QDirStat at a crowded folder to compare file sizes in a linked directory tree and colored treemap, where each rectangle scales to file size and uses color for file type. Clicking a rectangle jumps straight to the tree entry. You can multi-select in both views, configure exclude rules and columns, and run unlimited user-defined cleanup actions that display their errors and output. Unlike DaisyDisk, QDirStat is open source under the GPL-2.0 license.
 
-It is the Qt successor of KDirStat, written by the same author for Linux and other Unix-like systems. The upstream project does not build Mac binaries itself; the author approved and links the separate qdirstat-macos repository, where Jesus Herrera Arroyo publishes notarized DMG builds of each release.
+The main catch on macOS is distribution. The upstream project builds no Mac binaries itself. Pre-built Mac downloads come from a separate community repository (`jesusha123/qdirstat-macos`) approved by the author, who redirects macOS-specific issues there. If you prefer not to trust a third-party binary, you have to compile the Qt6 source yourself.
 
-macOS asks for permission before QDirStat can read protected folders, and scanning system folders may prompt again each time. Granting Full Disk Access in System Settings avoids the repeated prompts.
+Extra views break down disk usage by file extension, file size histogram, file age, and mounted filesystems. To prevent accidental deletions, starting a selection with Shift-Click or Control-Click while a parent item stays selected triggers a restricted mode for that session. Restricted mode drops back to single selection and disables destructive actions until you restart.
+
+Avoid `qdirstat.com`. The author warns visitors not to download from that unrelated site. The build is notarized, so macOS opens it normally. Granting Full Disk Access in System Settings avoids repeated permission prompts during a scan.

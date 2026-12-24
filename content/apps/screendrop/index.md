@@ -25,7 +25,7 @@ homebrew: "screendrop"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/fayazara/Screendrop
@@ -38,6 +38,13 @@ assets:
     license: CC0-1.0 repository; icon extracted unmodified from the official app bundle (Screendrop.icns)
 ---
 
-Screendrop is a menu bar capture tool that grabs a display, window or region as an image or recording, then keeps the result in a floating preview stack for copying, annotating, pinning or saving. The editor adds redaction, backgrounds and cropping for screenshots, and zooms, cursor effects, captions and transcript-based cutting for recordings; text can also be lifted from the screen with on-device OCR.
+Hit Option-3 to capture a screen area, Option-4 to open the recording picker, or Option-5 to copy on-screen text directly to your clipboard. New captures dock on a screen-edge shelf where you can copy, drag, pin, compress, annotate, upload, or delete them. All five global shortcuts are customizable in Settings.
 
-For sharing in the style of hosted video-message services, recordings can be uploaded to the user's own Cloudflare account rather than a third-party server. The project warns that it is under active development with occasional breaking changes, and it requires macOS 26.4 or newer. Disk images are on GitHub releases, and the author also maintains a Homebrew tap.
+Every screenshot and recording lands in a local Library with quick previews, filters, and non-destructive editing. Screenshot edits stay in .screendrop sidecar files, while recordings keep raw screen and camera masters separate so later timeline cuts never flatten the original footage.
+
+- On-device OCR reads selected text in reading order without saving an image, and Library analysis indexes text, apps, and visually similar shots locally.
+- Annotation tools include drawing, cropping, backgrounds, borders, watermarks, perspective mockups, and Smart Redaction for sensitive text.
+- Recordings support external and Continuity cameras, separate microphone and system audio tracks, a notch-native teleprompter, and transcript-based cutting.
+- Automation works through Apple Shortcuts, Siri, Spotlight, a Raycast extension, and a local MCP server for AI agents.
+
+Screendrop requires macOS 26.4 or newer and updates through Sparkle or Homebrew. The project warns that active development brings rough edges and occasional breaking changes. Screendrop is a free, self-hostable Loom alternative: OCR, Library analysis, and teleprompter tracking stay on-device, while cloud sharing uses your own Cloudflare account.

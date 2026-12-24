@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/rclone/rclone-ui
@@ -31,6 +31,15 @@ assets:
     license: "Apache-2.0 repository asset; Rclone UI name and logo retained by the project"
 ---
 
-Rclone UI wraps the rclone command-line tool in a desktop app for working with remotes such as S3-compatible buckets, Backblaze and Cloudflare storage. It mounts remotes and can remount them at login, runs copy, sync and move jobs while showing their progress, schedules one-off or recurring tasks, and can control rclone instances running on servers or in Docker containers.
+Manage cloud storage through rclone without typing its commands. Rclone UI works with every remote you set up there, such as S3-compatible buckets, Backblaze or Cloudflare storage.
 
-The app is free to use; the developer sells an optional lifetime license that unlocks extra features, and that license check is part of the published Apache-2.0 source. macOS downloads for Apple Silicon and Intel come from GitHub releases, and the app is also a Homebrew cask.
+- Mounts a remote as a drive and can mount it again at login.
+- Runs copy, sync and move jobs and shows their progress.
+- Schedules tasks once or on a repeating plan.
+- Controls rclone on a server or in a Docker container from the same window.
+
+Be careful with sync jobs. A sync makes the target match the source, so files that exist only on the target are deleted.
+
+The app is free to use. The developer sells an optional lifetime license that unlocks extra features, and the code for that license check is part of the published source. The license is Apache-2.0.
+
+Version 3 does not update itself to version 4, so you have to download the new release by hand. Builds for Apple silicon and Intel are on GitHub, and there is a Homebrew cask. The app also runs on Windows and Linux.

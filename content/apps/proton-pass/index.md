@@ -21,7 +21,7 @@ homebrew: "proton-pass"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/ProtonMail/WebClients/tree/main/applications/pass-desktop
@@ -35,6 +35,15 @@ assets:
     license: "GPL-3.0; upstream project asset, Proton AG trademarks retained"
 ---
 
-Proton Pass stores logins, passkeys, secure notes, cards and identity details in end-to-end encrypted vaults and generates strong passwords. It also creates hide-my-email aliases so sites never see your real address, and flags weak or reused passwords. The Mac app keeps the vault available offline, unlocks with biometrics, and syncs with Proton Pass on other devices and browsers.
+Keep your logins, passkeys, secure notes and cards in end-to-end encrypted vaults, and let the app generate a strong password for each site. Proton Pass syncs them with your other devices and browsers.
 
-It needs a Proton account, and the vault is stored on Proton's servers rather than on a server you run. The free plan includes unlimited logins and devices; features such as more aliases and the built-in authenticator belong to paid plans. The desktop app's source lives in Proton's WebClients monorepo under applications/pass-desktop.
+- Creates hide-my-email aliases, so a site never sees your real address.
+- Flags passwords that are weak or used more than once.
+- Keeps the vault available on the Mac when you are offline.
+- Unlocks with biometrics.
+
+You need a Proton account, and the encrypted vault is stored on Proton's servers. You cannot point the app at a server of your own.
+
+The free plan includes unlimited logins and devices, while features such as more aliases and the built-in authenticator belong to paid plans.
+
+Unlike 1Password, the app publishes its code under the GPL-3.0 license. The source of the desktop app is in Proton's WebClients repository, next to Proton Mail, Calendar and Drive, under `applications/pass-desktop`. That repository has no Mac installer. Download the app from proton.me or install the `proton-pass` Homebrew cask.

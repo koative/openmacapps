@@ -15,7 +15,7 @@ download: https://github.com/Ender-Wang/Swifka/releases
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Ender-Wang/Swifka
@@ -28,6 +28,13 @@ assets:
     license: "GPL-3.0 repository asset; trademarks retained"
 ---
 
-Swifka connects to Kafka-compatible clusters, including Kafka and Redpanda, and intentionally offers no write operations, so it can be pointed at production without the risk of producing messages or changing settings. It browses topics, partitions and messages, decodes UTF-8, hex, Base64, Protobuf, Avro and JSON payloads (with Schema Registry support), and searches messages by keyword, regular expression or JSON path.
+Connect Swifka to a Kafka or Redpanda cluster when you want to inspect topics and consumer lag without risking an accidental write.
 
-Charts track throughput, consumer-group lag and ISR health live or from stored history, and alert rules can post macOS notifications when lag grows or a broker goes offline. Credentials are kept in the Keychain and the app can stay in the menu bar. Disk images are published on GitHub releases and through the developer's Homebrew tap; version 1.0.0 arrived in February 2026.
+Its service layer exposes only read operations, with no produce, delete, or admin actions in the app. You can manage multiple clusters, keep Swifka resident in the menu bar, and export or import cluster backups as zip archives.
+
+- Browse topics, expandable partition metadata, broker leader distribution, and Schema Registry subjects with version history.
+- Decode UTF-8, Hex, Base64, JSON, Protobuf (via imported `.proto` files), Avro, and Confluent wire-format messages, then search by keyword, regex, or JSON path with time-range filters.
+- Chart throughput, consumer lag, and ISR health live or from SQL-downsampled history, and export chart data as `.xlsx` files.
+- Set alert rules for ISR health, cluster lag, broker latency, or offline brokers to trigger macOS notifications and track history.
+
+Swifka stores cluster configs as local JSON files, historical metrics in SQLite, and passwords or SASL credentials (PLAIN, SCRAM-SHA-256, SCRAM-SHA-512) in the macOS Keychain. Connections support TLS, and Schema Registry lookups run over HTTP to the URL you configure. In-app auto-updates query the GitHub Releases API, verify SHA-256 checksums, and replace the app. The interface supports English and Simplified Chinese, and building from source requires macOS 15.7 or later and Xcode 16.2 or later.

@@ -62,6 +62,7 @@ const sourceAvailableLicenses = new Set([
   'CC-BY-NC-SA-4.0',
   'PolyForm-Noncommercial-1.0.0',
   'PolyForm-Perimeter-1.0.1',
+  'PolyForm-Strict-1.0.0',
   // BSL only when the Additional Use Grant allows ordinary use; check it per app.
   'BUSL-1.1',
   // VeraCrypt: new code Apache-2.0, code inherited from TrueCrypt under its 3.0 license.

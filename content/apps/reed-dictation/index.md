@@ -16,12 +16,12 @@ license: "Apache-2.0"
 licenseUrl: "https://github.com/w20labs/reed/blob/main/LICENSE"
 download: "https://github.com/w20labs/reed/releases"
 macos: "14"
-arch: both
+arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/w20labs/reed"
@@ -36,6 +36,10 @@ assets:
     license: "Apache-2.0 repository asset; Reed name and icon retained by W20 Labs Inc."
 ---
 
-Reed turns speech into text wherever you can type. You hold a shortcut, talk, and release, and the cleaned-up text appears at the cursor. It drops filler words, resolves self-corrections and writes numbers, amounts and dates the way you would type them. Recognition runs on the Mac with NVIDIA's Parakeet v3 model, and the cleanup step uses Apple's on-device models when Apple Intelligence is available. It suits people who dictate into mail, chat, notes or documents and want no account or subscription.
+Hold Control and Option, speak, and let go to place cleaned-up text at your cursor in Mail, Slack, Notes, browsers, or editors. Reed strips filler words, resolves self-corrections, and formats numbers, amounts, and dates. It pairs Parakeet Ultra speech recognition with FastEnhancer Tiny noise reduction and keeps your last five dictations in the menu. As an Apache 2.0 alternative to Wispr Flow, it requires no account or subscription.
 
-It needs macOS 14 or later on Apple silicon (M1 or newer); Intel Macs are not supported. The first run downloads a speech model of about 461 MB. Besides that download, the app only checks for updates over the network. AI cleanup needs macOS 26 with Apple Intelligence; otherwise a rules-based cleanup runs. English is the only supported language for now. The release is notarized by Apple.
+You need macOS 14 or later on Apple silicon (M1 or newer); Intel Macs are not supported. English is the only supported language for now. Text appears only after you release the shortcut, and the Fn key cannot serve as the shortcut alone. AI cleanup requires macOS 26 with Qwen3.5-4B or Apple Intelligence. Earlier macOS versions fall back to rules-based cleanup. Releases are signed with a Developer ID and notarized.
+
+Setup asks for Microphone and Accessibility permissions so Reed can type at your cursor, or paste and restore your clipboard in Electron and web apps. The speech model is a one-time 632 MB download from Hugging Face. Qwen3.5-4B is an optional 3.1 GB download using about 3 GB of memory, recommended on Max and Ultra chips with 16 GB or more of memory.
+
+After those downloads, dictation works offline. Audio and text stay on your Mac, with no analytics or crash reporting. Network traffic is limited to Hugging Face downloads and Sparkle update checks, which carry your IP address.

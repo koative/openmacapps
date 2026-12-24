@@ -19,13 +19,17 @@ maintenance: unmaintained
 maintenanceNote: "No commit since March 2020 (checked 2026-11-06)."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Bunn/macGist"
   - "https://github.com/Bunn/macGist/blob/master/LICENSE"
   - "https://github.com/Bunn/macGist/releases/download/1.5/macGist.app.zip"
 ---
 
-macGist takes whatever is on your clipboard, creates a GitHub Gist from it and puts the Gist URL back on the clipboard. The README warns that the URL replaces the previous clipboard contents. You can log in with a GitHub account to create authenticated gists, browse your gist list, and turn upload notifications on or off (off by default).
+Copy a piece of code or text, and macGist uploads it to a GitHub Gist and puts the link on your clipboard, ready to paste. The link replaces what you copied, so keep the original somewhere if you still need it.
 
-The download is an Intel (x86_64) app with a minimum of macOS 10.12 according to its Info.plist, and it is ad-hoc signed rather than notarized, so macOS blocks the first launch until you allow it in System Settings. The README calls the build unsigned. The last commit is from March 2020.
+Sign in with a GitHub account to create gists under your name and to browse your gist list in the app. Notifications for finished uploads can be turned on in the settings; they are off by default.
+
+Everything you send leaves your Mac for GitHub's servers. Check the clipboard for passwords and keys before you upload, since a gist can be read by anyone who has its link.
+
+The project is unmaintained: its last commit is from March 2020. The download is an Intel app for macOS 10.12 or later, so an Apple silicon Mac needs Rosetta 2 to run it. It is ad-hoc signed and not notarized, and macOS blocks the first launch until you allow it in System Settings.

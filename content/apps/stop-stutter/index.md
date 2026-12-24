@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/burakgon/stop-stutter"
   - "https://github.com/burakgon/stop-stutter/blob/main/LICENSE"
@@ -31,6 +31,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Stop Stutter is a menu bar app for people who stream games from a PC or a cloud service. While a selected client runs, such as Moonlight, GeForce NOW, Parsec, Steam Link or Punktfunk, a small privileged helper keeps the `awdl0` interface down, and it restores AWDL when the last selected app quits. AirDrop, peer-to-peer AirPlay and some Continuity features may be unavailable during a session. Whether it helps depends on whether AWDL causes your stutter; the README says it does not claim a measured performance gain for each client.
+If a game stream stutters every few seconds on strong Wi-Fi, Stop Stutter disables the `awdl0` peer-to-peer interface while your client runs. Your regular Wi-Fi stays connected, and the helper switches AWDL back on once the last selected app quits.
 
-It requires macOS 14 or later; the universal release is a zip, and the Liquid Glass styling needs macOS 26. The build is Developer ID signed and notarized. After install you must enable the helper under System Settings, General, Login Items & Extensions, which requires administrator approval. The project is MIT-licensed.
+- Includes presets for Moonlight, GeForce NOW, Punktfunk, Parsec, and Steam Link, plus a picker for any other `.app` bundle.
+- Supports Auto, Always on, and Off modes, matching apps by bundle identifier so moving or renaming them keeps rules intact.
+- Listens for kernel interface notifications to disable revived AWDL right away, backed by a one-second check and ten-second leases.
+- Uses a recovery marker so `awdl0` is restored after a helper crash, restores AWDL on sleep or user switch, and documents a manual `ifconfig` command.
+- Keeps app choices in local preferences with no accounts, analytics, or ads; activity history stays in memory only.
+
+AirDrop, peer-to-peer AirPlay, and some Continuity features may stop working while AWDL is off. The app tracks whether a client is running rather than active streaming, so backgrounded apps keep it active. It targets AWDL-related jitter only and does not guarantee measured latency or frame-rate gains.
+
+Stop Stutter requires macOS 14 or later on Apple silicon or Intel, with Liquid Glass styling needing macOS 26. After opening the notarized app, you must approve its helper under System Settings, Login Items & Extensions.

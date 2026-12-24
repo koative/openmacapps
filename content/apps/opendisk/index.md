@@ -1,6 +1,6 @@
 ---
 name: "OpenDisk"
-summary: "A disk-usage analyzer that maps your drive as an interactive sunburst chart and lets you clear out large files."
+summary: "Scans drives to locate large files, rescans only changed folders, and deletes selected items in one step."
 category: "Utilities"
 tags:
   - disk-usage
@@ -14,11 +14,13 @@ website: https://opendisk.app
 license: "MIT"
 licenseUrl: https://github.com/137137137/OpenDisk/blob/main/LICENSE
 download: https://opendisk.app
+macos: "14"
+arch: both
 freeDownload: true
 homebrew: "opendisk"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/137137137/OpenDisk
@@ -34,6 +36,13 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-OpenDisk scans a drive and draws its folders as a clickable sunburst chart, so the largest directories stand out at a glance. Results appear while the scan is still running, later rescans only revisit what changed, and a name search covers every file on the volume. Purgeable space and caches are shown so the totals line up with what macOS reports.
+Run a scan on a crowded Mac drive to see which folders take up the most space, with results appearing before the pass finishes. OpenDisk is an MIT-licensed alternative to DaisyDisk, scanning a 1 TB drive on an Apple silicon Mac with a cold cache in 17 seconds versus 37 seconds for DaisyDisk.
 
-Files you want gone can be dragged into a collector that totals the space you would reclaim before deleting them in one step; that deletion skips the Trash, and system folders are protected. The direct download needs Full Disk Access to see the whole disk, while the Mac App Store edition is sandboxed and only scans locations you choose. Homebrew users can install the `opendisk` cask.
+Later rescans replay filesystem events and revisit only folders that changed. External drives show up as soon as you plug them in. Purgeable space and caches appear so totals line up with macOS.
+
+- Click into folders to inspect contents and hover over items to view exact sizes.
+- Search every file on the drive by name, with matches updating as you type.
+- Drag items into the Collector to total recoverable space, then delete permanently or move them to the Trash.
+- Check for duplicates, skipping files in photo libraries, apps, the Trash, hidden folders, or system folders when started there.
+
+OpenDisk requires macOS 14 or later on Apple silicon or Intel Macs. It blocks deleting system folders, your home folder, or your Library. The direct download and Homebrew cask need Full Disk Access to scan the whole drive. The Mac App Store build is sandboxed and only scans locations you pick. There are no accounts or analytics; the direct download only contacts opendisk.app for updates via Sparkle.

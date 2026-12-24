@@ -1,6 +1,6 @@
 ---
 name: "Keyboard Overlay"
-summary: "Menu bar app that draws a transparent on-screen keyboard over your desktop for any installed macOS keyboard layout."
+summary: "Draws a transparent on-screen keyboard over your desktop for any installed macOS keyboard layout."
 category: "Utilities"
 tags:
   - keyboard
@@ -16,7 +16,7 @@ macos: "14"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/zorth64/KeyboardOverlay"
@@ -29,6 +29,12 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Keyboard Overlay draws a see-through keyboard above other windows, including full-screen apps, so you can see which key produces which character in any keyboard layout installed on your Mac. It shows the characters reached with modifier keys, has a shortcut to show or hide the overlay, and lets mouse clicks pass through to the windows underneath. It suits people learning a language or typing on a layout they do not know by heart.
+When you are learning a new language or typing on an unfamiliar layout, Keyboard Overlay floats a transparent keyboard over your screen from the menu bar. You check key positions and modifier combinations as you type, without switching away from your work.
 
-It needs macOS 14 or later and the Accessibility permission, which it uses to detect keyboard events. The README does not say whether release builds are notarized.
+- Supports any keyboard layout standard available on macOS.
+- Shows special characters that can be typed by pressing key combinations with modifier keys.
+- Uses a configurable keyboard shortcut to hide and show the overlay.
+- Stays visible over other apps, including full-screen windows.
+- Passes mouse clicks through to windows and controls underneath.
+
+It requires macOS 14 Sonoma or later. You must also grant Accessibility permission under Privacy & Security in System Settings so the app can detect keyboard events. Releases ship as a disk image and a ZIP archive built by GitHub Actions, or you can build the app locally with Xcode.

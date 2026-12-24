@@ -1,6 +1,6 @@
 ---
 name: "TaskNxt"
-summary: "Menu bar to-do app that sorts each tab's tasks into Now, Nxt and Ltr lanes, with a global hotkey and local storage."
+summary: "Sorts tasks into Now, Nxt, and Ltr lanes inside a menu bar popover, with up to four tabs and local storage."
 category: "Productivity"
 tags:
   - tasks
@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/thamaraiselvam/TaskNxt"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-TaskNxt lives in the menu bar as a popover. Each tab has three fixed lanes, Now, Nxt and Ltr, and you drag tasks between them to triage. Completed tasks are purged after a set period or moved to an optional archive. Up to four tabs, a global hotkey and a badge with the active tab's open-task count are included. Things 3 spreads work over projects and areas in a full window; TaskNxt keeps to these short lists. It suits people who want a quick daily list without an account or a separate window.
+Press the global hotkey (Control+Q by default, configurable) from any app to open a menu bar popover and sort tasks into three fixed lanes: Now, Nxt, and Ltr. You drag items within or across lanes, click task text to edit in place, and check items off when done. Compared with Things 3, TaskNxt keeps all lists in one popover with no separate window or Dock icon.
 
-It requires macOS 13 or later on Intel or Apple silicon; the release is a universal build. The app is ad-hoc signed and not notarized, so the first launch needs the right-click and Open step that the README describes. The project website describes an optional Google Tasks sync that the README does not mention.
+Divide work into up to four named tabs and manage them from a standalone Settings window. The menu bar icon shows a live badge with the active tab's incomplete task count.
+
+- Completed tasks show a countdown badge and clear after a set retention period, defaulting to 2 days.
+- An optional archive moves purged tasks into a restorable list grouped by completion date.
+- Appearance follows your system light or dark mode, and launch at login is built in.
+- Install with Homebrew, or build from source, which needs Xcode 15+ or a Swift 5.9+ toolchain.
+
+TaskNxt requires macOS 13 or later. It makes no network calls and uses no accounts or analytics; the developer says all tabs, tasks, settings, and archives stay on your Mac. Builds are ad-hoc signed and not notarized, so Gatekeeper blocks the first launch until you right-click the app and choose Open, or clear the quarantine attribute in Terminal.

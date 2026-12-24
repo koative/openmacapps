@@ -19,7 +19,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/aimen08/noty
@@ -32,6 +32,14 @@ assets:
     license: "MIT (repository license); upstream project asset"
 ---
 
-Noty keeps sticky notes out of the way: at rest they are a thin coloured pill on the edge of the display, and moving the pointer there fans them out as labelled tabs. Clicking a tab slides that note open beside the deck, and anything beyond the first few notes waits behind an overflow tab that opens the full list.
+Move your pointer to the screen edge and your sticky notes fan out as vertical tabs from a slim pill. Click a tab to open it beside the deck, drag a tab to reorder it, or drag an open note by its tab-gutter to float it across displays. Compared with Microsoft Sticky Notes, Noty is open source under the MIT license and stays local by default.
 
-There is no Dock icon or main window. Global shortcuts create notes and open a quick-capture box, and a `noty://` URL scheme lets Shortcuts, launchers or a terminal add notes. Notes stay on the Mac; builds for Apple silicon and Intel are published as DMGs on GitHub.
+- Global shortcuts like `⌥⌘N` for a new note and `⇧⌘Space` for quick capture require no Accessibility permission and can be rebound.
+- Inline Markdown supports headings, highlights, fenced code blocks with syntax highlighting, and checkbox tasks.
+- A `noty://` URL scheme accepts commands from Shortcuts, Raycast, Alfred, or a terminal without running URL text as code.
+- All Notes offers search, projects, tags, batch edits, a note wall, and a 30-day Trash.
+- Option-dragging the pill moves the deck to any edge or display, with labelled tabs or color chips.
+
+Noty builds for both Apple silicon and Intel Macs, and you can install it via a Homebrew tap as well. It is ad-hoc signed, so the first launch needs right-click and Open. Updates arrive in-app.
+
+Notes stay on your Mac by default, with encrypted note bodies. Optional iCloud Drive sync starts off.

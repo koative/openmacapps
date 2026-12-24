@@ -16,7 +16,7 @@ arch: both
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/runtime-org/runtime"
@@ -29,6 +29,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Runtime is a desktop agent that drives Chromium browsers such as Chrome and Edge. Instead of letting a model work out each click, it runs predefined "skills": step-by-step recipes for sites such as Amazon, Gmail, Google and Notion. The actions run in your own logged-in browser session, so you do not need a separate profile. It suits people who want an assistant to repeat common web tasks, such as triaging email or gathering sources for research.
+Run repeatable web tasks in Chrome or Edge inside your own logged-in browser session without switching to a separate AI browser. Instead of asking a model to inspect the live page before each click, Runtime executes predefined JSON skill recipes built from Blink tag attributes.
 
-The app is universal (Apple silicon and Intel), notarized by Apple, and its bundle declares macOS 10.13 or later. The README's setup uses a Gemini API key. Recipes are hand-written and cover only the sites the project has added so far. The latest release is from August 2025.
+- Runs hand-written recipes for Amazon, Gmail, Google, and Notion, such as searching products, reading items, or triaging and replying to email.
+- Gathers, ranks, and cites sources in its tabs view under research mode.
+- Sends task results directly to Apple Notes.
+- Includes a `gemini-gemma` model selection option and Tauri auto-updates.
+
+Coverage is limited to the hand-written recipes the project has added so far, and the project notes this method is not infinitely scalable. Only Chromium browsers such as Chrome and Edge work today; Firefox, Brave, Dia, and Comet are listed as planned. No code has been pushed since August 2025.
+
+Although the README mentions no API dependencies, its setup steps ask for a Gemini API key in a local environment file. Runtime runs on both Apple silicon and Intel Macs under the MIT license and declares macOS 10.13 or later. Building from source requires Node and Rust. Releases are signed with a Developer ID and notarized.

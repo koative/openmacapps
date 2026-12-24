@@ -1,5 +1,14 @@
 # Release verification
 
+## Short pages rewritten, second part — 2026-12-24
+
+The remaining 330 app pages under 150 words were rewritten the same way as the first part below. 17 of them have almost no README; those were written by hand from the project's site, its release notes and our earlier checks.
+
+- **Earlier checks kept.** Signing, notarization and chip facts were put back on 46 pages where a draft had dropped them, along with costs, telemetry and permissions on six more. No app was downloaded for this pass.
+- **Pages about the app, not its code.** Where a README is written for contributors, the draft described the repository. 14 such pages were rewritten by hand, among them Proton Pass, RuneLite, Nextcloud and PsychoPy, and four from the first part: Twine, Home Assistant, Hacker Menu and VisualJSON.
+- **License.** Orbit moved from PolyForm Noncommercial to PolyForm Strict with additional terms: private, noncommercial use and changes are allowed, sharing the app or a changed version is not. It stays listed as source available, and the license is added to the accepted list.
+- **Requirements.** Where the README and the project's build settings disagree, the build settings win: SmartClipboard needs macOS 14, although its README says 13.
+
 ## Short pages rewritten, first part — 2026-12-24
 
 App pages under 150 words are being rewritten from the current README, release notes and project site. This part covers 273 of them.

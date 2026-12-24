@@ -12,11 +12,12 @@ website: https://github.com/Octane0411/open-vibe-island
 license: "GPL-3.0"
 licenseUrl: https://github.com/Octane0411/open-vibe-island/blob/main/LICENSE
 download: https://github.com/Octane0411/open-vibe-island/releases
+macos: "14"
 freeDownload: true
 homebrew: "open-island"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Octane0411/open-vibe-island
@@ -29,6 +30,14 @@ assets:
     license: "GPL-3.0 repository asset; trademarks retained"
 ---
 
-Open Island turns the notch, or the top of the screen on Macs without one, into a status panel for terminal coding agents. It lists active sessions, surfaces permission requests so you can approve or deny them in place, and jumps back to the terminal tab or IDE window where a session is running.
+Watch active AI coding agents from your Mac notch or top bar, approve or deny permission requests in place, and click to jump back to the session.
 
-It hooks into more than a dozen agents, including Claude Code, Codex, Cursor, Gemini CLI and OpenCode, and recognises terminals and editors from Terminal and iTerm2 to Ghostty, tmux, VS Code and JetBrains IDEs. The project describes itself as local-first, with no server, account or telemetry, and as an open alternative to the commercial Vibe Island.
+- Connects through hooks or plugins to agents such as Claude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, and Kimi CLI.
+- Jumps back to tabs or panes in Terminal.app, Ghostty, iTerm2, WezTerm, tmux, Zellij, cmux, Rex, and Warp, or opens workspaces in VS Code, Zed, and JetBrains IDEs.
+- Discovers local sessions automatically from transcripts and restores them across app launches.
+- Lets you install or uninstall managed hooks from the Settings window; hooks fail open so agents keep running if Open Island is closed.
+- Ships signed and notarized with Sparkle automatic updates, or installs via Homebrew cask.
+
+It requires macOS 14 or later, and building from source needs Swift 6.2 and Xcode. Some integrations have limits: Antigravity Desktop activates the app instead of focusing a single conversation, and Claude Desktop sessions do not update the usage panel without an interactive terminal session.
+
+The developer says Open Island is local-first with no server, account, or telemetry. Everything runs on your Mac over a local Unix socket, though it does check for updates through Sparkle.

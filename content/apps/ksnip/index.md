@@ -21,7 +21,7 @@ freeDownload: true
 homebrew: "ksnip"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/ksnip/ksnip
@@ -35,6 +35,13 @@ assets:
     license: "GPL-3.0 (repository license); upstream project asset"
 ---
 
-ksnip is a Qt screenshot utility. On macOS it captures a drawn rectangle, the previously selected area, the current screen or all screens, with an optional delay; window capture modes are limited to other platforms. Captures open in a tabbed editor with pens, markers, shapes, text, stickers, blur and pixelation, cropping, effects and watermarks, and can be pinned on top of other windows, printed, or uploaded to Imgur, over FTP or through your own scripts.
+Capture a custom rectangle, the last selected region, the current screen, or all monitors at once, with an optional delay, in a Qt-based, GPL-3.0 open-source alternative to Snagit. Captures open in a tabbed annotation editor. You can also load existing images from disk, drag them in, or paste from the clipboard.
 
-The latest stable release with a macOS DMG is version 1.10.1 from March 2023; newer continuous builds are published on GitHub, and the maintainer is looking for co-maintainers. The README lists a few macOS-specific limitations in the snipping area.
+Mark up screenshots with pens, markers, shapes, text, custom stickers, blur, pixelation, cropping, slice cuts, effects, and watermarks. Pin captures in frameless windows on top of other apps, print them, or save them as PDF or PS.
+
+- Upload screenshots to Imgur or over FTP in anonymous or user mode, or upload through custom scripts.
+- Capture and save from the command line using wildcards for date, time, and zero-padded counters.
+- Run user-defined actions for taking screenshots and post-processing.
+- Build from source with CMake, Qt5 or Qt6, kImageAnnotator, and kColorPicker, or install via Homebrew cask.
+
+On macOS, active window capture, window-under-cursor capture, global hotkeys, and the OCR plugin are unavailable. Known macOS issues include a frozen snipping background, focus loss on the second activation, and a cursor that is always captured. The last stable release is from March 2023. The solo maintainer is seeking co-maintainers.

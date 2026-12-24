@@ -1,6 +1,6 @@
 ---
 name: "Ledge"
-summary: "Free, open-source notch app for MacBooks on macOS 26 that shows now playing, timers, meetings and Keep Awake."
+summary: "Turns a MacBook notch into a live status area for music, timers, meetings, weather, notes, and Keep Awake."
 category: "Utilities"
 tags:
   - notch
@@ -14,12 +14,12 @@ website: "https://ledgeapp.dev"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/egemertbalcik/Ledge/blob/main/LICENSE"
 download: "https://github.com/egemertbalcik/Ledge/releases/latest"
-macos: "26"
+macos: "15"
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/egemertbalcik/Ledge"
   - "https://github.com/egemertbalcik/Ledge/blob/main/LICENSE"
@@ -33,6 +33,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Ledge uses the MacBook notch as a live status area, in the spirit of the iPhone's Dynamic Island. It shows now playing with controls, a timer, your next calendar meeting with a camera preview before a call, weather, notes, Keep Awake and volume or brightness readouts. It stays quiet until something changes. It suits MacBook users who want glanceable status in the notch and no separate menu bar widgets.
+Glance up at your MacBook notch to check now playing, a focus timer, or your next meeting without filling the menu bar. Ledge has no Dock icon and stays quiet when idle, giving access to controls, weather, notes, and a file shelf. Unlike NotchNook, it is free and open source under GPL-3.0.
 
-It needs a MacBook with a notch running macOS 26 or later. The README says the app is signed and notarized and has no account and no telemetry. Keep Awake with the lid closed needs a small helper that runs as root; the README says it is installed only when you turn that option on and removed when you turn it off.
+You can switch off any module individually, and Ledge stays out of screenshots and screen shares unless you opt in. Launch it from Finder so macOS attaches permissions to the app instead of a terminal. Sparkle handles updates.
+
+- Control Music, Spotify, or browser audio with cover art, scrubbing, and AirPods output switching.
+- Preview your camera on the Join button before a meeting, or keep plain-file notes.
+- Keep the Mac awake with the lid shut via an optional root helper using a 90-second lease.
+- Turn JSON files in `~/Library/Application Support/Ledge/Feeds/` into cards; Ledge only reads them, and Feeds is off by default.
+
+Ledge needs a notched MacBook and draws only on the built-in display, targeting macOS 15 or later per the README. It is signed, notarized, and unsandboxed, using three private frameworks (`DisplayServices`, `CoreBrightness`, and `MediaRemote` via `/usr/bin/perl`), so macOS updates can break features. No account, telemetry, or recording occurs. Only weather (Open-Meteo), place names (Apple), cover art, and update checks go online.

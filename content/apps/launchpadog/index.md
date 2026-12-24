@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/SKbarbon/LaunchpadOG"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-LaunchpadOG recreates the full-screen Launchpad grid of your installed apps, a view Apple replaced with a Spotlight-based list. It keeps the grid and folders, its search matches any part of an app name, and a small settings window opens with Command and comma. It is for people who miss the old layout and want a simple app launcher.
+Get the full-screen Launchpad grid back after macOS replaced it with a list of apps in Spotlight. LaunchpadOG shows your installed apps as a grid of icons with folders, in the style of the original.
 
-It requires macOS 26 or later. The release is a zip that is not notarized, so the first launch must be allowed in System Settings. The project lists Xcode 26 only for building from source. The most recent release is from November 2025, so expect slow updates.
+Search looks for your letters anywhere in an app name, not only at the start, and it also finds apps that sit inside folders. A small settings window opens with Command and comma. The project keeps to the old Launchpad and adds little of its own, so do not expect the extra actions of a keyboard launcher.
+
+The app is written in SwiftUI and requires macOS 26 or later. You download a ZIP from GitHub Releases, or build it yourself with Xcode 26. The release is not notarized, so macOS blocks the first launch until you allow it in System Settings under Privacy & Security.
+
+Version 1.1 from November 2025 is the most recent release, and the code has not changed since. Expect slow updates.

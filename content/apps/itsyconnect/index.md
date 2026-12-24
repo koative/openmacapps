@@ -16,7 +16,7 @@ macos: "11"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/nickustinov/itsyconnect-macos
@@ -30,6 +30,13 @@ assets:
     license: "MIT repository asset; Itsyconnect name and icon retained by the author"
 ---
 
-Itsyconnect is an alternative front end for the App Store Connect work that app developers repeat with every release: editing names, descriptions, keywords and release notes across locales, choosing builds and release methods, managing TestFlight groups and testers, answering customer reviews and reading sales and usage analytics. An optional diff mode collects edits locally so they can be reviewed before anything is pushed to Apple.
+Update App Store Connect listings across every locale from one desktop window instead of Apple's web portal. You edit names, subtitles, descriptions, keywords, and release notes, then pick a build and release method with optional phased rollout. You also manage TestFlight groups and testers. You can upload screenshots and inspect analytics.
 
-Data lives in a single local SQLite database, with App Store Connect credentials encrypted and the master key kept in the macOS Keychain. Translation and reply drafting use AI providers only with your own API key, and the same code can run as a self-hosted web dashboard through Docker. The Mac app is a signed DMG on the GitHub releases page and requires macOS 11 or later.
+Turn on diff mode to hold edits locally until you review the before-and-after changes and push them together. The keyword view checks character budgets per locale and spots duplicates across names, subtitles, and keywords. You can filter customer reviews by rating, territory, or response status and reply directly.
+
+- Translate fields and draft replies using your own API key from Anthropic, OpenAI, Google, xAI, Mistral, or DeepSeek; screenshot translation uses Gemini 3 Pro Image.
+- Connect an optional Model Context Protocol server so coding tools can update listings while respecting diff mode.
+- Run the same app as a self-hosted Docker web dashboard backed by a persistent SQLite volume.
+- Handle App Store nominations from the same window.
+
+The developer says there is no cloud service, no extra account, and no telemetry. Data lives in one local SQLite file, with credentials encrypted via AES-256-GCM and the master key in the macOS Keychain. The app is signed and notarized. It needs macOS 11 or later and updates automatically, while building the DMG from source requires macOS 26 and Xcode 26 or later.

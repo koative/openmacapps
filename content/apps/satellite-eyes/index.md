@@ -1,6 +1,6 @@
 ---
 name: "Satellite Eyes"
-summary: "A menu bar app that sets your desktop wallpaper to the satellite or map view of your current location."
+summary: "Sets your desktop wallpaper to the satellite or map view of your current location from the menu bar."
 category: "Utilities"
 tags:
   - wallpaper
@@ -16,7 +16,7 @@ freeDownload: true
 homebrew: "satellite-eyes"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/tomtaylor/satellite-eyes
@@ -31,6 +31,8 @@ assets:
     license: "Apache-2.0 repository asset; trademarks retained"
 ---
 
-Satellite Eyes lives in the menu bar and replaces the desktop picture with an overhead view of wherever the Mac currently is, updating when you move somewhere new. Map styles range from aerial photography to abstract watercolour renderings, and images can span several displays.
+Turn your desktop background into an overhead satellite or map view of your location. Satellite Eyes updates the wallpaper automatically from the menu bar next to the clock. With Interesting Sights, you can tick any combination of airports, World Heritage Sites, solar farms, and salt ponds and mines.
 
-When your location is not very interesting, it can instead rotate through a set of notable places around the world. The imagery comes from third-party map providers. The app dates back to 2012 and still receives releases; the current version is written in Swift and needs macOS 13 or later. Download it from the official site or install the `satellite-eyes` Homebrew cask.
+The app requires macOS 13.0 or later and asks macOS for your location, with a prompt explaining why it needs access. It does not offer controls for configuring each Space independently; the README lists that and more map styles as open for contributions.
+
+Download the zip archive from GitHub releases, or grab the app from the project website. Satellite Eyes is written in Swift and listed under the Apache-2.0 license. To build from source, open `SatelliteEyes.xcodeproj` in Xcode. SwiftPM resolves dependencies automatically, though you may need your own team and certificates.

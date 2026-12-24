@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yefga/Profisor"
@@ -30,6 +30,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Profisor lists the provisioning profiles on your Mac in a menu bar popover. It ranks each one against the current Xcode project's bundle ID and team, flags expired and soon-to-expire profiles, and applies a profile to the project with a confirmation for risky changes and a one-click revert. It can copy a profile's name, UUID, bundle ID, team ID or file path for Tuist, XcodeGen or manual signing. It suits Apple-platform developers who switch between profiles often.
+When Xcode signing fails because a provisioning profile expired or stopped matching your bundle ID, Profisor lets you check local `.mobileprovision` files from the menu bar instead of digging through project settings.
 
-Requires macOS 12 Monterey or later, on Apple silicon or Intel. The README says all scanning and matching happen on the Mac with no network requests. It does not claim notarization; on first launch, when macOS warns about an unidentified developer, the README says to right-click the app and choose Open.
+- Lists every local `.mobileprovision` file and ranks each one against the current Xcode project's bundle ID and team with match badges.
+- Flags expired and soon-to-expire profiles before they trigger signing failures.
+- Applies a chosen profile to the Xcode project, with a confirmation sheet before risky changes and a one-click revert.
+- Copies a profile's name, UUID, bundle ID, team ID, or file path for Tuist, XcodeGen, or manual signing.
+- Moves unwanted profiles to the Trash with a swipe or right-click.
+
+Profisor requires macOS 12 Monterey or later and runs on both Apple silicon and Intel Macs. You can also install it via Homebrew from `yefga/tap`. The latest release notes say the v1.0 build is signed with a Developer ID and notarized by Apple, so it launches without Gatekeeper warnings.
+
+All scanning and matching stay on your Mac. The developer says Profisor never uploads project or profile data, never stores Apple Developer credentials, and makes no network requests.

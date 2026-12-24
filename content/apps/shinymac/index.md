@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/pballada/shinyMac"
@@ -33,6 +33,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ShinyMac cleans system junk such as user and Xcode caches, logs and old device backups, uninstalls apps together with the support files they leave behind, and shows large and old files in a disk map. It also lists login items and app permissions, offers a set of hidden macOS settings, and runs a Smart Care scan that handles several cleanup tasks in one pass. It suits people who want a free alternative to paid Mac cleaners; the README says it needs no account and collects no telemetry.
+ShinyMac clears caches, Xcode build data, and leftover app files. Every scan opens a review list first, followed by a confirmation showing item count and destination. ShinyMac targets system junk, browser history and cookies, Docker and package-manager caches, and old local cloud downloads, checking only files untouched for six months by default. Its uninstaller sweeps 22 Library locations, and a reset option keeps the app while wiping its data. You also get SHA-256 duplicate checks, a sunburst disk map, login items, app permissions, and hidden macOS settings.
 
-Requires macOS 15 or later. The release zip is a universal build for Apple silicon and Intel, signed with a Developer ID and notarized by Apple, so it opens with a double-click. Full Disk Access is optional: without it some scans skip Safari data, Mail downloads and the Trash. The app checks GitHub releases for updates itself.
+Without Full Disk Access, macOS hides Safari data, Mail downloads, the Trash, and some caches from scans. Official releases are signed, notarized universal builds for Apple silicon and Intel. CI builds from `main` use ad-hoc signing, so the first launch needs right-click and Open. Building from source needs Xcode 26 or later.
+
+Apps, leftovers, and large files go to the Trash by default; caches and logs delete outright unless you change Settings. If you are looking at CleanMyMac, ShinyMac is free and open source under MIT, with no account or subscription. It checks GitHub releases for updates and verifies the Developer ID signature before installing. No telemetry or tracking is included, according to the developer.

@@ -1,6 +1,6 @@
 ---
 name: "Stargazer Bar"
-summary: "Menu bar app for GitHub star counts, release download totals and maintainer alerts on public and private repositories."
+summary: "Tracks GitHub star counts, release download totals, and maintainer alerts for public and private repositories."
 category: "Developer tools"
 tags:
   - menu-bar
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/jazzyalex/stargazer-bar"
@@ -31,6 +31,13 @@ assets:
     license: "BSD-3-Clause code license; icon terms not stated upstream; trademarks retained"
 ---
 
-Stargazer Bar keeps GitHub numbers in the menu bar. For public repositories it shows star counts and trend charts, and it totals release downloads. For private repositories, where stars do not apply, it shows what needs attention: a failing build, a new pull request or an unanswered issue. It is aimed at maintainers who want to follow a launch or a release without keeping GitHub open in a browser. The app reads GitHub directly, with no backend.
+Open the menu bar app to check star trends and release download totals, plus failing builds on private repositories, without opening a browser tab. Public repositories work without a GitHub account. Private repositories need a read-only fine-grained token and focus on what needs attention: failing builds, new pull requests, and unanswered issues.
 
-The README says the release is a signed and notarized Apple silicon DMG, and it does not state a minimum macOS version. Public repositories can be tracked without an account. Private repositories need a read-only fine-grained token, which is stored in the Keychain. The README describes no telemetry; Sparkle checks for updates.
+Its Stargazers window lists current accounts with public bios and tracks handles that disappeared between checks. Checks run at launch, manually, or on a 10-minute, hourly, or daily schedule. An incomplete check preserves the last valid snapshot instead of overwriting your history.
+
+- Release download totals pull from GitHub's latest releases API page, covering up to 100 releases.
+- Private repositories show a 30-day commit chart across branches plus CI status and unanswered issues.
+- Per-repository sound alerts give each project a distinct cue when star counts change.
+- Copy milestone text or a square share image when a repository crosses a rounded star or download mark.
+
+The signed, notarized release targets Apple silicon Macs. GitHub restricts stargazer identity lists to repository admins and collaborators, and stargazer history keeps disappearances for up to 90 days in Application Support. Settings stay in UserDefaults, credentials in Keychain, and author profiles in memory. There is no backend and no telemetry; outbound traffic goes to GitHub and optional Sparkle update feeds.

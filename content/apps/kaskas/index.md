@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/ramazanberkozbek/kaskas"
@@ -30,6 +30,10 @@ assets:
     license: "GPL-2.0; upstream app icon, trademarks retained"
 ---
 
-Kaskas is a menu bar break reminder and focus tracker. It shows short eye-rest reminders on screen or beside the cursor and schedules full-screen breaks with snooze, skip and lock-screen controls. Breaks can wait while you type, sit in a meeting or watch a video in a supported browser. It also records focus time and app use, with daily statistics by app and category, within the working days and hours you set. It is for students and desk workers who want break reminders without an account.
+Schedule full-screen eye-rest breaks from the menu bar while logging how you spend focus time across apps. Kaskas shows short reminders on screen or beside your cursor, displays the break warning as a notch panel, and includes a live preview in Settings. Full-screen breaks offer snooze, skip, and lock-screen controls plus a minimal layout with an Escape key hint. You adjust focus and break lengths, and breaks can wait while you type, join a meeting, or watch video in supported browsers. Appearance follows system, light, or dark mode.
 
-It requires macOS 15 or later on Apple silicon and Intel; the build is signed and notarized. The app is sandboxed and keeps its data on the Mac. Meeting protection only checks whether the microphone or camera is in use and never records either. The interface is available in English and Turkish.
+It runs only on macOS 15 or later, with native support for both Apple Silicon and Intel Macs. The distributed build is signed with an Apple Developer ID certificate and notarized by Apple.
+
+You set working days and hours and can pause tracking outside that window. Daily statistics group time by app and category, and you can exclude specific apps from study totals. Menu bar timers include compact unitless modes, and the interface supports Japanese and Simplified Chinese.
+
+Kaskas runs in the macOS sandbox. The developer says it uses no account, ads, analytics, or backend, and keeps sessions, app usage, and settings on your Mac. Meeting protection only checks whether the microphone or camera is active, never recording audio or video.

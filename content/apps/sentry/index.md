@@ -16,7 +16,7 @@ macos: "13"
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Lakr233/Sentry"
@@ -29,6 +29,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Sentry is meant for a Mac left alone for a few minutes, such as a laptop on a café table. In Sentry mode it watches the lid, network connectivity and power connection. When something changes, it records video clips with the camera and can sound an alarm or send a push notification through Bark. The README asks users to watch only their own devices and to follow local recording laws.
+When you leave your Mac unattended in a coffee shop, turn on Sentry mode before stepping away. It tracks lid position, network connectivity, and power connection in real time, then reacts to state changes.
 
-It requires macOS 13 or later and camera permission. The GitHub release zip is Developer ID signed and notarized. The README points to a paid Mac App Store build and says a source build is free. The Mac must stay awake when its lid closes, so the README suggests SleepHoldService or `sudo pmset -a disablesleep 1`. The latest release is 1.3.13, from June 2025.
+You can buy it on the Mac App Store or build it free from source under the MIT license. The README advises watching only your own devices and following local recording and monitoring laws.
+
+- Video recording captures clips with the camera when triggered.
+- Sound alarms play if the Mac detects a change.
+- Push notifications go out through Bark to alert you remotely.
+
+Sentry requires macOS 13.0 or later and camera access permission. If someone shuts the lid quickly, macOS can sleep before an alarm or notification fires. To prevent that, the README suggests installing SleepHoldService via a curl-to-shell script or running sudo pmset -a disablesleep 1, then turning sleep back on with disablesleep 0. The download is signed and notarized by Apple.

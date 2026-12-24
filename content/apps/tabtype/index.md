@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/nilava/TabType"
@@ -30,6 +30,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-TabType is an MIT-licensed autocomplete for macOS. As you type it shows dimmed suggestions in the text field, and Tab accepts them a word at a time. The suggestions come from a local Qwen3 or Gemma GGUF model run through llama.cpp on your Mac. It suits writers who want predictive text without a cloud service; the README says it has no account, no subscription and no telemetry.
+As you write in almost any Mac app, TabType shows dimmed ghost-text predictions after your cursor. Press Tab to accept one word, Control-Option-Space for alternatives, or Esc to dismiss. It runs local Qwen3 or Gemma 4 GGUF models through llama.cpp on Metal, recommending Qwen3-4B on 16 GB Macs and Qwen3-1.7B on 8 GB Macs.
 
-It needs macOS 14 or later on Apple silicon. The README labels it an early alpha built by one maintainer with heavy AI assistance, and the DMG is not notarized, so allow the first launch in System Settings. Its only network requests are model downloads, the public model list and update checks, and it does not read password fields.
+TabType reads text above your field with on-device OCR, falling back to the accessibility tree. Token healing finishes partial words, and a text mirror covers apps where inline placement fails. Suggestions appear in terminal AI agent prompts like Claude Code, Codex, and Gemini CLI, never at the shell, and only in chat panels inside code editors. It also adds `/macros`, `:emoji`, and local autocorrect.
+
+It needs macOS 14 or later on Apple silicon and uses the MIT license. The README flags it as an early alpha built with heavy AI assistance and notes it is not notarized. Password fields, password managers, and small search boxes are skipped.
+
+The developer says inference stays on-device with no cloud, account, subscription, or telemetry. Network requests cover only SHA-256-verified model downloads, the public model list, and GitHub update checks. Optional writing history is AES-GCM encrypted locally, optional sync uses passphrase-encrypted iCloud Drive, and logs cap at 5 MB.

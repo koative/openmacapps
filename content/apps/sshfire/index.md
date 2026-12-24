@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/aralozaltin/sshfire"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SSHFire is a desktop SSH client in the spirit of MobaXterm. It keeps a list of saved servers, opens terminals in tabs with side-by-side, stacked or grid layouts, and has an SFTP panel that follows the working directory of the shell. Passwords and key passphrases are stored in the macOS Keychain rather than in files, and live server metrics appear alongside the session. It is for people who manage several servers from one Mac.
+Press Command-K to quick-connect with `user@host:port`, or double-click a saved server organized in searchable folders. SSHFire opens terminals in tabs with side-by-side, stacked, and grid layouts, plus a local terminal. An SFTP panel follows your shell's working directory on Linux and macOS servers, uploads by pasting from Finder, downloads by copying up to 100 MB, and has a built-in editor for remote files. Live metrics cover Linux servers, alongside MultiExec, session logging, and local, SOCKS5, and remote port forwards.
 
-The release page has separate DMGs for Apple silicon and Intel. The README also offers a Homebrew route that skips the first-launch prompt. The Apple silicon DMG is ad-hoc signed and not notarized, so macOS blocks the first launch until you choose Open Anyway in System Settings → Privacy & Security, or run the xattr command from the README. The README does not state a minimum macOS version.
+On first launch, macOS may ask you to confirm the app: choose Open Anyway in System Settings, or remove the quarantine flag. Homebrew skips that prompt. Separate DMGs target Apple silicon and Intel Macs, and Windows and Linux builds are also published.
+
+Sign-in supports passwords, key files, SSH agents, two-factor prompts, and jump hosts, with host-key verification that refuses changed keys. Unlike Termius, SSHFire stores passwords and passphrases in the macOS Keychain instead of files. Import hosts from `~/.ssh/config`, and export server lists as JSON, optionally wrapped in a passphrase-encrypted backup.
+
+At startup, SSHFire checks over HTTPS for new releases and verifies updates against a built-in public key before installing. You can switch automatic checks off in Settings.

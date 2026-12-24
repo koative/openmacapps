@@ -17,7 +17,7 @@ maintenance: unmaintained
 maintenanceNote: "No release since November 2024."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/nuance-dev/impulso"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Impulso is a SwiftUI task manager for the Mac. Each task is scored on impact, fun, momentum, alignment and effort, and the score sets its priority. Tasks sit in Active, Completed or Backlog views, can be reordered by dragging, and can be found through a command palette. Automatic backups and JSON import and export are included. It suits people who want a single-app task list that ranks what to do next.
+Hit Cmd-N to add a task, then rate it on impact, fun, momentum, alignment, and effort so a calculated score sets its priority badge. Impulso groups tasks into Active, Completed, and Backlog views, with drag-and-drop reordering, context menu actions, and options to focus, complete, or move tasks to the backlog. Press Cmd-K for the command palette, and switch between dark and light modes as needed.
 
-It needs macOS 14.5 or later. The README does not say whether the build is notarized, so macOS may ask you to allow the first launch in System Settings. The project is unmaintained: its last release is from November 2024.
+Automatic backups run daily, weekly, or monthly, while Cmd-B creates a manual snapshot. You can browse backup history, restore earlier states, and move task data in or out as JSON. Cmd-U checks for updates.
+
+Impulso requires macOS 14.5 or later and is built with SwiftUI under the MIT license. The last release arrived in November 2024 and the repository has seen no updates since late 2024, so treat it as unmaintained.

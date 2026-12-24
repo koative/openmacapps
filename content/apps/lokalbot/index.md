@@ -19,7 +19,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/stevyhacker/LokalBot
@@ -33,6 +33,8 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-LokalBot records microphone and meeting-app audio without adding a bot to the call, then produces transcripts, recaps, decisions, and action items that link back to the conversation. One search spans those transcripts and, if you enable it, a record of what appeared on screen, by keyword or by meaning. Dictation and text autocomplete also run on the Mac.
+Hold Option and Space to dictate at your cursor in any app, or record microphone and meeting-app audio without adding a bot to the call. LokalBot turns recordings and imported audio or video files into transcripts, recaps, decisions, and action items linked to the discussion. It also suggests inline sentence completions as you type, rewrites selected text on a shortcut, and builds a daily view of open actions. One search covers meeting transcripts and, when turned on, screen activity by keyword or meaning. You can export notes as Markdown to tools like Obsidian or Logseq.
 
-Models download on first use, after which the built-in features can work offline; Ollama, OpenAI-compatible servers, and Apple Intelligence are optional alternatives. A bundled command-line tool and MCP server can give agents read-only access to the meeting library when you allow it. LokalBot requires an Apple silicon Mac with macOS 15 or later and is distributed as a DMG or through the project's Homebrew tap.
+LokalBot requires an Apple silicon Mac running macOS 15 or later. Its CLI and MCP server stay strictly read-only, so agents cannot modify your library. Windows and Linux builds remain in alpha. Generated notes serve as a starting point rather than a substitute for checking the original transcript or audio.
+
+The Mac app is notarized and needs no account, and the developer says it has no analytics or telemetry. Built-in AI works offline once the models are downloaded, keeping dictation, autocomplete, and screen recall on your Mac. You can instead choose and approve an external server for features like autocomplete or rewriting. External agent access stays off until you enable specific categories in Settings. Connected clients such as Claude Code or Codex may send returned results to their own model providers.

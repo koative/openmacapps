@@ -1,6 +1,6 @@
 ---
 name: "QrSnapr"
-summary: "Menu bar app that decodes QR code images and copies the URL they contain to the clipboard."
+summary: "Decodes QR code images and copies the URL they contain to the clipboard."
 category: "Utilities"
 tags:
   - qr-code
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/daggy1234/QrSnapr"
@@ -31,6 +31,10 @@ assets:
     license: "AGPL-3.0; upstream app icon, trademarks retained"
 ---
 
-QrSnapr is a menu bar utility that turns QR code images into web addresses. It decodes the code and copies the resulting URL to the clipboard, so you can paste the link instead of scanning the code with a phone. It suits people who receive QR codes as image files and want the link itself.
+When you receive a QR code as an image file, QrSnapr reads it and puts the web address on your clipboard. You can paste the link straight into a browser instead of reaching for your phone.
 
-It requires macOS 13.5 or later. The release provides separate Apple silicon and Intel zip files. The build is not signed or notarized, so the first launch has to be allowed: right-click the app, choose Open, and confirm. The latest release, v1.0.0, dates from April 2025.
+QrSnapr sits in the menu bar and is built with SwiftUI. It relies on the Keyboard Shortcuts package. It turns QR code images into URLs on your computer. The repository also includes GitHub Actions workflows that compile unsigned copies without an Apple Developer account and package them as zip and DMG files.
+
+QrSnapr needs macOS 13.5 or later, and the release ships separate zip archives for Apple silicon and Intel Macs. The build is neither signed nor notarized. macOS Gatekeeper blocks the first launch. Right-click or Control-click the app, pick Open, and confirm in the dialog; after that, QrSnapr opens normally.
+
+The project is licensed under AGPL-3.0, and the last commit and release both date from April 2025.

@@ -1,6 +1,6 @@
 ---
 name: "SYM"
-summary: "Symbolicate Apple crash reports by matching them with dSYM files found on your Mac, in Xcode archives or on a server."
+summary: "Symbolicates Apple crash reports by matching dSYM files on your Mac, in Xcode archives, or via a custom download script."
 category: "Developer tools"
 tags:
   - debugging
@@ -15,7 +15,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/zqqf16/SYM
@@ -28,6 +28,8 @@ assets:
     license: "MIT repository asset; name and icon retained by zqqf16"
 ---
 
-SYM turns raw Apple crash reports into readable stack traces. Open a classic `.crash` or newer IPS report, or paste a log into its editor, and it looks for the matching dSYMs on the Mac, including inside Xcode archives; missing ones can be imported by hand or fetched with a download script of your own. It can also pull crash logs from a connected iOS device and browse an app's sandbox.
+Open a classic `.crash` file, an IPS log, or related JSON crash report to turn hex stack traces into readable lines, or paste raw log text straight into the editor. You can search the output with Command-F and undo symbolication with Command-Z. SYM looks for matching dSYM files on your Mac, including inside Xcode Archives, and you can import missing symbols manually.
 
-The newest published build is 0.8.8 from November 2022, available as a DMG on GitHub releases. The repository has seen later development, and its current README targets macOS 13 or later.
+If your symbols live on a server, you can configure a custom download script and folder in Settings. Connecting an iOS device lets you pull crash logs off the phone and browse an app's sandbox. Settings also covers font, highlight color, line numbers, a summary bar, and online updates for the bundled hardware model name list.
+
+SYM requires macOS 13 or later and is MIT licensed. The newest prebuilt release on GitHub is signed with a developer certificate, but it dates from November 2022 even though repository commits continued into August 2026. If you want newer changes, you need to build the app yourself with Xcode and Command Line Tools.

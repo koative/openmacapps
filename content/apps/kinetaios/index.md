@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/phinn/KinetAios"
@@ -31,6 +31,10 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-KinetAios is a dashboard for AI coding agents that runs Claude Code, Codex and a built-in ReAct engine in one window. Each session has an engine badge, and the window has file, Git and rules tabs, so several projects can run in parallel. It adds long-term memory, MCP support and skills that load automatically. It is for developers who switch between coding agents and want the sessions in one place. The README says it has no account and no relay: your own API key is the only credential.
+Press Cmd+Alt+Space from any app to open KinetAios's quick panel, while the main window runs AI coding sessions side by side. Those sessions use Claude Code, Codex, or built-in Direct engines, with a per-session model choice, and separate tabs handle chat, project files, and Git diffs. Project rules live in KinetAios.md. AGENTS.md and CLAUDE.md are also auto-injected.
 
-The README describes the GitHub DMG builds as unsigned, so macOS Gatekeeper will warn on first launch and you need to allow the app yourself. Apple silicon and Intel DMGs are both published. A Mac App Store version costs $12.99, while the GitHub build is free. The README does not state a minimum macOS version.
+Long-term memory stays in local SQLite and carries context across engines and restarts, with JSON import and export. The Direct engine connects to local MCP servers over stdio, and an optional HTTP+SSE MCP server stays off by default. It adds Cmd+K search across sessions, branching, cross-engine pipelines, and built-in tools for shell commands, screenshots, and macOS computer use via cliclick.
+
+GitHub publishes unsigned Apple silicon and Intel disk images, so macOS Gatekeeper warns on first launch and you must allow the app manually. Building from source requires Node.js 18 or later and network access to compile `better-sqlite3`. A paid Mac App Store listing also exists alongside the free GPL-3.0 repository.
+
+KinetAios needs no account and uses no relay server. Your own API key is the only credential, stored encrypted in macOS Keychain, and a privacy gate watches for sensitive data leaving the machine. Direct sessions use your configured OpenAI-compatible or Anthropic endpoint, and update checks against GitHub Releases appear on the About page.

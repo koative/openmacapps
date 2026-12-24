@@ -14,12 +14,13 @@ website: "https://tryspeaktype.com"
 license: "MIT"
 licenseUrl: "https://github.com/karansinghgit/speaktype/blob/main/LICENSE"
 download: "https://github.com/karansinghgit/speaktype/releases"
+arch: both
 macos: "13"
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/karansinghgit/speaktype"
@@ -33,6 +34,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SpeakType is dictation for the whole Mac. You hold a shortcut (fn by default on a Mac, changeable in Settings), speak, and release, and the words appear where the cursor is. Transcription happens on your computer with a speech model that you download once, between about 75 MB and 1.6 GB. Parakeet models cover English and 24 other European languages, and Whisper models cover up to 99. Recordings and history stay on the Mac, and no account is needed.
+Hold the fn key on your Mac, say what you want to write, and release, and SpeakType types the words straight into your active app.
 
-The universal DMG runs on macOS 13 or later, on Apple silicon or Intel. Parakeet models are not offered on Intel Macs. SpeakType asks for microphone and accessibility access on first launch, so it can hear you and type for you. The app is notarized. The README describes SpeakType 2 as new, with the older 1.x Mac app still downloadable for anyone who prefers it.
+- Downloads one speech model from 75 MB to 1.6 GB the first time you set it up, and lets you swap models later.
+- Offers fast Parakeet models for English and other European languages on Apple silicon, plus Whisper models for broader language coverage.
+- Removes filler words such as "um" and lets you add custom names or terms it gets wrong.
+- Saves a local dictation history so you can copy or replay past clips, and puts back anything previously on your clipboard.
+- Migrates your history, dictionary, and settings from SpeakType 1, though you must download a speech model again because SpeakType 2 uses a different format.
+
+The universal Mac build runs on macOS 13 or later for both Apple silicon and Intel, though Parakeet models are not offered on Intel Macs. Unlike Wispr Flow, SpeakType is open source, needs no account, and keeps transcription offline on your computer. Releases are signed with a Developer ID and notarized.
+
+First launch asks for microphone and accessibility access so the app can hear you and insert text. The developer says nothing you say leaves your computer, and no usage data is collected. SpeakType only goes online when you download a model or check for updates, and update checks can be turned off in Settings.

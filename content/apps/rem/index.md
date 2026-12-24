@@ -1,6 +1,6 @@
 ---
 name: rem
-summary: Record what appears on your screen locally, then scrub back through it and search its recognised text.
+summary: "Records what appears on your screen locally, then scrubs back through it and searches its recognized text."
 category: Productivity
 tags:
 - screen-recording
@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
 - https://github.com/jasonjmcghee/rem
@@ -30,6 +30,10 @@ assets:
   license: MIT repository asset; rem name and icon retained by the author
 ---
 
-rem takes a screenshot every couple of seconds, recognises the text in it, and keeps everything on your own Mac. A full-screen timeline lets you scroll back through what you were looking at, copy text from the past, search by keyword with an app filter, and grab recent context to paste into a language model.
+When you need to recover text you saw earlier without keeping extra tabs open, rem records your screen every 2 seconds and lets you search it. Press Cmd + Scroll Up to open a full-screen timeline, select and copy text from past frames with Live Text, filter keyword searches by application, or copy recent screen context for pasting into an LLM.
 
-Treat it as an experiment: the author labels it very alpha and is looking for contributors, and the most recent release is v0.1.14 from May 2024. GitHub releases include an Apple silicon build and a separate Intel build; the project notes it has mainly been tested on Apple silicon. Because it records the screen continuously, review where it stores data and use its purge option when needed.
+Treat rem as an early experiment rather than finished software. The author calls it very alpha, asks for contributors, and has not pushed an update since May 2024. Releases include both Apple silicon and Intel downloads, though the README notes it has only been tested on Apple silicon. If you update from an older copy, you may need to remove and re-grant Screen Recording permission.
+
+Click the brain icon and choose Start Remembering, then grant Screen Recording access. Because continuous recording captures sensitive material, you can open the SQLite database and video recordings in `~/Library/Containers/today.jason.rem/Data/Library/Application Support/today.jason.rem` with Show Me My Data, or wipe them with Purge All Data.
+
+The developer says rem stays completely local with no telemetry, tracking, or analytics of any kind. External and multiple monitors have only basic support. You can also build it yourself in Xcode after cloning the repository with submodules.

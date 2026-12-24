@@ -13,11 +13,12 @@ website: "https://github.com/saumsy/Macboard"
 license: "MIT"
 licenseUrl: "https://github.com/saumsy/Macboard/blob/main/LICENSE"
 download: "https://github.com/saumsy/Macboard/releases/latest"
+macos: "12"
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: "unmaintained"
 maintenanceNote: "No release since January 2025."
 icon: "./assets/icon.png"
@@ -32,6 +33,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Macboard is a small clipboard manager for macOS. It keeps a searchable list of copied text and images, shows link previews, highlights hyperlinks, and lets you pin items you reuse. Everything is driven from the keyboard: ⇧⌘V opens the list, and the shortcuts for pasting, pinning and deleting can be customised. It suits people who want a clipboard history that stays out of the way.
+Press ⇧⌘V to open a searchable clipboard history for copied text and images, then paste, pin, or delete entries from the keyboard. Macboard works on macOS 12 Monterey or later, matches the system theme, and is a free, open-source alternative to Paste.
 
-It works on macOS 12 Monterey or later. The DMG is ad-hoc signed and not notarized, so the first launch has to be allowed in System Settings under Privacy & Security. The README says the project is not notarized because a Developer ID certificate was too costly for a free project. The last release, v1.6, dates from January 2025.
+Search filters entries in a compact window, with URL metadata previews and highlighted hyperlinks for copied links. Shortcuts and settings can be customized, and updates are checked under Settings > General.
+
+- Paste or copy: press ↩ to paste the selected item, or ⌥↩ to copy and hide Macboard.
+- Pin items: press ⌘P to pin items you reuse.
+- Delete or clear: press ⌫ to delete one entry, or ⌘⌫ to clear the clipboard.
+
+The build is not notarized, so macOS may display an unidentified developer warning until you click Open Anyway. The README notes a signing certificate costs too much for a free project. The latest release is from January 2025.

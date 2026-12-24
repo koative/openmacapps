@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/JuliusBrussee/revu-swift"
@@ -32,6 +32,14 @@ assets:
     license: "GPL-3.0-only; upstream app icon, trademarks retained"
 ---
 
-Revu is a study app for macOS that schedules reviews with the FSRS algorithm. You organise cards into decks, folders, exams and study guides, import Anki packages, CSV, Markdown or JSON, and keep the data in a local SQLite database with no account. The README calls this the standalone open-source edition; the commercial product at revu.cards adds sync and AI features. Quizlet keeps its sets online under an account, while Revu's cards live in a file on your Mac.
+With Revu, you schedule flashcard reviews using the FSRS algorithm and organize decks, exams, and study guides inside one local workspace. Compared with Quizlet, Revu runs locally with no account or network dependency.
 
-The README says macOS 14 or later, but the app bundle in the release DMG declares a minimum of macOS 26.0, so check before installing. The build is universal (Apple silicon and Intel) and is not signed or notarized, so the first launch needs the right-click Open step described in the README. The name and logo are trademarks that the GPL does not license.
+- FSRS scheduling adapts intervals to your memory rather than fixed timers.
+- Decks, nested folders, courses, exams, study guides, and review history live together.
+- Workload forecasting shows upcoming reviews, retention trajectory, and review velocity.
+- Import Anki packages (.apkg, .colpkg, profiles), CSV/TSV, Markdown, or JSON, and export backups as Revu JSON with stable identifiers.
+- Cards render Markdown and LaTeX inside a keyboard-driven interface with multiple-choice study sessions.
+
+Revu needs macOS 14 or later; building from source requires Xcode 16 or later with no environment variables or backend setup. Because the release app is unsigned, right-click it and choose Open on first launch. Your database, imported media, and backups stay on disk in ~/Library/Application Support/revu/v1/.
+
+This repository is the standalone open-source release under GPL-3.0-only. A separate commercial product at revu.cards adds sync and AI features. The Revu name and logo remain trademarks outside the GPL license.

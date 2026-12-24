@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/huangy7/MeowOut"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-MeowOut puts several small utilities into one menu bar app: clipboard history with pinning, TOTP codes with secrets kept in the Keychain, a drag-and-drop dropzone for files, Markdown memos, a radial launcher, and live CPU, memory, network, battery and disk readings. A pixel cat, panda or pika walks in the menu bar while you work. It suits people who would rather have these tools in one menu bar app than several.
+Keep your clipboard, two-factor codes, and quick notes one click away in the menu bar while a pixel cat, panda, or pika walks beside them. MeowOut captures plain text, rich text, and images in searchable clipboard history with pinning and clearing. It also adds a drag-and-drop file dropzone and Markdown memos with timeline, calendar, and quick-capture views. Two-factor secrets are encrypted in the macOS Keychain.
 
-It needs macOS 14.0 or later. Builds are published for Apple silicon and Intel. The README calls the builds unsigned, so they are not notarized: remove the quarantine attribute from the DMG and allow the first launch in System Settings.
+The DMG builds are unsigned. macOS requires removing the quarantine attribute with `xattr -cr MeowOut*.dmg` before opening the image. Separate builds ship for Apple silicon (`MeowOut-arm64.dmg`) and Intel (`MeowOut-x86_64.dmg`), and you can also install through Homebrew with `brew install huangy7/tap/meowout`.
+
+A hardware panel shows live CPU, memory, network, battery and disk readings, with details per process. You also get keep-awake timers that work with the lid closed and enforce a battery threshold, plus a cleaning mode that locks keyboard or screen input during a countdown.
+
+A long-press radial launcher puts frequent actions under the cursor across configurable rings you switch with the scroll wheel. MeowOut also adds a floating fund tracker with a privacy mode and profit calculation, and a five-minute fullscreen breathing session that records health statistics.

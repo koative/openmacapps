@@ -1,6 +1,6 @@
 ---
 name: "JustSessions"
-summary: "Native Mac workspace that lists, searches, resumes and deletes sessions from Claude Code, Codex and other coding CLIs."
+summary: "Lists, searches, resumes, and deletes sessions from Claude Code, Codex, and other coding CLIs in one Mac workspace."
 category: "Developer tools"
 tags:
   - terminal
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/yangzichao/JustSessions"
   - "https://github.com/yangzichao/JustSessions/blob/main/LICENSE"
@@ -32,6 +32,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-JustSessions is a native macOS app for people who run command-line coding agents. It groups sessions from Claude Code, Codex CLI, Antigravity CLI, Kiro CLI, OpenCode and Pi by project, searches their messages, and lets you read a conversation, resume it in its original CLI or delete it. The CLIs run in native tabs and split views, and SSH hosts can be browsed the same way. The project says it reads the history your CLIs already write and does not upload conversations; the CLIs still talk to their own providers.
+Press Option-Command-N to split a tab beside your coding agent, or pick a saved session from the sidebar to read and resume it. JustSessions wraps Claude Code, Codex CLI, Antigravity CLI, Kiro CLI, OpenCode, and Pi while keeping their own terminal interfaces and logins. It groups sessions by project, searches message text and tool summaries, pins favorites, bookmarks lines with tags, and deletes saved sessions. You can branch conversations in the app for four CLIs; Antigravity and Kiro use `/fork` and `/rewind` inside the CLI.
 
-Requires macOS 14 or later on Apple silicon, with each CLI you want installed and signed in. The app is signed and notarized. It bundles tmux so that a closed tab can keep its CLI running on this Mac; SSH hosts need their own tmux for the same behaviour.
+Local and SSH projects share one sidebar when remote hosts have `rsync` and the CLI installed. Tabs reopen on launch, though splits return as separate tabs, and you can choose SwiftTerm or Ghostty for rendering. Closing a tab can keep the CLI alive in tmux, which is bundled locally. SSH hosts need their own tmux, and plain shell tabs skip it. Turn-finished alerts cover all CLIs; all except Kiro also alert for input.
+
+The app requires macOS 14 or later on Apple silicon, with each CLI installed and signed in. It is signed, notarized, MIT licensed, and updates via Sparkle. The developer says it reads existing CLI history without uploading conversations. Remote history caches on your Mac, and each CLI still talks to its own provider.

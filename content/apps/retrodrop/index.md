@@ -1,6 +1,6 @@
 ---
 name: "RetroDrop"
-summary: "Menu bar server that moves photos and videos from old iPhones to a Mac over local Wi-Fi, without iCloud or cables."
+summary: "Moves photos and videos between old iPhones and a Mac over local Wi-Fi without iCloud, cables, or the internet."
 category: "Utilities"
 tags:
   - menu-bar
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/samir-bujawdeh/RetroDrop"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-RetroDrop runs a small web and mail server on your Mac so older iPhones can send photos and videos to it over the home network. iOS 6 and later use a Safari upload page, and iOS 5 uses the Mail route. Files are saved to a Pictures folder, and the newest arrivals appear in the menu bar. It is for people with old iPhones that cannot use iCloud, AirDrop or a cable.
+Start a local server from the menu bar to pull photos and videos off old iPhones over Wi-Fi without iCloud or cables. Phones on iOS 6 through iOS 10 upload in Safari, while iOS 5 and earlier use a local mail route.
 
-It requires macOS 14 or later and is a universal build that runs on Apple silicon and Intel. The app is not notarized, so the first launch has to be allowed in System Settings under Privacy & Security. While the server is running, anyone on the same Wi-Fi can upload files. There is no password, and the connections use plain HTTP and mail protocols, so use it only on networks you trust.
+RetroDrop works both ways. Drop files on the menu bar icon to send them back to the phone. It converts HEIC, PNG, and RAW photos to JPEGs under 2 megapixels and 4K or HEVC video to 640x480 H.264 with AAC audio.
+
+- Files save to `Pictures/RetroDrop` with timestamps so repeated `image.jpg` names never overwrite.
+- A menu thumbnail grid lets you drag items out or double-click to open them.
+- If port 8765 is busy, RetroDrop picks and remembers the next free port; Mail uses ports 25 and 110.
+- Transfer tests cover iOS 6 Safari and iOS 5 Mail; iOS 3 and 4 Mail and iOS 5 video saving remain unconfirmed.
+
+RetroDrop needs macOS 14 or later on Apple silicon or Intel, with both devices on the same Wi-Fi. The app is unnotarized. Allow the first launch in System Settings under Privacy & Security, or build from source. Connections use plain HTTP and mail protocols with no password, so anyone on your Wi-Fi can upload while running, and you should avoid public networks. The developer states it never connects to the internet or collects data.

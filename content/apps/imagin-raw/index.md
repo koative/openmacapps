@@ -1,6 +1,6 @@
 ---
 name: "Imagin RAW"
-summary: "Native browser for culling and organizing RAW photos on a Mac, with XMP ratings and Spotlight-backed search."
+summary: "Browses, culls and organizes RAW photos on a Mac, with XMP ratings and Spotlight-backed search."
 category: "Media"
 tags:
   - photography
@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/cristibaluta/Imagin-Raw"
@@ -33,6 +33,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Imagin RAW browses and sorts photo folders on local disks, external drives and SD cards without an import step. It supports star ratings and colour labels, written to XMP sidecars for RAW files or embedded in JPEG and HEIC files, along with a reject workflow, duplicate review, SD-card ingest and Spotlight-backed search. It is aimed at photographers who want a lighter alternative to Adobe Bridge for culling a shoot.
+Open a folder on your Mac, an external drive, or an SD card to cull RAW photos without importing them into a managed library. Real-time monitoring reflects new or deleted files right away, covering macOS-supported images and RAW formats plus SVG and Affinity files. Unlike Adobe Bridge, you can eject external drives without restarting unless a video is selected.
 
-It requires macOS 14.6 or later, on Apple silicon or Intel. The zip from the GitHub release is signed with a Developer ID certificate and notarized, so it opens without a security override. The app does not update itself from the zip. The author also sells the same app on the Mac App Store, which is paid and updates automatically. The README notes that thumbnails show the camera's embedded JPEG rather than Camera Raw-adjusted previews.
+- Writes star ratings and color labels to XMP sidecars for RAW files, or embeds them in JPEG and HEIC without re-encoding.
+- Hides the JPEG half of RAW+JPEG pairs in the grid and offers a review mode for near-duplicate burst shots.
+- Copies cards into date-based folders during ingest, with optional backup to a second destination.
+- Exports offline PDF proofing sheets that clients check off, then imports them back to filter favorites.
+- Searches files and folders through Spotlight and offers shortcuts for rating, labeling, filtering, and undoing trash moves.
+
+Rejection labels last only for the current session and reset when you change folders. Another limit is preview rendering: the app displays the camera's embedded JPEG inside RAW files rather than Camera Raw edits. It requires macOS 14.6 or later on Apple silicon or Intel. The download is signed and notarized by Apple.
+
+The GitHub release never checks for or installs updates. You can buy the same app on the Mac App Store for automatic updates, or compile it from source.

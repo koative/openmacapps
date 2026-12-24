@@ -19,13 +19,19 @@ maintenance: unmaintained
 maintenanceNote: "No commit since January 2020 (checked 2026-11-06)."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/vsaravind007/nodeScratchpad"
   - "https://github.com/vsaravind007/nodeScratchpad/blob/master/LICENSE"
   - "https://github.com/vsaravind007/nodeScratchpad/releases/download/rel-1.1/nodeScratchpad.1.1.dmg"
 ---
 
-nodeScratchpad is a menu bar app that evaluates Node.js code snippets and shows the result, so you can try a line of JavaScript without opening a terminal. The README says it has syntax highlighting and needs Node.js installed and on your PATH. It suits developers who want a quick scratch area for small experiments.
+Open nodeScratchpad from the menu bar and press Command+R to run a Node.js snippet without opening a terminal. You keep a small scratch space ready for quick JavaScript checks while you work in other apps.
 
-The DMG is an Intel (x86_64) build with a minimum of macOS 10.11 according to its Info.plist, so Apple silicon Macs run it through Rosetta 2. It has no usable code signature and is not notarized, so macOS blocks the first launch until you allow it in System Settings; the README mentions the unidentified-developer warning. The last commit is from January 2020.
+Before opening the app, make sure Node.js is installed on your Mac and listed on your PATH. Because the project is built as a native Mac app, it avoids cross-platform runtime overhead.
+
+- Highlights code syntax so snippets are easier to read as you type.
+- Aims to stay minimal, with bug reports handled through GitHub issues.
+- Lists project directory support, configuration management, and inspect options on its roadmap.
+
+The download is an Intel build targeting macOS 10.11 or later. Apple silicon Macs run the app through Rosetta 2. Because the app is not notarized, macOS blocks the first launch with an unidentified-developer warning. Allow nodeScratchpad in System Settings. The latest release is from May 2018, and the repository last received a push in August 2020. The license is MIT.

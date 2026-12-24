@@ -15,7 +15,7 @@ licenseUrl: "https://github.com/Kyle-Ye/MenuHelper/blob/main/LICENSE.txt"
 download: "https://github.com/Kyle-Ye/MenuHelper/releases/latest"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Kyle-Ye/MenuHelper"
@@ -28,6 +28,8 @@ assets:
     license: "FSL-1.1-MIT (repository); upstream app icon, trademarks retained"
 ---
 
-MenuHelper adds a Finder context menu of your own design. You choose the apps, and selected files or folders open in them directly, without going through Open With each time. The companion configuration app is SwiftUI. It suits people who regularly send files to the same few editors or viewers.
+Right-click a file or folder in Finder to send it straight to an app you chose earlier. MenuHelper works as a Finder Sync extension paired with a SwiftUI configuration app where you add the apps that appear in that custom menu.
 
-The README shows a macOS 14 compatibility badge and gives the GitHub release as a direct download, with the same app also on the Mac App Store. The README does not say whether the release build is notarized. Under the source-available license, the code can be used and modified for any purpose except a competing product.
+To work on macOS 15, the current build temporarily requests read-only permission for the root directory `/`. It also runs without the usual app sandbox, because the developer had no time to resolve sandbox bugs.
+
+You can grab the zip archive from GitHub Releases, install the Mac App Store edition, or join the TestFlight beta. Report user issues on the separate MenuHelperApp repository and developer issues on the MenuHelper repository. The developer credits SwiftyMenu, a similar project, as the inspiration for MenuHelper. The project is distributed under the FSL-1.1-MIT license.

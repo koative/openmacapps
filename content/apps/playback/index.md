@@ -16,7 +16,7 @@ download: "https://github.com/mafintosh/playback/releases"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-07"
+verified: "2026-12-24"
 sources:
   - "https://github.com/mafintosh/playback"
   - "https://github.com/mafintosh/playback/blob/master/LICENSE"
@@ -30,6 +30,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Playback is a video player built with Electron and Node.js. It plays MP4 and WebM files and can stream them to Chromecast on your network. The 2015 build also offers torrent, YouTube and IPFS links, but the tracker and gateway it relies on no longer answer, so treat those as unlikely to work. It suits people who want a basic player for local files.
+Open a local MP4 or WebM file and play it on your Mac, or send it to a Chromecast on your network. Playback is a small video player built with Electron and Node.js, and those two formats are all it lists.
 
-The README lists OS X and Windows as supported platforms and gives no macOS version or chip requirements. The latest release, 1.6.0, is from December 2015. The Mac build is a zipped app on the releases page.
+The player can also open plain HTTP links. The 2015 build offers torrent, YouTube and IPFS links as well, but the tracker and gateway it relies on no longer answer, so treat those as unlikely to work. A torrent also shares the video with other people while you watch it.
+
+The project is unmaintained. Version 1.6.0 from December 2015 is the last release, and the repository has not changed since November 2019. It still contains the Electron version of its time, which no longer receives security fixes. Use it for files you trust.
+
+The Mac build is a zipped app on the releases page. The README lists OS X and Windows as supported and gives no macOS version or chip requirements.

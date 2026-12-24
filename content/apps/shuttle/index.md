@@ -14,7 +14,7 @@ download: "https://github.com/fitztrev/shuttle/releases"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 maintenance: unmaintained
 maintenanceNote: "No release since October 2016 and no commit since March 2019."
@@ -30,6 +30,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Shuttle adds a simple shortcut menu to the macOS menu bar. You open its configuration, which lives in ~/.shuttle.json, define the menu items, and each item runs its action when you click it. It suits people who repeat the same few commands or destinations and want them one click away.
+When you run the same commands or SSH targets repeatedly, edit a JSON file in your home folder to turn them into clickable items in the macOS menu bar. Inspired by the Linux applet SSHMenu, Shuttle keeps those shortcuts one click away from the status bar.
 
-The app bundle declares macOS 10.8 as its minimum and has no usable code signature, so Gatekeeper rejects it: the first launch has to be allowed in System Settings. The last release, v1.2.9, is from October 2016, and the README lists a preferences panel and keyboard hotkeys only as roadmap items, so configuration is done by editing the file.
+The app reads its configuration from that file instead of a built-in settings window, and its documentation lives on the GitHub wiki. The default JSON includes a bash script that writes a command into Terminal without executing it.
+
+- Ships with English as the default language, plus Chinese and Spanish menu translations.
+- Supports Terminal tabs and iTerm.
+- Leaves out a preferences panel, keyboard hotkeys, update notifications, and cloud hosting API imports, which remain roadmap items.
+
+Shuttle has not seen a release since October 2016, when version 1.2.9 was tested against macOS 10.12.1 beta and iTerm 3.0.10. Its last repository push was in December 2021, and the app lacks a usable code signature, so Gatekeeper blocks first launch until you allow it in System Settings.

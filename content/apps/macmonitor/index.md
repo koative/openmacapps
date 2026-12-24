@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/bulldozestore/macmonitor"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-MacMonitor is a lightweight menu bar monitor that shows CPU thermal state, memory use, disk usage and battery time remaining. The README explains that it reads macOS's thermal state rather than temperature sensors, so the CPU is reported as Normal, Warm, Hot or Critical rather than in degrees. It suits people who want a light status display in the menu bar and not a full monitoring suite. The interface is available in 11 languages.
+When your Mac slows down under load, you can glance at the menu bar to see whether macOS is throttling the CPU. MacMonitor reads `ProcessInfo.thermalState` rather than temperature sensors, so it reports Normal, Warm, Hot, or Critical instead of degrees.
 
-It requires macOS 13 Ventura or later on Intel or Apple silicon. The release is ad hoc signed and not notarized, so the first launch needs right-click and Open. The README says the author built it without an Apple Developer account, and the only funding link is an optional coffee donation.
+Because it avoids SMC access and helper subprocesses, it skips sensor calls that macOS Ventura blocks for unsigned apps. Unlike iStat Menus, MacMonitor is MIT-licensed open source software.
+
+- Memory usage as a percentage combining active, wired, and compressed RAM.
+- Disk usage percentage read from `/System/Volumes/Data` every five minutes.
+- Battery time remaining or time to charge with a dynamic icon.
+- Individual show or hide toggles for each metric and a language picker.
+
+The app requires macOS 13 Ventura or later on Intel or Apple silicon Macs. It refreshes every three seconds except for disk, and uses around 4 MB of RAM at idle. The download is unsigned because the author has no Apple Developer account, so Gatekeeper stops the first launch until you right-click and choose Open. Building from source requires Xcode Command Line Tools.

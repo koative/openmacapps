@@ -18,7 +18,7 @@ maintenance: unmaintained
 maintenanceNote: "The authors have abandoned the project; no commit since October 2022 (checked 2026-11-06)."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/quickwords/quickwords"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; app icon, trademarks retained"
 ---
 
-Quickwords replaces a short typed trigger with a longer word, phrase or paragraph in any app, so you can type a few keys for a standard reply or sentence. It listens to global keyboard events to do this, and its README says it keeps only the last 20 keystrokes in memory and saves no typed data. Replacements need Accessibility access, as the README's FAQ explains.
+Type a short trigger in any app, and Quickwords swaps it for a saved word, phrase, or paragraph. A checkbox lets you mark any snippet inactive. Unlike TextExpander, Quickwords is open source under the MIT license.
 
-The authors say they have abandoned the project, and the README discourages new use because it has not received security updates for a long time. It suggests Raycast and Espanso as alternatives. The README does not state a minimum macOS version. The last commit is from October 2022.
+The authors have abandoned the project and advise against using it because it has gone a long time without security updates. Its last release dates from January 2019. For active replacements, the README points to Raycast or Espanso.
+
+Replacements require Accessibility access in System Preferences. The FAQ notes that Mojave and Catalina may require a restart before that permission takes effect. If the app stops working after long idle periods on Mojave or Catalina, go to the login screen with Ctrl+Cmd+Q and log back in.
+
+Quickwords monitors all global keyboard events, so it can see everything you type. The developer says it saves no typed data and keeps only the last 20 keystrokes in memory.

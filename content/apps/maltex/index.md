@@ -1,6 +1,6 @@
 ---
 name: "Maltex"
-summary: "Native SwiftUI download manager built on the aria2 engine, covering HTTP, FTP, BitTorrent and magnet links."
+summary: "Manages HTTP, FTP, BitTorrent, and magnet downloads in a SwiftUI Mac app built on the aria2 engine."
 category: "Internet"
 tags:
   - download-manager
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/SteveShi/Maltex"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Maltex is a native macOS rewrite of the Motrix downloader, built with SwiftUI on top of the aria2 engine. It handles HTTP, FTP, BitTorrent and magnet links, shows speeds and tasks from a menu bar extra, and includes a Safari extension that sends downloads to the app. An optional experimental aria2-next engine adds ED2K and Thunder links. It suits people who want a Motrix-style downloader that looks and behaves like a Mac app.
+Queue HTTP, FTP, BitTorrent, or magnet downloads from the main window or capture them straight from Safari. Maltex pairs a SwiftUI interface with the bundled `aria2` engine and tracks live speeds in the menu bar.
 
-It needs macOS 14 or later, and the release DMG is a universal build for Apple silicon and Intel. The app is ad-hoc signed and not notarized, so the first launch must be allowed in System Settings. The README describes the project as in active development, and the latest release is from September 2026. The bundled aria2 engine is GPLv2, while Maltex's own code is MIT.
+Search tasks by name or save folder, use hover actions to pause, resume, or reveal files in Finder, and check combined rates in the bottom status bar. Open the Inspector with Command+I for single-task details or batch actions on multi-selections.
+
+- Optional `aria2-next` engine adds ED2K and Thunder links, decimal speed limits, share-only seeding control, and magnet or ED2K link copying.
+- Automatic fallback switches back to standard `aria2` if `aria2-next` fails to start.
+- Safari Web Extension captures browser downloads and sends them to Maltex.
+- Menu bar extra shows real-time speeds and manages active tasks.
+
+Maltex needs macOS 14 or later on Apple silicon or Intel. The project is in active development, and building from source requires Xcode 15 or later plus XcodeGen. Logs and config files live under `~/Library/Application Support/Maltex`. Maltex's own code is MIT-licensed, while bundled `aria2` and `aria2-next` are GPLv2. macOS blocks the first launch because the app is not notarized; you can allow it in System Settings.

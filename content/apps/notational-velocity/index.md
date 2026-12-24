@@ -17,7 +17,7 @@ homebrew: "notational-velocity"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/scrod/nv
@@ -31,6 +31,10 @@ assets:
     license: "GPL-3.0 repository asset; Notational Velocity name and icon retained by the project"
 ---
 
-Notational Velocity is built around a single field at the top of the window. Typing there filters every note whose title or body contains your words, pressing Return creates a note with that title, and the body underneath is edited directly, with changes written to disk continuously instead of through a Save command. Almost everything is reachable from the keyboard, and the app inspired later forks such as nvALT.
+Type in the single field at the top of the window, and Notational Velocity shows every note whose title or body contains your words. Press Return, and the same words become the title of a new note. There is no separate search and no button for a new note.
 
-The previous tagged release dates from 2011, but the original author resumed work in 2026: versions 2.5.1 and 2.5.2 were published on GitHub in October 2026 with fixes for macOS 26, and current builds declare macOS 11.5 as the minimum. The project is GPL-3.0; downloads are the zip files attached to its GitHub releases.
+You edit the text right below that field. Changes are written to disk as you type, so there is no Save command to remember. Almost everything can be reached from the keyboard, an approach that later apps such as nvALT took over.
+
+The app went quiet after its 2011 release, and then the original author resumed work in 2026. Versions 2.5.1 and 2.5.2 came out on GitHub in October 2026 with fixes for macOS 26.
+
+Current builds need macOS 11.5 or later. Download the ZIP file from the GitHub releases or install the `notational-velocity` Homebrew cask. The code is under GPL-3.0.

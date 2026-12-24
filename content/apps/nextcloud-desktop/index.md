@@ -22,7 +22,7 @@ homebrew: "nextcloud"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/nextcloud/desktop
@@ -37,6 +37,12 @@ assets:
     license: "Nextcloud trademark (LicenseRef-NextcloudTrademarks); not covered by the GPL-2.0-or-later code license"
 ---
 
-Nextcloud Desktop is the Mac client for Nextcloud Files. You sign in to a Nextcloud server, pick which folders to sync, and the client keeps local copies and the server version in step, uploading your changes and pulling in edits made on other devices or by people you share with.
+Pick folders on a Nextcloud server and keep them in step with your Mac. The client uploads your changes and pulls in the edits made on other devices or by people you share with, and it leaves you with local copies you can open offline.
 
-It does nothing on its own: you need an account on a Nextcloud server, either one you run yourself or one from a hosting provider. The current release requires macOS 13 or later; for older systems Nextcloud lists a legacy build that runs on macOS 11 and later. The app is free from nextcloud.com, which links to the builds published on GitHub.
+It does nothing without an account on a Nextcloud server. That can be a server you run yourself or one from a hosting provider. Files you put in a synced folder leave your Mac for that server, so it matters who operates it.
+
+Unlike Dropbox, both the client and the server software are open source, and you choose where the files are stored. The same client exists for Windows and Linux.
+
+The current release needs macOS 13 or later. For older systems, Nextcloud lists a legacy build that runs on macOS 11 and up.
+
+Download the installer from nextcloud.com or use the `nextcloud` Homebrew cask. The code repository on GitHub carries no installers itself. The app is free and licensed under GPL-2.0-or-later.

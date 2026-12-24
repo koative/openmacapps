@@ -12,12 +12,13 @@ website: "https://roketrp.github.io/QuotaBar/"
 license: "MIT"
 licenseUrl: "https://github.com/RoketrP/QuotaBar/blob/main/LICENSE"
 download: "https://github.com/RoketrP/QuotaBar/releases/latest"
+arch: apple-silicon
 macos: "14"
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/RoketrP/QuotaBar"
@@ -31,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-QuotaBar shows how much of your Codex usage remains in the 5-hour and weekly windows, and when each window resets. It refreshes about every minute and signs in through the official Codex ChatGPT flow, so you do not hand over an API key, password or token. It is for people who use Codex heavily and want to check their limits without opening Codex or ChatGPT. The README also describes a compact floating HUD, a right-click status menu and a global shortcut.
+Glance at your menu bar to check remaining Codex 5-hour and weekly limits plus reset countdowns without leaving your current app. QuotaBar refreshes every 60 seconds and signs in through the official Codex ChatGPT flow, so you never hand over an API key, password, or browser cookie.
 
-Requires macOS 14 or later on an Apple silicon Mac; the README says there is no Intel build. The README says the GitHub download is ad-hoc signed and not notarized, so the first launch needs Open Anyway under System Settings › Privacy & Security. The README says the app has no ads or analytics SDKs, and it describes sponsorship as voluntary.
+Left-click the icon for the detail panel, right-click for quick actions, or press Option+Cmd+Q to toggle a floating HUD that remembers its screen and position. You can copy an account-free summary, turn on low-quota or reset notifications, and opt in to 30 days of local history with CSV export. If you grant access to your local Codex log folder, it also shows cumulative token counts and a 30-second output rate, though compressed logs need zstd installed separately.
+
+QuotaBar runs only on Apple silicon Macs with macOS 14 or later, with no Intel build. The download unpacks to over 200 MB because it bundles the Apache-2.0 Codex CLI. Releases are ad-hoc signed and not notarized, so Control-click and choose Open on first launch, and verify the SHA-256 file if you want. Updates run inside Settings > About.
+
+The developer says there is no backend, ad SDK, or analytics SDK. Snapshots stay in memory unless you enable local history, which keeps a SHA-256 fingerprint of your email on disk to separate accounts. Official OpenAI and GitHub RSS feeds stay off until you enable them.

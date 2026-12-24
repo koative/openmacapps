@@ -16,7 +16,7 @@ download: https://github.com/edinabazi/Kompakt/releases
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/edinabazi/Kompakt
@@ -30,6 +30,8 @@ assets:
     license: MIT repository asset
 ---
 
-Kompakt waits in the menu bar until you start dragging a media file, then shows a drop target at the edge of the screen. Dropping a PNG, JPEG, WebP, GIF, SVG or MP4/MOV video optimises it in place, and a second area converts between common image formats or turns MOV and M4V clips into MP4, with a before-and-after size readout.
+Start dragging a supported file on your Mac, and a drop zone appears on the right side of the screen. Drop a PNG, JPG, JPEG, WebP, GIF, SVG, MP4, MOV, or M4V file into the target to shrink it, or drop a supported file into the conversion area. You get a size comparison right away, with no upload page, file picker, or export screen.
 
-Settings are deliberately few: lossless or smaller lossy output, optional downscaling of videos to 1080p or 720p, and whether results replace the original. The project describes itself as early, with folder watching and Finder actions on its roadmap; disk images are on the GitHub releases page.
+The conversion area turns PNG, JPG, and WebP into one another, and converts MOV or M4V clips to MP4. In settings, pick lossless or smaller lossy compression, and choose to replace optimized originals or save copies. Videos can keep their original size or scale down to 1080p or 720p. Converted files always keep the original.
+
+The menu bar panel lists recent runs and holds settings, updates, and quit controls. You can also install Kompakt with Homebrew. The project is early, and watched folders, Finder actions, custom presets, and Shortcuts support remain on the roadmap.

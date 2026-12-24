@@ -16,7 +16,7 @@ download: https://apps.apple.com/us/app/notenik/id1465997984
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/hbowie/Notenik-25
@@ -31,6 +31,10 @@ assets:
     license: MIT repository asset; Notenik name and logo retained by the author
 ---
 
-Notenik keeps every note in its own plain-text file, and a folder of notes forms a Collection that can live anywhere, including a synced cloud folder. Notes start with a title and a Markdown body, and each Collection can add further fields, tags and its own structure, so the same app can hold a journal, a reading list or a set of reference pages.
+Keep notes as plain-text files that you can still read when you stop using the app. In Notenik each note is one file, and a folder of notes forms a Collection. The folder can live anywhere, including one that a cloud service syncs.
 
-Notenik also covers organizing and publishing notes; the project's own documentation and website are maintained as Notenik Collections. The Mac interface code moved from the older notenik-swift repository to Notenik-25 in 2025, alongside separate MIT-licensed libraries, and the app is distributed through the Mac App Store.
+A note starts with a title and a Markdown body. Each Collection can add its own fields, tags and structure, so the same app can hold a journal, a reading list and a set of reference pages.
+
+Notenik can also organize and publish what you write. The documentation and the website of the project are Collections themselves, which makes them a useful example to open and study. That range takes some time to learn; the project offers an introductory video and a forum for questions.
+
+The app is distributed through the Mac App Store, and there are no builds on GitHub. The interface is written in Swift with AppKit. Its code moved to a new repository, Notenik-25, in 2025, next to separate libraries. All of them are under the MIT license.

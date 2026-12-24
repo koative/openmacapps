@@ -16,7 +16,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/wongsiufool/sidekey"
@@ -30,6 +30,11 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Sidekey pairs a free iPhone app with a helper that runs on your computer. The iPhone app provides a shortcut keyboard, a trackpad and a microphone input, and the Mac helper sends those keystrokes and pointer movements over your local Wi-Fi. It suits people who want their phone to act as a remote keyboard or trackpad for a computer they own. The computer side is a Python helper packaged for macOS and Windows.
+Scan the QR code shown by the Mac helper using the free Sidekey iPhone app to turn your phone into a wireless shortcut keyboard, trackpad, and microphone. The open-source Mac helper runs locally and injects keystrokes, mouse moves, and pasted text over your Wi-Fi network.
 
-The Mac DMG is signed and notarized, per the project's README, and the first run needs Accessibility permission so the helper can send keys and clicks. The iPhone app is on the App Store and must be installed separately. The project does not publish a minimum macOS version for the helper.
+- Connects over TLS-encrypted WebSockets using a 128-bit token and a self-signed certificate whose SHA-256 fingerprint is pinned during QR pairing.
+- Stores tokens and private keys with owner-only file permissions and writes no logs by default.
+- Surfaces running Claude Code and Codex sessions on your phone so you can tap one to switch apps when using iOS app 1.1.
+- Supports key presses, modifiers, left or right modifier distinction, and clipboard paste to bypass input methods for mixed text.
+
+You need the separate Sidekey iPhone app from the App Store, and the Mac helper asks for Accessibility permission on first launch to send keys and clicks. Do not downgrade from iOS app 1.1 to 1.0, because the older version can reset custom key layouts. In laptop keyboard mode on macOS, Caps Lock does not toggle, only the US layout works, and Shift-modifier number shortcuts like ⌘⇧3 may fail. The developer says traffic stays on your local network and nothing is sent to external servers.

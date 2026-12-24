@@ -1,6 +1,6 @@
 ---
 name: "Personal Ops Manual"
-summary: "Native macOS manual of Markdown pages for your machines, services and agents, readable by agents over MCP."
+summary: "Browses a folder of Markdown setup docs for your machines and services, with read-only MCP access for agents."
 category: "Productivity"
 tags:
   - knowledge-base
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/aka-kika/personal-ops-manual"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Personal Ops Manual keeps one Markdown page for each machine, service, launch agent, agent or domain in your setup, with wiki-style links between them and a line at the end of each page saying when its facts were last checked. The app is a three-column reader over that folder. An MCP server exposes the same folder to AI agents as read-only search and fetch tools, plus an inbox where agents can report changes for the operator to act on. It suits people who run their own machines and services and want their agents to work from the same, current documentation.
+Keep a folder of plain Markdown pages documenting every machine, service, and agent in your setup, then read them in a three-column viewer. Pages link to each other with wiki links, show backlinks so you can trace connections, and display frontmatter details at the bottom. You can search across the manual with Cmd-K and pin important pages to the top of any category.
 
-It needs macOS 26 or later, and the MCP server needs Node 18 or newer. The release zip is Developer ID signed and notarized. The model is one operator writing and other agents reading and reporting, so the value depends on someone keeping the pages up to date.
+The app only reads pages and never edits, creates, or deletes them. It requires macOS 26 or later, and the bundled MCP server requires Node 18 or later. To stop other agents with file access from changing your docs, a helper script applies the macOS locked flag to the folder while leaving the inbox open.
+
+Seven MCP tools expose your docs to AI agents as read-only search and fetch calls, plus an inbox where agents append change reports. In Settings, you can connect the server to agents like Claude Code, Claude Desktop, Cursor, or Goose. A Drift view also checks frontmatter assertions against your Mac once a day.
+
+The release build is Developer ID signed and notarized. GitHub status reads from your existing `gh` login and local `git`, so the app holds no token.

@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/arian-shamaei/nowbar"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-nowbar swaps the Now Playing glyph in the menu bar for the artwork of the current track. Clicking it opens the usual Now Playing card, and when nothing is playing it lists recent sources with play and skip buttons. It works with Music, Spotify, browsers and other apps that publish now-playing data. It is for people who want to see what is playing without opening Control Center.
+Glance at your menu bar to see the current track's album art instead of Apple's static Now Playing icon. Left-clicking opens a Now Playing card with scrolling marquee titles, a seek bar, and playback controls. When nothing plays, the panel shows recently seen sources with artwork and play or skip buttons, saved across restarts. Safari sessions display the Safari icon when no artwork is available.
 
-It requires macOS 13 or later on an Apple silicon Mac, since the release binary is arm64 only. The direct download is not notarized, so the first launch needs right-click and Open. It reads system now-playing data through `media-control`, which you install separately with Homebrew. A Mac App Store version also exists; the README says it covers only Music and Spotify.
+The direct download supports Music, Spotify, browsers, VLC, and other apps that publish now-playing data. On macOS 14.4 or later it also adds a live audio-reactive equalizer. There is no Dock icon or window, and right-clicking toggles Launch at Login. You can hide Apple's own Now Playing item in Control Center settings.
+
+Install the separate `media-control` dependency with Homebrew before using the direct download, because macOS 15.4 locked down the private MediaRemote framework. The GitHub release is not notarized, so the first launch needs right-click and Open. A Mac App Store edition also exists, but its sandboxed backend covers only Music and Spotify and prompts for automation permission per player. It runs on Apple silicon Macs with macOS 13 or later.

@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/trustbe/nativevoice"
@@ -34,6 +34,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-NativeVoice is a dictation app for macOS. You hold the right Command key, speak, and release it, and the transcript is pasted wherever the cursor is. It is aimed at people who dictate in languages that Apple's built-in dictation handles poorly, and it supports 36 of them. A custom vocabulary file helps with names and technical terms.
+Hold the right Command key, speak, and release it to paste the finished transcript wherever your cursor sits. NativeVoice focuses on languages that Apple's built-in dictation handles poorly or omits, such as Czech, Polish, Hungarian, Ukrainian, Greek, Bulgarian, Estonian, Latvian, and Icelandic. A custom vocabulary file at `~/.config/nativevoice/vocabulary.txt` (editable from the menu bar, one term per line with `#` comments) improves recognition for names, brands, and technical terms.
 
-Audio is sent to ElevenLabs for transcription, so this is not an offline tool. You need your own ElevenLabs API key, which is stored in the Keychain. The app is free, but ElevenLabs has a limited free tier and paid plans. It requires macOS 13 or later and is a universal build. The release disk image is notarized. On first launch the app asks for Microphone, Input Monitoring and Accessibility permissions, and it needs both Input Monitoring and Accessibility to respond to the key and paste the text.
+On first launch, you must grant three macOS permissions. Microphone records your speech. Input Monitoring detects the trigger key and requires a restart, which the app offers to perform. Accessibility lets the app paste text; without it, transcription runs but nothing appears at your cursor.
+
+Audio leaves your Mac and goes to ElevenLabs for transcription, so NativeVoice needs an internet connection and your own ElevenLabs API key. The app stores that key only in the macOS Keychain and bills nothing itself, since ElevenLabs charges by usage. If you are comparing it with Wispr Flow, NativeVoice is MIT-licensed and uses your own ElevenLabs key with no bundled subscription. It requires macOS 13 or later and ships as a universal build for Apple silicon and Intel Macs. Releases are signed with a Developer ID and notarized.

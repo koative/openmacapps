@@ -1,6 +1,6 @@
 ---
 name: "Screen Capture"
-summary: "Native screenshot tool with region annotation and scrolling long capture, built on ScreenCaptureKit."
+summary: "Captures screen regions with inline annotation and stitches scrolling long captures using ScreenCaptureKit."
 category: "Utilities"
 tags:
   - screenshots
@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/nasadunadu/screen-capture-macos"
@@ -33,6 +33,10 @@ assets:
     license: "Apache-2.0; upstream app icon from AppIcon.icns in ScreenCapture.app, trademarks retained"
 ---
 
-Screen Capture takes region screenshots with an inline annotation toolbar (Command-4 by default) and scrolling long captures (Command-5). The scrolling mode stitches a page as it scrolls and trims sticky headers and footers from the result. It is for people who want a small, fast native tool for screenshots and markup without subscriptions or accounts. The README says it makes no network connections and has no analytics.
+Press Command-4 to select a screen region with an inline annotation toolbar, or press Command-5 to stitch a tall page into a scrolling long capture. Both shortcuts are customizable in Settings, and Escape cancels an active capture or export.
 
-It needs macOS 14.0 or later on Apple silicon; the README points Intel users to the older universal v0.4.14 release. The DMG is signed with a Developer ID and notarized, so it opens without a Gatekeeper workaround. The first capture asks for Screen Recording permission. Shortcuts can be changed in Settings.
+Region captures give you four-corner rulers, vector markup tools, and full-resolution redaction in pixelate, blur, solid black, or solid white using rectangle or brush modes. Scrolling long captures run at 60 fps, trim repeated sticky headers and footers, and display a rolling Retina side preview. A direct save button on the long-capture bar writes PNG or JPEG files, and cancelling the save panel keeps your stitched image cached so you can retry.
+
+The current build requires macOS 14.0 or later on Apple silicon. If you use an Intel Mac, the project points you to the older universal v0.4.14 release. Screen Recording permission is requested on your first capture, and the app never records audio or video. It ships Developer ID signed and Apple notarized, so it launches without Gatekeeper workarounds.
+
+Unlike CleanShot X, Screen Capture is open source under the Apache 2.0 license. The developer says it has no accounts, no analytics, no cloud uploads, and no network access, keeping every captured pixel on your Mac.

@@ -16,7 +16,7 @@ licenseUrl: "https://github.com/Aayush9029/petal/blob/main/LICENSE"
 download: "https://github.com/Aayush9029/petal/releases"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Aayush9029/petal"
@@ -29,6 +29,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Petal turns speech into text on your Mac, with a local-first design: transcription is meant to stay on the device. An optional cleanup step rewrites a rambling dictation into the short message you meant, using Petal's own on-device model or a cloud model. For cloud cleanup you can supply your own OpenAI, Anthropic or OpenRouter key, or point it at a local server such as Ollama or LM Studio. It suits people who dictate messages and notes and want to choose where their words go.
+Dictate a message or a note and get text back, with the transcription done on your own Mac. Petal can then turn a rambling recording into the short message you meant. That cleanup is optional: it runs on Petal's own on-device model, Petal W1, or on a cloud model you choose.
 
-The README does not state a minimum macOS version. Cloud models receive the transcript, and a screenshot only when the Screen option is on; that option needs Screen Recording access and is not available for custom servers. API keys are kept in the macOS Keychain. Petal also has an iOS version, which is listed separately on the App Store.
+For cloud cleanup you add a key from OpenAI, Anthropic or OpenRouter, or you point the app at a server such as Ollama or LM Studio. Different apps can use different models. Keys are stored in the macOS Keychain.
+
+Cloud models receive the transcript. They also get a screenshot if you turn on the Screen option, which needs the Screen Recording permission.
+
+There is a command line tool too. It transcribes audio files with any model you downloaded in the app and can write the result to a text file.
+
+Unlike Wispr Flow, Petal is open source under the MIT license and can work without a cloud service. The README does not name a minimum macOS version.

@@ -1,6 +1,6 @@
 ---
 name: 'Pastel'
-summary: 'Find and download earlier versions of iPhone, iPad and Vision Pro apps from Apple using your own account.'
+summary: "Finds and downloads earlier versions of iPhone, iPad, and Vision Pro apps from Apple using your own account."
 category: 'Utilities'
 tags:
   - ios
@@ -17,7 +17,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/EEliberto/Pastel-macOS
@@ -30,6 +30,10 @@ assets:
     license: 'Apache-2.0 repository asset; project name and icon retained by the author'
 ---
 
-Pastel searches the App Store for iOS, iPadOS and visionOS apps, shows their version history, and fetches a chosen build as an IPA from Apple with the signed-in Apple account. Free apps can be added to the account first; paid ones must already have been bought. Downloaded IPAs are kept in a library grouped by app, from which they can be revealed in Finder or sent to a nearby iPhone or iPad with AirDrop.
+Before replacing an iPhone, iPad, or Vision Pro app, you can download an earlier IPA build with Pastel. It searches the App Store and gathers version history from Timbrd, Agzy, Bilin, and Apple, while always fetching IPAs from Apple. You can also enter an App ID and version ID directly.
 
-The interface is in Chinese, Japanese, Korean and Thai, and the README is written in Chinese. The project states that it needs macOS 26 or later on a Mac with Apple silicon; DMGs are published on the GitHub releases page.
+Free apps are added to your account after confirmation, while paid apps must already be purchased. You can control concurrent downloads, pause or resume items, and browse finished IPAs grouped by app with version, region, account, and update status. From the library, you can reveal files in Finder or share them via AirDrop.
+
+Pastel requires macOS 26 or later on Apple silicon. Its interface supports Simplified Chinese, Traditional Chinese, Japanese, Korean, and Thai. Building from source requires `npm install` in `NodeProject` and Xcode, with no Apple developer account needed.
+
+You must sign in with an Apple account and complete two-factor authentication in Settings. Passwords and session data are encrypted with AES-GCM under a master key in macOS Keychain, and saved sessions are reused with Apple App Store services. Network traffic follows macOS proxy settings and supports HTTP, HTTPS, SOCKS5, `ALL_PROXY`, and `NO_PROXY`.

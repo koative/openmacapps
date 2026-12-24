@@ -14,13 +14,13 @@ website: "https://getspit.app"
 license: "MIT"
 licenseUrl: "https://github.com/Draxo-io/spit/blob/main/LICENSE"
 download: "https://github.com/Draxo-io/spit/releases/latest"
-macos: "15"
+macos: "14"
 arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Draxo-io/spit"
@@ -34,6 +34,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Spit records while you hold the Globe key for push-to-talk or tap it to start and stop, then inserts the transcript at the cursor through the Accessibility API, with a paste fallback for apps that refuse it. Transcription runs locally with WhisperKit, and a live preview appears while you speak. Optional features include on-device cleanup of punctuation and paragraphs, translation on macOS 15 and later, a personal vocabulary, and reading selected text aloud. It suits people who want dictation without sending audio to a service or paying a subscription.
+Tap the Globe key to start and stop recording, or hold it for push-to-talk, and Spit inserts the transcript at your cursor through the Accessibility API. When an app rejects direct insertion, Spit falls back to pasting with Command-V. While you speak, a live preview streams words on screen using Apple's SFSpeechRecognizer.
 
-It needs macOS 14 or later and Apple silicon (M1 or newer), because on-device Whisper inference requires it. The release is notarized with a Developer ID. Spit asks for microphone and Accessibility access, and its README states that it has no analytics or telemetry and makes no network requests during normal use.
+Spit requires Apple silicon (M1 or newer) and macOS 14 or later, so Intel Macs cannot run it. Post-transcription auto-translate needs macOS 15 or later because it relies on the system Translation API. Building the app from source also requires Xcode 15 or later. The build is notarized, so macOS opens it normally.
+
+Transcription runs locally through WhisperKit. You can pause Spotify, Apple Music, and web players automatically during dictation, clean up punctuation and paragraphs with an on-device model, and keep personal word substitutions or prompt hints. Press the hotkey with text selected to hear it read aloud with AVSpeechSynthesizer. Unlike Wispr Flow, Spit is open source, needs no account, and runs without cloud servers or API keys.
+
+The app stays inside the App Sandbox with microphone and Accessibility entitlements. The developer says it sends no audio off your Mac, collects no analytics or telemetry, and makes no network requests during normal use.

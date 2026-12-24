@@ -1,6 +1,6 @@
 ---
 name: "OpenSnek"
-summary: "Native macOS app that configures supported Razer mice over USB or Bluetooth, so Razer Synapse is not needed."
+summary: "Configures supported Razer mice and select lighting accessories over USB, dongle, or Bluetooth without Razer Synapse."
 category: "Utilities"
 tags:
   - razer
@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/gh123man/OpenSnek"
@@ -32,6 +32,13 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-OpenSnek adjusts DPI, lighting, button mappings and onboard profiles on supported Razer mice, connected by USB or Bluetooth, without Synapse or Windows. For some keyboards, keypads and charging accessories it controls lighting only. The project was built by reverse engineering the device protocols, and its README keeps a table of which models are validated by the maintainers and which by contributors. It suits Mac users with a supported Razer mouse who want to avoid Synapse.
+Plug in a supported Razer mouse or pair it over Bluetooth to change DPI, lighting, and buttons on your Mac. Unlike Razer Synapse, OpenSnek lets you configure those devices directly on macOS without Windows or a second machine.
 
-It requires macOS 14 or later. The DMG is Developer ID signed and notarized. USB control needs Input Monitoring permission for OpenSnek under System Settings > Privacy & Security. Support varies by model: the README says, for example, that the Naga V3 Pro's scroll-wheel modes cannot be read or changed by the app.
+The project reverse engineers Razer protocols for Basilisk, Naga, Orochi V2, and Lancehead Tournament Edition models. It also offers early lighting-only control over wired USB for the Huntsman Mini, Tartarus Pro, Mouse Dock, and Mouse Dock Pro.
+
+- Adjust DPI stages, polling rate, and sleep timers, and view battery levels on supported models, depending on the connection type.
+- Remap supported buttons and save mappings to onboard storage, using the shortcut recorder or manual modifier selection for macOS-intercepted combos like Command + Shift + 4.
+- Apply static lighting colors or zones, and use optional menu bar controls for quick DPI changes.
+- Share controls between wired USB and dongle connections, checking the feature matrix for model-specific limits.
+
+OpenSnek requires macOS 14 or later. Grant Input Monitoring permission for USB control in System Settings, and allow Bluetooth access when prompted. Limits vary by model: the Naga V3 Pro has no scroll-wheel settings or onboard profile management, and Basilisk V3 Pro Bluetooth lighting is limited to static colors. Saving Naga V2 HyperSpeed edits over Bluetooth still needs hardware testing, and some mapped connections await contributor validation. Releases are signed with a Developer ID and notarized.

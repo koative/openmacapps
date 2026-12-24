@@ -19,7 +19,7 @@ notarized: true
 homebrew: "kiwidesk"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/KiwiCanopy/KiwiDesk"
   - "https://github.com/KiwiCanopy/KiwiDesk/blob/main/LICENSE"
@@ -33,6 +33,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-KiwiDesk is a tiling window manager for macOS. It tiles open windows as soon as it starts, without a configuration file. For more control it offers Lua scripting, profiles, advanced layouts and per-space rules, plus a command-line tool and an event stream. It is for people who want automatic tiling on a Mac and do not want to write a config before they can move a window.
+Grant Accessibility permission, click Start Tiling, and KiwiDesk arranges your open windows immediately without a configuration file. It keeps native macOS Desktops intact and runs without disabling System Integrity Protection. When you want deeper control, you can add Lua scripts, profiles, advanced layouts, per-space rules, a command-line tool, and an event stream.
 
-KiwiDesk needs macOS 14 or later on Apple silicon, plus Accessibility permission. The release is signed and notarized, and it checks for updates itself. The README says it uses some private Apple APIs, each with a public fallback, and that a few features switch themselves off after a macOS update. The license is source-available rather than open source.
+KiwiHub works as an app switcher. Hold Option and press Tab to switch when you release, or rebind it to Command-Tab in Settings. Press Control-Option-J to keep it open for searching. Use Command-Q to quit an app, Command-H to hide it, or Command-W to close a window. Command-W can close a window on another Desktop without switching to it.
+
+KiwiDesk requires macOS 14 or later on Apple silicon. The Homebrew cask puts the `kiwidesk` CLI on your `PATH`, and a Nix flake is available through Home Manager. Where tiling uses a private Apple API, a public fallback sits beside it. A few features turn themselves off after a macOS update instead of breaking your desktop.
+
+Signed and notarized releases check for updates in-app, while Nix installs update through `home-manager switch`. KiwiDesk uses Business Source License 1.1, which is source-available rather than open source. Use is free at home and work. Offering, selling, bundling, or hosting it or a derivative requires a commercial license, and each version becomes MIT after four years.

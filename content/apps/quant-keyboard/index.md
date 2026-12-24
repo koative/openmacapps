@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/avklyuev79-hash/quant-keyboard"
@@ -33,6 +33,10 @@ assets:
     license: "Trademark of Quant (quant-agency.ru); not covered by the MIT code license; trademarks retained"
 ---
 
-Quant Keyboard corrects text typed in the wrong keyboard layout. When it recognizes a word typed in the other language, it erases the word, retypes it in the right layout and switches the input source. A hotkey converts a selected passage, and optional fixes handle common typing slips. It scores words with a local character model instead of block lists, and it sends nothing over the network. It suits people who write in two layouts and want the correction to happen as they type.
+Type a word in the wrong keyboard layout, and Quant Keyboard erases it, retypes the word properly, and switches your input source. A hotkey converts a selected paragraph or the last word using double Shift, Option, or Alt+Shift, and restores your clipboard afterward.
 
-It requires macOS 13 or later on an Apple silicon Mac, since the release binary is arm64 only. The DMG is not notarized, so the first launch has to be allowed in System Settings. It needs Accessibility permission because it intercepts keystrokes. The app has no Dock icon. The MIT license does not cover the Quant name, logo or visual identity.
+Unlike Punto Switcher, Quant Keyboard relies on its own probabilistic n-gram model instead of block lists of impossible letter combinations. Optional toggles handle double capitals, spaces after commas, and common typos. When you undo a correction several times, the app suggests adding that word to your exceptions. You can also pause switching in selected apps from the menu bar, where it sits without a Dock icon.
+
+It requires macOS 13 or later on Apple silicon and asks for Accessibility permission to read keystrokes. Because the DMG is not notarized, allow the first launch in Privacy & Security or by right-clicking and choosing Open.
+
+The developer says nothing leaves your Mac, with no telemetry or network use. Typed words stay in memory only until a space, punctuation mark, or app switch, and macOS Secure Input pauses capture in password fields. Local diagnostic logs remain off unless enabled in Terminal. The MIT license covers the code, not the Quant name, logo, or visual identity.

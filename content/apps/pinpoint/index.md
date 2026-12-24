@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/croustibat/Pinpoint"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Pinpoint is a menu bar screenshot tool for explaining interface problems to an AI agent. Capture a region or a window, drop numbered markers, arrows and rectangles on it, and copy the annotated PNG together with text or JSON that describes each marker. Markers can also carry the accessibility label under them and any text that Pinpoint reads there with on-device OCR, and areas can be redacted before you share. It suits developers who use Claude Code, Codex or similar tools.
+Press Command-Shift-1 to dim the screen, drag a rectangle, and press Return to confirm before placing numbered markers on the shot. Hold Space while selecting to capture a single window, or press Option-Shift-A to annotate an image from your clipboard.
 
-Pinpoint needs macOS 15 or later and runs on Apple silicon and Intel; the DMG is a universal build. It is signed with a Developer ID and notarized, so it opens without a workaround. Screen Recording permission is required to take captures, while Accessibility is optional and only adds interface details to markers. According to the README, captures, OCR and accessibility reads stay on the Mac.
+Copy your work to get an annotated PNG plus Markdown or JSON with each marker's coordinates and note. Pinpoint also writes those files to a fixed folder in Application Support so coding agents can read them from disk.
+
+- Redact secrets with Command-4 to black them out and strip them from exported text and accessibility data; Command-5 blurs an area instead.
+- Pull text under each marker with on-device Vision OCR, and optionally include macOS accessibility roles, labels, and container paths.
+- Embed the legend and instructions in the PNG for chat tools that drop clipboard text, or apply Bug, Review, or Implement presets.
+- Review older screenshots in the Shelf, or trigger captures from agents through the bundled CLI, MCP server, and URL scheme.
+
+Pinpoint requires macOS 15 or later on Apple silicon or Intel and is notarized. Screen Recording permission is mandatory for captures; Accessibility is optional and only adds element metadata. The developer states that captures, OCR, and accessibility reads stay on your Mac, and the handoff archive retains only the 10 most recent captures.

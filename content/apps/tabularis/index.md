@@ -21,7 +21,7 @@ homebrew: "tabularis"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/TabularisDB/tabularis
@@ -35,6 +35,10 @@ assets:
     license: "Apache-2.0; upstream project asset, trademarks retained"
 ---
 
-Tabularis is a desktop client for querying and browsing databases. PostgreSQL, MySQL and MariaDB, and SQLite work out of the box, and plugins add others such as DuckDB, ClickHouse, Redis, MongoDB and Oracle. Alongside a SQL editor and an editable data grid, it has notebooks that mix SQL, Markdown and charts, a visual query builder, and interactive graphs of EXPLAIN plans.
+Connect to MySQL, MariaDB, SQLite, and PostgreSQL to browse schemas, run queries, and inspect results in a data grid. It installs the official PostgreSQL plugin by default and offers additional driver plugins for databases such as ClickHouse, DuckDB, MongoDB, Oracle, Redis, and SQL Server. Plugins speak JSON-RPC over stdio, so they can be written in any language.
 
-Optional AI features turn questions into SQL through a cloud provider or a local model in Ollama, and a built-in MCP server lets AI coding tools read schemas and run queries. The project started in 2026 and releases often. macOS builds for Apple silicon and Intel are signed and notarized, Homebrew lists macOS 12 as the minimum, and the app checks for updates at startup. It is built with Tauri and also runs on Windows and Linux.
+Beyond the SQL editor and data grid, Tabularis includes SQL notebooks that combine SQL cells, Markdown cells, cross-cell variables, and charts. You can also build queries visually, inspect interactive EXPLAIN plan graphs, and trace blocking chains in Server Sessions. Optional AI text-to-SQL works with local models in Ollama, and a built-in MCP server lets AI agents read schemas and run queries, with write approval required by default.
+
+Unlike TablePlus, which is commercial software, Tabularis is free and open source under the Apache-2.0 license. macOS builds cover both Apple silicon and Intel and are signed and notarized by Apple, so they open without extra Gatekeeper steps. You can also install via Homebrew or self-host Tabularis in a browser using Docker.
+
+Tabularis checks for updates automatically when it starts and notifies you of new versions. Cloud database and AI plugins such as Neon and Google Gemini are available separately in the plugin registry if you choose to add them.

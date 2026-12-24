@@ -1,6 +1,6 @@
 ---
 name: "LanGuard"
-summary: "Menu bar app that switches Wi-Fi off while a wired Ethernet link is up and back on when you unplug, without admin rights."
+summary: "Switches Wi-Fi off when a wired Ethernet link connects and back on when you unplug, without admin rights by default."
 category: "Utilities"
 tags:
   - menu-bar
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/roypadina/LanGuard"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-LanGuard is a menu bar app that turns Wi-Fi off when a wired Ethernet link comes up and turns it back on when you unplug. It is for people who dock a laptop and want macOS to stop keeping Wi-Fi active next to a cable. The Wi-Fi switch goes through CoreWLAN, so the basic toggle does not need an administrator password. An optional Connection Protection mode installs a root helper and asks for one admin password.
+When you plug in an Ethernet cable or dock your Mac, LanGuard turns Wi-Fi off, then restores it when you unplug. It acts only on link transitions, so flipping Wi-Fi back on manually leaves it on until you disconnect. You pick which wired and Wi-Fi adapters participate, while virtual VPN and VM adapters stay ignored by default. It catches changes during sleep and offers a customizable shortcut (`⌃⌥⇧⌘L` by default) to switch to Wi-Fi before unplugging.
 
-Requires macOS 14 or later, as a universal build for Apple silicon and Intel. The app is ad-hoc signed and not notarized, so the first launch is blocked until you choose Open Anyway under System Settings › Privacy & Security. Apart from a daily update check against GitHub, the app makes no network calls and has no analytics.
+LanGuard is ad-hoc signed and not notarized. On first launch, macOS blocks it until you click Open Anyway in System Settings under Privacy & Security, or clear its quarantine flag. You can also build it from source.
+
+Basic toggling uses CoreWLAN with no admin password. Optional Connection Protection installs a root helper after one admin prompt to keep sessions alive across hand-overs. It requires IPv4, DHCP, and a shared router for LAN and Wi-Fi, and does not work with full-tunnel VPNs. LanGuard requires macOS 14 or later on Apple silicon and Intel under the MIT license.
+
+Beyond a daily GitHub update check, LanGuard sends one anonymous usage report daily by default through a Cloudflare relay to TelemetryDeck, excluding network and adapter names. You can turn it off in Settings or run `defaults write com.roy.languard usageDataEnabled -bool false`.

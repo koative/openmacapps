@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Ahmadjondev/MacMonitor"
@@ -34,6 +34,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Mac Monitor shows memory, CPU, network and disk figures in the menu bar, read locally from public macOS interfaces about once every one to three seconds. It is for people who want a small, dependency-free monitor that stays out of the way. The project's privacy section says the app makes no network requests and includes no analytics, crash reporting or telemetry.
+When your Mac slows down, Mac Monitor shows live network speed, RAM usage, or CPU usage in a fixed-width menu bar item. Click it for a popover dashboard. The full window adds detail.
 
-The release is a universal binary for Apple silicon and Intel and needs macOS 13 Ventura or later. The DMG is ad-hoc signed and not notarized, so the first launch has to be allowed: on macOS 15 and later, use Open Anyway in System Settings → Privacy & Security; on macOS 13 and 14, right-click the app and choose Open.
+- Updates every 1, 2, or 3 seconds with memory pressure, swap, per-core CPU, local IPv4, disk throughput, and top apps.
+- Adds load average, processes, packets, disk IOPS, battery health, GPU load, and 24-hour history in the full window.
+- Runs macOS `purge` on demand, or opts into auto-cleaning during critical memory pressure up to once a minute.
+- Switches live between English, Russian, and Uzbek, with optional critical-pressure notifications capped at once every five minutes.
+- Uses about 1% CPU and 50 MB of memory, running heavier queries only while their window is open.
+
+It runs on Apple silicon and Intel Macs with macOS 13 Ventura or later. Network totals use 32-bit counters that wrap after 4 GiB per interface. The release is ad-hoc signed and not notarized, so macOS blocks the first launch. On macOS 15 or later, approve it under System Settings, Privacy & Security; on macOS 13 or 14, right-click the app and choose Open.
+
+Silent auto-clean requires an optional sudoers rule for `/usr/sbin/purge`; otherwise manual cleaning prompts for a password. Mac Monitor makes no network requests and sends no telemetry, and history stays local. Unlike iStat Menus, it runs no update checks and focuses on memory pressure.

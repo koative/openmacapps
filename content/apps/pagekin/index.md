@@ -15,7 +15,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-11-07'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/EthanYoQ/Pagekin"
@@ -29,6 +29,13 @@ assets:
     license: "GPL-3.0 repository asset; app name and icon retained by EthanYoQ and Pagekin contributors"
 ---
 
-Pagekin (formerly AI Novel Writer) organises a novel-length project as a sequence of stages: premise, characters, world-building, chapter blueprints, drafts, review, revision and final text. Rather than pasting a whole manuscript into a chat, it assembles context for each chapter from the relevant blueprint, character records, setting notes and summaries, and keeps draft versions so generated text can be compared and revised.
+Plan a novel chapter by chapter instead of pasting an entire manuscript into one chat thread. Pagekin, formerly AI Novel Writer, moves your project from settings and blueprints through drafting, review, and revision, keeping everything in a local folder and SQLite database.
 
-It does not provide a model of its own; you connect local or hosted language models, and project files stay on your computer. The interface is available in Chinese and English, though much of the built-in workflow is tuned for Chinese long-form fiction. Releases are labelled previews and include separate Apple silicon and Intel disk images for macOS. A separately licensed plugin in the same repository is not part of the desktop app.
+Pagekin includes no built-in model. You connect a local Ollama server or a hosted API for OpenAI, Gemini, DeepSeek, or Anthropic protocols. You can import an existing `.txt`, `.md`, or `.epub` manuscript to continue writing.
+
+- Each chapter assembles context from its blueprint, character timeline, world notes, earlier summaries, previous chapter text, and due foreshadowing threads.
+- Blueprints accept a start point, end point, viewpoint character, and avoid rules that the review step checks against the draft.
+- Revisions compare paragraphs against the original instead of overwriting your text.
+- Separate disk images ship for Apple silicon and Intel Macs.
+
+The macOS build is ad-hoc signed. Because it lacks notarization, Gatekeeper may block its first launch, so confirm the download came from the official GitHub release before opening it. Opening a project in 1.5.6 upgrades its data permanently so 1.5.5 and older cannot open it, and those older versions sent your local folder path during direct revision. Cloud models receive relevant passages and settings during generation, while WebDAV backups upload archives when you run them. An optional improvement program, offered only in the Chinese interface, sends anonymous weekly usage stats without your text, paths, or API keys.

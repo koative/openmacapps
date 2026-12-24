@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/vladsboev-web/SpatialAudio"
@@ -30,6 +30,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SpatialAudio sends system audio through Apple's HRTFHQ spatial mixer, so stereo music, films and games sound as if they come from speakers in front of you instead of inside your head. It works with headphones that do not offer Apple's spatial audio. It captures system sound through the BlackHole 2ch virtual driver, which you install separately. Volume keys and switching between headphones and speakers are handled from the menu bar.
+Plug wired or third-party Bluetooth headphones into your Mac, choose BlackHole 2ch as the sound output, and SpatialAudio routes system audio through Apple's HRTFHQ spatial engine.
 
-It requires macOS 13 or later and is a universal build that runs on Apple silicon and Intel. The app is not notarized. The README asks you to clear the quarantine flag with `xattr` or to open the app from its context menu the first time. It asks for microphone access, which macOS requires to read audio from BlackHole. The README also documents a Homebrew install that uses the author's own tap.
+- Applies 13-band calibration, dry and wet mixing, and early room reflections in Headphones mode to keep sound outside your head.
+- Switches to a Speakers mode with a mid-side shuffler for laptop speakers and close desktop monitors, avoiding double ear filtering.
+- Stores profiles per output device, starting new headphones in Headphones mode and new speakers in Speakers mode without changing system volume.
+- Recovers the audio engine when Bluetooth headphones or AirPods change format or sample rate, and pauses media during device switches.
+- Bypasses processing whenever you select your regular speakers or headphones directly in the macOS Sound menu.
+
+You need BlackHole 2ch installed separately to supply the loopback audio stream. The app is a universal build for Apple silicon and Intel Macs on macOS 13 or later, and volume keys attenuate the audio once inside BlackHole. You can install via the developer's Homebrew tap or compile from source.
+
+On first launch, the README tells you to bypass macOS Gatekeeper with `xattr -cr`. CoreAudio also asks for microphone permission to read BlackHole loopback audio.

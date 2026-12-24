@@ -14,7 +14,7 @@ download: "https://github.com/muammar/mkchromecast/releases"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "Latest tagged release is from December 2017 (checked 2026-11-06)."
 sources:
@@ -24,6 +24,13 @@ sources:
   - "https://mkchromecast.com"
 ---
 
-Mkchromecast streams the audio from your Mac to Google Cast devices and Sonos speakers, and it can also cast video files. It runs from the terminal, and a beta system tray menu provides controls. It suits people who want the music from their Mac playing on a speaker in another room.
+Route whatever plays on your Mac to a Google Cast device or Sonos speaker across the room. Built in Python 3, mkchromecast streams live system audio from the terminal and supports multi-room groups as well as casting video files. It defaults to MP3 at 44100 Hz and 192 kbps over node.js, and you can adjust the sample rate and bitrate with flags; changing codecs requires ffmpeg or Linux parec.
 
-The macOS build is a DMG on the GitHub releases page, and the README says to install BlackHole as well. Running from source needs Python 3 and extra modules, and the tray menu needs PyQt5. The README asks for help maintaining the project, and the latest tagged release is from December 2017.
+You can install the macOS app via Homebrew Cask or run it from source, though macOS always requires BlackHole to capture audio. A beta system tray menu adds graphical controls if you install PyQt5. When using the app build, checking for updates points you to download the newest DMG.
+
+- Sonos playback needs the optional soco Python module installed separately.
+- Optional ffmpeg support enables lossy and lossless codecs such as Ogg Vorbis, AAC, Opus, WAV, and FLAC, plus higher-resolution audio up to 24-bit/96 kHz.
+- Installing yt-dlp lets you cast YouTube URLs and other supported sites headlessly.
+- Manual host IP flags help when your Mac has multiple network connections or automatic detection fails.
+
+Audio delay can reach eight seconds on some backends, and the default node.js server may drop and restart automatically. The maintainer notes limited time and asks for contributors, while the latest tagged macOS release dates back to December 2017 despite recent repository pushes.

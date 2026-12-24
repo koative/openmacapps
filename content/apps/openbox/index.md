@@ -1,6 +1,6 @@
 ---
 name: "OpenBox"
-summary: "Creates, starts and removes isolated Linux and macOS sandboxes on Apple silicon, with a terminal in each one."
+summary: "Creates, starts, and removes isolated Linux and macOS sandboxes on Apple silicon with desktop sessions for macOS guests."
 category: "Developer tools"
 tags:
   - virtual-machines
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/jianliang00/open-box"
@@ -30,6 +30,13 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-OpenBox is a desktop app for making disposable sandboxes, so commands, app tests and installs stay away from your everyday Mac. You can create, start, stop, inspect and remove sandboxes from a visual list, and each one keeps its own logs and diagnostics. macOS guest sandboxes can open a desktop session and an embedded terminal, and ready-made images make the first sandbox quick to start. It is aimed at people who want an isolated environment for AI agents or experiments.
+Before letting an AI agent run commands, edit files, or test an unfamiliar app, spin up a disposable sandbox away from your main Mac. OpenBox gives you a visual interface to create, start, stop, inspect, and remove isolated environments. Each sandbox keeps its files, credentials, and browser state separate from your own setup.
 
-It needs an Apple silicon Mac running macOS 26 or later, and the README points to Apple's container runtime requirements for that. The project describes itself as early alpha software in the 0.0.x line. The README says the release DMG is signed and notarized. Linux desktop sessions are listed as a future area, and the interactive terminal currently targets macOS guest sandboxes.
+You can pick a ready-made image for your first run or enter your own image reference. For supported macOS guests, enable the desktop GUI during creation to open a desktop session with keyboard, pointer, and graphics support.
+
+- Creates and manages isolated Linux sandboxes from Linux-compatible container images.
+- Launches full macOS guest sandboxes when the image and runtime support container-runtime-macos.
+- Opens an interactive embedded terminal, currently focused on supported macOS guest sandboxes.
+- Stores logs and diagnostics for each sandbox so you can inspect runs after an experiment.
+
+OpenBox requires an Apple silicon Mac running macOS 26 or later, matching Apple's upstream container runtime requirements. Building from source needs Xcode 26 or later. The project sits in the 0.0.x line as early alpha software, and Linux desktop sessions remain a future area. Release DMGs are signed and notarized, and the app embeds a pinned fork of Apple's container package.

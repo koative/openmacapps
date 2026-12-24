@@ -20,7 +20,7 @@ homebrew: "ruswitcher"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/rashn/RuSwitcher
@@ -35,6 +35,10 @@ assets:
     license: "Not covered by the MIT code license; the RuSwitcher name and icon are reserved by the author (TRADEMARKS.md)"
 ---
 
-RuSwitcher rewrites text typed while the wrong keyboard layout was active: tap Option, or another trigger you choose, and the last word is retyped in the other layout, with a second tap to undo and the same trick for selected text. It works with any two installed layouts, including Cyrillic ones and, experimentally, Hebrew, and types the result directly instead of going through the clipboard.
+Tap Option after typing a word in the wrong keyboard layout, and RuSwitcher rewrites it in place. A second tap undoes the change. The same trigger converts selected text. RuSwitcher works across any two installed layouts, typing Unicode directly and falling back to the clipboard only in unusual apps.
 
-An optional automatic mode checks finished words against the macOS dictionary and fixes them as you type, with per-app and per-word exception lists; it, the Screen Sharing mode and the layout flag at the cursor are marked beta. It is a native menu bar app for macOS 13 or later on Apple silicon and Intel.
+On macOS 27.3 and later, new setups must manually add RuSwitcher under System & App Protection Override and choose Bypass System Protections; existing permissions survive upgrading. Choose Apps does not work here, since RuSwitcher operates in every app.
+
+Optional automatic conversion, marked beta and off by default, checks finished words against the macOS dictionary with app, never-convert, and always-convert exception lists. It avoids auto-converting into Greek, Polish, Czech, Hungarian, and other layouts whose macOS spell checkers accept any word. Hebrew right-to-left conversion, Screen Sharing support, and the cursor layout flag remain experimental or beta, and Hebrew has no localized interface.
+
+RuSwitcher is a free, open-source alternative to Punto Switcher for Apple silicon and Intel Macs on macOS 13 or later, and it is also available via Homebrew. The developer says there is no telemetry and keystrokes stay on your Mac; the optional extended dictionary is a separate 250 KB download.

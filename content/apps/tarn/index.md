@@ -1,6 +1,6 @@
 ---
 name: "Tarn"
-summary: "Menu bar app for focus rounds and breathing breaks, with calm sounds, a floating timer and a full-screen Calm mode."
+summary: "Runs focus rounds and guided breathing breaks with ambient sounds, a floating timer, and a full-screen Calm mode."
 category: "Productivity"
 tags:
   - menu-bar
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/jakeantelis/Tarn"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Tarn is a menu bar app for focus and breathing. Focus runs Pomodoro rounds from 15 to 180 minutes, with breaks that can be turned off, a daily schedule and simple daily stats. Breathe offers a slow breathing picture with four rhythms, for sessions of 1 to 20 minutes. Sounds are optional, and Focus stays silent until you turn them on. A floating circle keeps the timer above other windows, and Calm mode hides other apps for a full-screen session. It suits people who want a quiet timer and short breathing breaks at the desk, without an account.
+Start a timed focus round from the menu bar, then step into a guided breathing break without leaving your desk. Tarn runs Pomodoro rounds from 15 to 180 minutes with optional timed breaks, ten color themes, daily stats, and a schedule that automates rounds between two times. Focus stays silent until you turn on ambient loops (ocean, forest, birds, or stream) with a mixer and fade-out timer.
 
-Requires macOS 14 or newer, on Apple silicon or Intel. The only network use is checking GitHub for updates, which the README says sends no personal information. Guided meditation with recorded voices is optional and can be hidden in Settings. The README describes the release build as signed and notarized.
+Breathe switches between Breathwork and Meditation. Breathwork runs 1- to 20-minute sessions across six rhythms with a flower or water visual, optional spoken cues, and Bell, Tone, or Wash sounds controlled by separate volume sliders. Meditation runs 5-, 10-, or 20-minute recorded sessions with on-screen captions and a sound mixer, and one Settings switch hides it completely.
+
+A draggable floating circle keeps the timer or breathing view above other windows, while Calm mode goes full screen and hides other apps without quitting them. You can also install the `tarnctl` command-line tool or use `tarn://` links from Shortcuts and Raycast. The links can be switched off in Settings and cannot read files or run commands.
+
+Tarn requires macOS 14 Sonoma or newer on Apple silicon or Intel and must live in Applications to keep working. There is no account and no tracking. If you allow automatic checks, Tarn checks GitHub about once a week for signed Sparkle updates and sends no personal information. The download is signed and notarized by Apple.

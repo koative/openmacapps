@@ -12,12 +12,13 @@ website: "https://github.com/alphaArgon/ScrollToZoom"
 license: "MIT"
 licenseUrl: "https://github.com/alphaArgon/ScrollToZoom/blob/main/LICENSE"
 download: "https://github.com/alphaArgon/ScrollToZoom/releases/latest"
+macos: "10.13"
 arch: both
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/alphaArgon/ScrollToZoom"
   - "https://github.com/alphaArgon/ScrollToZoom/blob/main/LICENSE"
@@ -30,6 +31,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Scroll to Zoom makes mouse-wheel scrolling act as pinch zoom in apps that lack zoom gestures. You hold a modifier key, or double-tap and scroll on a Magic Mouse. You choose which apps it applies to, can strip modifier keys for particular apps, and can send Command-plus and Command-minus instead for apps that ignore gestures. It suits people who zoom often with a regular mouse.
+Hold a modifier key or side mouse button while scrolling to trigger simulated pinch-to-zoom gestures across Mac apps. On a Magic Mouse, you can instead double-tap and slide up or down on the surface, an optional mode merged in from Magic Zoom. Zoom direction always follows finger movement even if you reverse scroll direction with tools like Mos or LinearMouse.
 
-It runs on Intel and Apple silicon from macOS 10.13 High Sierra. It uses protected technologies that rule out sandboxing, so it is not sold through the Mac App Store. The release app is ad-hoc signed and not notarized: on macOS Sequoia or later the README tells you to clear the quarantine flag with `xattr`, then open the app from its context menu, and to grant the permissions it asks for.
+Settings let you tune zoom speed, pick which apps use it, and handle quirks per app. You can strip modifier keys for apps like Firefox that refuse to zoom with one held, or convert physical wheel steps into Command-Plus and Command-Minus commands. A Chromium delay fix turns on automatically for Chrome, Edge, and Opera, with a manual toggle for other Chromium apps. Sketch ignores small zoom events by design.
+
+Scroll to Zoom runs on Intel and Apple silicon Macs starting at macOS 10.13 High Sierra with a scrolling pointing device. Because it relies on protected technologies, it cannot run sandboxed and is unavailable on the Mac App Store. On macOS Sequoia or later, you must clear the quarantine attribute with xattr in Terminal, open the app from its right-click menu, and grant the permissions it requests.
+
+The source code uses the MIT license; the app icon and status bar image use a Zapfino glyph, and other assets remain copyrighted by the maintainer. Holding Option when opening Settings reveals a diagnostic log panel that records only while open.

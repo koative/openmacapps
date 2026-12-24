@@ -17,7 +17,7 @@ macos: "14"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/mactools-app/MacTools
@@ -32,6 +32,10 @@ assets:
     license: "GPL-3.0-only repository asset; the MacTools name and branding are not licensed under the GPL"
 ---
 
-MacTools collects small utilities into menu bar panels that you assemble yourself. Live system metrics, process lists and device batteries can sit next to quick controls for displays, appearance, audio and power, and each feature is a plugin chosen from a built-in marketplace. Panels, their icons and colour themes, including imported iTerm2 and Base16 palettes, can be rearranged and restyled.
+Press Command-K inside MacTools, or bind a global shortcut, to search actions, settings, workflows, and plugins from a single Command Palette. You assemble custom menu bar panels by dragging live widgets, quick controls, and feature rows between panels, with separate light and dark themes plus iTerm2, Base16, and Base24 imports. Plugins install and update from a built-in marketplace and cover screenshots with OCR, encrypted local clipboard history, window switching, display and audio controls, disk cleanup, and calendar views. Automation workflows chain actions with delays and trigger on schedules, calendar events, apps, power, display, or network changes.
 
-It requires macOS 14 or later, with some plugins needing newer systems. The app and its official plugins are GPL-3.0-only; releases from before the project's GPL transition stay under Apache 2.0, as its licensing notes explain. Stable builds come from GitHub releases and Homebrew, with separate nightly builds for testing.
+MacTools needs macOS 14 or later, though specific features raise that bar. Region recording and per-app volume require macOS 15 or later, and hardware controls depend on device support. The Dynamic Island hover panel needs a matching display, and the experimental Trackpad Scale requires a built-in Force Touch trackpad.
+
+The command-line tool is an experimental Nightly feature on Apple silicon, installed from Settings in a supported Nightly build and then enabled. Clipboard history defaults to a 512 MB capacity and a 30 MB per-item limit.
+
+MacTools checks for app updates automatically and supports 12 languages. The developer states it is local-first with no maintainer-operated analytics or advertising, while some plugins use network access or system permissions as needed.

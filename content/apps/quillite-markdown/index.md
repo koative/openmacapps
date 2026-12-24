@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/liuhang798/quillite-markdown"
@@ -34,6 +34,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Quillite Markdown is an MIT-licensed desktop app for reading and editing local Markdown files. It is built with Go and Wails rather than Electron. It offers live-rendered editing, a source view and split previews, renders charts and equations, and exports documents to Word, PDF and HTML. It suits people who keep long documents, technical notes or READMEs as plain files and do not want an account.
+Open a local Markdown or text file to read it, then press Cmd+E to edit right where you are. Quillite Markdown is a Go and Wails desktop app under the MIT license that needs no account, unlike Typora.
 
-The universal DMG runs on Intel and Apple silicon, and its bundle declares macOS 10.13 or later. The project says it has no Apple Developer ID, so the app is not notarized and Gatekeeper may warn on first launch; allow it in System Settings. Updates are checked and installed from the project's own website.
+Switch between live rendering and source view with split preview, or open a second file beside the first for read-only comparison. It renders Mermaid and ECharts diagrams, LaTeX and chemistry equations, and TextPack or TextBundle packages. Long tables pin their headers while scrolling, and right-click menus insert or delete rows and columns. Sidebar search covers filenames and unsaved text, while private highlights stay out of normal exports and prints.
+
+Exports cover Word, HTML, PDF, PNG or JPEG images, and bundled Markdown. Installing Pandoc adds formats such as EPUB, ODT, RTF, and LaTeX. The universal build supports Intel and Apple silicon on macOS 10.13 or later. It lacks an Apple Developer ID signature, so Gatekeeper may prompt on first launch, and updates come only from the project website.
+
+Reading, editing, and equation rendering stay local. An anonymous daily active count sends an install ID, version, OS, and architecture at most once a day, and the server stores a hash and region. AI tools, PicGo image uploads, and online resources need internet access, while update checks can show a banner automatically and snooze for 7 days.

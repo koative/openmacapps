@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/alvaldes/jump"
@@ -31,6 +31,13 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-JUMP is a menu bar app for working without the mouse. Press its shortcut and every clickable element on screen gets a short label; type the label and JUMP clicks that element. It suits keyboard-first users, and anyone who finds it quicker to type a label than to aim a pointer at a small control.
+Press Cmd+Shift+Space in any focused window to label every clickable element in that window. Type the label to click without a mouse, or hold a modifier key to right-click, double-click, or only move the pointer.
 
-It requires macOS 26 or later and needs Accessibility permission. The app is not notarized, so the first launch needs Open Anyway under System Settings, Privacy & Security. The default build is ad hoc signed, which means macOS drops the Accessibility grant after each rebuild; source builders need their own signing certificate to keep it. The app sends nothing to any server except an optional update check against the GitHub API, which runs daily by default and can be set to off.
+- Press Cmd+Shift+J to scroll the active window with Vim-style keys (`h`, `j`, `k`, `l`, `d`, `u`, `gg`, `G`) and Tab to switch areas.
+- Press Cmd+Shift+F to search visible text via Accessibility, jumping to matches with Return; OCR fallback handles terminals, PDFs, or images when turned on.
+- Exclude specific apps so JUMP leaves their shortcuts alone, and adjust hint themes, label sizes, or launch at login in Settings.
+- Leave any mode automatically when window focus shifts via mouse, Cmd+Tab, or a window manager.
+
+JUMP requires macOS 26 or later and Accessibility permission. Enabling optional OCR also requests Screen Recording, and captures stay in memory. Builds are not notarized, so macOS blocks the first launch until you click Open Anyway under System Settings, Privacy & Security. Source builders should sign with an Apple Development certificate, because ad-hoc signatures reset Accessibility after each rebuild.
+
+The developer says JUMP collects no analytics or telemetry. Its only network request checks GitHub for new releases daily by default, adjustable to every six hours, weekly, or off.

@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/siraj-bd/Safe-Drive-Ejector-macOS"
@@ -30,6 +30,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Safe Drive Ejector watches for sleep and logout, unmounts external disks before the Mac loses power to their ports, and remounts them on wake. Before it ejects a drive, it asks apps that have files open on that volume to save and quit, and it can open the mounted volumes in Finder. It is for people who carry external SSDs or HDDs with a MacBook and see the "disk not ejected properly" warning. The README says the core engine uses macOS's own `diskutil` and IOKit.
+When you close your MacBook lid with external drives attached, Safe Drive Ejector intercepts sleep, unmounts each disk before macOS cuts port power, and remounts it on wake. Before ejecting, it checks open processes with `lsof` or `fuser`. It then uses AppleScript to ask locking apps to save and close, waiting 1.5 seconds before clearing leftover locks.
 
-It requires macOS 12 or later, as a universal build for Apple silicon and Intel. The README says it is distributed without a paid Apple Developer certificate, so macOS shows a Gatekeeper warning on first launch. Approve it under System Settings > Privacy & Security. The app is MIT-licensed and free.
+The menu bar card tracks up to 10 external drives in a grid with status dots, paired with batch buttons to mount, unmount, or open selected volumes in Finder. You can inspect active file locks with Check Locks, set an idle sleep timer, or pick deep sleep to detach containers and turn off drive LEDs. A 10-second cooldown after manual unmounts stops trackpad motion from triggering a remount.
+
+Its engine relies on `diskutil`, `IOKit`, and `osascript` without third-party Python packages, and a Python 3 CLI covers terminal use. Settings include launch at login, pre-sleep and pre-logout hooks, sound, notifications, and display zoom. Clicking Update in the card checks GitHub Releases for new versions and links to the download.
+
+It requires macOS 12 or later on Apple silicon or Intel under the MIT license. Because it lacks a paid Apple Developer certificate, Gatekeeper blocks the first launch. Approve it under System Settings > Privacy & Security, or remove the quarantine attribute with `xattr`. You can also install the `siraj-bd/tap/safe-drive-ejector` Homebrew cask.

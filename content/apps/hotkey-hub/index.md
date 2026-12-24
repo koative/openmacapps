@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/hunters1431/MACKey"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-HotKey Hub is a menu bar app for keyboard shortcuts. It shows macOS system shortcuts in one panel, lets you bind any key combination to any app, and gives the first ten Dock apps Control-digit shortcuts without setup. While you record a combination it flags clashes with system shortcuts by name, such as the Screenshot shortcut. It suits people who switch between apps all day and want their shortcuts in one place instead of spread across System Settings.
+Press Control-1 through Control-0 to launch or focus your first ten Dock apps without setup.
 
-It needs macOS 13 or later and is built for Apple silicon only. The disk image is not notarized, so the first launch has to be allowed in System Settings. Global shortcuts need Accessibility permission. The README says the app runs entirely on the Mac, with no network use or tracking. Support is by optional donation links in the menu.
+- Lists read-only macOS system shortcuts ranked by frequency alongside your custom bindings.
+- Binds any app to a global key combination using Command, Control, Option, or Shift, with drag-to-reorder sorting.
+- Flags clashes by name while you record, including conflicts with system Screenshot shortcuts.
+- Provides a manual refresh button to update Dock-order bindings after you rearrange apps in the Dock.
+
+HotKey Hub requires macOS 13 or later and runs on Apple silicon only. There is no Intel build. Control-1 through Control-3 can clash with Spaces desktop switching shortcuts, so rebind them if needed, and global hotkeys require Accessibility permission in System Settings. The menu-bar interface supports five languages, English, German, Japanese, and both Chinese scripts, and can launch at login.
+
+Because the app is not notarized by Apple, Gatekeeper blocks the first launch. Right-click the app and choose Open once, or run `xattr -dr com.apple.quarantine /Applications/MACKey.app` in Terminal. The developer says the app runs entirely locally, with no network use, no tracking, and nothing leaving your Mac. Optional donation links for Ko-fi and PayPal sit in the menu.

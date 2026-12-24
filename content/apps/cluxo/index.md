@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/kykim79/Cluxo"
@@ -31,6 +31,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Cluxo is a menu bar helper for presenters, screencasters and pair programmers. It highlights the cursor, offers a radial menu and on-screen drawing tools, shows keystrokes on screen, and includes a spotlight and a magnifier. The README is written in Korean, with an English version alongside it.
+Press Control+Option+D to draw on your screen during a talk, or press Control+Option+Comma to open a radial menu around the cursor. Cluxo keeps presentations and recordings clear with a colored cursor ring, click ripples, drag stretching, directional scroll arrows, and a glowing trail. You can also shake the mouse to find the pointer or display its coordinates. A spotlight dims the rest of the screen, and the magnifier zooms near the cursor from 1.5x to 4x.
 
-Requires macOS 13.0 or later. Grant Accessibility and Input Monitoring in System Settings; Screen Recording is optional and only the magnifier uses it. The release zip is not notarized, so the first launch needs Open from the right-click menu, or removing the quarantine flag with `xattr`, as the README shows. The README describes the current build as Apple silicon only, but the zip contains both arm64 and x86_64 code.
+A keystroke overlay displays pressed shortcuts at the bottom of the screen and can turn on automatically for unfamiliar external displays. Drawing mode switches between pen, line, arrow, rectangle, ellipse, highlighter, and numbered badge tools, with Command+Z to undo and Escape to clear and exit. A screenshot mode exposes the overlay to external tools like OBS or screencapture and resets to off when Cluxo restarts. Experimental trackpad gesture feedback relies on an unofficial MultitouchSupport API and starts off by default.
+
+Cluxo requires macOS 13.0 or later. The README says the current build targets Apple silicon, while Intel Macs need a Universal build. Grant Accessibility and Input Monitoring permissions; Screen Recording is optional and only the magnifier uses it. Manual zip downloads require right-click Open or removing the quarantine flag with xattr to pass Gatekeeper, though the Homebrew cask strips it for you.

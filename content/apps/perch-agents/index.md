@@ -17,7 +17,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/asafofer/perch"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Perch reads the session files that Claude Code, Codex, OpenCode, pi and Cursor keep on your Mac. With live status turned on, it shows which sessions have finished or need your approval, lists those that need you first, and lets you allow or deny a command from the notch, answer some agent questions, and jump back to the exact session. It suits developers who run several coding agents at once and would otherwise keep checking terminals.
+Check your Mac notch after a break to see which coding agents finished or need your input. Perch reads local session files for Claude Code, Codex, OpenCode, pi, and Cursor, sorting sessions waiting on you first.
 
-It requires macOS 15 Sequoia or later on Apple silicon; a notch is optional. The release is signed and notarized by Apple, so it opens normally once copied to Applications. There is no account, analytics or telemetry. Perch goes online to check for updates and to send feedback when you choose to, and it reads project folders only after macOS asks for permission for each folder.
+From the notch, you can allow or deny commands, answer Claude or OpenCode questions, and reply to the terminal or app. Pressing Return jumps to the exact tab in Terminal, iTerm2, Ghostty, or Warp, or the pane in cmux, agterm, herdr, or tmux. Tap Cmd+Option to open the card. Press Ctrl+Option+L for all sessions.
+
+Optional live status installs local hooks or plugins for instant updates, backing up modified config files first. Perch needs macOS 15 or later on Apple silicon. A notch is optional. The release is signed and notarized by Apple, while building from source requires Xcode 26 and Node 20. Cursor support is beta. Headless `claude -p` or `codex exec` runs are excluded.
+
+There is no account, analytics, or telemetry, and the developer says your sessions, prompts, and code never leave your Mac. Perch goes online only to check GitHub for updates roughly hourly and to send feedback through Vercel when you submit it. Accessibility enables Cmd+Option and typed replies, Automation switches terminal tabs, and Files prompts once per project folder.

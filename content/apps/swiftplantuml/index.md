@@ -15,7 +15,7 @@ homebrew: "swiftplantumlapp"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since January 2024 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -30,6 +30,11 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SwiftPlantUML generates PlantUML class diagrams from Swift code. It adds a source editor command in Xcode that diagrams the current file or the selected code, and a Finder action for one or more Swift files. A companion app holds the diagram options and the extension switches. It suits Swift developers who want a quick class diagram. The README recommends its command-line tool for diagrams across a whole project.
+Highlight a Swift snippet in Xcode or pick Swift files in Finder to generate a PlantUML class diagram. SwiftPlantUML bundles a companion macOS app for diagram settings alongside two system extensions.
 
-The README does not state a macOS version. Install it with Homebrew (`brew install swiftplantumlapp`) or by copying the app from the releases page, then enable the extensions under System Settings > Extensions. The README warns that the Xcode extension can take about 30 seconds to start on first launch. The last commit is from January 2024.
+- Diagram the current Swift file or the selected code with the Xcode Source Editor Extension.
+- Open a class diagram for one or more Swift files through the Finder extension.
+- Configure diagram visualization options inside the companion app.
+- Parse Swift package access modifiers introduced in Swift 5.9.
+
+For large diagrams covering files across folders, the developer recommends the separate SwiftPlantUML command-line tool. After installing with `brew install swiftplantumlapp`, launch the app and enable both extensions in System Preferences under Extensions. The sandboxed Xcode extension uses an XPC service to run SourceKitten and may take about 30 seconds to start on first launch. If the diagram does not appear within 60 seconds, check Console for an XPC crash report. If it mentions sourcekitd, run `sudo xcode-select -s` with your Xcode Developer path. The latest release is from January 2024.

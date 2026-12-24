@@ -1,6 +1,6 @@
 ---
 name: "Hotline"
-summary: "Native macOS client for classic Hotline servers: chat, private messages, threaded news, message boards and files."
+summary: "Connects to classic Hotline servers for chat, private messages, threaded news, message boards, and file sharing."
 category: "Internet"
 tags:
   - chat
@@ -15,7 +15,7 @@ download: "https://github.com/mierau/hotline/releases"
 macos: "26"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/mierau/hotline"
@@ -28,6 +28,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Hotline was a Mac suite from 1997 for running community servers with chat, private messages, threaded news, message boards and file libraries. This project remakes the client in SwiftUI for current macOS, so you can join existing Hotline servers from a modern Mac. It suits people who want to reach those communities again. The project does not include server software; the README points to the Mobius server project instead.
+Connect to existing Hotline servers and trackers to join communities built around the classic 1997 Mac protocol.
 
-The README requires macOS 26 (Tahoe) or later. The current download is a beta build (1.0beta29), and iOS, iPadOS and visionOS versions are not released yet. The README does not say whether the build is notarized.
+You can chat, exchange private messages, read threaded news, post to message boards, and browse or transfer files. The app is a client only, so hosting your own server requires separate software such as Mobius.
+
+- Sends slash commands in chat and private chat, including `/me`, `/msg`, `/away`, `/topic`, `/kick`, and `/ban`, plus user-list banning.
+- Displays animated GIFs, Giphy, Tenor, Imgur, AVIF, and JPEG XL previews inline, with hover-only GIF playback available in Settings.
+- Lists files in column view with folder counts and multi-file summaries, and offers copy or save actions in picture preview menus.
+- Manages encrypted server certificates in Settings under Privacy, letting you view a certificate or forget multiple servers at once.
+
+Hotline requires macOS 26 (Tahoe) or later, as the project targets the two latest major macOS releases. Downloads are currently beta releases, and iOS and iPadOS apps are still in progress. Image previews load only from registered domains over secure connections, never from IP addresses or local names like localhost except the connected server. Unreachable previews retry when your network comes back.

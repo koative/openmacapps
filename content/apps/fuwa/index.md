@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yuxino/Fuwa"
@@ -31,6 +31,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Fuwa keeps a window visible while you work in other apps. Press Option-Command-P on the window you want, and the pinned picture follows that window as it moves and resizes, so you can still click the content underneath. A separate reference window can show only a chosen part of the screen, which suits a chat, a video or a document you need to keep in view.
+Press Option-Command-P to pin the frontmost window above other apps while you keep working underneath. You can also pick a window from the menu bar by searching its app name or title. A pinned window follows the original and lets clicks pass through by default. From the pin list, turn it into an independent reference window, crop it, and place it beside another window. Lock a reference window to click through it; unlock it to drag, resize, or double-click back to the source.
 
-It needs macOS 14 or later and runs on Apple silicon and Intel. The first pin asks for Screen Recording permission, and the README says window images are handled on the Mac. The DMG is not notarized and is signed with a local development certificate, so the first launch has to be allowed in System Settings. The README is in Chinese, with English and other translations in its docs folder.
+Press Shift-Command-R to drag a screen region, or press Command-A during selection to pick the full display under the pointer. Option-Shift-Command-P hides or shows all pins while preserving paused states, and you can rebind all three shortcuts in Settings. Pausing a pin leaves the source app running, and Fuwa supports up to eight pinned windows and regions combined, including pending requests. Other windows moved into a pinned region may appear inside it, and protected video may not show.
+
+Fuwa runs on macOS 14 or later on Apple silicon and Intel. It asks for Screen Recording permission and does not need Accessibility permission. The developer says window images are processed only on the Mac. The release uses a local certificate instead of an Apple Developer ID and is not notarized. If macOS blocks the first launch, verify the download source and SHA-256 checksum first. Updates are available from Settings.

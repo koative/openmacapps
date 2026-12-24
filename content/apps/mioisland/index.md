@@ -18,7 +18,7 @@ macos: "15"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/MioMioOS/MioIsland
@@ -32,6 +32,14 @@ assets:
     license: "CC BY-NC 4.0 repository asset; trademarks retained"
 ---
 
-MioIsland uses the notch area as a live panel for Claude Code and similar terminal agents: it shows session status, lists running sessions, lets you allow or deny permission requests in place, and jumps back to the right window in terminals and editors such as iTerm2, Ghostty, Terminal, Warp, Kitty, WezTerm, VS Code, Cursor and Zed. Small pixel-art buddies and 8-bit sounds give it a playful tone, and a companion iPhone app can mirror session state.
+Keep an eye on your Claude Code sessions from the notch while you work in another window. MioIsland lists the running sessions with their status, lets you allow or deny a permission request in place, and jumps back to the right window.
 
-It began as a fork of Claude Island and was previously published as CodeIsland. The project lists macOS 15 or later, ships builds through GitHub releases, and documents itself mostly in Chinese. Its noncommercial license means this listing is classified as source available.
+- Works with terminals and editors such as iTerm2, Ghostty, Terminal, Warp, Kitty, WezTerm, VS Code, Cursor and Zed.
+- Plays 8-bit sounds and shows small pixel-art buddies for the state of a session.
+- Pairs with a companion iPhone app that mirrors your sessions and can send messages back to the terminal.
+
+The iPhone connection goes through a relay server, so session content leaves your Mac when you use it.
+
+MioIsland began as a fork of Claude Island and was earlier published as CodeIsland. It requires macOS 15 or later, and the first launch has to be allowed with Open Anyway in System Settings. Most of its documentation is in Chinese.
+
+The CC-BY-NC-4.0 license does not permit commercial use. That makes the project source available, not open source.

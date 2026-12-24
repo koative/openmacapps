@@ -16,7 +16,7 @@ arch: apple-silicon
 notarized: false
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/LaluIman/Memo"
@@ -29,6 +29,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Memo keeps your to-dos in the menu bar, with no Dock icon and no window to manage. You add tasks in a quick field, give them a priority and an optional due date (overdue dates turn red), and drag them into order. When you finish one, you choose whether it stays in place, moves to the bottom or disappears. Tasks are stored locally and the app updates itself with Sparkle. It suits people with a short, running list who want it one click away.
+Click the menu bar icon to capture, sort, and check off tasks without keeping a window or Dock icon open.
 
-Memo requires macOS 27 or later on Apple silicon. The README says it is not notarized, so macOS blocks the first launch; you allow it under System Settings, Privacy & Security, with Open Anyway. Building it yourself needs Xcode 26 or later and a free Apple ID.
+- Add tasks with Enter, rename them inline, drag to reorder, and undo accidental deletes with Command-Z.
+- Assign Low, Medium, High, or Critical priorities with color indicators and set a default priority for new items.
+- Group tasks automatically into Overdue, Today, Upcoming, and No Due Date; a quick date picker sets due dates, and overdue tasks turn red.
+- Keep finished tasks in place, move them to the bottom, or hide them immediately, with an optional completion sound.
+- Customize the menu bar icon style, add a completed/total counter, and enable Launch at Startup.
+
+Memo requires macOS 27 or later on Apple Silicon. Because the app is not notarized, macOS Gatekeeper blocks the first launch; you allow it once in System Settings under Privacy & Security with Open Anyway. Building from source requires Xcode 26 or later and a free Apple ID, which avoids the warning. Tasks and preferences stay stored locally, and future updates install automatically through Sparkle.

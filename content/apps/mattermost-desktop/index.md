@@ -21,7 +21,7 @@ homebrew: "mattermost"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/mattermost/desktop
@@ -36,6 +36,13 @@ assets:
     license: "Apache-2.0; upstream project asset, trademarks retained"
 ---
 
-Mattermost Desktop wraps the Mattermost collaboration platform in a Mac app. A server menu switches between several Mattermost servers, channels, Boards and Playbooks get their own tabs, and the app shows desktop notifications and badges for unread channels and mentions while it keeps running in the background.
+If your team runs more than one Mattermost server, this Electron client keeps them together in a single window. On first launch, you enter a server name and URL to connect.
 
-It is only a client: you need an account on an existing Mattermost server, usually one your organisation deploys and runs. Mattermost's download page sends Mac users to the free Mac App Store version and lists macOS 14 or later; DMG and ZIP builds for Intel and Apple Silicon are also published on GitHub.
+Unlike Slack, Mattermost Desktop is open source under the Apache-2.0 license. The repository provides builds for macOS, Windows, and Linux.
+
+- Switches between multiple Mattermost servers from a server dropdown menu.
+- Gives Channels, Boards, and Playbooks their own dedicated tabs inside the window.
+- Shows desktop notifications and badges for unread channels and mentions while running in the background.
+- Opens Mattermost links directly in the app through deep linking.
+
+The client connects over the network to a Mattermost server and cannot work without an existing server URL and account. Configuration is saved locally in your Application Support directory, or in a custom folder passed with the data-dir argument. Mattermost Desktop requires macOS 14 or later and ships universal, Apple silicon, and Intel builds on GitHub, plus a Mac App Store version. Organizations can also follow the deployment docs to distribute pre-configured builds.

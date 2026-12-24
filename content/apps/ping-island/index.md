@@ -17,7 +17,7 @@ homebrew: "ping-island"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/erha19/ping-island
@@ -31,6 +31,12 @@ assets:
     license: "Apache-2.0; upstream project asset, trademarks retained"
 ---
 
-Ping Island watches the AI coding agents running on your Mac and stays small until one needs you. It then expands from the notch so you can approve or deny a tool call, answer a question, or jump straight back to the right terminal, tmux pane or IDE window; the status can also be dragged out into a floating companion, and external displays are supported. It works with Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Qwen Code, Kimi CLI and a growing list of other agents, and can follow sessions on remote machines over SSH.
+When an AI coding agent pauses for approval, Ping Island expands from the notch or menu bar so you can answer without hunting through tabs. It monitors Claude Code, Codex CLI, Gemini CLI, Antigravity CLI, Hermes Agent, Pi Agent, Oh My Pi, Qwen Code, Kimi CLI, OpenClaw, OpenCode, Cursor, Qoder, CodeBuddy, and GitHub Copilot.
 
-It works by installing hooks into each agent's configuration files, such as `~/.gemini/settings.json`, and asks for Accessibility and Apple Events access for window switching. It needs macOS 14 or later. Anonymous usage telemetry is optional, but the consent box in first-run onboarding is preselected; it can be turned off in settings.
+- Approve or deny tool calls, reply to follow-up prompts, and optionally turn on per-session auto-approve for Claude Code.
+- Jump back to the matching iTerm2, Ghostty, Terminal.app, tmux pane, or IDE window in one click.
+- Drag the active mascot out as a floating companion, and pick PingIsland native, macOS, or Pixel themes with separate light, dark, or system appearance.
+- Use macOS system sounds, built-in 8-bit cues, or a local OpenPeon or CESP sound pack.
+- Follow remote SSH terminals by bootstrapping the Linux `PingIslandBridge` to forward hooks and Codex app-server activity back to your Mac.
+
+Ping Island requires macOS 14 or later and ships via Homebrew Cask, DMG, or ZIP, with Developer ID signing, notarization, and Sparkle updates. The docked notch stays black regardless of theme or appearance. Window switching asks for Accessibility and Apple Events permissions, and integrations write hooks or plugins into agent configs such as `~/.gemini/settings.json` and `~/.kimi/config.toml`. Anonymous usage telemetry is optional, but its consent box is already ticked during first setup. You can turn it off in the settings.

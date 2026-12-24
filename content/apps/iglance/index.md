@@ -21,7 +21,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/iglance/iGlance"
@@ -35,6 +35,13 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-iGlance puts a set of live stats in the menu bar: a CPU utilization graph, CPU temperature, memory use, network traffic and fan speed. You choose which items appear, and you can set thresholds for low and high battery notifications. The app adjusts to light and dark mode.
+When your Mac runs hot or slows down, you can watch live hardware numbers right from the menu bar. The app lets you pick which stats appear and switches automatically between light and dark mode, and unlike iStat Menus, iGlance is open source under the GPL-3.0 license.
 
-The app requires macOS 10.12 or later and the build is Intel only (x86_64). The build is notarized. The README says the project is no longer under active development. It also warns about an App Store app called iStats X, which it says copies an old version of iGlance and shows random temperature and fan values.
+The repository is no longer under active development. The latest release dates from October 2020. You can also install iGlance through Homebrew instead of downloading the release archive.
+
+- CPU utilization graph and temperature reading
+- Memory usage and fan speed monitoring
+- Network traffic speed monitoring
+- Low and high battery alerts at thresholds you set
+
+iGlance requires macOS 10.12 or later. iGlance runs on Intel Macs only. The project warns that an App Store app called iStats X copies an old version of iGlance. iStats X's temperature and fan speed values are random because App Store apps cannot read those sensors without a separate helper. The build is notarized, so macOS opens it normally. It is an Intel build, which Apple silicon Macs run through Rosetta 2.

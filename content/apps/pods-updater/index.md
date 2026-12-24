@@ -14,7 +14,7 @@ download: "https://github.com/kizitonwose/PodsUpdater/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since March 2019 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -29,6 +29,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Pods Updater reads the CocoaPods declared in a Podfile and lists their releases, newer or older, so you can move a dependency to the version you choose. The README notes that `pod outdated` shows only the newest release of each pod, which hides the other releases in the same major version. It is for developers who pin exact versions in a Podfile and want to decide when to take breaking changes.
+When you want to move a CocoaPods dependency to a specific release, Pods Updater reads your Podfile and lists available versions. Running `pod outdated` hides intermediate updates because it prints only the newest version of each pod.
 
-Each pod must be declared with an exact version, such as `pod 'Name', '1.2.3'`. For pods declared with operators or no version, the app can read the installed versions from Podfile.lock and save a compatible Podfile. The README offers a zip from the releases page or a source build in Xcode. It gives no macOS version and no notarization details. The last commit is from March 2019.
+- Run Find Versions after selecting a Podfile to list releases for declared pods.
+- Switch between newer releases and all versions, including older ones, without a full search.
+- Click the refresh button to check versions again for the current Podfile.
+- Use Make Compatible to read exact installed versions from Podfile.lock and save a rewritten Podfile when yours omits versions or uses operators.
+- Get a notification if a search finishes while the app is behind other windows.
+
+Each pod must specify an exact version, such as `pod 'RxSwift', '4.1.1'`, before searches work. You can download the app zip from GitHub releases or build it in Xcode. The last push was in March 2019.

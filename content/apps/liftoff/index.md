@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/firstfu/Liftoff"
@@ -34,6 +34,14 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Liftoff brings back the Launchpad grid that macOS 26 replaced with its Apps list. It has pages, folders, drag-to-rearrange and type-to-search, and it adds live thumbnails of a running app's windows, so you can click one to jump to it, including minimized windows. It is for people who liked the old grid and want it on macOS 26.
+Press Control-Command-L on macOS 26 to open your apps in a full-screen grid or compact window. Liftoff restores Launchpad pages, folders, and drag-to-rearrange layout after macOS 26 replaced it with the Apps list, adding live window previews. Other triggers include a pinch gesture, a hot corner, the Dock icon, or `open liftoff://toggle`.
 
-It requires macOS 26 or later and runs on Apple silicon or Intel (the build is universal). It is not notarized by Apple, so the first launch has to be allowed under System Settings > Privacy & Security with Open Anyway. It asks for Accessibility and Screen Recording permissions; the window previews and window switching use undocumented macOS interfaces, and they turn themselves off if those interfaces are missing.
+- Hover a running app or press Space for live thumbnails of its windows, including minimized ones, and click one to switch.
+- Search matches app names, initials, pinyin while you type, and open window titles.
+- Smart Organize sorts apps into folders from a built-in table without AI or network calls, previewing changes first.
+- Drag apps straight to the Dock, import an old Launchpad layout, or uninstall apps with leftovers.
+- Adjust wallpapers, colors, and icon sizes, use multiple displays, or hide both Dock and menu bar icons.
+
+Liftoff needs macOS 26 or later on Apple silicon or Intel. It is not notarized by Apple, so click Open Anyway in System Settings under Privacy & Security after each new version. Screen Recording is needed only for window thumbnails. Accessibility is optional for minimized windows, exact switching, and blocking four-finger desktop swipes. Window previews and pinch gestures rely on undocumented macOS interfaces that disable themselves if missing.
+
+Window captures stay local, and the developer says no data is collected. Liftoff checks GitHub Pages weekly for updates while running; set Automatic updates to Off to prevent going online unless you click Check for Updates.
