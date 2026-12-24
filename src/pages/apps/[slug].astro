@@ -287,31 +287,31 @@ const badges = [
   </header>
 
   <div class="wrap app-body">
+    {shots.length > 0 && (
+      <div class="shots">
+        {shots.map((shot, index) => (
+          <figure>
+            <a href={shot.url} data-shot>
+              <img
+                src={shot.image.src}
+                srcset={shot.image.srcset}
+                sizes="(max-width: 1080px) 94vw, 880px"
+                alt={shot.alt}
+                loading={index === 0 ? 'eager' : 'lazy'}
+                fetchpriority={index === 0 ? 'high' : undefined}
+                decoding="async"
+                width={shot.width}
+                height={shot.height}
+              />
+            </a>
+            <figcaption>
+              Image: <a href={shot.source}>{shot.credit}</a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    )}
     <div>
-      {shots.length > 0 && (
-        <div class="shots">
-          {shots.map((shot, index) => (
-            <figure>
-              <a href={shot.url} data-shot>
-                <img
-                  src={shot.image.src}
-                  srcset={shot.image.srcset}
-                  sizes="(max-width: 1080px) 94vw, 880px"
-                  alt={shot.alt}
-                  loading={index === 0 ? 'eager' : 'lazy'}
-                  fetchpriority={index === 0 ? 'high' : undefined}
-                  decoding="async"
-                  width={shot.width}
-                  height={shot.height}
-                />
-              </a>
-              <figcaption>
-                Image: <a href={shot.source}>{shot.credit}</a>
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-      )}
       {restricted && (
         <section class="notice" aria-labelledby="license-note-title">
           <h2 id="license-note-title">Source available, with restrictions</h2>

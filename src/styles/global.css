@@ -1609,12 +1609,14 @@ dialog[open] {
 .app-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(320px, 390px);
+  grid-template-rows: auto 1fr;
   align-items: start;
-  gap: 48px clamp(32px, 5vw, 84px);
+  column-gap: clamp(32px, 5vw, 84px);
   padding-top: clamp(32px, 4vw, 56px);
 }
 .app-side {
   display: grid;
+  grid-area: 1 / 2 / span 2;
   gap: 14px;
   position: sticky;
   top: calc(var(--header) + 20px);
@@ -2545,11 +2547,17 @@ dialog[open] {
     grid-template-columns: repeat(3, 1fr);
   }
   .app-body {
-    grid-template-columns: 1fr;
+    grid-template: none / 1fr;
+    row-gap: 32px;
+  }
+  .app-body .shots {
+    order: -2;
+    margin-bottom: 0;
   }
   .app-side {
     position: static;
-    grid-row: 1;
+    grid-area: auto;
+    order: -1;
   }
   .browse {
     grid-template-columns: 1fr;
