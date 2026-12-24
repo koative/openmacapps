@@ -15,13 +15,13 @@ website: "https://koru.do"
 license: "MPL-2.0"
 licenseUrl: "https://github.com/koruworks/mono/blob/main/LICENSE"
 download: "https://github.com/koruworks/mono/releases"
-macos: "12"
+macos: "13.4"
 arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/koruworks/mono"
@@ -35,6 +35,13 @@ assets:
     license: "MPL-2.0 code license; the Koru icon is a trademark of Koru Works, Inc., trademarks retained"
 ---
 
-Koru is a workspace for writing and notes that keeps documents, files and terminal sessions in tabs, including your shells and coding agents such as Claude Code and Codex. Documents support headings, tables, checklists, tags and named versions, and you can import from Evernote, Notion and Markdown. Devices sync directly with each other over an end-to-end encrypted connection, so the data stays on your own devices. It suits people who want their notes to stay off cloud servers.
+Write notes, track tasks, and keep files offline without creating an account. Koru is an open-source, local-first alternative to Notion built in Rust. Documents hold tables, images, checklists, and diagrams, and on-device Koru Voice turns speech into text.
 
-It requires an Apple silicon Mac running macOS 12 or later, according to the README. The README says the macOS disk image is signed and notarized. The project is pre-1.0: the first public release shows documents, files and terminal sessions, while tasks, the AI chat and canvases sit behind feature flags that official builds may leave off. Usage telemetry is opt-in.
+Import existing notes from Evernote, OneNote, Notion, Google Docs, Markdown, or TextBundle, and export documents anytime as Markdown or TextBundle. Keep everything on one device, sync directly between linked devices with iroh, or sign in to optional Koru Cloud.
+
+- Tasks inside documents appear in the Today view as two views of the same underlying node.
+- A built-in MCP server connects Claude Code, Codex, and Ollama so agents can read and edit your workspace.
+- Bots run scheduled routines, such as checking open tasks every Friday and flagging overdue items.
+- Koru Free removes the note count limit for cloud sync and gives hosted MCP assistants 500 daily actions; local MCP stays unlimited.
+
+Koru requires an Apple silicon Mac running macOS 13.4 or later and a Metal-capable GPU. It is pre-1.0, and the disk image is signed and notarized. Usage telemetry is opt-in and off by default, excluding documents, their names, and what you type. Online AI services still need an internet connection.

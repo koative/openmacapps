@@ -13,12 +13,13 @@ website: https://qmk.fm/toolbox
 license: "MIT"
 licenseUrl: https://github.com/qmk/qmk_toolbox/blob/master/LICENSE.md
 download: https://github.com/qmk/qmk_toolbox/releases
-macos: "12"
+arch: both
+macos: "13"
 homebrew: "qmk-toolbox"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/qmk/qmk_toolbox
@@ -32,8 +33,13 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-QMK Toolbox is the companion app of the QMK keyboard firmware project. You pick a compiled firmware file, put the keyboard into bootloader mode, and the Toolbox recognises the board and writes the firmware, optionally doing so automatically as soon as a board appears.
+Put a custom keyboard into bootloader mode, choose a compiled firmware file, and QMK Toolbox detects the board and writes the firmware. Turn on Auto-Flash if you want it to flash immediately whenever a supported board appears.
 
-It bundles the usual command-line flashers for DFU, Caterina, HalfKay, BootloadHID, Atmel SAM-BA and other bootloaders, along with a few ISP programmers, so you do not have to install them separately. It also shows text that a keyboard prints over its HID debug console, which helps when testing your own firmware.
+The app bundles its command-line flashing tools, so you do not have to install them separately. It also includes light and dark themes under Tools > Theme, following the system theme by default.
 
-The macOS build requires macOS 12 or later and is offered as an installer package or a zipped app.
+- Handles DFU bootloaders (ARM including AT32, Atmel/LUFA/QMK, RISC-V, and WB32), Atmel SAM-BA, BootloadHID, Caterina, HalfKay, and LUFA Mass Storage.
+- Flashes Raspberry Pi RP2040 and RP2350 boards through picotool and recognizes .uf2 files for UF2 mass storage bootloaders.
+- Includes AVRISP, USBasp, and USBTiny ISP programmers.
+- Shows HID debug console output on usage page 0xFF31 and usage 0x0074 when a keyboard enables CONSOLE_ENABLE in rules.mk.
+
+QMK Toolbox requires macOS 13 (Ventura) or later and runs natively on Apple silicon and Intel without Rosetta. The older .pkg installer is gone, and settings from 0.3.x, including Auto-Flash, selected MCU, and recent files, do not carry over.

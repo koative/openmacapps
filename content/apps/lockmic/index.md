@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/oochernyshev/lockmic"
@@ -31,6 +31,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-LockMic mutes the system's input devices through Core Audio, so the mute holds in Zoom, Teams, browsers and any other app. You toggle it from the menu bar, with a global shortcut, or by clicking an optional floating indicator, and it can also run push-to-talk and push-to-mute holds. It can record the microphone and system audio to a dated AAC file, but only when you start a recording. It is for people who need a hard mute on calls.
+Press `⌘⇧M` or click the menu bar icon to mute every microphone on your Mac through Core Audio, covering Zoom, Teams, Meet, FaceTime, and browsers at once. While muted, LockMic also sets each device's input volume to zero and restores it on unmute, so apps that unmute the hardware still record silence.
 
-Requires macOS 14 Sonoma or later; building from source needs Xcode 15 and XcodeGen. The direct DMG and zip are Developer ID signed and notarized, which the v1.4.51 zip confirmed. The Homebrew tap needs a one-time `brew trust` step. The app is MIT-licensed, but the author says future Pro features may be offered separately under other terms.
+- Customizable shortcuts cover toggle, mute-only, unmute-only, push to talk, push to mute, and push to flip, with conflict warnings.
+- A safety net re-applies mute when an app unmutes hardware, when devices switch, and every two seconds.
+- An optional toast and a draggable per-display floating indicator let you check status and toggle mute with a click.
+- An optional Calendar countdown card appears two minutes before a meeting, with snooze and an escalating alert sound.
+- Optional recording mixes the default microphone and system playback into a dated AAC file, stopping after silence if enabled.
+
+LockMic requires macOS 14 Sonoma or later; building from source needs Xcode 15 or newer and XcodeGen. Direct downloads are Developer ID signed and notarized, while Homebrew 6 or newer requires running `brew trust --cask oochernyshev/lockmic/lockmic` once. Virtual audio devices appear in preferences but are ignored.
+
+Muting and the indicator need no microphone permission. Recording asks for microphone and system audio capture access only when you start it, saves locally, and never uploads audio. The free app is MIT-licensed, though the owner states future Pro features may carry different terms.

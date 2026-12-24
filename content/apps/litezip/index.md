@@ -1,6 +1,6 @@
 ---
 name: "LiteZip"
-summary: "Native archive tool for ZIP, 7Z and TAR with encryption, split volumes, Finder actions and RAR extraction."
+summary: "Packs and extracts ZIP, 7Z, TAR, and RAR archives with encryption, split volumes, and Finder actions."
 category: "Utilities"
 tags:
   - compression
@@ -22,7 +22,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/gentpan/LiteZip"
@@ -36,6 +36,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-LiteZip creates and extracts ZIP, 7Z and TAR archives, including gzip, bzip2, xz and zstd variants, and opens RAR, ZIPX and many other formats. It can password-protect archives, split large files into volumes, and preview an archive's contents or check its integrity before extracting. Actions are available from a right-click menu in Finder and by dropping files on the menu bar icon. It suits people who want a small archiver that works without an account.
+Drop files onto the menu bar icon to pack them in your selected format, or right-click in Finder to create ZIP, 7Z, TAR.GZ or RAR archives. You can bundle several items together or give each item its own archive, and create DMG and ISO images. It also extracts RAR, RAR5, ZIPX and other common compressed formats. Before extracting, you can browse the directory, search inside the archive, mount DMG or ISO images, or check integrity. To add Finder actions, turn on LiteZip Finder under Finder extensions in System Settings.
 
-It requires macOS 13 or later and is a universal build for Apple silicon and Intel. The download is Developer ID signed and notarized. The author labels version 0.6.2 a development preview. Creating RAR archives needs the official RAR engine, which LiteZip can download from RARLAB; that engine has its own license, and the bundled third-party notices are kept with the app's assets.
+Archives can be encrypted and split into smaller volumes, with all parts placed in the same folder when extracting from the first volume. Use 7Z if you need a Chinese password; encrypted ZIP files cover letters, numbers and common symbols and require an AES-compatible extractor. Creating RAR archives needs the official RAR engine from RARLAB, which LiteZip can download or connect to on disk. That engine has a 40-day trial and requires a separate RARLAB license. Extracting RAR works out of the box.
+
+Compared with WinRAR, LiteZip is open source under the MIT license for its own code. The app requires macOS 13 or later on Apple silicon or Intel Macs. The download is signed and notarized. The current release is a development preview whose large-scale performance testing is not yet complete. Files stay on your Mac. No account is required, and you can also check for updates or download the RAR engine from RARLAB.

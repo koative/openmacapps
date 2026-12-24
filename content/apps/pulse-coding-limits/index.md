@@ -12,11 +12,13 @@ website: https://github.com/qunqin24/Pulse
 license: "Apache-2.0"
 licenseUrl: https://github.com/qunqin24/Pulse/blob/main/LICENSE
 download: https://github.com/qunqin24/Pulse/releases
+macos: "14"
+arch: both
 notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/qunqin24/Pulse
@@ -29,6 +31,10 @@ assets:
     license: "Apache-2.0 repository asset; trademarks retained"
 ---
 
-Pulse keeps a slim rail on the edge of the screen with one ring per service, covering Claude Code, Codex, Cursor, GitHub Copilot and many other AI coding tools. Each ring fills as a usage window is consumed, and pointing at it shows every limit, its reset time and a forecast of when your current pace would run out.
+Dock a slim ring rail along any screen edge to check your remaining AI coding quotas without opening a dashboard. Pulse tracks services such as Claude Code, Codex, GitHub Copilot, Antigravity, Kiro, DeepSeek, and Kimi Code. Each ring shifts color as usage climbs, and pointing at it shows every limit, its reset time, and a burn-rate forecast. The rail folds to a sliver when idle, or you can keep it in the menu bar.
 
-It signs in with the credentials those tools already store and checks only the services you enable, without a Pulse account or server. The rail can sit on any edge, fold away when idle, or live in the menu bar instead. Builds are not signed with an Apple Developer certificate, so macOS asks for confirmation on first launch. Not to be confused with other apps named Pulse.
+It also estimates token spend from local client records, checks provider status pages, and builds usage recaps. You can set custom alerts, add multiple accounts per provider, write extensions, or run `Pulse --json` in scripts. Every service starts unchecked on first launch, so credentials are read only after you click Done.
+
+Pulse requires macOS 14 or newer on Apple silicon or Intel Macs. Builds are not signed or notarized, so macOS blocks the first launch. Approve it in Privacy & Security or run `xattr -cr /Applications/Pulse.app`. Sparkle updates may trigger another browser keychain prompt.
+
+There is no Pulse account or server. Your Mac contacts only the services you enable, their status pages, models.dev for prices, ExchangeRate-API for non-dollar currencies, and GitHub/Sparkle for updates. The developer says keys stay encrypted locally and usage records never leave your Mac.

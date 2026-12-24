@@ -1,6 +1,6 @@
 ---
 name: "iContainer"
-summary: "Native front end for Apple's container CLI: containers, images, logs, stats and shells."
+summary: "Wraps Apple's container CLI to manage containers, images, logs, stats and shells."
 category: "Developer tools"
 tags:
   - containers
@@ -16,7 +16,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/nico81/iContainer"
   - "https://github.com/nico81/iContainer/blob/main/LICENSE"
@@ -29,6 +29,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-iContainer is a SwiftUI front end for Apple's `container` command-line tool, which runs Linux containers on a Mac. It lists containers, images and container machines, shows logs and live stats, opens interactive shells and can edit a container's ports, volumes and environment. It can also import images from a local Docker install, and it can install and update the official container CLI for you. Log explanations run on-device when Apple Intelligence is available.
+You manage Apple's Linux containers and container machines from one window instead of typing every `container` command by hand. The app wraps the official CLI to create, start, stop, edit, and delete containers and VMs. Containers have info, stats, logs, and a shell that persists across tabs or opens in Terminal.app; machines have info, shell, and logs tabs. You can pull images, drag files between volumes and Finder, and delete anonymous volumes with their container. If you have Docker installed locally, the app imports images, clones container settings without changing Docker, and runs basic Compose projects.
 
-It requires macOS 26 or later on Apple silicon, and the Apple container CLI must be installed; the app can install it. Apple Intelligence is optional and only needed for log explanations. According to the README, release builds from 2.1.2 onward are signed with a Developer ID and notarized, while earlier builds were not. The author says the app was largely written with Claude Code and describes it as a hobby project. Updates arrive through Sparkle.
+The app requires macOS 26 or later on Apple silicon, plus Apple's `container` CLI. If the CLI is missing, the welcome screen downloads the signed package, verifies it, and installs it through macOS's administrator prompt. Apple Intelligence is optional. Apple Intelligence is only needed for the Explain button on logs. The developer calls the app a hobby project written with Claude Code and advises against running it anywhere important.
+
+Containers can reach each other by name after you add a DNS domain to `~/.config/container/config.toml`, restart the service, and run a one-time `sudo` command. Builds through 2.1.1 were unnotarized. Newer releases open without Gatekeeper warnings. On-device log explanations use Apple's Foundation Models, so logs never leave your Mac and need no cloud account or API key. Sparkle checks in the background for signed app updates and waits for your confirmation before installing.

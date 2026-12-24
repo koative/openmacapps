@@ -14,7 +14,7 @@ download: "https://github.com/sidneys/pb-for-desktop/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since August 2020 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -30,6 +30,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-PB for Desktop is an unofficial desktop client for Pushbullet. It shows your Pushbullet notifications as native notifications, with a filter to choose which ones appear and a choice of sounds. It suits people who use Pushbullet and want those notifications on their computer. The project states that it is not affiliated with Pushbullet, Inc.
+Receive Pushbullet notifications in macOS Notification Center while this unofficial desktop client sits in your menu bar. It adds a desktop device for direct pushes, mirrors Android notifications, and displays channel icons for IFTTT, Zapier, and chat alerts.
 
-The README lists macOS Mojave 10.14.6 as the tested version. SMS sending and inline SMS replies are marked as beta features. The README's to-do list still includes signed binaries for distribution, so do not assume the build is signed. The last commit is from August 2020.
+You can filter out unwanted alerts with a portable, file-based regular expression filter. For sound, pick a built-in set or supply your own audio file in m4a, mp3, mp4, ogg, or wav format. You can send and receive SMS through an Android phone. Reply directly inside macOS notifications.
+
+The project is not affiliated with Pushbullet, Inc., and its latest release dates back to August 2020, with the last repository push in January 2023. The README lists macOS Mojave 10.14.6 as tested, and release notes mention dark mode support for macOS 10.15. Its roadmap still leaves signed macOS binaries unchecked. Expect Gatekeeper warnings on first launch.
+
+You sign in through Google or Facebook instead of entering an API key, and for text-based pushes the app generates thumbnails from website favicons using an external Heroku backend.

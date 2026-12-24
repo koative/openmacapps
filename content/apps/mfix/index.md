@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Zingzy/mFix"
   - "https://github.com/Zingzy/mFix/blob/main/LICENSE"
@@ -30,6 +30,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-mFix brings Windows 11 window behavior to the Mac: Windows-style keys for snapping windows to halves and quarters, a Snap Assist step that offers windows for the empty half, an Alt+Tab switcher that shows a preview of every window, and a few other Windows habits. It is for people who switch between Windows and macOS and want the same keys on both. The README says the Windows borrowing is deliberate, and the app is free and MIT-licensed.
+With no animation, Cmd+Option+Left or Right snaps to a half, Up maximizes or takes a top quarter from a half, and Down restores, minimizes, or takes a bottom quarter. After a snap, Snap Assist offers your other windows for the empty space. Hovering the green button opens Snap Layouts, and dragging a title bar to an edge snaps it too. Cmd+Tab switches between individual windows with thumbnails instead of apps. Hovering a Dock icon previews that app's windows, while Finder gains Explorer keys like Enter to open, Delete to trash, and Cmd+X then Cmd+V to move files. Cmd+Option+Ctrl+T pins a window on top using a live copy.
 
-It requires macOS 26 and is not notarized, because the project skips Apple's notarization fee; the first launch needs Open Anyway or the xattr command given in the README. It asks for Accessibility and Screen Recording, the latter for window previews. It relies on private macOS functions for some features, so a system update could break them. The README says mFix has no networking code, telemetry, update checks or accounts.
+The app requires macOS 26 (Tahoe) or later and is not notarized. Gatekeeper blocks the first launch until you click Open Anyway in Privacy & Security or clear the quarantine attribute with xattr. Quit Rectangle, AltTab, or other window managers first, since they compete for the same shortcuts. The app also uses private macOS functions, so a future system update can break some features.
+
+Accessibility permission is required for every feature, and Screen Recording powers thumbnails and pinned overlays. Moving files into a selected folder asks for Finder Automation access the first time. While running, mFix disables system Cmd+Tab and Cmd+Shift+Tab shortcuts, plus Cmd+Option+D when needed, and restores them on quit. Nothing leaves your Mac: no networking code, telemetry, analytics, update checks, or accounts exist, and thumbnails stay in memory.

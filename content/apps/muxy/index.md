@@ -19,7 +19,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-11-07'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/muxy-app/muxy
@@ -32,6 +32,8 @@ assets:
     license: "MIT repository asset; trademarks retained"
 ---
 
-Muxy brings tmux-style session management into a desktop terminal app. Sessions keep running in the background or on a remote machine, panes split freely, projects can open in separate git worktrees, and integrations follow AI coding agents running inside. It ships with hundreds of colour themes and has extensions and companion apps for iOS and Android.
+Run long-lived terminal sessions in the background or on a remote host, then pick them up again in split panes on your Mac. Built with Rust, GPUI, and libghostty, Muxy adds git worktrees, extensions, AI coding agent integrations, a TUI, and mobile companion apps for iOS and Android. You can filter open tabs from the sidebar footer, hide worktrees without deleting them, and choose from contrast-tuned themes.
 
-The project builds it in Rust on GPUI and libghostty, and says the desktop app runs on macOS 14 or newer on Apple Silicon or Intel. A separate `muxy` CLI and server are available for use without the app, and Linux builds are marked experimental.
+A separate `muxy` CLI and server run on macOS and Linux without the desktop app, available via `brew install muxy-app/tap/muxy-cli`, while the Mac app installs with `brew install --cask muxy-app/tap/muxy` or the release DMG.
+
+Muxy requires macOS 14 or newer. The desktop app runs on both Apple Silicon and Intel Macs. Windows 11 builds ship as portable x64 and ARM64 archives, while Linux support on Ubuntu 24.04 is marked experimental for x86_64 and ARM64. Current code uses the Apache 2.0 license. Contributions made before the switch remain under MIT.

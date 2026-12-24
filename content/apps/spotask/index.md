@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/shiquda/SpotAsk"
   - "https://github.com/shiquda/SpotAsk/blob/main/LICENSE"
@@ -31,6 +31,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-SpotAsk is a menu bar tool for quick questions. Press Option-Space, type a question and get an answer from the model you configure, or select text in any app and act on it. It can also hand a question off to ChatGPT or a local AI agent. It suits people who want a fast prompt box across apps and bring their own API keys instead of using a hosted account.
+Highlight text in Safari, Xcode, or Notes to translate, explain, summarize, or polish it in place, or press Option-Space to summon a quick prompt window over any app. Press Escape to dismiss the window or stop a streaming reply. You can paste screenshots or drop in images, text, and code files for multi-turn chats with custom prompt presets.
 
-It needs macOS 15 or later. Separate arm64 and x86_64 DMGs are on the releases page. The README says API keys are stored in a local credentials file that only your macOS user can read, not in the Keychain, and are sent only to the provider you set up. It says there is no telemetry. The selection feature asks for Accessibility permission only when you turn it on.
+SpotAsk works with your own OpenAI-compatible, Anthropic, or Gemini endpoint and model ID. External Ask sends a question in one click to web tools such as ChatGPT or Perplexity, local CLI agents in Terminal, or desktop apps through custom URI schemes. Turn on automatic routing to let a decision model recommend a destination with a confidence score before sending.
+
+You need macOS 15 or later, and separate Apple silicon and Intel downloads are provided alongside a Homebrew cask. Building from source requires Xcode 16 or later, and custom builds need Personal Team signing for Spotlight, Siri, and Shortcuts support.
+
+API keys are stored in a local credentials file readable only by your macOS user, not in Keychain, and go only to your configured provider. The developer says there is no telemetry, and no account is required. Selection features request Accessibility permission only after you turn them on.

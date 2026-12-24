@@ -15,7 +15,7 @@ homebrew: "proxy-audio-device"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/briankendall/proxy-audio-device
@@ -28,8 +28,10 @@ assets:
     license: "Unlicense; upstream project asset, trademarks retained"
 ---
 
-Many external audio interfaces ignore the Mac's system volume, so the volume keys and the menu bar slider do nothing. Proxy Audio Device adds a virtual output device: you choose it as the system output, it passes the sound on to your real interface, and macOS volume controls work again.
+When an external audio interface ignores your Mac's volume keys and menu bar slider, Proxy Audio Device puts a virtual output in front so system controls work again.
 
-A companion app, Proxy Audio Device Settings, sets the virtual device's name, which hardware output it forwards to and the size of its audio buffer. A buffer that is too small causes pops and crackles, so the project suggests raising it if you hear artifacts. It currently handles two channels and one proxy device.
+The driver handles two channels and a single proxy device, with more channels and extra devices listed only as possible future work. Setting the audio buffer too small causes pops, crackles, or distortion, so raise the buffer size in the settings app if you hear artifacts.
 
-The driver is a Core Audio HAL plug-in. Installing it by hand means copying it into `/Library/Audio/Plug-Ins/HAL` with an administrator password and restarting Core Audio or the Mac; removing it means deleting that bundle the same way.
+Proxy Audio Device installs as a Core Audio HAL plug-in. You can install it with Homebrew or MacPorts, or move the driver bundle into `/Library/Audio/Plug-Ins/HAL` with `sudo`, set ownership to `root:wheel`, and restart Core Audio or reboot. Removing it manually means deleting the driver bundle from /Library/Audio/Plug-Ins/HAL with sudo rm -rf and restarting Core Audio or rebooting.
+
+Run the Proxy Audio Device Settings app to name the virtual output, pick the target hardware device, adjust buffer size, or hide the device when its target is unavailable. You can also build the driver and settings app from the Xcode project.

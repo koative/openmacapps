@@ -11,11 +11,12 @@ website: "https://github.com/yosaiy/renotch"
 license: "MIT"
 licenseUrl: "https://github.com/yosaiy/renotch/blob/main/LICENSE.md"
 download: "https://github.com/yosaiy/renotch/releases/latest"
+arch: both
 macos: "13"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yosaiy/renotch"
@@ -28,6 +29,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Re:notch uses the strip around the MacBook notch as a compact dashboard. It shows local servers and ports, Git status, Docker containers and build jobs, and it can show Apple Music or Spotify playback. A Pomodoro timer can block selected websites during a session. It suits developers who want project status at a glance.
+When you keep local servers, Docker containers, or build jobs running, Re:notch turns the area around your MacBook notch into a compact dashboard. The expanded panel resizes automatically for each section and respects macOS Reduce Motion across its animations.
 
-The README asks for macOS 13 or later and says the app keeps its data on the Mac with no telemetry. It does not say whether the build is notarized, so the first launch may need to be allowed in System Settings. The browser extension is optional and is loaded by hand from the repository.
+- Dev activity: follow servers, ports, Git status, Docker containers, builds, deploy tasks, and terminal items with Open, Copy, Folder, Logs, Stop, Pull, and Push actions.
+- Media playback: view album art and control Apple Music or Spotify, with a mute button included.
+- Focus tools: run Pomodoro timers with auto-start breaks and block listed websites, complete with a five-minute snooze and a fullscreen takeover preview.
+- Workspace views: check todos, calendar items, and a file shelf with inline hover actions inside the expanded panel.
+- Browser bridge: track YouTube playback and Chromium downloads through an optional extension.
+
+To use the website blocker, grant macOS Accessibility permission from inside the notch. The optional browser extension is not installed automatically; load the BrowserExtension folder unpacked with Developer mode in Chrome, Arc, Brave, or Edge. You can run the universal Apple Silicon and Intel release or build it from source with Swift.
+
+No accounts, cloud sync, or telemetry are used, and the developer says all data stays on your Mac.

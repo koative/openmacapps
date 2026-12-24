@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/wflixu/iMonet"
@@ -33,6 +33,14 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-iMonet opens a folder of images and lets you step through them with the arrow keys or a thumbnail strip. Animated GIF, APNG and WebP files play frame by frame, and zoom centres on the cursor, with Cmd-scroll or a trackpad pinch. You can rotate, print, copy or move an image to the Trash, and an info panel shows its pixel size, file size, format and date. IrfanView does this kind of folder browsing on Windows, with editing tools and plug-ins that iMonet does not have. It is written in SwiftUI and uses only Apple frameworks.
+Open any image in a folder and press the arrow keys to step through the rest, with zoom centered right under your mouse pointer. The app indexes the surrounding folder automatically and stores a security-scoped bookmark, so you grant folder access once. Unlike IrfanView, iMonet is open source under GPL-3.0.
 
-It needs macOS 15.6 or later on Apple silicon; the app's own minimum version is 15.6 even though the README says 15.0. The release app is notarized. The App Store listing also offers optional yearly and lifetime support purchases, while the GitHub download is free.
+- Plays animated GIF, APNG, and WebP files frame by frame with looping, and lets you zoom or pan while the animation runs.
+- Zooms with Cmd-scroll centered on the cursor, a trackpad pinch, or toolbar buttons, plus one-click resets to actual size or fit to window.
+- Rotates static images losslessly in 90-degree steps, while rotating animated formats changes the display only.
+- Copies image data or file paths from the context menu, prints through the macOS print panel, and moves files to the Trash after confirmation.
+- Shows a thumbnail strip on the left that auto-hides for single images, plus a right-hand info panel with pixel dimensions, file size, format, and modification date.
+
+Click the image area to hide or show the controls, which tuck away again after five seconds. The app uses only Apple frameworks, including SwiftUI, AppKit, ImageIO, and StoreKit, with no external dependencies.
+
+The app requires macOS 15.6 or later on Apple silicon, though the README lists macOS 15.0. Building from source needs Swift 6.2 or later. Optional yearly and lifetime support purchases use StoreKit through the App Store. Releases are signed with a Developer ID and notarized.

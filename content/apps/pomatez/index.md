@@ -18,7 +18,7 @@ homebrew: "pomatez"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/zidoro/pomatez
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Pomatez runs Pomodoro cycles of focused work and short and long breaks, with lengths you can change. A small task list sits beside the timer, and special breaks can be pinned to set times of day such as lunch. During breaks it can take over the whole screen so you step away, although that mode covers only one display.
+Set your own work and break lengths in Pomatez, then work through focused intervals with a built-in todo list. Auto-start can begin the next work session immediately when a break finishes.
 
-Strict mode stops you from pausing, skipping or resetting a running session. Other options include desktop notifications with optional spoken alerts, always-on-top and compact windows, a progress indicator in the menu bar, and a dark theme. It is an Electron app with Apple silicon and Intel builds, and it updates itself in the background.
+Full-screen breaks cover your display during rest periods, but they do not support multiple monitors. Strict mode also blocks you from pausing, skipping, or resetting a running timer.
+
+Special breaks schedule fixed stops like lunch or dinner without changing your main timer rules. Desktop notifications can fire at every break, or use Extra mode for alerts 60 seconds before a break, 30 seconds before it ends, and when it starts. Optional voice assistance speaks those alerts aloud. You can keep the window always on top, pick compact mode or dark theme, toggle the native title bar, and turn off progress animations to reduce memory use.
+
+Minimize-to-tray and close-to-tray options hide the window and unlock a tray progress indicator. Keyboard shortcuts are fixed and cannot be customized. Pomatez connects to check for and download updates in the background, then notifies you when an update is ready. Separate Apple silicon and Intel downloads are offered, along with Homebrew.

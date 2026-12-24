@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/turhe123/menu-bar-collapse"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-MenuBarCollapse adds a divider to the menu bar. Icons you drag to its left are hidden when you collapse the bar with one click, and the bar can re-hide itself after a delay or from a global shortcut. It is a small, free alternative to paid menu bar organizers such as Bartender, for people with a crowded menu bar. It cannot see or list other apps' icons, so it only hides the icons you place to the left of its divider.
+Hold Command and drag cluttered menu bar icons to the left of the divider, then click the chevron to hide or show them. MenuBarCollapse runs as an accessory app with no Dock icon and restores hidden icons if you quit while collapsed.
 
-Requires macOS 14 or later. The build is ad-hoc signed and not notarized, so the first launch has to be allowed in System Settings, or the quarantine flag cleared with `xattr -cr` as the README describes. According to the README, the app makes no network calls and has no analytics. On notched MacBooks, icons to the right of the divider can still end up under the notch.
+Unlike Bartender, MenuBarCollapse is free and open source under MIT. The app is intentionally smaller, with no accounts or subscriptions. MenuBarCollapse warns you if the divider slips right of the chevron or if the menu bar runs out of room.
+
+- Set the auto-hide timer in 5-second steps from 15 seconds default up to 600 seconds, or turn it off.
+- Toggle visibility from anywhere with the global Option-Command-B shortcut, which you can re-record or clear without Accessibility access.
+- Enable expand on hover, hide the chevron when expanded, or pick a line or dot divider style.
+- Enable launch at login or open the quick menu by right-clicking or Option-clicking the chevron.
+
+MenuBarCollapse requires macOS 14 or later and cannot list other apps' icons; on notched MacBooks, icons right of the divider can still disappear under the notch. MenuBarCollapse makes no network calls, collects no analytics, and skips Accessibility and Screen Recording permissions, asking for a notification only if the bar is too crowded. The build is ad-hoc signed and not notarized. Clear quarantine with `xattr -cr` before first launch. The app was written with AI and has had less human review.

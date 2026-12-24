@@ -15,7 +15,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/burakdede/aisw-desktop"
@@ -29,6 +29,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-AI Switch Desktop keeps saved profiles for Claude Code, Codex CLI, Gemini CLI and Antigravity CLI and switches one tool or a saved set of tools from a native window. It can also run diagnostics, verification, repair and backup. The switching, backup and sign-in logic lives in the `aisw` runtime, which the app can bundle, use from the system, or take from a custom path. It suits people who keep several accounts for these command-line tools on one Mac.
+Switch between multiple accounts for Claude Code, Codex CLI, Gemini CLI, and Antigravity CLI from one Mac window instead of juggling terminal sessions. Both this app and the `aisw` CLI share the same local profiles, so you can move between the graphical interface and the command line.
 
-The README calls it an alpha with rough edges and runtime integration issues expected. It does not state a minimum macOS version or whether the build is notarized, so this entry does not claim either. Releases carry separate disk images for Apple silicon and Intel.
+- Switch a single tool or a saved multi-tool set in one step, with rollback if a switch fails partway.
+- Import profiles atomically and run serialized profile and context changes through the bundled runtime.
+- Run diagnostics, verification, repair, and backup flows from the interface.
+- Pick the bundled `aisw` runtime, a system install, or a custom binary path.
+- Keep credentials and provider-specific authentication inside the `aisw` runtime rather than the frontend layer.
+
+The app is in active alpha, so expect rough edges and runtime integration issues as the interface and `aisw` evolve together. If you need the most mature option, use the `aisw` CLI directly.
+
+Separate builds ship for Apple silicon and Intel Macs under the MIT license, and the project includes a system tray. Release builds verify the pinned `aisw` binary against its published SHA-256 checksum before bundling it. An in-app updater checks for and offers newer releases once installed.

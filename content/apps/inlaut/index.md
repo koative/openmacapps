@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/tobymarks/inlaut"
@@ -34,6 +34,8 @@ assets:
     license: "Not GPL: inlaut app icon, all rights reserved per design/LICENSE-ASSETS.md; trademarks retained"
 ---
 
-inlaut is dictation for the Mac. You hold a key combination, speak, and the recognized text is typed into whichever text field has the cursor. Recognition runs on the Mac with an on-device model, and the README says no dictation data is sent. It handles German and English, including sentences that mix both, and it can tidy filler words and transcribe existing audio or video files. It is for people who want a local alternative to cloud dictation tools such as Wispr Flow.
+Hold a key combination or the Globe key, speak, and let go to insert recognized text into the focused field; the Globe key also supports double-tapping. You can switch between German and English directly from the menu, and inlaut handles sentences that mix both languages. For keyboard shortcuts, you can choose either holding to talk or pressing to start and stop.
 
-The README says the app requires macOS 26 or later on Apple silicon. The app and DMG are Developer ID signed and notarized by Apple. Setup downloads a speech model of about 630 MB once, and asks for microphone and Accessibility permission; Accessibility is what allows pasting into other apps. The Windows beta is a separate, unsigned download.
+Beyond live dictation, inlaut supports custom word replacements, exportable spoken snippets for longer stored text, and optional cleanup that drops filler sounds and repeated words. A beta self-correction option uses Apple's on-device language model to trim changed phrases without rephrasing. You can also transcribe existing audio or video files, including MP3, M4A, WAV, FLAC, MP4, MOV, and WebM with Opus audio, with optional timestamps. Transcripts are only stored when you save them.
+
+Unlike cloud dictation tools such as Wispr Flow, inlaut runs recognition locally on your Mac with no account or subscription. The app requires Apple Silicon and macOS 26 or later, and the first run downloads a checksum-verified speech model of about 630 MB. Apple's on-device recognizer acts as a fallback if needed. Dictation asks for microphone access, and pasting into other apps needs Accessibility permission; otherwise the text stays on your clipboard. The Mac app is Developer ID signed and notarized by Apple. The developer says no dictation data or system profile is sent, audio is not saved, and daily Sparkle update checks can be disabled in Settings.

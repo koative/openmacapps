@@ -17,7 +17,7 @@ notarized: false
 homebrew: "yvsleyen00941/tap/rime"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Yvsleyen00941/Rime"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Rime is a PDF reader for studying. When you open a document, the desktop, widgets, icons, Dock and menu bar freeze into frosted ice around the page, and the ice melts when you switch to another app. It is built on PDFKit, so zoom and text selection work like Preview, and highlights, underlines, notes and shapes are saved as standard PDF annotations. It suits people who read lecture notes or papers on the Mac and want the page without distractions.
+Open a PDF in Rime and your desktop, widgets, icons, Dock, and menu bar freeze into frosted ice around the page. Switch to another app and the ice melts away. The frost uses your own wallpaper, blurred to match your screen.
 
-Rime requires macOS 27 or later. The README says it is not notarized, so the first launch has to be allowed under System Settings, Privacy & Security. It has no network access and no tracking. Its README badge still reads macOS 14+, while the requirements section says 27.
+Because it uses PDFKit, scrolling, zooming, and text selection behave like Preview. A slim capsule holds page controls, zoom, and tools, fading out when you scroll. It respects Dark Mode, Reduce Motion, and Reduce Transparency.
+
+- Mark up pages with highlights, underlines, notes, rectangles, ovals, lines, and arrows in six colors, saved as standard PDF annotations with autosave and undo.
+- Press Option-Command-O to view two PDFs side by side, each with its own zoom and tool controls.
+- Press Command-K or select text to ask Google Gemini about the page, with answers placed beside the quoted line.
+- Export the annotated PDF or save the current page as PNG or JPEG.
+
+Rime requires macOS 27 or later. Because it is not notarized, macOS blocks the first launch until you select Open Anyway under System Settings, Privacy & Security. There is no tracking, and without a Gemini key the app never connects online. Adding a key stores it in Keychain and sends your question, PDF text, and a page image to Google when you ask. Google requires users to be 18 or older, and keys in the EEA, Switzerland, and the UK need billing enabled.

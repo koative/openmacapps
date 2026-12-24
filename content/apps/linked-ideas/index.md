@@ -21,7 +21,7 @@ maintenance: unmaintained
 maintenanceNote: "No release since September 2017."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/fespinoza/LinkedIdeas"
@@ -34,6 +34,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Linked Ideas is a macOS app for writing ideas as concepts on a free-form canvas and connecting them with links, instead of arranging them in a tree. Xmind grows a map outward from one central topic; here any concept can link to any other. Concepts can be formatted, coloured and aligned, links can carry text, and documents can be stored in iCloud. An iOS app in the same project opens the documents for reading.
+Drop concepts anywhere on a free-form canvas and connect them with labeled links, including loops and separate groups. Unlike Xmind, Linked Ideas does not force a tree around one central topic. You can zoom, pan, add, edit, or remove concepts, and let main ideas emerge from the connections.
 
-The app bundle declares macOS 10.11 or later and is an Intel (x86_64) build. The zip is signed with a Developer ID certificate but not notarized, so the first launch must be allowed in System Settings. The project has had no release since September 2017.
+Development has stalled: the latest release shipped in September 2017, and the repository saw its last push in July 2021. The Intel build targets macOS 10.11 or later. It is signed with a Developer ID certificate but not notarized, so allow the first launch in System Settings. Apple silicon Macs run this Intel app through Rosetta 2.
+
+Keyboard shortcuts handle formatting and layout. Press Shift-Return to drop a new concept on the canvas. Select concepts to strike through, bold, resize text, or apply seven preset colors. Control shortcuts align concepts vertically or horizontally, and one equalizes vertical spacing.
+
+Documents store in iCloud for sharing across Macs, and the project includes an iOS companion app for reading them.

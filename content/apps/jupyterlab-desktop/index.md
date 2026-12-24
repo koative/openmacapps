@@ -21,7 +21,7 @@ homebrew: "jupyterlab-app"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/jupyterlab/jupyterlab-desktop
@@ -35,8 +35,13 @@ assets:
     license: "BSD-3-Clause; upstream project asset, Jupyter trademarks retained"
 ---
 
-JupyterLab Desktop packages the JupyterLab notebook environment as a regular Mac app, so you can open notebooks and project folders without starting a server from the terminal. Double-clicking an `.ipynb` file opens it, recent sessions can be restored with their settings, and a `jlab` command opens folders, files or remote servers from the shell.
+Double-click an `.ipynb` notebook or run `jlab` in your terminal to open a JupyterLab workspace in its own Electron-based Mac window. Each window tracks a separate session, and you can restore earlier sessions with their settings from the Welcome Page.
 
-The app ships with a Python environment installer and includes a manager for creating conda or venv environments and choosing which one each project uses. That bundled environment has NumPy, SciPy, pandas and Matplotlib, so it handles numerical work and plots as MATLAB does, but in Python code. It can also connect to a JupyterLab server that is already running on your Mac or elsewhere.
+Projects in different folders keep separate configurations, including their Python environment and layout. When you open a file, the file browser uses its parent folder as the root. Launching the icon opens your home folder unless you change it in Settings. Unlike MATLAB, JupyterLab Desktop is open source under the BSD-3-Clause license.
 
-Separate installers are available for Apple silicon and Intel Macs, and the project lists macOS 12 or later as the requirement.
+- Start sessions from the Welcome Page with new notebooks, local folders, or a Connect dialog that detects local JupyterLab servers.
+- Launch folders, notebooks, or Python files from the shell with `jlab`, using `--working-dir` for the root folder or `--python-path` for a custom Python environment.
+- Connect to a remote server by passing its URL and token to `jlab`.
+- Install prebuilt JupyterLab extensions; source extensions that need rebuilding are not supported.
+
+Separate installers cover Apple silicon and Intel Macs on macOS 12 or later. Server-initiated sign-in chains finish inside the app, and browser permissions are refused to content outside the Jupyter server. Recent session details are stored locally as application data.

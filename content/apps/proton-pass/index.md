@@ -21,7 +21,7 @@ homebrew: "proton-pass"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/ProtonMail/WebClients/tree/main/applications/pass-desktop
@@ -35,6 +35,11 @@ assets:
     license: "GPL-3.0; upstream project asset, Proton AG trademarks retained"
 ---
 
-Proton Pass stores logins, passkeys, secure notes, cards and identity details in end-to-end encrypted vaults and generates strong passwords. It also creates hide-my-email aliases so sites never see your real address, and flags weak or reused passwords. The Mac app keeps the vault available offline, unlocks with biometrics, and syncs with Proton Pass on other devices and browsers.
+Managing logins, passkeys, notes, and cards through Proton Pass keeps them end-to-end encrypted with email aliases and sync. Unlike 1Password, its code is open source under the GPL-3.0 license.
 
-It needs a Proton account, and the vault is stored on Proton's servers rather than on a server you run. The free plan includes unlimited logins and devices; features such as more aliases and the built-in authenticator belong to paid plans. The desktop app's source lives in Proton's WebClients monorepo under applications/pass-desktop.
+- Covers logins, passkeys, notes, cards, email aliases, and sync across devices.
+- Shares the `ProtonMail/WebClients` monorepo with Proton Mail, Calendar, Drive, Account, VPN, Wallet, Lumo, and Meet.
+- Uses pnpm workspaces with unified versioning and a shared dependency catalog across packages.
+- Starts from source with `pnpm install` and `pnpm --filter`, requiring Node.js, pnpm, and Git.
+
+This GitHub repository hosts the web client source code and tooling rather than a standalone Mac installer. Its latest published release is `proton-authenticator@1.1.7` (`proton-authenticator-dist-1.1.7.tar.gz`). Installing packages enforces Node.js and pnpm version floors via `engine-strict=true` in `.npmrc`, with `.node-version` and `.nvmrc` for version managers, and the project invites translations through Proton's translation community. The free plan includes unlimited logins and devices, while features such as more aliases and the built-in authenticator belong to paid plans.

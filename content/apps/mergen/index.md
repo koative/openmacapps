@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/sametsazak/mergen"
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Mergen checks a Mac against 85 controls from the CIS Apple macOS 26 Tahoe Benchmark. The checks cover software updates, the firewall, sharing services, privacy, authentication, encryption and Apple Intelligence settings. Many failed checks can be fixed from the app with one click; admin-level fixes go through the standard macOS password prompt. Results can be exported as HTML or JSON. It suits people who want a readable security baseline for their own Mac without writing shell scripts.
+Run a security audit on your Mac against the CIS Apple macOS 26 Tahoe Benchmark without writing shell scripts. Mergen checks software updates, the firewall, sharing services, authentication, encryption, and Apple Intelligence privacy settings in a two-pane SwiftUI window, with a 15-second timeout per check.
 
-The app bundle sets a minimum of macOS 13.5, and the release is an Apple silicon (arm64) build. The DMG is signed with a Developer ID and notarized. The author says much of the code was written with AI assistance and may still have rough edges. The same repository contains a Go command-line tool that runs the same checks.
+- Fixes run silently for user-level settings, batch admin changes into one macOS password prompt, and re-check each result afterward.
+- Filters, sorting, and search help you isolate failing or high-severity controls in the live results list.
+- Standalone HTML and JSON exports are included; JSON stores each check's CIS ID, status, severity, and remediation, while daily logs save to `~/Library/Logs/mergen/`.
+- A Go CLI (`mergen-cli`) mirrors the checks with a keyboard menu, dry-run previews, JSON output, and CI exit codes.
+
+The author notes that the updated code used AI assistance and may still have rough edges, so inspect proposed changes before applying them. Every fix command lives in `FixCommands.swift`. The app requires macOS 13.5 or later, and building the CLI from source needs Go 1.21+.
+
+Mergen makes no network calls and uses no third-party dependencies. Admin passwords stay inside macOS's standard authentication dialog and are never stored, logged, or transmitted. You can install either tool via Homebrew from the project tap. The download is signed and notarized by Apple.

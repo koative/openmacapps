@@ -1,6 +1,6 @@
 ---
 name: "SoundMax"
-summary: "Menu bar 10-band system equalizer with saved settings per output device and AutoEQ headphone curves."
+summary: "Applies a 10-band system equalizer from the menu bar with per-device profiles and AutoEQ headphone curves."
 category: "Media"
 tags:
   - equalizer
@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/snap-sites/SoundMax"
@@ -33,6 +33,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SoundMax is a menu bar equalizer that applies a 10-band parametric EQ to all system audio. It routes sound through the BlackHole 2ch virtual driver and remembers the EQ and volume for each output device. It also has presets, a software volume slider for HDMI displays, and AutoEQ correction curves for many headphones. It suits people who want to shape the sound of every app without changing each one.
+When different headphones or speakers need separate tuning across every app, SoundMax applies a 10-band parametric equalizer to your Mac's system audio from the menu bar. Unlike Equalizer APO on Windows, SoundMax brings system-wide parametric equalization to macOS. Each band adjusts up or down by 12 dB using biquad filters, with built-in presets, custom saved presets, and a toggle to bypass processing. It remembers equalizer and volume settings for each output device and optionally launches at login. For HDMI displays where macOS disables hardware volume control, it provides a software slider.
 
-It needs macOS 13.0 or later and an Apple silicon Mac, since the release binary is arm64 only. BlackHole 2ch has to be installed separately, and the app asks for microphone access so it can read audio from BlackHole. The latest release is marked beta (v1.1.3-beta). The DMG is not notarized, so the first launch has to be allowed in System Settings.
+You can also fetch AutoEQ headphone correction curves from the oratory1990 source directly inside the app and apply them to the ten bands. That lookup reaches out over the network to the AutoEQ database; regular audio processing runs locally through Core Audio and AUHAL units.
+
+SoundMax requires macOS 13.0 or later and a separate installation of the BlackHole 2ch virtual audio driver. You must set BlackHole 2ch as your system output and grant microphone access so SoundMax can capture audio from it. Sample rates between BlackHole and your output device should match to avoid crackling or dropouts.
+
+The latest release is marked beta and unsigned, so Gatekeeper may block the first launch until you approve it in System Settings. Building from source requires Xcode Command Line Tools and XcodeGen.

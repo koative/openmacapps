@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/piro0919/nonja"
   - "https://github.com/piro0919/nonja/blob/main/LICENSE"
@@ -31,6 +31,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Nonja lets you turn off notification banners and still see what arrived. It reads notifications from Notification Center, groups them by app, lets you clear one app's notifications in a single click, and opens the source when you select an entry. Nothing appears on screen until you open its menu bar item. It is for people who want notifications out of their way without losing them.
+Turn off notification banners in System Settings and check alerts in a quiet menu bar inbox on your own schedule. Nonja reads Notification Center in the background and shows a filled shuriken when alerts wait, with no numeric badges.
 
-It requires macOS 14 or later. The README says it was verified only on macOS 26; the project page says it is for Apple silicon Macs. It needs Full Disk Access to read the Notification Center database and Accessibility to open the source. The build is self-signed and not notarized, so the first launch needs Open Anyway in System Settings > Privacy & Security, once. Nonja depends on a database location that Apple does not document, so a macOS update can break it.
+- Groups alerts by app instead of a single chronological stream.
+- Opens the source app by pressing the underlying notification when you click a row.
+- Clears an entire app group in Notification Center on English macOS; deleting one row clears it inside Nonja only.
+- Expires untouched alerts using optional per-app rules saved in Application Support, while keeping everything by default.
+- Displays in English unless your Mac is set to Japanese.
+
+You need macOS 14 or later, Full Disk Access to read the database, and Accessibility to click or clear real notifications. It uses a self-signed certificate rather than an Apple Developer ID, so allow the first launch via Open Anyway in System Settings under Privacy & Security. Building from source needs the Swift Command Line Tools.
+
+Nonja opens the Notification Center database read-only and stores rules locally as JSON. Sparkle checks once at launch for updates. The database path is undocumented and verified only on macOS 26, so a system update can break it, though Nonja reports the missing path on screen.

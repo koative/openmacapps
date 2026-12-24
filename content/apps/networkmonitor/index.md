@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/kevinabouhanna/NetworkMonitor"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-NetworkMonitor shows download and upload speed in the menu bar and ranks apps by the data they used on the current connection. Its Connections view lists the servers and companies each app talks to, and it can block any of them. An ad, tracker and malware blocklist can be applied to every app with one switch. It is for people who want to see where their Mac's traffic goes and stop it from a menu bar app.
+Click the menu bar speed readout to rank which apps used your internet data today, this week, or this month. Local traffic like AirPlay and Time Machine is excluded. In Connections, you see the companies, countries, and servers each app contacts without online lookups, and you can block any of them. One switch blocks ads, trackers, and malware across apps including Chrome, and Hotspot mode pauses app updates on mobile connections.
 
-It needs macOS 13 or later, on Apple silicon or Intel. The README says the release DMG is signed with a Developer ID and notarized by Apple. The app makes its own requests to GitHub for country and network data, the blocklists and update checks; each can be switched off. Updating from version 1.13 or earlier makes macOS ask for Location once more.
+Do not uninstall by dragging the app to the Trash. Use the Uninstall option in its menu or Settings instead, because Hotspot mode changes update settings that stay off otherwise. NetworkMonitor needs macOS 13 or later on Apple silicon or Intel. Updating from 1.13 or earlier prompts for Location once more due to the switch to a Developer ID signature. The build is notarized, so macOS opens it normally.
+
+Each major feature has an off switch in Settings that stops background work while preserving saved data. A Data Today widget shows hourly use, top apps, and the last seven days. You can also run the built-in macOS speed test from the menu bar.
+
+There is no account and no telemetry. NetworkMonitor fetches country and network data monthly, ad and malware lists weekly while enabled, and update checks daily, all from GitHub. You can turn off every one of these requests.

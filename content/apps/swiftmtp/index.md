@@ -1,6 +1,6 @@
 ---
 name: "SwiftMTP"
-summary: "Browse and transfer files between a Mac and Android devices over MTP, with drag and drop and no USB debugging."
+summary: "Browses and transfers files between a Mac and Android devices over MTP with drag and drop and no USB debugging."
 category: "Utilities"
 tags:
   - android
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Neighbor-Z/SwiftMTP"
   - "https://github.com/Neighbor-Z/SwiftMTP/blob/main/LICENSE"
@@ -33,6 +33,14 @@ assets:
 icon: ./assets/icon.png
 ---
 
-SwiftMTP is a Swift app for moving files between a Mac and Android phones or cameras over MTP. You can browse device folders, drag files in either direction, create, rename and delete files on the device, preview them with Quick Look, and search in plain language. It needs no ADB or USB debugging, and it is an alternative to Android File Transfer. It is also listed on the Mac App Store.
+Connect an Android phone or camera over USB and move files onto your Mac without enabling ADB or USB debugging. SwiftMTP handles transfers over the Media Transfer Protocol, using icon and gallery views alongside Quick Look previews when you press spacebar.
 
-The README lists macOS 12.0 or later. The 1.3.2 release is labelled a release candidate on GitHub. The README says the app is not signed with a paid Apple developer identity, so on first launch allow it under System Settings > Privacy & Security, or clear the quarantine attribute with `xattr`. If the device does not connect, quit Android File Transfer and Image Capture, which can hold the USB session.
+- Drag and drop files in both directions, paste to import, select multiple items for export, and cancel active transfers.
+- Create folders, rename files, and delete items directly on the connected device, or bookmark folders as favorites.
+- Search with plain-language queries such as photos from last week, and review device info for hardware and connection insights.
+- Share files from Finder or script MTP tasks using the bundled swiftmtp-cli tool inside the app bundle.
+- Install with Homebrew or a release download, or build from source in Xcode 15.0 or later.
+
+SwiftMTP needs macOS 12.0 or later. It lacks a paid Apple developer signature, so macOS blocks the first launch until you allow it in System Settings under Privacy and Security, or clear quarantine with `sudo xattr -rd com.apple.quarantine /Applications/SwiftMTP.app`. The README points to a separate privacy document for details on its AI features.
+
+If a connection fails with LIBUSB_ERROR_NOT_FOUND, another app may hold the USB session. Quit Preview, Image Capture, and Android File Transfer, plus its background agent in Activity Monitor, then reconnect the device.

@@ -15,7 +15,7 @@ maintenance: "unmaintained"
 maintenanceNote: "No release since October 2018."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/ffittschen/IsItPrivate"
   - "https://github.com/ffittschen/IsItPrivate/blob/master/LICENSE"
@@ -28,6 +28,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Is It Private is a Safari App Extension. Its toolbar icon changes appearance when the current Safari window is in Private Browsing, which helps most in Dark Mode. The GitHub release is a zipped app that bundles the extension; unzip it and move it into Applications. The README also lists the app on the Mac App Store. It is for Safari users who want a clear visual cue for private windows.
+Check Safari's toolbar at a glance to see whether the current window uses Private Browsing. The Safari App Extension switches its icon appearance when Private Browsing is active, which stands out most when macOS uses Dark appearance.
 
-The README gives no macOS version and does not say whether the GitHub build is notarized, so this entry states neither. Its privacy policy says the app neither stores nor transmits personal details and includes no advertising, tracking or analytics. The code is MIT licensed, and the README credits two Noun Project icons used in the app.
+- Updates a single Safari toolbar icon to reflect the active window's Private Browsing state.
+- Ships on the Mac App Store or as IsItPrivate.app.zip on GitHub Releases.
+- Builds from source by opening IsItPrivate.xcodeproj in Xcode and building the IsItPrivate scheme.
+- Uses the MIT license and credits Noun Project icons by b farias and Xinh Studio.
+
+The latest GitHub release dates from October 2018, though repository pushes continued into June 2026. If you hit a problem, the repository directs support to GitHub issues or Twitter.
+
+The developer's privacy policy states the extension neither stores nor transmits personal details. It also includes no advertising, tracking software, or analytics that talk to third parties.

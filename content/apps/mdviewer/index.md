@@ -1,6 +1,6 @@
 ---
 name: "MDViewer"
-summary: "Native Markdown viewer with live reload, Quick Look previews, Mermaid and math, and optional AI summaries."
+summary: "Renders Markdown files with live reload, Quick Look previews, Mermaid diagrams, math, and optional AI summaries."
 category: "Productivity"
 tags:
   - markdown
@@ -12,12 +12,13 @@ website: "https://mmmikael.github.io/mdviewer/"
 license: "MIT"
 licenseUrl: "https://github.com/mmmikael/mdviewer/blob/main/LICENSE"
 download: "https://github.com/mmmikael/mdviewer/releases/latest"
+arch: both
 macos: "13"
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/mmmikael/mdviewer"
@@ -31,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-MDViewer opens Markdown files for reading and review. It reloads a document when it changes on disk, which suits the plans and reports that coding agents keep rewriting. It renders diagrams and math, previews files in Finder through Quick Look, and can summarise a long document when you ask. It is aimed at people who read Markdown rather than edit it; the project points editing users to other tools.
+Keep MDViewer open beside your editor or coding agent, and every saved Markdown file reloads on screen while holding your scroll position. It is built for reading rather than editing, so you write documents elsewhere.
 
-Requires macOS 13 or later. Current releases are signed and notarized, so they open without an Open Anyway step. AI summaries are optional: keys you enter are kept in the macOS keychain, and a document goes to your chosen provider only when you ask. The project says there are no accounts and no tracking.
+Inside a document, it renders tables, task lists, footnotes, GitHub alert boxes, front matter, local images, Mermaid diagrams, KaTeX math, and syntax-highlighted code. Select a `.md` file in Finder and press Space for a Quick Look preview that keeps diagrams, math, and highlighted code intact. Tabs, a table-of-contents sidebar, find in page, zoom, and back-and-forward navigation help you move through linked files. You can export to PDF or a standalone HTML file, copy formatted text for Mail, Google Docs, or Slack, and set it as your default Markdown app in Settings.
+
+Press Shift-Command-S to generate a summary as a list or a Mermaid diagram whose nodes link to sections. It runs against OpenRouter, OpenAI, Anthropic, Gemini, Grok, and similar services with your key, or local models through Ollama and LM Studio.
+
+MDViewer requires macOS 13 or later on Apple silicon or Intel Macs, and you can also install it through Homebrew. Releases are signed and notarized. The developer reports no accounts and no tracking. Documents cannot run scripts, API keys stay in the macOS keychain, and files are sent to an AI provider only after you confirm.

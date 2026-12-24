@@ -16,13 +16,15 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/vuongp/keylit"
   - "https://github.com/vuongp/keylit/blob/main/LICENSE"
   - "https://github.com/vuongp/keylit/releases"
 ---
 
-KeyLit is a small menu bar utility that toggles the keyboard backlight. A click switches it between off and its dimmest level, and a right-click offers Quit. It does one job and has no other settings. It is for people who keep the backlight off or at its dimmest most of the time.
+Click the menu bar icon once to flip your keyboard backlight between off and its dimmest level. KeyLit writes a value of 0.0 to turn the light off and 0.0001 to keep it faintly lit. When you are done with it, right-click or Control-click the icon to open a small menu and quit the app.
 
-The README does not state a supported macOS version. KeyLit calls Apple's private CoreBrightness framework, which Apple does not document, so it may break with system updates. The build we checked is signed with a development certificate and is not notarized, so the first launch must be allowed in System Settings.
+That single toggle is the entire app, with no other brightness steps or settings. KeyLit also links dynamically to Apple's private CoreBrightness framework using reverse-engineered headers. Private APIs are undocumented and can change in future macOS releases, which may stop the toggle from working.
+
+It runs without external command-line subprocesses or Homebrew packages. The code adapts the core logic of mac-brightnessctl, which drew inspiration from KBPulse, and ships as a disk image on GitHub under the MIT license. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

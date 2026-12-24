@@ -21,7 +21,7 @@ download: https://github.com/SuperCmdLabs/SuperCmd/releases
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/SuperCmdLabs/SuperCmd
@@ -35,6 +35,13 @@ assets:
     license: "MIT repository asset; SuperCmd name and icon retained by the project"
 ---
 
-SuperCmd is a Spotlight-style launcher whose main draw is compatibility with Raycast extensions: it ships its own implementation of the Raycast extension API, installs extensions from the Raycast store and can import a Raycast settings backup. Around that it bundles clipboard history, text snippets, quick links, file search, window tiling commands, a Caps Lock hyper key and script commands.
+Press Alt+Space to open SuperCmd, run Raycast extensions, dictate text, or launch AI actions from your keyboard. It is built with Electron and React, paired with Swift helpers for macOS tasks like window tiling, hotkeys, and snippet expansion.
 
-Its voice and AI features include hold-to-talk dictation with on-device speech recognition, read-aloud for selected text and chat or inline prompts backed by the provider you configure, including local Ollama models. The app is built on Electron and installs from the GitHub releases or the project's Homebrew tap. Its README notes one anonymous launch event and anonymous extension install counts sent to the project.
+Unlike Raycast, SuperCmd is open source under the MIT license while running `@raycast/api` and `@raycast/utils` extensions from the Raycast store. You can also import encrypted `.rayconfig` backups locally, though AI chats, clipboard history, and MCP server configs are skipped.
+
+- Hold-to-speak dictation runs on-device with Whisper, Parakeet, or native macOS speech recognition, while read-aloud text-to-speech uses Edge TTS or ElevenLabs, which are not described as local.
+- AI chat and inline cursor prompts work with OpenAI, Anthropic, Gemini, OpenAI-compatible endpoints, or local Ollama models.
+- Built-in tools cover clipboard history with Cmd+1 to 9 paste, snippets, quick links, file search, notes, calendar events, and a Caps Lock hyper key.
+- Window tiling commands reposition and resize windows across halves, thirds, and quarters.
+
+SuperCmd sends one anonymous launch event through Aptabase, and extension installs or uninstalls send the extension name with a random machine ID to `api.supercmd.sh`. Voice recognition stays on your Mac, and AI prompts go directly to the provider you configure. You can install via Homebrew or download Apple silicon or Intel builds, and the first launch may need System Settings approval.

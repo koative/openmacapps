@@ -17,7 +17,7 @@ macos: "26"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/Alexays/Lilo"
   - "https://github.com/Alexays/Lilo/blob/main/LICENSE"
@@ -31,6 +31,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Lilo is a Mac browser that keeps Arc's sidebar layout: Spaces with their own profiles, pinned tabs, folders and split view. It runs on WebKit, the engine that ships with macOS, rather than Chromium, and it still installs Chrome Web Store extensions. Terminal tabs sit beside your web pages. A built-in MCP server lets AI agents such as Claude Code or Codex use the browser in their own Space, and the app asks you before an agent sends, pays, deletes or publishes something.
+Organize web pages, terminal tabs, and AI browser agents inside one sidebar. Lilo keeps Spaces with separate profiles, pinned tabs, folders, split views, and a command bar. It imports your Spaces, tabs, cookies, and history from Arc, switching from Chromium to WebKit while keeping the sidebar layout.
 
-Lilo requires macOS 26 or later and is in public beta, so expect rough edges. The README says it has no account, no telemetry and no analytics. Arc shuts down on December 22, 2026, and Lilo can import your Arc Spaces, tabs and folders directly from the Mac.
+Lilo is in public beta, so expect rough edges and interface changes. Lilo requires macOS 26 or later. Global Privacy Control needs macOS 27. Chrome Web Store extensions install natively, though a few extension APIs still differ from Chrome.
+
+A built-in MCP server lets outside agents such as Claude Code, Codex, or Cursor browse in an Agents Space with a throwaway profile. Lilo ships no AI of its own and prompts you before an agent sends, pays, deletes, publishes, or uploads files. Ghostty-based terminal tabs live beside pages, keep the Mac awake during long commands, and show repository diffs.
+
+The developer says Lilo requires no account and sends no telemetry or analytics, while EasyList, EasyPrivacy, and uBlock Origin lists block ads and trackers by default. Updates arrive through signed Sparkle releases, and the repository lists every request Lilo makes on its own.

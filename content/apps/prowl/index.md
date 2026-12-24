@@ -18,7 +18,7 @@ macos: "26"
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/onevcat/Prowl"
@@ -32,6 +32,10 @@ assets:
     license: "FSL-1.1-ALv2; upstream app icon, trademarks retained"
 ---
 
-Prowl is a native macOS terminal for running several AI coding agents at the same time. A repository can hold several git worktrees, and each worktree can run agents such as Claude Code, Codex and Gemini CLI in its own tab. A canvas and a shelf view show the sessions side by side, and an agent roster marks each one as blocked, done, working or idle, with a notification when an agent finishes or asks for input. It is aimed at developers who work on several branches at once, and it can also open a project on an SSH host.
+Run Claude Code, Codex, Gemini CLI, and other AI coding agents across separate git worktrees in one terminal window built on libghostty. Canvas lays out each tab as a live card where you can broadcast commands to selected cards, and Shelf lines up worktrees as spines you flip from the keyboard. Active Agents and optional Agent Island flag blocked, done, working, or idle sessions, with notifications when an agent needs input.
 
-The app needs macOS 26.0 or later. The release is notarized, and it updates itself with Sparkle. The interface is available in English and Simplified Chinese. The README calls it a personal fork of Supacode, built on libghostty, and the license file names Supabit, LLC as the copyright holder.
+Prowl needs macOS 26 or later. Remote projects rely on key-based SSH from your config or agent, so hosts asking for a password or code are not supported yet. If you use Sync for profile colors, update every Mac first because older versions remove the color on edit.
+
+Agent profiles save launch presets, environment variables, and dedicated homes, while built-in workflows coordinate multi-agent review loops and handoffs. A `prowl` CLI, installed from Settings, lets scripts and agents read panes, send keystrokes, launch helper tabs, and link bundled skills.
+
+For hosts reached inside `ssh`, Prowl asks before opening a separate read-only SSH connection to detect agents, including inside tmux. Sync shares chosen instructions and skills for Codex and Claude Code profiles with a Dedicated Home, while sign-ins and sessions stay on each Mac. Optional Prowl Mirror pairing connects an iPhone or iPad over your local network or VPN with no account. Releases are notarized, auto-update with Sparkle, and include English and Simplified Chinese.

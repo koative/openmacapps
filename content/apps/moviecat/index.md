@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/FredrikBorgstrom/moviecat"
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-MovieCat scans the folders you add for video files, works out each title from its file name, and shows a poster grid with IMDb ratings, years and summaries. You can filter movies from TV, fix a wrong match, add your own rating, and play a file or show it in its folder. Metadata comes from public sources such as IMDb, Cinemeta and TVmaze without an account; a free TMDB key is optional. It suits people with a local collection of movie and TV files.
+Drop a folder of video files into MovieCat to browse your movies and TV shows as a poster grid with ratings, years, and summaries. It parses common release names, falls back to folder names, and groups episodes by show.
 
-The macOS download is a direct build that the README says is not signed, so it is not notarized either, and the first launch needs right-click, then Open, or `xattr -cr` on the app. The README does not state a minimum macOS version. The same code also builds for Windows and Linux, and the sandboxed Mac App Store build cannot search drives for movies automatically.
+- Scans subfolders for `.mkv`, `.mp4`, `.avi`, `.mov`, `.m4v`, and `.iso` files, caching results for fast rescans.
+- Searches your home folder and external drives in the direct build, leaving out home videos, tutorials, and phone clips.
+- Filters movies, TV, and unrecognised files, lets you fix wrong matches, stores your 1 to 10 rating, and plays files or reveals their folder.
+- Shows ratings from WokeGauge, a third-party site, in release builds.
+
+The direct macOS zip is not signed, so first launch needs right-click then Open or `xattr -cr MovieCat.app`. The Mac App Store build is sandboxed and hides automatic drive search, requiring you to pick folders yourself. Direct downloads check a signed update feed every six hours; you can turn checks off in Settings.
+
+No account is needed. Metadata comes from IMDb search suggestions, Cinemeta, and TVmaze. An optional free TMDB key stays in the app data folder on your Mac. Release builds send recognised title IDs to WokeGauge to look up ratings.

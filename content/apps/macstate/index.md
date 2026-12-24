@@ -18,7 +18,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/snail007/macstate"
@@ -31,6 +31,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-MacState puts CPU usage and temperature, memory, fan speed, network speed and GPU load into a single menu bar item, so you can check a Mac's condition at a glance. Clicking the CPU, memory or network reading opens a list of the ten processes using the most of that resource, and an optional Finder right-click extension adds commands to open a terminal in a folder or copy its path. It suits people who want a compact readout without a heavy monitoring app.
+Watch CPU, memory, temperature, fan speed, network traffic, GPU load, and charging wattage in a single menu bar slot instead of cluttering the top of your screen. Click the CPU, memory, or network readout to pop open a ranked list of the ten heaviest processes for that metric, with sorting and full command lines. On Macs without a battery, the charging module hides on its own.
 
-It needs macOS 13 or later and runs on Intel and Apple silicon Macs. The settings window switches between Chinese and English, and it lets you change the refresh interval and turn each module on or off. The README does not say whether the release builds are notarized.
+- Reads CPU temperature and fan speeds through SMC without requiring root privileges.
+- Checks process IP locations against an offline ip2region database, so lookups need no network connection.
+- Tracks multiple GPUs and fans, showing peak GPU load in the bar and per-device details in a tooltip.
+- Adds an optional Finder right-click extension to open Terminal at a folder or copy selected paths.
+- Switches between Chinese (the default) and English across the settings window and popovers.
+
+The settings icon lets you toggle individual modules, pick a 3, 5, or 10 second refresh interval, and turn on launch at login. MacState needs macOS 13 or later and runs on Intel and Apple silicon Macs. If you build from source, you also need Xcode Command Line Tools. As an alternative to iStat Menus, it is open source under the MIT license.

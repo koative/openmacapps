@@ -14,11 +14,13 @@ website: https://macusb.app
 license: "MIT"
 licenseUrl: https://github.com/Kruszoneq/macUSB/blob/main/LICENSE.txt
 download: https://github.com/Kruszoneq/macUSB/releases
+macos: "14.6"
+arch: both
 freeDownload: true
 homebrew: "macusb"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Kruszoneq/macUSB
@@ -32,6 +34,10 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-macUSB walks through turning a USB stick into installation media. It began as a way to make installers for older Mac OS X and macOS versions on current machines, including Apple silicon Macs, and now also writes Linux and Windows images. A built-in downloader fetches macOS installers from Apple's servers, and SHA-256 checksums can be calculated for disk images before writing.
+Pick a local image or fetch an installer from Apple, and macUSB guides you through creating a bootable USB drive or SD card. For macOS it reads `.dmg`, `.cdr`, `.iso`, and `.app` files; for Windows and Linux it reads `.iso` files, and it checks SHA-256 checksums on supported sources. Linux and raw image writes are verified afterward with SHA-256. The built-in downloader connects to Apple servers, checks free space first, and optionally includes Public Beta releases. Unlike Rufus, it runs on a Mac with that built-in Apple installer downloader.
 
-The app checks free space before downloading and explains version-specific requirements, such as Rosetta for some older installers. Windows images are written as FAT32, so very large `install.wim` files may need the separately installed `wimlib` to split them. Download it from GitHub Releases or install the `macusb` Homebrew cask.
+macOS coverage spans Mac OS X Tiger 10.4 through macOS Golden Gate 27. Creating Golden Gate 27 media requires an Apple silicon Mac, and only 10.12.6 is supported for Sierra. On Golden Gate, Yosemite through Catalina installers with an Intel-only `createinstallmedia` tool need Rosetta, which the app offers to install. Hold Option while choosing a target to erase and write Lion 10.7 or later to an existing HFS+ volume on a GPT drive without repartitioning.
+
+Windows media covers Vista through 11 and Server 2008 R2 through 2025 on MBR/FAT32. For 64-bit Windows 10 and 11, optional `Autounattend.xml` setup can bypass the Microsoft account requirement, and on Windows 11 can bypass supported hardware checks. If `install.wim` exceeds 4 GB, install `wimlib` separately to split it.
+
+You need macOS Sonoma 14.6 or later on Apple silicon or Intel, plus Full Disk Access and Background App Activity for macUSB and its helper. Media needs the source size plus 5%, and writing erases everything on it.

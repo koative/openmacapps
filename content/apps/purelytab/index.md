@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/dengshenkk/purelyTab"
@@ -30,8 +30,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-PurelyTab replaces the standard ⌘Tab switcher with a panel of window thumbnails that covers every display. You can cycle forward and backward, jump with number keys, move with the arrow keys, and change the thumbnail size, colors and corner radius. It is a pure Swift app with a Chinese and English interface and built-in Sparkle updates, and it takes its inspiration from AltTab.
+Press ⌘Tab to bring up a grid of window thumbnails across every display. PurelyTab switches between windows of the same app with ⌘`, cycles backward with ⌘Shift Tab, and can follow the cursor to the active monitor.
 
-It suits people who want a lightweight ⌘Tab replacement that shows individual windows rather than only apps.
+- Navigate with arrow keys, Tab, or number shortcuts; confirm with Return or cancel with Esc.
+- Adjust thumbnail size, column count, colors, corner radius, and translucent themes.
+- Toggle the menu bar icon and turn on launch at login.
+- Follow the system language automatically in English or Simplified Chinese.
+- Check for updates inside the app with Sparkle.
 
-Requires macOS 12 or later on Intel or Apple silicon; the DMG is universal. The DMG is not notarized and is only ad-hoc signed, so the first launch needs Open Anyway in System Settings. The README lists per-app grouping, custom shortcuts, window search and virtual desktop support as not yet done, and says Homebrew support is coming soon.
+PurelyTab requires macOS 12 or later on Intel and Apple silicon Macs. Several items remain unfinished on its roadmap: grouping windows by app, custom shortcuts, window search, and virtual desktop support. Homebrew installation is not available yet, and building from source requires Xcode 14 or newer with Swift 5.5. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

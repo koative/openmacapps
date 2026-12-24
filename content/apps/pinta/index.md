@@ -20,7 +20,7 @@ homebrew: "pinta"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/PintaProject/Pinta
@@ -34,6 +34,10 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Pinta is a drawing and image editing program that started as an open-source take on Paint.NET and keeps a similar layout. It covers the everyday jobs: selections, crop, resize and rotate, brushes, text, clone stamp and magic wand, plus layers and an unlimited undo history. Adjustments and effects show a live preview while you change their settings.
+When you need quick edits without launching a full photo suite, open an image in Pinta to draw with brushes, crop, resize, rotate, and work in layers. You also get selections, a magic wand, a clone stamp, a gradient tool, text, and unlimited undo. Adjustments and effects like Levels show a live preview as you tweak their settings.
 
-It sits between a basic paint app and a full photo editor, which suits quick edits, simple illustrations and pixel art. Pinta is built with GTK, so it looks and behaves less like a native Mac app than some alternatives; the project publishes separate macOS builds for Intel and Apple Silicon.
+Because Pinta uses GTK instead of native Mac controls, its interface looks and behaves differently from typical macOS apps. The project ships separate disk images for Apple silicon and Intel Macs. If you prefer to build from source, you must install .NET 10 and GTK4 via Homebrew and set DYLD_LIBRARY_PATH to your Homebrew lib folder.
+
+Pinta is a GTK clone of Paint.NET that runs on macOS and Linux alongside Windows. The release downloads include SHA-512 checksums and a GPG signature if you want to verify the archive.
+
+The developer states that Pinta does not transfer information to other networked systems unless you specifically request it. Original code and reused Paint.NET code are licensed under MIT.

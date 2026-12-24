@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/m0ztop/Screenshoss"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Screenshoss picks up each new macOS screenshot, moves it off the Desktop, and keeps it in a shelf at the top, left or right edge of the screen. On a notched Mac the shelf opens from the notch. You can create folders, mark favorites, select several captures, copy, delete, and drag them into other apps. It suits people who take many screenshots and want the Desktop kept clear.
+Take a screenshot on your Mac and Screenshoss moves it off your Desktop into a compact shelf at the screen edge. Hover over the notch or edge to view recent captures, including shots made with iScreen Shoter. You can place the shelf on the top, left, or right edge from the status bar menu.
 
-It needs macOS 13 or later and is a universal build for Apple silicon and Intel. The README says the release is signed with a Developer ID and notarized by Apple. The app has no account, cloud sync or analytics; its Sparkle updater reads the signed update feed from GitHub Releases.
+The app moves captures off your Desktop rather than copying them, keeping files in ~/Library/Application Support/Screenshoss/Screenshots. Existing iScreen Shoter shots on your Desktop move there on first launch. Dragging a capture into a custom folder removes it from Recent and places it in a matching subfolder.
+
+You can favorite, rename, copy, delete, reveal in Finder, or double-click to open shots in Preview. Arrow keys move item by item or row by row, Shift extends selections with arrows or clicks, and Command-click adds or removes items. Press Space for Quick Look in front of the shelf, and Space or Escape to close it. Drag one selected item to move the whole selection into another app.
+
+Screenshoss needs macOS 13 or later on Apple silicon or Intel. Releases are signed with a Developer ID and notarized by Apple. In Applications, it can start at login. There is no account, cloud sync, or analytics. Only the Sparkle updater goes online, reading a signed feed from GitHub Releases.

@@ -1,6 +1,6 @@
 ---
 name: Kiwix
-summary: Read Wikipedia and other websites offline from compressed ZIM archives downloaded to your Mac.
+summary: "Reads Wikipedia and other websites offline from compressed ZIM archives downloaded to your Mac."
 category: Education
 tags:
   - offline
@@ -12,11 +12,12 @@ website: https://www.kiwix.org
 license: GPL-3.0-or-later
 licenseUrl: https://github.com/kiwix/kiwix-apple/blob/main/LICENSE
 download: https://apps.apple.com/us/app/kiwix/id997079563
+arch: both
 freeDownload: true
 homebrew: "kiwix"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/kiwix/kiwix-apple
@@ -32,6 +33,14 @@ assets:
     license: GPL-3.0-or-later repository asset; Kiwix name and logo retained by the project
 ---
 
-Kiwix opens ZIM files, a compressed archive format that packages whole websites such as Wikipedia, Wiktionary or Stack Exchange sites for reading without a connection. The app browses and downloads archives from the Kiwix library, then provides search, bookmarks and article navigation entirely from local storage, which makes it useful for travel, classrooms or places with poor connectivity.
+Download a compressed ZIM archive once, and you can read Wikipedia and other websites offline from local storage. This repository covers both the iOS and macOS versions of Kiwix, released under the GPL-3.0-or-later license.
 
-This repository is the shared iOS and macOS version of the Kiwix project. The Mac app is distributed mainly through the Mac App Store, with a direct disk image on the Kiwix download server and a Homebrew cask; recent releases support the three latest major versions of macOS.
+- Opens ZIM archives, a compressed open format that carries web content and metadata.
+- Warns about remaining disk space when downloading archives and keeps the language filter visible while searching.
+- Uses your system preferred languages on a fresh install and supports file inputs in ZIM content via a macOS file picker.
+- Runs on both Intel (`x86_64`) and Apple silicon (`arm64`) Macs.
+- Installs from the Mac App Store or as a direct DMG download.
+
+Recent releases support the three latest major versions of macOS, while older releases stay on the Mac App Store for older systems. ZIM files that contain video require Kiwix 3.4.0 and macOS 14.0 or later to work properly; older macOS versions lack full support for the open video formats those archives use.
+
+Nightly builds are published as signed, notarized downloads, and the app includes optional donation support. Building from source requires a free Apple Developer account, Homebrew, Xcode, and XcodeGen to generate the project files.

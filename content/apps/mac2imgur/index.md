@@ -1,6 +1,6 @@
 ---
 name: "mac2imgur"
-summary: "Menu bar app that uploads new screenshots and dropped images to Imgur and copies the link to the clipboard."
+summary: "Uploads new macOS screenshots and dropped images to Imgur, then copies the direct link to your clipboard."
 category: "Utilities"
 tags:
   - screenshots
@@ -13,12 +13,13 @@ website: "https://github.com/mileswd/mac2imgur"
 license: "GPL-3.0"
 licenseUrl: "https://github.com/mileswd/mac2imgur/blob/master/LICENSE"
 download: "https://github.com/mileswd/mac2imgur/releases/latest"
+macos: "10.9"
 arch: intel
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/mileswd/mac2imgur"
@@ -33,6 +34,13 @@ maintenance: "unmaintained"
 maintenanceNote: "The README says the project is not actively maintained and the last release is from March 2018, as of 6 November 2026."
 ---
 
-mac2imgur watches for new macOS screenshots and uploads each one to Imgur. It then copies the direct link to the clipboard and sends a notification. You can also drop images on the status bar icon or choose Upload Images from its menu. Settings cover launch at login, deleting screenshots after upload, asking before each upload, and downscaling Retina captures. Gyazo takes the capture itself and stores it in its own online library, while mac2imgur leaves that to the macOS shortcuts and uploads to Imgur. It suits people who often share screenshots as Imgur links.
+Press Command-Shift-3, Command-Shift-4, or Command-Shift-4-Space. mac2imgur detects the new macOS screenshot, uploads it to Imgur, sends a notification, and copies the direct image link to your clipboard.
 
-The bundle is signed with a Developer ID and notarized, its minimum is macOS 10.9, and the executable is x86_64 only. The project is not affiliated with Imgur LLC, and its code is GPL-3.0 licensed.
+You can also upload existing files manually by dragging images onto the status bar icon or choosing Upload Images from its menu. Unlike Gyazo, mac2imgur is open source under the GPL-3.0 license and sends captures straight to Imgur.
+
+- Launch at login: starts mac2imgur automatically when you sign in.
+- Confirmation prompt: asks before uploading screenshots and lets you cancel or proceed.
+- Delete after upload: moves the original screenshot file to the Trash after an upload attempt.
+- Downscale from Retina: shrinks high-resolution screenshots before sending them out.
+
+This project is no longer actively maintained. The last release was in 2018, and the last push was in 2019. mac2imgur targets Intel Macs only and requires macOS 10.9 or later, or macOS 10.10 for status-bar drag and drop. Every upload leaves your Mac for Imgur, a third-party service unrelated to the project, though you can pause screenshot detection or clear the clipboard during uploads in preferences. The build is notarized, so macOS opens it normally.

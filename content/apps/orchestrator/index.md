@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/zachealy1/orchestrator"
@@ -32,6 +32,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Orchestrator puts repository browsing, Codex conversations, Kanban tasks, subagent activity and local code review in one Mac app. It is for developers who run coding agents against their own repositories and want the tasks, diffs and reviews in the same window. The project calls the 0.2.0-beta.3 release an experimental community beta, and some integrations are marked experimental in its documentation.
+Open a repository alongside a Codex conversation and run coding tasks, Kanban cards, and local code reviews in one window, as an experimental community beta. Orchestrator is an independent project, not an OpenAI product.
 
-The beta supports Apple silicon and Intel Macs running macOS 15 or later, with separate DMGs for each. It is ad-hoc signed and not notarized, so macOS may block the first launch and you must allow it explicitly; the README says never to disable Gatekeeper globally. Normal AI tasks need your own Codex account. The README also says production releases send minimal daily installation activity to PostHog by default, which can be turned off under Settings → Privacy.
+- Inspect repository files with syntax highlighting and line numbers beside your chat or board.
+- Track tasks on a Kanban board, pick a target branch for new card branches, and move cards through review.
+- Open delegated subagent tasks to check their original instructions, transcripts, and activity beside the parent chat.
+- Review diffs per repository across single- or multi-repository workspaces, or publish draft review requests to GitHub or GitLab.
+- Check local run activity, token totals, and outcomes by workspace and date range, with Codex account usage limits shown separately.
+
+The app requires macOS 15 or later on Apple silicon or Intel. Builds are ad-hoc signed. Because they are not notarized by Apple, macOS may block the first launch. Never disable Gatekeeper globally. Browser, Computer Use, and plugin integrations are experimental and may need separately installed tools. Self-managed GitLab requires HTTPS with normal certificate verification, and custom SSH aliases, subpath installs, forks, pipelines, and in-app merging are unsupported.
+
+AI tasks require your own Codex account. GitLab credentials use macOS Keychain. Production releases send minimal daily installation activity to PostHog by default; turn it off under Settings, Privacy, Share installation activity. Connected AI providers and integrations still receive data you share with them.

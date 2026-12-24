@@ -16,7 +16,7 @@ arch: both
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/hubab1/OpenASO"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-OpenASO is a native macOS app for App Store optimisation research. You add apps and keywords, record ranking snapshots across storefronts, see which competing apps rank for each keyword, and follow ratings and reviews over time. Keyword and rating data can be exported as CSV, and the app ships MCP tools so an AI agent can run keyword research and metadata checks. It suits app developers and ASO specialists.
+Monitor an app across App Store storefronts by recording keyword rankings, inspecting competing results, and following ratings and reviews over time. You can import keyword lists, run manual or daily refreshes, stop a manual refresh without losing saved results, and export keywords, history, and ratings as CSV.
 
-The DMG is a universal build for Apple silicon and Intel that requires macOS 15.0 or later, and it is notarized by Apple. Apple Ads and App Store Connect credentials are optional and only needed for account-backed features. Anonymous usage analytics are on by default and can be turned off in Settings. Data is stored locally with SwiftData.
+Built-in MCP tools let AI agents run keyword discovery, audit metadata targeting, compare drafts against character limits, and save local release baselines. None of those tools publish changes to the App Store. OpenASO requires macOS 15.0 or later. Building from source needs Xcode 17 or later with Swift 6.2. The build is notarized, so macOS opens it normally.
+
+App, keyword, rating, and review data stay on your Mac in SwiftData, and the app queries public App Store endpoints. Apple Ads API and App Store Connect credentials are optional overall and only needed for private account-backed popularity and metadata features. An optional Web Access mode signs in through an in-app WebKit window or a pasted browser cookie header. Anonymous usage analytics are on by default. You can turn off anonymous usage analytics in Settings. The developer says the analytics exclude identifying details, apps, keywords, reviews, credentials, search text, and countries.

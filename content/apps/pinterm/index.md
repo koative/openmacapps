@@ -1,6 +1,6 @@
 ---
 name: "PinTerm"
-summary: "Menu bar app for small floating terminal windows that run a real shell through Ghostty and can stay on top."
+summary: "Keeps small floating terminal windows on top that run a real shell through Ghostty from the menu bar."
 category: "Developer tools"
 tags:
   - terminal
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/taotao7/PinTerm"
   - "https://github.com/taotao7/PinTerm/blob/main/LICENSE"
@@ -31,6 +31,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-PinTerm puts terminals in small, independent windows managed from the menu bar. Each window runs its own shell or command in a real pseudo-terminal, rendered by the Ghostty engine (libghostty), so it reads your Ghostty configuration unless you point it at another file. Windows can be pinned above other apps, resized from any edge and restored after a restart. Presets open btop, htop or a calendar. It suits a status terminal or a development server you want to keep in view while you work elsewhere.
+Keep a live shell, log stream, or dev server floating over other apps inside borderless windows managed from the menu bar. Each window runs its own pseudo-terminal using Ghostty's libghostty engine with no Dock icon.
 
-Requires Apple silicon and macOS 13 or later. The current release, 0.4.2, is ad-hoc signed and not notarized, so the first launch must be allowed in System Settings › Privacy & Security. Restarting restores windows and their commands, not running processes, and saved commands run again automatically. Quitting ends terminal-managed tasks, but detached background processes may keep running.
+By default, PinTerm inherits your local Ghostty configuration and switches light or dark themes with macOS appearance. You can override the config globally or per window. By default, it skips tmux commands in Ghostty config files, though not in shell scripts or explicit window commands.
+
+- Create custom windows with Command-N or launch presets for btop, htop, and cal; those tools must already be installed.
+- Hold Command-Shift and drag inside a terminal to move it, or drag any edge or corner without modifiers to resize.
+- Adjust always-on-top state, font size (8 to 48), and background opacity per window, or set corner radius (0 to 48 points) globally in Settings, without restarting sessions.
+- Update a window's directory, command, or Ghostty config later; PinTerm checks the paths and confirms before restarting it.
+
+PinTerm requires Apple silicon and macOS 13 or later, with App Sandbox disabled for local shells. Releases are ad-hoc signed and not notarized, so first launch may need approval in System Settings. When restoration on launch is enabled, restarting reopens saved windows and reruns their commands without preserving processes or scrollback; detached background daemons may survive after you quit.

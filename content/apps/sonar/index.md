@@ -1,6 +1,6 @@
 ---
 name: "Sonar"
-summary: "Native SwiftUI music player for local files and NetEase Cloud Music, with synced lyrics and a menu bar panel."
+summary: "Plays local audio files and NetEase Cloud Music with synced lyrics, a menu bar panel, and a notch player."
 category: "Media"
 tags:
   - music
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/can4hou6joeng4/Sonar"
@@ -30,6 +30,8 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Sonar is a GPL-3.0 music player built with SwiftUI; the repository also holds an iOS app. On the Mac it plays local MP3, FLAC, M4A and WAV files, reads ID3 tags, and matches same-named .lrc files for synced lyrics. It adds a menu bar panel and a notch player, and it can search NetEase Cloud Music. It suits people with a local music folder who want an offline player with lyrics.
+Point Sonar at a folder of local MP3, FLAC, M4A, or WAV files to play music offline with ID3 metadata and matched LRC synced lyrics. On a Mac, it shares playback and library state between a menu bar panel and a notch player, or a top capsule on displays without a notch. You can organize local playlists, manage a playback queue, adjust playback speed, set a sleep timer, and back up playlists as JSON.
 
-The Mac app needs macOS 14 or later. The DMG is ad-hoc signed and not notarized, so allow the first launch in System Settings or clear the quarantine attribute with xattr, as the README explains. Online songs, covers and lyrics come from third-party services, and the NetEase features need a login cookie that you enter in Settings.
+The Mac app connects to NetEase Cloud Music for artist and album browsing, lyrics, and direct playback, while ChKSz provides song search, fallback streaming, and public playlist imports. Other sources such as QQ Music and Kugou are currently disabled, though existing favorites remain marked as unavailable. Playback tries master quality first and steps down through Hi-Res, lossless, 320K, and 128K when needed. The same repository also builds companion iOS and Android apps.
+
+Sonar requires macOS 14 or later and is licensed under GPL-3.0. Its Mac DMG is ad-hoc signed and not notarized, so Gatekeeper may block the first launch until you allow it in Privacy & Security or clear the quarantine attribute. Local playback needs no network or credentials. Online search, covers, lyrics, and streams come from third-party services such as NetEase and ChKSz, and availability depends on those services and valid credentials.

@@ -1,6 +1,6 @@
 ---
 name: "PairPods"
-summary: "A menu bar app that plays your Mac's audio through two or more Bluetooth headphones or speakers at once."
+summary: "Plays your Mac's audio through two or more Bluetooth headphones or speakers at once."
 category: "Utilities"
 tags:
   - audio
@@ -20,7 +20,7 @@ homebrew: "pairpods"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/wozniakpawel/PairPods
@@ -34,6 +34,10 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-PairPods lets two people listen to the same thing from one Mac, each on their own Bluetooth headphones. Connect the devices, tick the ones you want in the menu bar, and switch on sharing; audio then plays through all of them together until you turn it off again. It works with any Bluetooth audio device macOS supports, not only AirPods.
+When two people want to listen from one Mac, PairPods routes audio to two or more Bluetooth devices together. Click the menu bar icon, pick your devices, and toggle sharing on. It runs without a Dock icon or main window and works with any Bluetooth audio device macOS supports. Each device shows its volume slider, sample rate, and battery level when reported.
 
-Each device gets its own volume slider, battery level where the device reports it, and its sample rate, which helps explain quality drops when devices differ. You can choose which device acts as the clock source, and the app can reconnect devices that drop out. It needs macOS 13.5 or later, runs on Apple silicon and Intel, and checks for updates itself through Sparkle.
+Devices with different native sample rates, such as 44,100 Hz and 48,000 Hz, can sound pitch-shifted or warped on one output. The menu displays each rate so you can spot mismatches and set a master clock device. Two devices of the same model or brand are less likely to conflict.
+
+Auto-reconnect restores dropped devices with a configurable timeout of 5, 10, or 30 seconds, or can be turned off. Running the app requires macOS 13.5 or later on Apple silicon or Intel. Building from source requires macOS 15.0 and Xcode 26 or later.
+
+PairPods also installs via Homebrew cask. It checks for updates automatically with Sparkle no matter how you installed it; turn that off via Automatic Updates.

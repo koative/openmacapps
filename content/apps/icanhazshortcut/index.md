@@ -17,7 +17,7 @@ notarized: true
 homebrew: "icanhazshortcut"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/deseven/iCanHazShortcut"
@@ -30,6 +30,14 @@ assets:
     license: "Unlicense; upstream app icon, trademarks retained"
 ---
 
-iCanHazShortcut runs terminal commands from keyboard shortcuts. You bind a key combination to a command, and pressing the keys runs it. Shortcuts can also be enabled, disabled or triggered from AppleScript, by key combination, action name or ID. The configuration is a TOML file, and a backup is written before each change. An older v1 INI configuration can be migrated on first run. It suits people who already run scripts or tools from Terminal and want quick keys for them.
+Press a key combination to run any command that works in your terminal. The app stores your bindings in a plain TOML file and exposes them to AppleScript so automation can inspect or toggle them.
 
-It needs macOS 13 or later. The release is a universal build and is notarized. Shortcut IDs changed in v2.0.0 and are not compatible with the numeric IDs of v1, which matters for AppleScript that refers to them. Development builds are published from the master branch for testing.
+- List all shortcuts as TSV or JSON with `list` and `listJSON`.
+- Enable, disable, toggle, or trigger bindings by key combination, action name, or string ID.
+- Edit bindings directly in `~/Library/Application Support/iCanHazShortcut/ichs-config.toml`.
+- Roll back mistakes using automatic backups, with up to 30 copies kept in the `backups/` subfolder.
+- Migrate an older v1.x INI file from `~/.config/iCanHazShortcut/config.ini` when prompted on upgrade.
+
+Since v2.0.0, shortcut IDs are strings derived from the action and command. They break AppleScripts that still reference numeric v1.x IDs. The app requires macOS 13 or later and installs via Homebrew as `icanhazshortcut`. The download is signed and notarized by Apple.
+
+Development builds from the `master` branch are published separately for testing unreleased changes. To compile it yourself, install the Xcode command line tools and run `./build.sh`, which supports debug, signed release, and test modes.

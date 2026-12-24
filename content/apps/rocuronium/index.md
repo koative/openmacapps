@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/kageroumado/rocuronium"
@@ -30,8 +30,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Rocuronium lets an AI agent work in a separate macOS login session with its own desktop and cursor, so it does not fight you for the pointer. Each click, keypress or menu action is reported back as `confirmed`, `noEffect` or `unverifiable`, which catches cases where macOS says a call succeeded but nothing changed. Local vision models locate controls when an app exposes little accessibility data. Sessions are driven through a CLI and MCP tools.
+Give an AI agent its own macOS login session, desktop, and cursor instead of sharing yours. Rocuronium shows agent activity in an overlay and isolates windows on virtual displays.
 
-It is for developers who want agents to operate Mac apps and need evidence of what happened, with a visible overlay and an emergency stop.
+After each click, keypress, or menu action, Rocuronium checks focus, selection, window state, read-back, or pixels, reporting each result as `confirmed`, `noEffect`, or `unverifiable`.
 
-Requires an Apple silicon Mac on macOS 26.5 or later, Accessibility permission, and Screen Recording for screenshots and OCR. The DMG is Developer ID signed and notarized. Creating a session needs your approval, and so does taking over the human cursor; the emergency stop is ⌃⌥⇧⎋.
+- Observe apps via accessibility trees, element search, on-device OCR, screenshots, and pixel diffs.
+- Find controls with local vision models when an app exposes little accessibility data.
+- Run sequential plans with postconditions and abort, continue, pause-for-human, or fallback policies, with CLI and MCP automation tools.
+
+Rocuronium requires Apple silicon and macOS 26.5 or later. Accessibility permission is required. Screen Recording is also required for screenshots and OCR. Starting a session or taking your cursor requires approval, while MCP can inspect or stop sessions. Press Control-Option-Shift-Escape for the emergency stop. Resume from the app popover. The download is signed and notarized by Apple.

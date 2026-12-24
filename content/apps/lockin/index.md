@@ -16,7 +16,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/HumbleBee14/LockIn"
@@ -29,6 +29,8 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-LockIn blocks distracting websites and apps on a weekly schedule that you set in advance. Blocking happens at the system level, so one session covers every browser and app without an extension. You can group sites into reusable block sets, import lists from a file, pasted text or a public blocklist URL, and the README says enforcement continues through quit, kill and reboot. It is for people who want a block to hold when they would otherwise switch it off.
+You set a weekly schedule of websites and apps to block, and LockIn enforces it across Safari, Chrome, Firefox, and every app without an extension. You can group sites into reusable block sets, start from a category, or import lists from a file, pasted text, or a public blocklist URL. When adding a site from the lock screen, you can pick which block set stores it.
 
-It requires macOS 13 (Ventura) or later, on Apple silicon or Intel. The README offers a signed DMG and a Homebrew cask from a third-party tap, but it does not say whether the DMG is notarized. Caveats: by design there is no quick way to end a session early, so set schedules carefully. The README says the app collects no analytics, and its privacy policy is in PRIVACY.md.
+Once a session starts, there is no quick way to turn it off until the window ends. Verify your schedule first. The blocker resists common clock changes and keeps enforcing after a quit, kill, or reboot.
+
+LockIn requires macOS 13 (Ventura) or later on Apple silicon or Intel Macs. Installing via Homebrew uses a third-party tap and requires trusting `humblebee14/lockin` before adding the cask. The developer says the app keeps your data on your Mac and collects no analytics. Details are in PRIVACY.md.

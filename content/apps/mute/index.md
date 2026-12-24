@@ -1,6 +1,6 @@
 ---
 name: "Mute"
-summary: "Menu bar app that turns on Do Not Disturb while your microphone or camera is in use."
+summary: "Turns on Do Not Disturb automatically while your microphone or camera is in use."
 category: "Utilities"
 tags:
   - menu-bar
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/kurama/mute"
@@ -32,6 +32,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Mute runs in the menu bar and turns on Do Not Disturb while the microphone or camera is in use, then turns it off when they stop. It reads the microphone and camera signals directly, so it works with any call app, including Zoom, Teams, Meet and FaceTime. It is for people who want calls to keep notifications quiet without switching Focus by hand. Setup is a short onboarding step that installs two macOS Shortcuts used to toggle Focus.
+Join a Zoom, Teams, Meet, or FaceTime call, and Mute switches on Do Not Disturb as soon as your microphone or camera activates. It works with any app that accesses either input, with no manual setup after first launch. From the menu bar, you can turn Mute on or off and choose whether it watches the microphone and camera together, the microphone alone, or the camera alone.
 
-Requires macOS 14 Sonoma or later. The direct download is a notarized DMG on the releases page, which the author states and the v2.0.2 build confirmed. The app is also on the Mac App Store, where it is not available in the EU, and it can be installed with Homebrew.
+Microphone detection reads CoreAudio's `kAudioDevicePropertyDeviceIsRunningSomewhere`, the same signal behind the orange menu bar indicator. Camera detection observes `AVCaptureDevice.isInUseByAnotherApplication` with a 2-second polling fallback. On first launch, a brief onboarding flow installs two bundled macOS Shortcuts, Mute On and Mute Off, and verifies they are installed. Those Shortcuts call the system Focus API, so the app avoids private APIs and special entitlements.
+
+Mute requires macOS 14 Sonoma or later. You can install it with Homebrew (`brew install --cask kurama/tap/mute`) or from the notarized DMG on the releases page. It is also on the Mac App Store, though not in the EU because of App Store trader-status requirements. If you build from source in Xcode, set your development team under Signing & Capabilities before running it.

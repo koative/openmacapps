@@ -1,6 +1,6 @@
 ---
 name: "Meeting Transcriber"
-summary: "Menu bar app that records Teams, Zoom and Webex calls and transcribes them on the Mac, separating speakers."
+summary: "Records Teams, Zoom, and Webex calls from the menu bar, transcribes them on the Mac, and separates speakers."
 category: "Productivity"
 tags:
   - meetings
@@ -15,12 +15,12 @@ license: "MIT"
 licenseUrl: "https://github.com/pasrom/meeting-transcriber/blob/main/LICENSE"
 download: "https://github.com/pasrom/meeting-transcriber/releases/latest"
 macos: "14.2"
-arch: both
+arch: apple-silicon
 notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/pasrom/meeting-transcriber"
@@ -34,6 +34,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Meeting Transcriber is a menu bar app that starts recording when it sees a Teams, Zoom or Webex call window. When the call ends, it transcribes the audio on your Mac, separates the speakers and writes a Markdown summary with decisions and action items. Transcription uses on-device WhisperKit or Parakeet models. The summary step can use the Claude CLI or any OpenAI-compatible endpoint, including a local Ollama or LM Studio model.
+Start watching from the menu bar before your next Teams, Zoom, or Webex call, and Meeting Transcriber records both the app audio and your microphone automatically. You can also opt into browser meeting detection, microphone-based detection for apps like FaceTime or Slack Huddles, manual app recording, or file imports. MKV and WebM imports need ffmpeg.
 
-It requires macOS 14.2 or later on Apple silicon. The app bundle is an arm64-only build, and the project website says Intel Macs are not supported because transcription runs on the Neural Engine. The DMG is Developer ID signed and notarized. Meeting detection reads window titles, so the app needs Screen Recording permission. The first run downloads the speech models, and the Whisper model is about 1 GB. The Homebrew tap may need `brew trust` before installation.
+Once a call ends, it transcribes locally with WhisperKit, Parakeet, or beta Cohere Transcribe models, then separates speakers using FluidAudio. It supports custom vocabulary, optional echo-bleed handling, voice matching across meetings, and live captions. Record-only mode skips local processing and writes recordings plus metadata for an external machine. Summaries use Markdown templates via the Claude CLI by default, an OpenAI-compatible endpoint like Ollama or LM Studio, or nothing.
+
+Meeting Transcriber requires macOS 14.2 or later on Apple Silicon and downloads speech models on first run; the WhisperKit model is about 1 GB. If Homebrew flags the third-party tap, run `brew trust --tap pasrom/meeting-transcriber`. Microphone and Audio Recording permissions are required, while Screen Recording and Accessibility are optional for titles and Teams participant names. The download is signed and notarized by Apple.
+
+Unlike Granola, it needs no account, joins calls with no bot, and keeps audio on your Mac. Transcript text leaves your machine only when you choose a cloud summary provider or Notion export.

@@ -17,7 +17,7 @@ freeDownload: true
 homebrew: "sabaki"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/SabakiHQ/Sabaki
@@ -32,6 +32,12 @@ assets:
     license: "MIT repository asset; Sabaki name and logo retained by the project"
 ---
 
-Sabaki is a board for the game of Go that doubles as a game-record editor. It opens and saves SGF files and collections, imports a couple of other server formats, and lets you mark up positions with arrows and lines, write comments, branch into variations and move through a fast game tree.
+Open an SGF game record to step through moves, edit variations, and mark up the board with lines, arrows, and comments formatted in a subset of Markdown. Sabaki reads and saves SGF games and collections, and also opens wBaduk NGF and Tygem GIB files.
 
-Engines that speak the Go Text Protocol can be attached to play against or to analyse positions, with analysis overlays for engines that support them. Scoring, a score estimator, guess mode, autoplay and themeable board textures are included. Releases cover macOS on Apple silicon and Intel as well as Windows and Linux.
+You can attach external GTP engines to play games or run board analysis when an engine supports it. Press Command+Shift+B to toggle the Engines sidebar, and misconfigured engines now report startup errors instead of freezing the window.
+
+- Searches moves by board position or comment text and navigates a game tree with undo, redo, and copied variations.
+- Provides a scoring tool, score estimator, guess mode, and autoplay.
+- Uses fuzzy stone placement, custom backgrounds, and themeable board textures.
+
+Sabaki runs on Electron under the MIT license, with separate macOS downloads for Apple silicon and Intel alongside Windows and Linux builds and SHA256 checksums. The latest stable release updates Electron for security fixes and blocks injected HTML attributes in comment and GTP console links.

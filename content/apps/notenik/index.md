@@ -16,7 +16,7 @@ download: https://apps.apple.com/us/app/notenik/id1465997984
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/hbowie/Notenik-25
@@ -31,6 +31,10 @@ assets:
     license: MIT repository asset; Notenik name and logo retained by the author
 ---
 
-Notenik keeps every note in its own plain-text file, and a folder of notes forms a Collection that can live anywhere, including a synced cloud folder. Notes start with a title and a Markdown body, and each Collection can add further fields, tags and its own structure, so the same app can hold a journal, a reading list or a set of reference pages.
+Open folders of Markdown notes as Notenik Collections, including the project's own documentation and website source files. You can also follow an introductory YouTube video or ask questions on the Notenik Discourse forum.
 
-Notenik also covers organizing and publishing notes; the project's own documentation and website are maintained as Notenik Collections. The Mac interface code moved from the older notenik-swift repository to Notenik-25 in 2025, alongside separate MIT-licensed libraries, and the app is distributed through the Mac App Store.
+GitHub provides no downloadable release builds for Notenik. To get a working copy on your Mac, install it from the Mac App Store or visit notenik.app for more information.
+
+The Mac interface is written in Swift with AppKit and Cocoa. Active development moved from the older `notenik-swift` repository to `Notenik-25` in 2025, while earlier Java repositories remain inactive.
+
+All of Notenik's Swift code carries the MIT License across several repositories, including its custom Markdown parser, a core library without Cocoa, and a basic, incomplete Textile parser. Third-party packages it pulls in, such as cmark, CoreXLSX, MathJax, and ZIPFoundation, carry their own separate licenses.

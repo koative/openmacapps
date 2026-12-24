@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/HMDRAMS-DEV/keeper"
@@ -33,6 +33,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Keeper is a Mac app for going through a memory card or folder of photos with the keyboard. It reads each photo once, flags shots that look blurry, too dark, too bright or weak, and lets you delete the misses to the Trash, with their RAW files, and undo the last delete. Keepers can be added to the Photos library or to a new album. It is for photographers who need to sort a memory card quickly.
+Press `⌘O` to open a memory card or folder, let Keeper read each image once, and step through the shoot with the arrow keys. Zoom to 100% with `Z` or space, press `F` to isolate flagged shots, and select runs with Shift and the left or right arrow keys.
 
-It requires macOS 15 or later. The release is signed with a Developer ID and notarized by Apple. The quality checks run on your Mac, and the README says their thresholds were set on a small sample of JPEGs, so they may need recalibrating for your own camera. Apple does not let apps create Shared Albums, so you must share an album from Photos yourself.
+- Caching stores a 2560 px preview, a thumbnail, and quality results in `~/Library/Caches/com.ramihmd.keeper`, clearing previews unopened for 14 days.
+- Matching RAW and JPEG files group as one shot showing the JPEG; delete and Photos import act on both.
+- Delete moves files to the Trash, freeing card space right away, and `⌘Z` restores the last delete.
+- Rotate edits only the orientation tag on JPEG, HEIC, PNG, and TIFF; RAW turns show in Keeper only.
+- `P` sends selections to Apple Photos and `⇧P` creates a new album, though Apple blocks apps from creating Shared Albums.
+
+All quality checks run on your Mac, and nothing leaves it. Keeper flags blurry, dark, bright, and low-scoring shots using a 4 x 4 grid sharpness check, brightness clipping, and Apple's on-device Vision score. Because thresholds came from 59 Sigma BF JPEGs and blurred copies, you can recalibrate them via the test command.
+
+Keeper requires macOS 15 or later and runs unsandboxed so it can move files on any card, which keeps it off the Mac App Store. Building from source needs Xcode 16 or later and XcodeGen. Unlike Photo Mechanic, Keeper can be built from source. The build is notarized, so macOS opens it normally.

@@ -1,6 +1,6 @@
 ---
 name: "Portside"
-summary: "Menu bar app listing running dev servers by git repo and worktree, with process details and one-click stop."
+summary: "Lists running dev servers and containers by git repository and worktree from the menu bar, with one-click stop."
 category: "Developer tools"
 tags:
   - menu-bar
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/brentc22/portside"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Portside sits in the menu bar and lists the dev servers running on your Mac, grouped by repository and by git worktree. For each one it shows the port, the tool behind it (such as Vite or Wrangler, read from the process arguments), the branch and the uptime. You can open localhost on the port, copy the URL, or stop the process. It is for developers who run several repositories or worktrees at once.
+When several local dev servers pile up on different ports, Portside groups them in the menu bar by repository and linked git worktree. Each row shows the port, the git branch, uptime, and the underlying tool such as Vite, Next, or Wrangler. You can open localhost, copy the URL, stop with SIGTERM, force quit with SIGKILL, or stop an entire worktree at once. It also jumps to the checkout in your installed editor or terminal, including VS Code, Cursor, Xcode, Ghostty, and iTerm.
 
-It requires macOS 14 or later. The zip is a universal build for Apple silicon and Intel. The app is ad hoc signed and not notarized, so the first launch has to be allowed by right-clicking the app and choosing Open. Its only network call is a daily check of GitHub for new releases, which can be turned off.
+Portside is not notarized yet, so macOS blocks the first launch until you right-click the app and choose Open or remove the quarantine attribute. It also reads only your own processes, and it requires macOS 14 or later on Apple silicon or Intel.
+
+Docker and OrbStack containers appear by name. Containers from a Compose or Supabase project inside a git checkout sit under that repository, while other containers get their own section. Stopping or killing a container runs docker stop or docker kill. Unrelated listeners such as AirPlay and Spotify stay separate under Other listeners.
+
+Its only network request is a daily check of GitHub for updates, which you can disable in the menu. Before swapping in a new copy, Portside checks the bundle identifier, version, and code signature. It asks for no extra permissions or dependencies.

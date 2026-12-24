@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Zer0codestuff/Rapid-Reader
@@ -32,6 +32,10 @@ assets:
     license: "MIT repository asset; Rapid Reader name and icon retained by the author"
 ---
 
-Rapid Reader uses rapid serial visual presentation: words flash in one fixed spot, with a highlighted pivot letter, so your eyes stay still while the text moves. It imports EPUB, PDF, DOCX, RTF, HTML, Markdown, plain text and web articles into a local library that remembers your position, and a full-text mode lets you scroll normally and click any word to resume from there.
+Press Space to start reading books and web articles one word at a time in a fixed spot, with a highlighted pivot letter. Rapid Reader imports EPUB, PDF, DOCX, RTF, HTML, Markdown, plain text, pasted text, and web articles into a local library that remembers your progress.
 
-Speed, chunk size, punctuation pauses, font and a light, dark or sepia theme are adjustable, and a statistics view tracks reading time and pace. The project is young, with version 1.0 in May 2026 and 2.0 in September 2026; the DMG contains a universal app for macOS 14 or later and is ad-hoc signed unless a release says otherwise.
+Unless a release states it is notarized, the universal DMG is ad-hoc signed, so macOS may block the first launch until you allow it in System Settings. It requires macOS 14 or later on Apple Silicon or Intel. macOS 26 adds Liquid Glass controls, while macOS 14 and 15 use a fallback. Sparkle updates work only in builds with a public key.
+
+Switch to full-text mode to scroll normally, then click any word to resume there. Up and Down arrows change speed, Left and Right move through words, and Command-F searches the document. You can adjust chunk size, punctuation pauses, font size, and light, dark, or sepia themes, and view reading time in Statistics.
+
+Native library data, notes, favorites, sections, and EPUB cover art stay in `~/Library/Application Support/Rapid Reader`, with no account or cloud sync. A separate web version also supports local imports, notes, search, themes, and offline reading using browser storage.

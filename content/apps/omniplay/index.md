@@ -18,7 +18,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/nandieling/OmniPlay"
@@ -31,6 +31,10 @@ assets:
     license: "AGPL-3.0; upstream app icon, trademarks retained"
 ---
 
-OmniPlay (觅影) scans local folders, external drives, mounted NAS shares, WebDAV sources and Plex, Emby or Jellyfin libraries, then builds a poster wall with TMDB and Douban metadata, episode stills and ratings. Playback runs through mpv and FFmpeg, and on macOS a video can be opened straight from Finder. It suits people who keep a film and TV collection on their own storage and want a library view rather than a file browser.
+Turn local disks, mounted NAS folders, WebDAV shares, and Plex, Emby, or Jellyfin libraries into a browsable poster wall with OmniPlay. You can also skip the library and open videos or Blu-ray ISO files directly from Finder, by dragging them onto the window, or with Command-O. Playback runs through mpv and FFmpeg via MPVKit-GPL, and offline caching saves whole shows, seasons, or single episodes while keeping 1 GiB of spare disk space.
 
-It needs macOS 14 or later on Apple silicon; the repository also contains an Intel build. The README does not say whether the DMG is notarized, so the first launch may need approval in System Settings. The interface switches between Simplified Chinese and English. TMDB can be unreachable from some networks, and the README describes a proxy gateway for that case. The player is built on MPVKit-GPL, a GPL-licensed build of mpv.
+Metadata scraping pulls titles, ratings, posters, and episode stills from TMDB, with Douban supplying ratings and Chinese titles plus short-drama support from Hongguo. You can organize entries by director or cast, switch between Simplified Chinese and English, and choose classic or liquid glass light themes. On macOS, OmniPlay also syncs watch status, ratings, and comments with NeoDB.
+
+OmniPlay requires macOS 14 or later and provides an open-source AGPL-3.0 alternative to Infuse. The repository holds both Apple silicon and Intel Xcode projects, though the latest GitHub release ships only an Apple silicon DMG, and SMB on macOS supports only LAN discovery. Building from source needs GitHub access to fetch a large MPVKit-GPL binary.
+
+WebDAV passwords and NeoDB tokens live in the macOS Keychain. Network requests reach TMDB (using a public source or your own API key), Douban, and NeoDB if enabled, and you can set a reverse proxy gateway when TMDB is blocked.

@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/coreyhaines31/onhand"
@@ -34,6 +34,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-On Hand keeps a history of the text, links and images you copy, so you can search it and copy an item back later. It can find text inside screenshots, pin items you reuse into boards such as Snippets or Addresses, and open the history from any app with Command-Shift-Space. It suits people who copy the same things repeatedly and want that history to stay on their Mac.
+Press Command-Shift-Space from any app to search past copies of text, links, and images, including text read from screenshots.
 
-Requires macOS 14 Sonoma or later, on Apple silicon or Intel. The README says the app is signed and notarized by Apple. History is a local database, nothing is uploaded, and the app has no analytics. Card numbers, Social Security numbers and secret keys are not saved. Saving the messages you send is optional and limited to apps you choose.
+On Hand serves as an open-source alternative to Paste on macOS 14 Sonoma or later, for Apple silicon and Intel Macs. It only starts saving copies after you opt in during setup, and the bundled onhand command lets scripts or AI agents search history from Terminal. Releases are signed with a Developer ID and notarized.
+
+- Pin reusable clips into boards like Snippets or Addresses so they never expire.
+- Extract text from screenshots on your Mac with Apple's Vision framework.
+- Turn on Sent messages to save what you send in chosen apps like Slack or Messages, needing Accessibility access, and recall it with Control-Option-Up.
+- Skip concealed items, common password managers, card numbers, US Social Security numbers, and secret keys; detected secrets copied as text clear from the clipboard after 90 seconds by default.
+
+All history stays in a local database excluded from Time Machine backups, with no account, sync, or analytics. Unpinned clips expire after 7 days by default (1, 30, or 90 are options) and history caps at 500 clips or 50 MB. Text over 1 MB and images over 10 MB are skipped. Secret checks cannot catch every private detail, so press Control-Option-Command-Delete to forget the last copy. Anything an AI agent reads with onhand goes to its provider.

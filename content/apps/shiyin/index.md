@@ -14,12 +14,13 @@ website: https://shiyin.weibuilds.com/en/
 license: "AGPL-3.0"
 licenseUrl: https://github.com/juinwei7/Shiyin/blob/main/LICENSE
 download: https://github.com/juinwei7/Shiyin/releases
+macos: "26"
 arch: apple-silicon
 notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/juinwei7/Shiyin
@@ -33,6 +34,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Shiyin records the microphone, computer audio or both, so the other side of a Zoom, Meet or Teams call is captured without a bot joining. After you stop, it transcribes the recording on the Mac with whisper.cpp and the Breeze ASR 25 model, or with the macOS built-in transcriber, labels speakers and remembers named voices, and lets you export notes, transcripts and recordings. Meetings can be in English, Chinese or Japanese.
+Press Command-R to record a meeting from your microphone, computer audio, or both, capturing Zoom, Meet, or Teams calls without a bot. A live transcript appears while you take notes, and Control-Option-Command-B marks key moments from any app.
 
-Recording, transcription and speaker identification stay local, but the models (about 1.7 GB) are downloaded on first use. Writing the timestamped summary needs a summarizer you supply: a signed-in Claude Code or Codex CLI, an Anthropic, OpenAI or Gemini API key, or a local model through Ollama or LM Studio. It requires an Apple silicon Mac with macOS 26, and the app is not notarized, so the first launch must be allowed in System Settings.
+- Final transcription runs locally with whisper.cpp and Breeze ASR 25, optional Qwen3-ASR or macOS built-in recognition, and Whisper large-v3-turbo for Japanese and Korean.
+- Named speakers save voiceprints on your Mac so later meetings label them automatically.
+- Meetings work in English, Chinese, Japanese, Cantonese, and experimental Korean.
+- Exports include Markdown, PDF, Word, subtitles, mind-map images, and `.shiyin` bundles.
+- An optional MCP server lets Claude Code, Codex, or other tools read your meetings.
+
+Shiyin requires Apple silicon, macOS 26 or later, and 8 GB of RAM. The default model downloads about 1.7 GB on first use, though macOS built-in recognition needs no download. Live transcripts ignore custom vocabulary, so technical terms wait for final transcription. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.
+
+Audio stays local during recording, transcription, and speaker identification. Summarization sends transcript text and notes to your chosen CLI or API, or stays on your Mac through Ollama or LM Studio. Daily anonymous usage statistics go to the developer unless disabled in Settings. Compared with Granola, Shiyin is open source under AGPL-3.0.

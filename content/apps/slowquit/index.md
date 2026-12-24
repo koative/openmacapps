@@ -1,6 +1,6 @@
 ---
 name: "SlowQuit"
-summary: "Menu bar app that makes you hold Cmd-Q, and optionally Cmd-W, for a set delay before an app quits or closes."
+summary: "Holds back Cmd-Q, and optionally Cmd-W, until you press it for a set delay."
 category: "Utilities"
 tags:
   - keyboard-shortcuts
@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/dudukee/SlowQuit"
@@ -29,6 +29,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SlowQuit protects Cmd-Q from accidental presses. Hold the shortcut and a circular progress indicator fills on screen; the app quits only when it completes, and releasing early cancels. The hold time is 0.5 to 3 seconds. You can apply the rule to every app, or limit it with a whitelist or blacklist, and an optional SlowClose setting does the same for Cmd-W. It runs from the menu bar, starts at login if you want, and is written in Swift and SwiftUI.
+Hold Cmd-Q instead of tapping it so a stray keystroke does not close your active app. A circular indicator fills on screen during the delay, defaulting to one second and adjustable from 0.5 to 3 seconds. Letting go early cancels the quit. An optional SlowClose setting, off by default, adds the same guardrail to Cmd-W.
 
-It needs macOS 12 or later and the Accessibility permission, which it uses to watch keyboard events. The DMG is not notarized, so macOS shows an unidentified-developer warning on first launch; allow it under System Settings, Privacy & Security. The author says the project is maintained mainly for personal use, so bug fixes are best effort.
+SlowQuit requires macOS 12 or later and Accessibility permission to intercept keyboard events before they reach other apps. After enabling Accessibility, you must restart the app. Because the DMG is not notarized, Gatekeeper warns on first launch; allow it with Open Anyway in System Settings or right-click Open.
+
+From the menu bar you can pause protection, turn on launch at login, and check for updates manually. App list modes apply the delay globally, only to whitelisted apps, or to every app except blacklisted ones. The interface supports English and Simplified Chinese.
+
+Everything runs locally, and the developer says SlowQuit sends no telemetry or usage tracking. The maintainer treats the project mainly as a personal tool, so bug fixes are best effort with no promised response time or schedule.

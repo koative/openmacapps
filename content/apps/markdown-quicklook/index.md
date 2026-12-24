@@ -18,13 +18,21 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/ruspg/markdown-quicklook"
   - "https://github.com/ruspg/markdown-quicklook/blob/main/LICENSE"
   - "https://github.com/ruspg/markdown-quicklook/releases"
 ---
 
-Pressing Space on a Markdown file in Finder normally shows its raw source. This project changes the Quick Look preview so the file is rendered, with a GitHub-compact type system and automatic light and dark pages. A menu-bar item toggles between rendered and plain-text previews for both the preview and the thumbnail. It is for people who keep notes, READMEs or drafts as Markdown and want to read them quickly in Finder. The release zip also contains PreviewMarkdown's Quick Look extensions, which the project builds on and which are MIT licensed upstream.
+Press Space on a Markdown file in Finder and read a formatted page instead of raw source text. Markdown Quick Look wraps PreviewMarkdown with a compact theme and renders through TextKit without CSS or a WebView.
 
-The zip is a universal build for macOS 13 or later on Apple silicon or Intel. It is ad-hoc signed and not notarized, so macOS needs its quarantine flag cleared before it loads the extensions; the project's install script does that for you. After toggling the renderer, press Space twice, because Quick Look caches the previous one.
+- Sets Helvetica Neue body text, Menlo inline code, tinted code blocks, and left-ruled blockquotes in a centered 45em column.
+- Adapts to light and dark mode with matching table borders and weighted column widths to limit mid-word wrapping.
+- Adds the QLToggle menu-bar icon to switch both preview and thumbnail extensions between rendered Markdown and plain text.
+- Displays pluginkit status, optional Launch at Login, and a Quick Look restart action.
+- Keeps PreviewMarkdown's Settings window for overriding fonts, sizes, colors, margins, and line spacing.
+
+Press Space twice after toggling. Quick Look caches the prior view. Thumbnails look plainer than previews, and tables with six or more columns still wrap poorly inside the column width.
+
+It requires macOS 13 or later on Apple silicon or Intel. Builds are ad-hoc signed and not notarized. The quarantine flag must be cleared before macOS loads the extensions. You can run the README's curl-to-bash install script (read it first) or build with full Xcode and network access for Swift packages. The wrapper is MIT licensed; PreviewMarkdown uses its own upstream license.

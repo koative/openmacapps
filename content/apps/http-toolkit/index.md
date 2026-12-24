@@ -18,11 +18,12 @@ website: https://httptoolkit.com
 license: "AGPL-3.0"
 licenseUrl: https://github.com/httptoolkit/httptoolkit-desktop/blob/main/LICENSE
 download: https://github.com/httptoolkit/httptoolkit-desktop/releases
+arch: both
 freeDownload: true
 homebrew: "http-toolkit"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/httptoolkit/httptoolkit-desktop
@@ -36,6 +37,8 @@ assets:
     license: "AGPL-3.0 repository asset; HTTP Toolkit name and logo retained by the author"
 ---
 
-HTTP Toolkit sits between a client and the network so you can watch HTTP and HTTPS requests as they happen, examine headers and bodies, pause traffic at breakpoints to edit it, or send requests of your own. It can target browsers, terminal sessions, backend processes, Docker containers and Android or iOS apps. Automated rewrite rules and some other features belong to a paid Pro tier.
+Put a debugging proxy between your HTTP or HTTPS traffic and the network to inspect, analyze, and send requests from one desktop window. HTTP Toolkit splits into a Node.js CLI server and a single-page web UI. The Electron desktop build bundles both, starts the server in the background when opened, and stops it when you quit.
 
-This repository packages the open-source UI and server into a desktop app for macOS, Windows and Linux; the Mac builds are on GitHub releases and in Homebrew. The source is AGPL-3.0, and the project also offers its official binaries under CC BY-ND 4.0 for users who prefer not to rely on the AGPL.
+You can skip the desktop wrapper entirely by running the server standalone and opening the hosted UI at app.httptoolkit.tech in a browser. Separate Intel and Apple silicon disk images are published on GitHub Releases alongside Windows and Linux builds. Unlike Charles, HTTP Toolkit is open source.
+
+The desktop shell does not auto-update. Instead, the bundled oclif server and the service-worker web UI update themselves independently. Source code uses the AGPL-3.0 license, while official binary downloads also carry a CC BY-ND 4.0 option if you do not need modification or redistribution rights. Report bugs and feature requests on the main httptoolkit/httptoolkit repository rather than the desktop wrapper repo. Automated rewrite rules and some other features belong to a paid Pro tier.

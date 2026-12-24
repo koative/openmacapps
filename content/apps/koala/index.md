@@ -14,7 +14,7 @@ download: "https://github.com/oklai/koala/releases"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "The author stopped maintenance; the last release, v2.3.0, is from November 2017."
 sources:
@@ -29,6 +29,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Koala is a GUI application for compiling Less, Sass, Compass and CoffeeScript files. It watches the source files and recompiles them in the background on every change, lets you set compiler options per file, compresses the output, and shows compile errors as notifications. The project was built on node-webkit and runs on Windows, Linux and macOS.
+Point Koala at a project's Less, Sass, Compass, CoffeeScript, or Dust files, and it recompiles them in the background whenever they change. You can set compilation options per file, compress output automatically after compilation, and receive notifications when an error occurs.
 
-The README says the project has been stopped and points readers to other tools. The LICENSE file is a short notice that refers to the Apache License 2.0, so this entry relies on that notice. The website's HTTPS certificate did not validate when this entry was checked, so the repository is used as the link.
+The author stopped maintaining Koala, calling it outdated and noting that better alternatives exist in the open-source community. The last release shipped in November 2017 with bundled tools from that era, including Sass, CoffeeScript, and PostCSS, and the repository received its last push in March 2022. The repository is not archived on GitHub, and the author invited anyone continuing maintenance to create a new project.
+
+Koala runs on macOS, Windows, and Linux and is built on `node-webkit`, which wraps Chromium and Node.js. Running it from source on macOS requires running `./install.sh` and copying prebuilt `node-webkit.app` binaries into place, relying on the system Ruby. Its code is licensed under Apache 2.0.

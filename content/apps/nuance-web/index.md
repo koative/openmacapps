@@ -16,7 +16,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/nuance-dev/Web
@@ -29,6 +29,8 @@ assets:
     license: "MIT; icon extracted unmodified from the official 0.1.3 release bundle (Web.app/Contents/Resources/AppIcon.icns)"
 ---
 
-Web is a small browser built with SwiftUI and WebKit. A global shortcut opens Glance, a compact lookup window in the corner of the screen that can be pinned or turned into a tab, and a focus mode hides everything but the page. Tabs can sit in a sidebar, along the top, or be hidden, with a command palette for finding tabs and actions.
+Press `⌃⌥Space` to open Glance, a quick-lookup panel in the screen corner that you can pin or turn into a tab. For distraction-free reading, `⇧⌘B` enters Focus Mode and hides the controls until you press `⌘L` for the address field. Tabs sit in a sidebar, along the top, or hidden, and `⌘K` opens a command palette for tabs and actions, while pinned tabs, private tabs, and optional session restore are included.
 
-Its assistant can summarize and answer questions about the current page using a model running locally through MLX, a provider API key, or a compatible server you run; sharing pages with a cloud provider is off by default. The project calls 0.1.3 a development preview. It requires an Apple silicon Mac with macOS 26.5 or later and is distributed as a zip on GitHub.
+Press `⇧⌘A` to ask the assistant to summarize or answer questions about the active page. Page reading runs on request. Page reading excludes forms, drafts, hidden content, and private pages. You can run models locally on your Mac through MLX, or connect a provider API key or compatible custom server. Sharing pages with an external API starts off by default.
+
+The release is a development preview for Apple silicon Macs running macOS 26.5 or later, and the GitHub archive is Developer ID signed and notarized by Apple. Small local models can make mistakes. Cloud completions, full account sign-in, and wider browser compatibility need more testing. Building from source needs Xcode with the macOS 26.5 SDK and the Metal toolchain, with ad-hoc signing available locally.

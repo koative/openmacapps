@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/adatoo/quail"
@@ -32,6 +32,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Quail runs local language model servers from the menu bar. It serves GGUF models through llama.cpp and MLX models through Apple's MLX, both from one model folder, and checks whether each model fits your memory before you download it. It exposes an OpenAI-compatible endpoint that tools such as Claude Code, Codex and Continue can use, and it ships a `quail` command line tool with a benchmark. It suits developers who want a small local model server; it has no chat window of its own and no image or audio generation.
+Start a local language model server from the menu bar, then point tools like Claude Code, Codex, or Continue at it. Quail keeps one shared model folder for GGUF and MLX weights and can keep your Mac awake during inference, even with the lid closed on power.
 
-Quail requires macOS 14 or later on Apple silicon. The README says the release DMG is signed and notarized. Nothing goes to the cloud, the project has no account and no telemetry, and the server listens only on this Mac by default. The project describes itself as 1.0.
+- Quail server runs llama.cpp for GGUF and Apple's MLX for MLX models, with llama.cpp's `llama-server` bundled as a GGUF fallback.
+- Before you download a model, Quail rates whether it fits your Mac, estimates its speed, and labels context size and KV cache fit.
+- Browse a curated catalog, memory-based picks, MLX models, Hugging Face GGUF repositories, and models already saved by other apps.
+- Copy-ready setup includes a test button for editors and clients. Quail speaks OpenAI Chat Completions, Responses, Embeddings, and Anthropic Messages, and reranks search results.
+- The `quail` command handles pulling models, terminal chat, launching Claude, checking logs, and running repeatable benchmarks.
+
+There is no built-in chat window, though the server opens a chat page in your browser and `quail chat` works in the terminal. Agents, image generation, and audio generation are absent.
+
+Quail requires macOS 14 Sonoma or later on Apple silicon. The signed, notarized build installs via Homebrew or DMG and updates itself. It listens only on your Mac by default, requires an API key, works offline after model downloads, and has no cloud account or telemetry.

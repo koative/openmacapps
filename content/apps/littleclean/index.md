@@ -15,7 +15,7 @@ macos: "14"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/leibnizli/LittleClean"
@@ -29,6 +29,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-LittleClean uninstalls apps and removes what they leave behind, including caches, preferences, containers, launch agents and orphaned extensions. Removed items go to the Trash, and running apps are quit first. It also clears logs, saved app states and Xcode leftovers, and tracks installed tools such as Homebrew, MacPorts and Node.js. It suits people who want to reclaim disk space without digging through `~/Library` by hand.
+When an app leaves caches, preferences and helper files behind, LittleClean removes the bundle and its leftovers together by moving them to the Trash. Running apps are quit first, and Homebrew Cask and Setapp entries are labeled. After launching the app once, you can also select `.app` bundles in Finder and choose Services then Uninstall with LittleClean, unchecking any leftover files you want to keep.
 
-It requires macOS 14 or later. Deeper scans and cleanup need Full Disk Access, which the app can open in System Settings; Touch ID is optional for protected files. The README does not say whether the build is notarized, so the first launch may need approval.
+The cleanup view clears the Trash, system logs, saved app states, Chrome caches, and orphaned app leftovers, containers and extensions. It also clears Xcode DerivedData, unavailable simulators, and developer tool caches such as npm, Cargo and Gradle; Extension Leftovers skips Safari's own data. An optional entry removes TTL system diagnostic logs after administrator authentication; it starts unchecked, and removed records cannot be restored. A separate read-only Deep Analysis mode inspects Xcode Archives, Homebrew, MacPorts, Node.js version managers and global packages across Python, Rust, Ruby, Go and JavaScript without deleting anything.
+
+LittleClean requires macOS 14 or later and needs Full Disk Access for deeper scans and cleanup. An optional background helper enables Touch ID for protected files; it is off by default and falls back to the password dialog. Scanning and Deep Analysis never ask for authentication. The interface is available in English and Simplified Chinese, and the app checks GitHub for newer releases.

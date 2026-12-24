@@ -1,6 +1,6 @@
 ---
 name: "Lucid"
-summary: "Menu bar app that enhances low-bitrate browser video on Apple silicon with on-device AI upscaling."
+summary: "Enhances low-bitrate Chrome and Edge video on Apple silicon using on-device AI upscaling."
 category: "Media"
 tags:
   - video
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/braedonsaunders/lucid"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Lucid is a menu bar app that uses on-device AI to reconstruct detail and soften compression artifacts in low-bitrate video playing in Chrome and Edge. It works at 2× resolution and is meant for people who watch compressed browser streams on an Apple silicon Mac and want them to look cleaner without sending video to a cloud service. A companion extension for the browser is included.
+When a compressed stream looks blocky on a Retina display, Lucid sharpens it in place inside Chrome or Edge. It uses on-device AI to rebuild detail at 2x resolution and soften compression artifacts while you watch, even in fullscreen. You open the controls from its menu bar icon to switch picture presets, adjust the image, hold a comparison button to view the original, or launch at login.
 
-Requires macOS 26 or later on Apple silicon. The app is Developer ID signed and notarized, so it does not need an Open Anyway step. Enhancement runs locally with no account, but it only works on streams and resolutions it supports; the release notes say unsupported source resolutions show a message instead. The project is MIT-licensed, with its source and model packages included.
+Lucid requires an Apple silicon Mac running macOS 26 or later. The app is Developer ID signed and notarized by Apple. To connect your browser, copy the included BrowserExtension folder somewhere permanent and load it as an unpacked extension in Developer mode. The companion is not in browser stores yet.
+
+- Picks a model size your Mac can keep up with automatically.
+- Follows the focused playing window when two tabs play video at once.
+- Reports enhancement in the menu bar only after processed frames actually draw.
+- Works in Incognito only after you enable Allow in Incognito in the companion details.
+
+Lucid enhances only enlarged, unprotected SDR video from 144p through 720p within your Mac's performance budget. HDR, DRM-protected streams, and 1080p-or-higher video are skipped, and website compatibility varies. Safari support must be built from source. All processing runs locally with no cloud service or account required.

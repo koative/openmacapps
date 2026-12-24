@@ -12,12 +12,16 @@ homebrew: "packetsender"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 sources: ["https://github.com/dannagle/PacketSender", "https://github.com/dannagle/PacketSender/blob/master/LICENSE", "https://github.com/dannagle/PacketSender/releases"]
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/dannagle/PacketSender/blob/master/src/psicons.iconset/icon_256x256.png", "credit": "NagleCode, LLC", "license": "GPL-2.0; upstream project asset, trademarks retained"}]
 ---
 
-Packet Sender is a network testing tool for sending hand-built messages to a device or service and watching what comes back. You enter a destination, port, protocol and payload in ASCII or hex, save the packet for reuse, and send it once or on a repeating timer. The app also listens on its own TCP, UDP and SSL ports and logs everything it receives, with optional automatic replies to matching messages.
+When debugging a network device, you enter a target, port, protocol, and ASCII or hex payload, then send it once or on a timer and watch the reply. You can save packets from the traffic log, load a file into the hex field, or script sends from the command line.
 
-Other tools in the same window cover HTTP and HTTPS requests, a high-rate UDP traffic generator, an IPv4 subnet calculator, Wake-on-LAN packets and a panel generator for building simple button interfaces around saved packets. Saved packet sets can be shared through the optional Packet Sender Cloud service, and a command-line interface is available for scripting.
+By default, Packet Sender ignores all SSL certificate errors, including expired or self-signed certs and wrong hostnames, and finishes connecting anyway. Built-in servers bind to IPv4 or IPv6, never both at once, and the GUI hex field stops at 10,922 bytes. IPv4 multicast and the UDP traffic generator are experimental; joining multicast drops IPv6 support until you switch back.
+
+At launch, UDP, TCP, and SSL servers open on random ports, and you can bind extra ports or a specific interface. The app also sends HTTP and HTTPS requests, builds Wake-on-LAN packets, calculates IPv4 subnets, and opens persistent TCP or SSL windows. Up to five smart responses reply automatically using macros like date, counter, or UUID.
+
+On Mac, Packet Sender uses native SSL libraries. Placing `portablemode.txt` in `PacketSender.app/Contents/MacOS` stores settings and keys there instead of `Library/Application Support`. You can optionally save, retrieve, or share packet sets through the free Packet Sender Cloud service, which uses public URLs for sharing.

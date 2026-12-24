@@ -16,7 +16,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-11-01'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/lichdotdev/lich
@@ -30,6 +30,14 @@ assets:
     license: "AGPL-3.0-only (repository license); upstream project asset"
 ---
 
-lich gives command-line coding agents such as Claude Code, Codex and opencode a desktop home. Each project gets PTY-backed terminal sessions running the agent of your choice, alongside git worktrees, diffs and pull requests, so branching off a task and reviewing what the agent changed happens in the same window.
+Press Cmd+P to jump between parallel coding-agent sessions, or open a git repository to run Claude Code, Codex, opencode, and five other agents in one window. Sessions run in a terminal and, for every supported agent except Crush, as a chat with a GUI/TUI switch moving the conversation between them.
 
-It ships as a single Go binary that opens its interface in an embedded Chromium window rather than Electron. Releases for macOS (Apple silicon and Intel), Linux and Windows are on GitHub; on the Mac the project's own Homebrew tap installs it as an app. The project is young and moves quickly, with frequent releases.
+- Each task can get its own git worktree, with lich copying your `.env` files and assigning a free dev-server port. Diffs sit beside the chat for inline comments.
+- A built-in editor uses language servers on your `PATH` for errors, completions, and go to definition, plus Vim mode with Neovim.
+- Built-in Pulls reviews inline and merges GitHub pull requests and GitLab merge requests without opening a browser.
+- A browser beside the session lets you point, draw, and leave notes the agent reads back as one prompt.
+- Sandboxed agents can skip permission prompts inside a sandbox isolated from your keys, credentials, and other repositories.
+
+The app has no account and no API key of its own, though first launch installs agents through each vendor's installer and signs you in. Support varies by agent; Crush runs only in a terminal, with no chat mode.
+
+Both Apple silicon and Intel builds ship on GitHub Releases. The macOS builds are unsigned, so Gatekeeper warns on a direct download; `brew install --cask lichdotdev/tap/lich` skips that prompt.

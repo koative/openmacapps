@@ -14,13 +14,14 @@ website: https://partout.io/passepartout/
 license: "GPL-3.0"
 licenseUrl: https://github.com/partout-io/passepartout/blob/master/LICENSE
 download: https://partout.io/passepartout/
+arch: both
 macos: "14"
 notarized: true
 homebrew: "passepartout"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/partout-io/passepartout
@@ -34,8 +35,13 @@ assets:
     license: "GPL-3.0; app icon from the official release bundle, trademarks retained"
 ---
 
-Passepartout connects to OpenVPN and WireGuard servers from your own configuration files or from presets for many VPN providers. Its OpenVPN implementation includes the Tunnelblick XOR patch, which scrambles OpenVPN traffic, and the app offers Shortcuts actions for automation.
+You use Passepartout to connect your Mac to OpenVPN or WireGuard VPN servers using provider presets or your own setup. It also runs on iPhone, iPad, and Apple TV, with iCloud support and Shortcuts actions for automation.
 
-The Mac App Store version is a free download. On-demand rules, iCloud sync, encrypted DNS (DoH and DoT), custom routing, profile export, one-time-password logins and DNS- or proxy-only profiles are unlocked by in-app purchases. The developer also publishes notarized Apple silicon and Intel disk images on GitHub, which are currently limited to the free features.
+The OpenVPN engine includes the Tunnelblick XOR patch for obfuscation. It is built on Partout and runs without background activities. You can install the Mac app from Homebrew Cask or download disk images for Apple silicon and Intel from GitHub Releases.
 
-The app installs a network system extension and must be run from the Applications folder. It needs macOS 14 or later.
+- On-demand rules to manage when the VPN connects.
+- Custom routing across your tunnel.
+- Overrides for DNS and HTTP proxy settings.
+- Presets for multiple VPN providers.
+
+Passepartout requires macOS 14 or later. The GitHub disk images are currently limited to free features only, and the README recommends verifying their GPG signatures against the author's public key. Building from source requires Xcode 26, Swift 6, Git, Zig, Go, and CMake, plus matching developer account entitlements for the main app and tunnel extension. The README advises reading the project's disclaimer and privacy policy before use, and notes that contributing requires signing a CLA. The download is signed and notarized by Apple. On-demand rules, iCloud sync, encrypted DNS and custom routing are among the features unlocked by in-app purchases.

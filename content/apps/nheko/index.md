@@ -1,6 +1,6 @@
 ---
 name: "Nheko"
-summary: "A native Qt desktop client for the Matrix chat network, with end-to-end encryption, custom stickers and voice and video calls."
+summary: "Connects to the Matrix chat network in a Qt client with end-to-end encryption, custom stickers, and voice and video calls."
 category: "Internet"
 tags:
   - matrix
@@ -13,12 +13,13 @@ website: https://nheko-reborn.github.io
 license: "GPL-3.0-or-later"
 licenseUrl: https://github.com/Nheko-Reborn/nheko/blob/master/COPYING
 download: https://github.com/Nheko-Reborn/nheko/releases
+macos: "10.14"
 arch: both
 homebrew: "nheko"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Nheko-Reborn/nheko
@@ -31,8 +32,10 @@ assets:
     license: "GPL-3.0-or-later; upstream project asset, trademarks retained"
 ---
 
-Nheko is a desktop chat client for Matrix, the open and federated messaging network. It is written in C++ with Qt rather than web technologies, and aims for an interface close to mainstream chat apps: a room list with a quick switcher, replies with inline media, custom stickers and emoji, read receipts, typing notifications and light and dark themes.
+Press Ctrl+K to jump between Matrix chat rooms in a C++ and Qt client built to feel like a mainstream messenger rather than an IRC window. Nheko handles creating, joining, and leaving rooms, invites, user registration, and basic communities. Messages support replies with inline images, audio, and files, plus custom stickers and emoji organized into private or room-wide image packs.
 
-It supports end-to-end encrypted rooms and voice and video calls, though call support varies by platform. You need an account on a Matrix homeserver, either your own or a public one such as matrix.org.
+Conversations include typing notifications, username auto-completion, read receipts, message redaction, mention notifications, and light, dark, or system themes. You can run separate profiles from the command line with the -p flag, and ban, unban, kick, or redact by replying. Voice and video calls are included, though call support varies by platform.
 
-Separate macOS disk images are published for Apple silicon and Intel Macs. Releases are infrequent; the most recent one at the time of review is from August 2025.
+End-to-end encryption is available, though it has never been audited and carries no security guarantees. The D-Bus plugin API does not work on macOS. You need a Matrix account, and presence or status messages require server support. Some image formats such as WebP may need extra Qt image plugins.
+
+The README lists macOS 10.14 or later, with separate disk images for Apple silicon and Intel Macs, plus Homebrew installation. Releases are infrequent; the latest stable build here is from August 2025. Building from source needs Xcode 10.2 or later and dependencies such as Qt6, CMake, LMDB, and libolm.

@@ -16,12 +16,13 @@ website: https://prismdl.site/
 license: "MIT"
 licenseUrl: https://github.com/FortoGraphy/prism-download-manager/blob/main/LICENSE
 download: https://github.com/FortoGraphy/prism-download-manager/releases
+arch: both
 macos: "11"
 notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/FortoGraphy/prism-download-manager
@@ -35,6 +36,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Prism takes over downloads from the browser and fetches each file over several parallel connections, rebalancing the remaining parts as connections finish and resuming where it stopped after a crash, sleep or lost network. Queues, schedules, speed limits, categories, a site grabber and a clipboard monitor cover larger batches, and it also handles FTP, HLS and DASH streams, BitTorrent and magnet links.
+When you click a download link in your browser, Prism Download Manager takes over and splits the file across up to 32 parallel connections. When one connection finishes, it takes half of the largest remaining part so the end does not stall. After a crash, sleep, or dropped link, it resumes from disk checkpoints and checks size, ETag, and Last-Modified.
 
-Video and audio downloads from YouTube and other sites go through yt-dlp and ffmpeg, which Prism installs and updates itself. Browser extensions for Chromium browsers and Firefox hand links to the app. It is built with Rust and Tauri for macOS 11 or later on Apple silicon and Intel, plus Windows and Linux; the young project's Mac builds are not notarized, so the first launch needs manual approval.
+The Mac builds are not code-signed, so Gatekeeper blocks the first launch. You must run `xattr -dr com.apple.quarantine /Applications/Prism.app` once or open it through System Settings under Privacy & Security; releases include `SHA256SUMS.txt` to verify files. As an open-source, MIT-licensed alternative to Internet Download Manager, Prism runs on macOS 11 or later for Apple silicon and Intel, plus Windows and Linux.
+
+It handles HTTP, FTP, HLS and DASH streams, BitTorrent, and magnet links. Video and audio downloads run through yt-dlp and ffmpeg, which Prism installs and updates itself, supporting MP4 up to 8K/HDR, MP3, subtitles, chapters, and SponsorBlock. Queues, schedules, speed limits, per-site proxies, a site grabber, and a clipboard monitor handle batches, and it can sleep or shut down your Mac after downloads finish.
+
+Its browser extension works with Chromium browsers and Firefox and talks only to Prism on your Mac. The developer says it has no ads, no accounts, and no telemetry. Optional Hugging Face tokens for gated models are sent only to Hugging Face, not the file servers.

@@ -1,6 +1,6 @@
 ---
 name: "PaperScreen"
-summary: "Overlays a faint grain texture on every display to soften glossy screens without shifting colours."
+summary: "Overlays a click-through grain texture on every display, with optional paper-tone and warm-light effects."
 category: "Utilities"
 tags:
   - display
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Bearbobs/PaperScreen"
@@ -30,6 +30,14 @@ assets:
     license: "MIT (repository); upstream app icon, trademarks retained"
 ---
 
-PaperScreen puts a grain texture over every display, above all other windows, to take the edge off bright glossy panels. It works on contrast and texture rather than colour temperature, so whites stay white. The overlay is click-through and lives in the menu bar. Settings let you exclude specific apps and adjust sharpness and grain size. It suits people who find glare or a mirror-like finish tiring.
+Tone down harsh glare on a glossy Mac screen by placing a faint, click-through texture above every open window. PaperScreen runs from the menu bar across every connected display, leaves pointers and clicks untouched, and repeats its grain at a fixed point size across Retina and non-Retina screens.
 
-It requires macOS 15 or later. The README states that the app is not notarized or signed with a Developer ID, so macOS blocks the first launch. Allow it under System Settings, Privacy & Security, or clear the quarantine flag with `xattr` as the README describes.
+- Adjust opacity, grain size, and sharpness for the base paper texture, which stays active in every mode.
+- Leave the effect on Default for the original texture, tint, and blend mode with no extra color effect.
+- Switch to Color E-paper (beta) for subtle dimming, a paper tone, and fine fibers or grain.
+- Choose Soft Light (beta) for a warm tint in Natural, Warm, or Deep Amber scenes with intensity from 0% to 100%.
+- Exclude specific apps in Settings, or choose Disable PaperScreen to remove the overlay completely.
+
+Settings persist between launches, and changing modes preserves your base texture and slider adjustments. PaperScreen requires macOS 15 or later.
+
+Because the app is not signed with a Developer ID or notarized, Gatekeeper blocks the first launch with a security warning or a damaged-app message. Allow it under System Settings, Privacy & Security, or clear the quarantine attribute with `xattr -cr /Applications/PaperScreen.app`.

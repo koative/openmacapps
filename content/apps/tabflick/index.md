@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/lifedever/TabFlick"
@@ -32,6 +32,14 @@ assets:
     license: "MIT; app icon from the v0.25.2 disk image, trademarks retained"
 ---
 
-TabFlick changes Control-Tab in Chromium browsers so it returns to the tab you used last, the way Command-Tab works for apps, instead of walking the tab strip in order. Hold Control to move through recent tabs and release to switch. A search panel finds tabs, bookmarks, history, folders and apps, and the menu bar lists every open tab. It suits people who work across many tabs in Chrome, Edge, Brave or another Chromium browser.
+In Chrome, Edge, Brave, or another Chromium browser, TabFlick reorders Control-Tab to jump back to your last-used tab instead of walking the strip in order. Hold Control to move through recent tabs and release to switch, with thumbnails in a strip or grid.
 
-It requires macOS 14 or later and Chromium 116 or later, and it needs a companion browser extension for tab data and search; without the extension, Control-Tab falls back to the browser's own switching. The app needs Accessibility permission. The disk images are built for Apple silicon and Intel, and the Apple silicon build is not notarized, so the first launch has to be allowed by right-clicking the app in Applications and choosing Open.
+- Command-E searches open and recently closed tabs, bookmarks, history, favorite folders, and apps; Option-Space opens the panel from any app.
+- Press Tab to switch scopes and Command-Return for actions like copying a URL or reloading; pinyin and one-letter typos match too.
+- Pinned tabs survive restarts, and Command-W resets a navigated pin to its pinned URL before closing on a second press.
+- Optional idle cleanup closes unpinned, silent, ungrouped tabs after 12 hours, 24 hours, or 7 days.
+- An optional Codex plugin searches local sessions from the last 30 days and opens them in ChatGPT for Mac or a terminal.
+
+TabFlick needs macOS 14 or later, a Chromium browser 116 or later, Accessibility permission, and its companion extension loaded in Developer mode. Without the extension, Control-Tab falls back to the browser's own switching. Both Apple silicon and Intel releases are Developer ID signed and notarized.
+
+The extension sends tab, bookmark, history, favicon, and search data only to TabFlick over a local WebSocket. TabFlick checks GitHub Releases for updates, and the Codex plugin reads local files without network requests.

@@ -22,7 +22,7 @@ homebrew: "nextcloud"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/nextcloud/desktop
@@ -37,6 +37,12 @@ assets:
     license: "Nextcloud trademark (LicenseRef-NextcloudTrademarks); not covered by the GPL-2.0-or-later code license"
 ---
 
-Nextcloud Desktop is the Mac client for Nextcloud Files. You sign in to a Nextcloud server, pick which folders to sync, and the client keeps local copies and the server version in step, uploading your changes and pulling in edits made on other devices or by people you share with.
+When your files live on a Nextcloud server, Nextcloud Desktop keeps chosen folders on your Mac matched with that server. The client runs on macOS, Windows, and Linux, and unlike Dropbox, it is open source under the GPL-2.0-or-later license.
 
-It does nothing on its own: you need an account on a Nextcloud server, either one you run yourself or one from a hosting provider. The current release requires macOS 13 or later; for older systems Nextcloud lists a legacy build that runs on macOS 11 and later. The app is free from nextcloud.com, which links to the builds published on GitHub.
+The repository links installers from nextcloud.com, full releases on the separate nextcloud-releases repository, and daily builds from Nextcloud's download server. Manuals for users, admins, and developers live on the Nextcloud docs site.
+
+- Requires a Nextcloud server to sync with; the README includes a Docker command for running a local test server.
+- Uses Xcode, CMake, Qt6, OpenSSL, QtKeychain, and SQLite if you build it from source.
+- Supports running a development build beside an installed copy with the NEXTCLOUD_DEV CMake flag.
+
+Nextcloud Desktop requires macOS 13 Ventura or newer. Releases on this repository carry no installer files directly, so download binaries from nextcloud.com instead. Because it syncs chosen folders to your server, files you place in those folders leave your Mac for that server.

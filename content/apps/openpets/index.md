@@ -15,7 +15,7 @@ macos: "14"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/alterhq/openpets"
@@ -29,6 +29,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-OpenPets is a desktop pet for macOS that shows what AI coding agents and apps are doing. Tools send it states such as running, review, done, failed or waiting through a local MCP server or a CLI, and several task bubbles can appear at once. It suits people who run several agents and want their progress visible without a separate window.
+When you run several coding agents at once, OpenPets puts their status on one shared desktop pet instead of separate windows. Codex, Claude Code, Cursor, OpenCode, Pi CLI, and scripts can report updates over a local MCP server, a CLI, or the OpenPetsKit Swift package.
 
-The README asks for macOS 14 or later and does not say whether the build is notarized. The MCP endpoint is local, at 127.0.0.1 by default. The optional Codex Usage plugin reads usage from your local ChatGPT login token. Plugins ship built in; installing external plugins is still planned.
+- Show threaded bubbles for running, review, done, failed, waiting, and general messages, replacing a bubble by reusing its thread ID.
+- Trigger sprite animations without text, clear individual bubbles, or start and stop the pet through MCP tools or the CLI.
+- Use the bundled Starcorn pet or add custom Codex Pets bundles containing a `pet.json` manifest and an 8-by-9 spritesheet.
+- Toggle built-in plugins for macOS battery status, Claude Code quota clouds, and Codex usage rate-limit windows from the menu bar.
+- Install the CLI shim from the paw menu to `~/.local/bin/openpets` to script notifications and checks.
+
+OpenPets needs macOS 14 or later. Built-in plugins ship inside the app, while external plugin installs remain planned. Building from source requires Swift 6.0 or later and Xcode command line tools.
+
+The MCP server binds only to `127.0.0.1` on port 3001 by default, and the CLI uses a local Unix socket. Setting the host to `0.0.0.0` or `::` exposes the server to your network. The optional Codex Usage plugin reads your local ChatGPT login token.

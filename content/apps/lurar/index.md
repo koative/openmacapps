@@ -18,7 +18,7 @@ macos: "14.2"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/lsjoberg/lurar
@@ -33,6 +33,8 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Lurar captures the audio of every app through macOS's process tap API, runs it through a 10-band parametric equalizer and sends the result to the output device you choose, so no virtual audio driver is needed. It ships with a flat preset and can browse the AutoEq catalog of headphone measurements to add presets for specific models.
+Tune your headphones across most Mac apps without installing a virtual audio driver. Lurar captures system audio through Core Audio's Process Tap API, runs it through a 10-band parametric equalizer, and outputs to the device you choose. Lurar ships with a Flat preset. Lurar also browses the AutoEq catalog for headphone measurements. The editor supports live band tweaks, forked copies of built-in presets with a reference curve, and custom presets from scratch.
 
-An editor allows live band adjustments, and built-in presets can be copied into your own library before tweaking. It requires macOS 14.2 or later and audio capture permission; apps that take exclusive control of an output device bypass it. Downloads come from the project site, GitHub releases and a Homebrew tap.
+Apps using exclusive HAL hog mode bypass Core Audio's mixer and cannot be equalized unless you disable exclusive mode. Third-party HAL drivers such as Rogue Amoeba's ARK can also intercept tap data and cause silence. Lurar requires macOS 14.2 or later and Audio Capture permission on first engine start. Even so, it does not trigger the orange microphone indicator.
+
+User presets live in a JSON file under Application Support that Lurar watches and reloads on save. It caches the AutoEq index and hydrated presets locally after fetching them. Lurar fills a similar role to Equalizer APO, running from the Mac menu bar with no virtual driver. Signed, notarized builds come from GitHub releases, the project site, or its Homebrew tap.

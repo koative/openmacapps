@@ -16,7 +16,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/writronic/LeftHandy"
@@ -30,6 +30,10 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-LeftHandy is a small utility for people who use a mouse with their left hand on a Mac set up for right-handed use. It flips the cursors so they match a left-handed grip and can swap the left and right mouse buttons. A first-launch flow walks you through granting the Accessibility permission the app needs before it can change either setting, and it shows the permission status in real time.
+When you hold a mouse in your left hand, LeftHandy mirrors system cursors and swaps left and right clicks so pointer tips and buttons match your grip. It handles arrows, pointers, resize handles, and crosshairs, while swapping clicks in real time through a low-level event tap without touching System Settings.
 
-It requires macOS 14 or later. The DMG is a universal build for Apple silicon and Intel, and it passes Gatekeeper's notarization check, so no workaround is needed for the first launch. Accessibility permission must be granted under System Settings, Privacy & Security, and the app does nothing without it.
+Everything stays in a menu bar dropdown with toggles for Active, Swap Mouse Buttons, and Start at Login, plus About and Quit. Flipped cursors reapply automatically after display changes, app switches, and wake from sleep, and both toggle states persist across restarts.
+
+On first launch, a welcome window lets you click Allow for Accessibility to open System Settings, then detects the permission change automatically. Without Accessibility permission, the app cannot flip cursors or swap mouse buttons.
+
+LeftHandy requires macOS 14 Sonoma or later and runs on Apple silicon and Intel as a universal binary that is signed, notarized, and stapled by Apple. Support for macOS 26 Tahoe is included. If you prefer building from source, you need Xcode 16 or newer and no external dependencies.

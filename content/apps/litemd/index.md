@@ -1,6 +1,6 @@
 ---
 name: "LiteMD"
-summary: "Native macOS Markdown editor with live preview, 20 colour themes and import or export for Word, PDF and HTML."
+summary: "Edits plain Markdown files on macOS with live preview, 20 color themes, and import or export for Word, PDF, and HTML."
 category: "Writing"
 tags:
   - markdown
@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/gentpan/LiteMD"
@@ -33,6 +33,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-LiteMD edits Markdown files as you write them. Headings, links, code, formulas and Mermaid diagrams take their rendered form in the editor, and a split view shows source and output side by side. Notes stay as plain `.md` files in a folder you pick, with wiki links, an outline and full-text search. It also converts documents to and from Markdown, including Word, PowerPoint, Excel, PDF, EPUB and HTML, so it suits people who write in Markdown and still receive or send Office files.
+Open any folder and edit plain `.md` files directly, with no proprietary database or export step. As an open-source alternative to Typora, LiteMD renders headings, links, code, KaTeX math, and Mermaid diagrams inline, or side by side in split view. The sidebar mirrors your directory tree with wiki links, an outline, full-text search, and a command palette.
 
-It needs macOS 15 or later and runs as a universal binary on Apple silicon and Intel. The disk image is signed and notarized, so it opens without the first-launch workaround. Backup to S3-compatible storage is optional and needs your own bucket. The interface is available in English and Simplified Chinese.
+Built with Swift and AppKit, it pairs separate fonts and layout sliders with light and dark themes, focus mode, and typewriter scrolling. You can import local font files or load a family from Google Fonts, registered only inside the app. Built-in conversion handles Word, PowerPoint, Excel, PDF, EPUB, HTML, OpenDocument, Rich Text, and LaTeX without extra runtimes.
+
+LiteMD needs macOS 15 or later on Apple silicon or Intel and runs as a signed, notarized universal binary. The interface comes in English and Simplified Chinese. Local version history stays on disk, and preview libraries render offline.
+
+Image OCR and audio transcription run on-device so documents and recordings never leave your Mac. Optional S3 or R2 backup stores credentials in the system keychain, downloads files to your Documents folder, and warns before overwriting changed remote copies. Updates use Ed25519-signed manifests verified before installation.

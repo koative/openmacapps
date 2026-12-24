@@ -1,6 +1,6 @@
 ---
 name: "OpenLess"
-summary: "Hold a hotkey and speak: OpenLess transcribes your voice, polishes it with an AI model and inserts the text at the cursor."
+summary: "Turns held-hotkey speech into AI-polished text or structured prompts directly at your cursor."
 category: "AI"
 tags:
   - dictation
@@ -19,7 +19,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Open-Less/openless
@@ -32,6 +32,13 @@ assets:
     license: "AGPL-3.0 repository asset; OpenLess name and logo retained by the project"
 ---
 
-OpenLess records while a global hotkey is held, turns the audio into a transcript, rewrites it with a language model in the style you have chosen, and inserts the result into whichever text field has focus, copying it to the clipboard if insertion is blocked. A prompt mode turns loosely spoken instructions into a structured request for chat assistants and coding tools, and switchable style packs hold custom system prompts.
+Hold a global hotkey, speak through a thought, and release to drop cleaned text or a structured prompt into the active text field.
 
-Speech recognition can use a long list of cloud services with your own credentials, Apple Speech, or a bundled local Qwen3-ASR model on macOS, and a personal dictionary keeps names and terms spelled correctly. Typeless runs speech and rewriting through services it chooses, while here you connect both yourself. Version 2 changed the license from MIT to AGPL-3.0-only; GitHub releases provide macOS disk images for Apple Silicon and Intel as well as Windows builds.
+It strips filler words, handles mid-sentence corrections, and queues back-to-back clips so you can keep talking while earlier ones finish. Recordings can run up to an hour, and you can rewrite or translate selected text by voice. Unlike Typeless, a closed-source tool routed through a vendor cloud, OpenLess lets you pick your own providers or stay offline.
+
+- Mix cloud or local speech engines (like Apple Speech, Whisper-compatible APIs, or MLX) with models such as DeepSeek, OpenAI, or Gemini.
+- Switch output styles automatically by app category or specific app, or install custom prompt packs from the Style Marketplace.
+- Copy text, short links, text files, or images while recording as material; text and short links blend into output, while images paste or link. Saved history entries can be re-transcribed.
+- Keep a personal dictionary and correction rules, importing from JSON, CSV, or Excel, with edit learning only after your approval.
+
+GitHub releases ship macOS builds for both Apple silicon and Intel. The app is ad-hoc signed and not notarized, so Gatekeeper may mark it damaged; fix that by running `xattr -cr /Applications/OpenLess.app`. Ask Anything is temporarily disabled in the current release. The developer says OpenLess collects no telemetry and stores history, dictionaries, and styles locally. API calls go directly to your chosen provider, and optional cloud sync encrypts snapshots before upload.

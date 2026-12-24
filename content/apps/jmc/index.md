@@ -18,7 +18,7 @@ macos: "10.15"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since August 2022 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -33,6 +33,12 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-jmc is an open-source music manager and player for macOS, written in Swift. It is meant as a replacement for Music.app for people with large libraries: its keyboard controls stay consistent, and it tracks album artwork, PDFs, logs and cue sheets alongside the music. It also works with Apple Music and iCloud Music Library, and nearby jmc clients can stream music from each other over the network.
+When your music library outgrows Apple Music, jmc lets you organize and play tracks without random scrolling or multi-second pause delays. It keeps keyboard controls consistent no matter how you browse your collection.
 
-The README says jmc runs on macOS 10.15 or later and can be built from source. The download on the releases page is a beta, v0.3-beta, and the README does not describe notarization. The last commit is from August 2022.
+- Keep album artwork, PDFs, logs, and cue sheets linked with each record, and choose whether adding files moves them, copies them, or leaves folders untouched.
+- Track media stored across external drives; the sidebar marks available and unavailable volumes and filters your library accordingly.
+- Use the Location Manager to relocate missing files and folders after moving media between drives or libraries.
+- Filter by custom criteria in advanced search to build smart playlists, or import an existing iTunes library from its XML file.
+- Connect to nearby jmc clients over Ethernet, Wi-Fi, or peer-to-peer Wi-Fi to stream tracks or drag and drop transfers.
+
+Built in Swift, jmc runs on macOS 10.15 or later and can be compiled from source. The latest published release is a beta archive from December 2017 that adds Sparkle automatic updates, and repository updates stopped in August 2022.

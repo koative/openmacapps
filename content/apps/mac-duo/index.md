@@ -1,6 +1,6 @@
 ---
 name: 'Mac Duo'
-summary: 'Animates the desktop as the MacBook lid closes and opens, with six effects driven by the lid-angle sensor.'
+summary: "Animates the desktop as the MacBook lid closes and opens, with six effects driven by the lid-angle sensor."
 category: 'Utilities'
 tags:
   - desktop
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/DhananjayBhosale/MacDuo
@@ -32,6 +32,14 @@ assets:
     license: 'MIT repository asset; Mac Duo name and icon retained by the project'
 ---
 
-Mac Duo reads the MacBook's lid-angle sensor and plays a visual effect on the built-in screen as the lid moves: the desktop can fade away around the hinge, curl up like a roll, slide behind shutter panels, bow under tension, or close like a camera iris. Holding the lid still clears the screen after a short, adjustable delay, and a Replay button demonstrates the effects without any permissions.
+As you tilt your MacBook lid open or shut, Mac Duo animates the built-in desktop along with the hinge angle and follows the continuous lid-angle sensor in the background. Mac Duo ignores external displays. It pauses on Esc or Control-Option-Command-F.
 
-It needs macOS 13 or later and a MacBook with a continuous lid sensor; the project lists M1 MacBook Air and 13-inch M1/M2 MacBook Pro models as unsupported, and its Intel build is an untested preview. Screen Recording permission is used to capture desktop frames, which stay in memory. Builds are not notarized, so the first launch has to be approved in System Settings.
+- Six Metal effects render hinge fade, depth-anchored Ghost, a curling roll, four shutter panels, bowing flex, and iris blades.
+- Holding the lid still clears the screen after 1 to 5 seconds, defaulting to 2 seconds.
+- A Replay control previews the motion without Screen Recording permission.
+- Open at login starts paused, and the menu bar icon can be hidden.
+- Menus come in English, Simplified Chinese, Traditional Chinese, and Japanese.
+
+It needs macOS 13 or later and a continuous lid sensor. M1 MacBook Air, 13-inch M1 or M2 MacBook Pro, and clamshell-switch Intel models are unsupported. The Intel download is an untested preview aimed at the 2019 16-inch MacBook Pro. Because releases are not notarized, approve the first launch under Privacy & Security in System Settings.
+
+Screen Recording captures desktop frames in memory. No audio is captured. Nothing is uploaded. Capture stops on the lock screen and clears if the built-in display is mirrored. Update checks contact GitHub only when you ask, with no accounts or analytics.

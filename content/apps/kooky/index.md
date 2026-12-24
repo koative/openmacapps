@@ -16,7 +16,7 @@ macos: "14"
 notarized: false
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/iAmCorey/kooky"
@@ -29,6 +29,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-kooky is a terminal for working with AI coding agents. Workspaces sit in a sidebar, each with its own tabs and split panes, and a menu launches supported agents such as Claude Code, Codex and Gemini CLI. It shows which agents are waiting for input, lists past conversations you can resume, and adds Git worktrees and SSH workspaces. The README says it has no accounts or telemetry and keeps its state on your device. It suits developers who run several agents at once.
+Press ⌘D or ⌘⇧D to split a terminal pane right or down while several AI coding agents run side by side. Workspaces sit in a collapsible sidebar with color tags. GPU rendering runs on libghostty. Drag tabs across panes, workspaces, or windows without dropping the live process or scrollback.
 
-Requires macOS 14 or later. The release build is ad hoc signed and not notarized, so Gatekeeper blocks the first launch. The README describes three ways to allow it; its system-wide Gatekeeper option must be turned back on afterwards. Building from source needs Xcode 26 or later.
+Launch Claude Code, Codex, Gemini CLI, OpenCode, or Cursor CLI from the `+` menu, or add a custom command. Sessions resume across restarts. An agent panel sorts tabs by who needs you first.
+
+- Sidebar dots show blue when running and amber when waiting; Grok Build and Kiro CLI lack waiting dots, and tab dots turn red after a failed command.
+- Git worktrees nest under their source repository, and SSH workspaces share connections and upload pasted files to remote agents.
+- Session history resumes past local conversations, and Session Info shows git state, Node version, proxy, and processes.
+- Keep-awake switches between Off, Auto, and Always. Auto keeps the Mac awake, including with the lid closed after one-time admin authorization, while an agent or SSH session runs.
+
+The app requires macOS 14 or later and works with zsh, bash, and fish, and the README says it has no accounts, no telemetry, and keeps app state local. Multi-line pastes outside bracketed paste ask for confirmation, and remote OSC 52 clipboard reads need approval. macOS blocks the first launch because the app is not notarized; you can allow it in System Settings.

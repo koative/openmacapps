@@ -1,6 +1,6 @@
 ---
 name: "ShotMap"
-summary: "Turns a video into a grid of frames, picked automatically or by hand, and exports it as PNG, JPG or WebP. Processing stays local."
+summary: "Turns videos into contact-sheet grids of automatic or manual frames, exported locally as PNG, JPG, or WebP."
 category: "Media"
 tags:
   - video
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-30"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/ixiehao/ShotMap"
@@ -33,6 +33,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-ShotMap is for finding a clip without playing every file in a folder. It picks a set of frames from a video, lays them out in a grid from 3 × 3 to 8 × 8, and saves the result as a PNG, JPG or WebP image next to the original. A manual frame editor lets you replace any frame before you export. Several videos can be queued and processed as a batch. Family and travel archives are a good fit, and so are video editors who want to scan a set of clips before they start a timeline.
+Drop one video or a batch of clips into the queue to build contact sheets without playing every file. Smart Select picks clear, varied frames and tries to avoid black, blurry, or near-duplicate shots. Scroll over the video preview or timeline filmstrip to swap any frame, while Smart Select keeps your manual picks and fills the rest. Hold Option for finer steps. You can pick 3 x 3 to 8 x 8 grids, aspect ratio, image width, and background color, and sheets export as PNG, JPG, or WebP beside the original with optional filenames and timecodes.
 
-ShotMap needs macOS 13 or later and ships separate Apple silicon and Intel DMGs. Version 0.2.20 is not notarized, so the first launch needs Control-click, then Open, in the Applications folder. Videos stay on the Mac, and the optional update check reads only public GitHub release data.
+ShotMap is ad-hoc signed and not Apple-notarized, so the first launch requires Control-clicking the app in Applications and choosing Open twice. It requires macOS 13 or later and ships separate Apple silicon and Intel DMGs with SHA-256 checksums. It reads MP4, MOV, MPEG, and other video formats supported by macOS, without needing FFmpeg, Python, or Electron.
+
+The interface comes in seven languages, switchable from the Language menu without losing your queue, and follows Light, Dark, or System appearance. Batch jobs show progress previews. Batch jobs can pause after the current video. All video processing stays on your Mac with no account, tracking, or cloud uploads. The optional update check reads only public GitHub release metadata and sends no video or usage data.

@@ -1,6 +1,6 @@
 ---
 name: "RuneLite"
-summary: "A widely used open-source client for Old School RuneScape with GPU rendering, overlays, loot tracking and a plugin hub."
+summary: "Runs Old School RuneScape using a free, open-source, plugin-based client."
 category: "Games"
 tags:
   - games
@@ -17,7 +17,7 @@ homebrew: "runelite"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/runelite/runelite
@@ -33,8 +33,8 @@ assets:
     license: "BSD-2-Clause; upstream project asset, trademarks retained"
 ---
 
-RuneLite is a third-party game client for Old School RuneScape, used instead of the official desktop client. It adds GPU rendering for higher frame rates and draw distance, overlays for boosts, timers and enemy health, a loot tracker with drop prices, and Discord Rich Presence.
+Play Old School RuneScape through a free, open-source client built around plugins. Alongside the base client, RuneLite offers GPU rendering, overlays, loot tracking, and a plugin hub. Its repository separates code into `cache` for reading and writing cache files and data, `runelite-api` for client interfaces, and `runelite-client` for the game client itself.
 
-Features are organised as plugins you can switch on individually, and the Plugin Hub adds more written by the community. You still need an Old School RuneScape account to play.
+This repository publishes no prebuilt macOS download or GitHub release. To run RuneLite from these sources, open the folder in an IDE as a Gradle project and start the `RuneLite` class inside `runelite-client`.
 
-The macOS app is a small launcher, published separately for Apple silicon and Intel, that downloads and updates the client itself when it starts. The launcher and the client live in two repositories, both under the BSD-2-Clause license.
+Documentation lives on the RuneLite Wiki, which also hosts the Developer Guide for anyone contributing changes. The codebase uses the BSD-2-Clause license; check individual file headers to confirm licensing on specific files. For questions or help, use the `#runelite` IRC channel on `irc.rizon.net` or the project Discord server.

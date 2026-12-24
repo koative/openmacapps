@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/gonzaroman/RainDesktop"
@@ -30,6 +30,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-RainDesktop draws falling rain on the desktop behind your windows. Drops split and bounce off title bars and rounded corners, water collects on top of each window and runs down its sides, and if you leave the Mac idle the water slowly rises, with fish. It can also add people with umbrellas, a rain sound and an optional cartoon fight scene, which is off by default. It suits people who want an ambient screen effect that asks for no permissions.
+Leave your Mac idle for a while and RainDesktop slowly floods the screen behind your windows, complete with waves, bubbles, and swimming fish. While you work, rain falls on the wallpaper, splits off title bars and rounded corners, and trickles down window edges.
 
-Requires macOS 14 Sonoma or later, on Apple silicon or Intel. The app is not notarized, so the first launch needs Open Anyway in System Settings or the `xattr` command in the README. Its only network request is a daily check of GitHub for new versions, which can be turned off. The simulation runs at 60 fps and drops to 30 fps in Low Power Mode.
+- Adjust intensity, wind, bounce, stream width, and volume from the menu bar panel, or right-click the icon to start or stop the rain.
+- Hear real-time synthesized rain and thunder with no audio files; it mutes while another app uses your microphone.
+- Watch outlined figures with umbrellas land on window tops, walk across, and drift off the corners.
+- Turn on Mafia mode, off by default, for cartoon fights with no blood that replace the umbrella figures.
+- Run the Metal-rendered simulation at 60 fps, dropping to 30 fps in Low Power Mode.
+
+RainDesktop requires macOS 14 Sonoma or later on Apple silicon or Intel. RainDesktop supports English and Spanish. The release app is not notarized by Apple, so macOS blocks the first launch until you click Open Anyway in System Settings or remove the quarantine attribute. Building from source requires Xcode Command Line Tools, and an app built on your own Mac opens without a Gatekeeper warning.
+
+The app asks for no permissions. The app runs inside Apple's App Sandbox and checks only window outlines, idle time since the last input, and whether another app holds the microphone. Its only network request is a daily GitHub API update check, which you can disable.

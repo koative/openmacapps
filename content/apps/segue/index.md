@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/pearcenuk/Segue"
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Segue plays a playlist of audio for live radio, podcasts and event output. Each track can crossfade into the next, have In and Out points trimmed in a waveform editor, and carry a cue point with a countdown. Pauses can loop a bed track, and a timestamped play log can be exported as CSV for music-licensing reports. It is for people who run live shows or event audio and want a local playout tool.
+Press Space to start or pause a radio or podcast playlist with automatic advance, VU meters, and a show-end clock. Drag rows to reorder tracks, double-click to play immediately, and assign color tags to group items like ads or jingles.
 
-Requires macOS 26 (Tahoe) or later. The app is not notarized, so right-click Segue.app and choose Open the first time. The author says it was written with Claude Code, is presented as-is, and that they may not be able to fix bugs beyond what they can describe to the AI. Network drives are used through Finder mounts; Segue does not prompt you to connect one at startup.
+Playlists auto-save between launches and export as JSON for moving shows between Macs. Files on mounted SMB or NAS volumes remain in the list with a warning icon while unmounted, and reconnect once you mount the drive in Finder without a restart.
+
+- Crossfade transitions use linear or equal-power curves with per-track durations.
+- A waveform editor sets In and Out trim points and a cue point for an on-air countdown timer.
+- Pause rows stop playback and can loop a bed track toggled with the B key.
+- A timestamped play log exports to CSV for music-licensing reports.
+
+Requires macOS 26 (Tahoe) or later. Loudness normalization targets -23 dBFS RMS during playback, boosting quiet tracks only up to a 0 dB ceiling. The play log clears on quit, so export it before closing. Segue is not notarized; on first launch, right-click the app and choose Open. The developer says it was built entirely with Claude Code and is provided as-is.

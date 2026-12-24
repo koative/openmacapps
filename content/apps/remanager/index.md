@@ -13,12 +13,16 @@ homebrew: "remanager"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 sources: ["https://github.com/rmitchellscott/reManager", "https://github.com/rmitchellscott/reManager/blob/main/LICENSE", "https://github.com/rmitchellscott/reManager/releases"]
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://github.com/rmitchellscott/reManager/blob/main/build/appicon.png", "credit": "Mitchell Scott", "license": "GPL-3.0; upstream project asset, trademarks retained"}]
 ---
 
-reManager is a desktop app for people who customize their reMarkable tablet. It connects to the tablet over SSH, using saved password or key credentials for one or more devices, and installs, upgrades and removes community mods from the Vellum package index with their dependencies resolved automatically. It supports the reMarkable 1 and 2 and the Paper Pro, Paper Pro Move and Paper Pure.
+Connect to one or more reMarkable tablets over SSH to browse, install, upgrade, and remove community mods from the Vellum package index. You can save credentials with a password, SSH key, or SSH agent, and reManager resolves mod dependencies automatically. It also imports PDFs, EPUBs, and rmdocs into your library, sets PNG sleep screens, and edits system configuration files with syntax highlighting.
 
-Beyond packages, it can back up and restore the document library and settings, import PDFs, browse the tablet's files, open a shell, edit configuration files, switch or install reMarkable OS versions, and turn automatic updates off. Mods change the tablet's system software, and problems with a particular mod are handled by that mod's own project. The Mac download is a universal build for Apple silicon and Intel.
+The app changes software on the tablet itself, and it does not maintain the mods it installs. Packaging bugs go to the Vellum repository, while bugs in individual mods belong to their upstream projects. It also relies on network access to reach the tablet over SSH and fetch package data from the Vellum index.
+
+Beyond packages, the app includes an interactive terminal, a filesystem browser for transferring files both ways, and backups and restores for your document library and configuration. You can view, install, and switch between reMarkable OS versions, toggle automatic updates, set the system timezone, and run guided recovery after an OS update. Status checks offer one-click fixes.
+
+The Mac release is a universal binary for Intel and Apple silicon, licensed under GPL-3.0. It is available from GitHub releases, Homebrew, and the Mac App Store, with builds also published for Linux, Windows, iOS, and Android.

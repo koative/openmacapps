@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/bunnysayzz/sideterminal"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-SideTerminal is a terminal that slides in from the left or right edge of the screen when the pointer reaches it, and slides away when the pointer leaves. Sessions keep running while it is hidden, and up to ten can stay on a switcher shelf with their scrollback. The engine is Ghostty's terminal library, and the app adds the sidebar, settings and session handling around it. It suits people who keep long-running shells, SSH connections or Claude CLI sessions open and want them one edge away.
+Move your pointer to the left or right edge of your screen to slide open a terminal built on Ghostty's engine. Move the pointer away and the panel hides without closing your shell, so SSH connections, tmux sessions, Claude CLI runs, and long builds keep going.
 
-The app needs macOS 14 or later on Apple silicon. The DMG is unsigned and not notarized, so Gatekeeper blocks the first launch; allow it with the `xattr` command in the README or with Open Anyway in System Settings. The project is MIT-licensed, and its third-party components are listed in a separate file in the repository.
+You can also toggle it with a global shortcut (defaulting to Command-Shift-backtick) or from the menu bar. An optional Dock icon, an on-card gear when the menu bar icon is hidden, and relaunching all open Settings. Scripts can steer the panel over DistributedNotificationCenter.
+
+- Keeps up to 10 live sessions on a switcher shelf, each preserving its scrollback and running programs.
+- Stays open while you type, select, drag, or scroll, and stays put when the Dock shares the same screen edge.
+- Remembers your working directory across restarts and reboots.
+- Applies settings live and includes a shortcut recorder that rejects taken combinations.
+
+SideTerminal needs macOS 14 or later on Apple silicon. Because the DMG is unsigned and unnotarized, Gatekeeper blocks the first launch until you clear the quarantine attribute or choose Open Anyway in System Settings. Building from source requires the macOS 26 SDK and Xcode Command Line Tools. Sparkle checks for updates in the background and waits for your approval before installing.

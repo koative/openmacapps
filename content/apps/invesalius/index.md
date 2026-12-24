@@ -16,7 +16,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/invesalius/invesalius3
@@ -30,6 +30,8 @@ assets:
     license: "GPL-2.0 repository asset; trademarks retained"
 ---
 
-InVesalius turns a stack of 2D DICOM slices from CT or MRI scanners into a 3D model. It reads DICOM, Analyze, and common image formats, offers threshold presets by tissue type, watershed and brush-based segmentation, volume rendering, and linear, angular, and volume measurements. Surfaces can be exported as STL, PLY, OBJ, and other formats for 3D printing or further modelling.
+Load a sequence of 2D CT or MRI slices into InVesalius to build a 3D reconstruction. InVesalius reads ACR-NEMA 1 and 2 and DICOM 3.0 files with lossless or lossy JPEG and RLE encodings, and it also accepts Analyze, BMP, PNG, JPEG, and TIF images. You can zoom, pan, rotate, and adjust brightness and contrast while inspecting slices.
 
-The interface is available in several languages on macOS, Windows, and Linux. The last tagged release, 3.1.99998, dates from April 2022 and includes Intel and Apple silicon DMGs; newer nightly builds for both Mac architectures are published on GitHub. Treat it as research and education software rather than a certified medical device.
+For segmentation, InVesalius offers preset tissue threshold ranges, watershed tools, and 2D paint-brush editing. You can reorient volumes, take linear and angular measurements, and use volume rendering presets with a crop plane. Created 3D surfaces support volume measurement and connectivity tools. Created 3D surfaces export to binary or ASCII STL, PLY, OBJ, VRML, and Inventor. Still images export to BMP, TIFF, JPG, PostScript, and POV-Ray.
+
+The interface comes in English, Portuguese, French, German, Spanish, Catalan, Romanian, Korean, Italian, and Czech. GitHub provides separate Intel and Apple Silicon DMGs alongside a Windows installer. Linux is distributed via Flathub. The latest tagged release dates from April 2022. Repository pushes continued into December 2026.

@@ -18,7 +18,7 @@ freeDownload: true
 homebrew: "macmediakeyforwarder"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/quentinlesceller/macmediakeyforwarder
@@ -32,6 +32,13 @@ assets:
     license: 'Unlicense repository asset; project name and icon retained by the authors'
 ---
 
-Mac Media Key Forwarder listens for the play/pause, next and previous keys and passes them directly to a music player of your choice. You can prioritise one player or let it control whichever supported player is running. Apple Music and Spotify are driven through AppleScript, while Cider, Spotifast and Pear Desktop for YouTube Music are reached through their local APIs. It runs from the menu bar and needs Accessibility and Automation permissions.
+Press play, pause, next, or previous on your keyboard and Mac Media Key Forwarder routes the keystroke straight to your chosen player. You can prioritize one player or send events to running players: Apple Music, Spotify, Cider, Spotifast, Pear Desktop, TIDAL, and optionally Radiola.
 
-This is the maintained fork of Milan Toth's original project, which has had no release since 2019. Current versions are signed with a Developer ID, notarized, and require macOS 26; the README points older systems to version 3.1.2.
+The menu bar switches the prioritized player or pauses forwarding, while login launch, icon hiding, automatic pause, and the Cider API token live in Settings. If a prioritized Apple Music or Spotify is closed, a media key can launch it, optionally hidden; the other players are never launched for you.
+
+- Apple Music and Spotify use AppleScript, and an optional toggle also sends volume and mute keys to Apple Music.
+- Cider and Pear Desktop use local HTTP APIs once enabled inside those apps, with token fields or first-press approval.
+- Spotifast 0.12.0 or later works over its private local socket with no extra setup.
+- TIDAL is controlled through its menu shortcuts, while Radiola supports play and pause through a recorded Control-Option-Command-P shortcut.
+
+Mac Media Key Forwarder requires macOS 26 or later and ships signed and notarized; older systems need version 3.1.2. It requests Accessibility permission to read media keys and Automation permission for Apple Music and Spotify. Because it listens on an event tap, pause it if you hit trouble changing Safari's search engine or approving third-party kernel extensions.

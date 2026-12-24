@@ -1,6 +1,6 @@
 ---
 name: "Moler"
-summary: "Native Swift interface for the Mole disk cleaner: clears caches, purges build leftovers and shows disk usage."
+summary: "Wraps the Mole disk cleaner in a Swift interface to clear caches, purge build leftovers, and map disk usage."
 category: "Utilities"
 tags:
   - disk-cleaner
@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/niyongsheng/moler"
   - "https://github.com/niyongsheng/moler/blob/main/LICENSE"
@@ -33,6 +33,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Moler is a disk cleaner for macOS with a native Swift interface. It shows system health and disk use, scans for caches and leftovers to clear, purges build artifacts from Xcode, Gradle and CocoaPods, and refreshes system caches with a dry-run preview. It also draws a colour-coded disk treemap and uninstalls apps with their sizes shown. It is for developers and anyone whose disk fills up with build output and caches.
+Reclaim disk space by scanning directories, clearing caches, and deleting old build leftovers from Xcode, Gradle, and CocoaPods, while an Overview screen displays a system health score with CPU, memory, network, and disk metrics. Clean reviews files before deletion. Optimize refreshes system caches and services with a dry-run preview. You can also view a color-coded disk usage treemap and uninstall apps with their sizes shown.
 
-It requires macOS 14 or later, and a universal installer covers Apple silicon and Intel. Moler depends on the `mo` command-line tool from the Mole project, which has to be installed separately with `brew install mole`. The build is not notarized, so the first launch has to be allowed in System Settings.
+Moler is an MIT-licensed open-source alternative to CleanMyMac, built as a native Swift front end for the Mole command-line tool. That dependency matters. The `mo` CLI is not bundled and must be installed separately with `brew install mole`.
+
+Moler requires macOS 14 or later and ships a universal installer for Apple silicon and Intel Macs. You can install the app with Homebrew using `brew install --cask niyongsheng/moler/moler`. The README instructs clearing the quarantine attribute with `sudo xattr -rd com.apple.quarantine /Applications/Moler.app` before first launch. Moler also includes an in-app update check, download, and install flow.

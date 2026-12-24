@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/spreadpaper/SpreadPaper
@@ -32,6 +32,12 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-macOS sets a separate picture on each display; SpreadPaper treats them as one canvas. You drag and zoom a single image over a live copy of your display arrangement, optionally compensate for bezel widths, and it renders the matching slice for every screen.
+Drop a panoramic photo onto a live canvas of your display layout, and SpreadPaper slices it to fit every connected monitor. You drag, zoom, or flip the image while a floating HUD adjusts the crop, and anything cut off during rendering appears dimmed. A bezel width setting lines up the picture across physical frame gaps when you run two or more displays. You can preview the result on your screens before saving it as a preset.
 
-Besides static wallpapers it builds light and dark pairs that follow the system appearance, and dynamic sets of up to 16 images on a time-of-day schedule, all saved as presets in a gallery. It is a native app for macOS 15 or later on Apple silicon and Intel. Builds are not signed with an Apple Developer ID, so the first launch has to be approved in System Settings.
+After the first-run wizard, press Command-N to create another wallpaper from your gallery. You can filter or search saved presets, duplicate or rename them, and reapply one in a single click.
+
+- Static puts one image across every screen.
+- Light and Dark pairs two images that follow your macOS appearance.
+- Dynamic shifts a set of images on a time-of-day schedule across all displays at once.
+
+SpreadPaper requires macOS 15 or later on Intel or Apple silicon, and works with single or multiple monitors. Because releases lack an Apple Developer ID signature, Gatekeeper blocks the first launch until you click Open Anyway in System Settings or clear the quarantine flag in Terminal. By default, the app sends anonymous usage events to PostHog US cloud. Events carry a random ID, app and macOS versions, CPU type, and display counts, without images, file names, or IP addresses. Turn off sharing in Settings under General to stop reporting and delete the ID.

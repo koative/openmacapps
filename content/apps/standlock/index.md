@@ -16,7 +16,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/yagizdo/standlock
@@ -30,6 +30,13 @@ assets:
     license: "MIT repository asset; trademarks retained"
 ---
 
-StandLock is a break reminder that is harder to ignore than a notification. When a break is due it puts a full-screen overlay on every display, and each schedule chooses how strict that is: an immediate skip button, a delay plus a typed phrase, or blocking input until the break ends with only an emergency key combination to escape.
+In Strict mode StandLock covers every display and blocks your keyboard and mouse. Hold Ctrl+Option+Command to exit the break early. Schedules pick one of three levels: Gentle lets you skip with a click, Firm requires waiting and typing a phrase, and Strict locks input. Optional escalation makes each skipped break harder until you complete one.
 
-Schedules can have names, time windows, chosen days and Pomodoro-style cycles, and an optional escalation mode makes each skipped break harder to dismiss than the last. Break statistics are kept, and the app runs from the menu bar. The project lists macOS 13 or later; DMGs are on GitHub releases, with a Homebrew tap from the developer.
+Breaks pause for meetings, screen recordings, screen sharing, and calendar events. If you were already away from your desk, the break counts as done. If you walk away during a break and miss its end, the next countdown can wait until you return. The app handles alternating intervals such as sitting and standing, Pomodoro rounds, and 20-second eye breaks.
+
+- Templates cover 20-20-20, Pomodoro, and 52/17 schedules, with per-day hours and daily skip limits.
+- Statistics show completions, skips, streaks, a day timeline, weekly comparisons, and a year heatmap.
+- Break sounds can play on built-in Mac speakers while you wear headphones, and media pauses during breaks.
+- Opt-in local status output writes a state file for external scripts.
+
+StandLock requires macOS 13 or later, is MIT licensed, and offers English, Turkish, and Simplified Chinese. It requests Accessibility, Input Monitoring, and Calendar permissions only when needed; revoking them falls back Strict schedules to Firm. There is no account and no analytics. Sparkle update checks are off by default, and diagnostic reports never leave your Mac.

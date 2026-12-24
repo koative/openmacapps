@@ -18,10 +18,11 @@ website: "https://codedogqby.github.io/ReadAny/"
 license: "GPL-3.0-or-later"
 licenseUrl: "https://github.com/codedogQBY/ReadAny/blob/main/LICENSE"
 download: "https://github.com/codedogQBY/ReadAny/releases/latest"
+arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/codedogQBY/ReadAny"
@@ -35,6 +36,10 @@ assets:
     license: "GPL-3.0-or-later repository asset; app name and icon retained by ReadAny Team"
 ---
 
-ReadAny is a cross-platform e-book reader that pairs a conventional reading view with a set of AI-assisted tools. Alongside highlights, notes and text-to-speech, it can build a local index of your books so that you can search by meaning rather than exact words and ask questions about a book or a selected passage, with answers pointing back to the source text. Speechify turns documents and web pages into speech with its own voices; ReadAny speaks only the books in its library, using Edge, browser or DashScope voices.
+Drag e-books into your library to highlight passages, write Markdown notes, listen with text-to-speech, and ask questions about the text. ReadAny opens EPUB, PDF, MOBI, AZW, AZW3, FB2, FBZ, and CBZ files directly, and converts TXT and UMD books to EPUB on import. It pairs keyword and vector search so you can find ideas by meaning, and tracks reading habits with heatmaps and streaks. Notes export to Markdown, HTML, JSON, Obsidian, or Notion.
 
-The AI features connect to a model provider of your choice, including hosted services and local runtimes such as Ollama, and the embeddings and vector store are kept on your machine. Libraries can sync over WebDAV. macOS disk images are published on the project's GitHub releases, and the README also documents installing through the project's own Homebrew tap.
+Cloud AI chat and translation require your own API key for providers like OpenAI, Claude, Gemini, or DeepSeek, unless you point ReadAny at a local runtime such as Ollama. Unlike Kindle, ReadAny releases its source code under GPL-3.0, though the README notes that official app store versions may be sold for a fee.
+
+You can listen to books using Edge TTS, Browser TTS, or DashScope with adjustable playback speed and background playback. Per-book WebDAV sync transfers changed books individually with retry support and conflict merging. Apple Silicon and Intel disk images ship on GitHub releases, and the project maintains a Homebrew tap.
+
+Embeddings and the vector store stay on your Mac for offline reading, notes, and search. Hosted AI or translation providers, WebDAV sync, and online speech engines connect over the network when you configure them.

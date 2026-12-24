@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/bornexplorer/OnlineIndicator"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Online Indicator replaces the Wi-Fi icon in the menu bar with a status icon. Instead of showing only that the Mac is joined to a network, it probes the connection and shows whether the internet responds. The probe goes to Apple's captive portal server by default, or to a URL you set. You can pick an icon set, choose what each click does, and set shortcuts for Wi-Fi and network settings. It suits people who want to see at a glance whether a connection is working.
+When macOS shows a full Wi-Fi symbol but pages refuse to load, this menu bar indicator checks real connectivity instead. It polls at preset or custom intervals, sending an HTTP request to captive.apple.com by default or to any URL you choose.
 
-It runs on macOS 14.6 or later, from the app's declared minimum, and on Apple silicon and Intel. The DMG is not notarized, so the first launch has to be allowed in System Settings. The README says the app collects no data and that its only outbound request is the connectivity probe.
+You can pick from built-in icon sets or any SF Symbol, set colors and labels for each state, and save your own set. Left and right clicks can trigger separate actions, or you can turn custom actions off and stick to the dropdown. From the menu you can toggle Wi-Fi, view and copy live IPv4 and IPv6 addresses, or hide them. Custom shortcuts toggle Wi-Fi and open Wi-Fi or network settings.
+
+Displaying the connected Wi-Fi name in the menu is off by default because macOS requires Location Services permission to read the SSID. If you turn it on, your location stays on the Mac and is not stored or shared. The app requires macOS 14.6 or later on Apple silicon or Intel. Because the DMG is not notarized, Gatekeeper blocks the first launch until you approve it in Privacy & Security or clear its quarantine flag.
+
+The developer says no analytics, crash reports, usage tracking, or personal data are collected. Preferences stay local, and the only outbound request is the connectivity probe.

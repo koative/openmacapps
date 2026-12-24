@@ -13,13 +13,17 @@ macos: "15"
 freeDownload: true
 featured: false
 added: "2026-10-17"
-verified: "2026-10-17"
+verified: "2026-12-24"
 sources: ["https://github.com/cosZone/MoePeek", "https://github.com/cosZone/MoePeek/blob/main/LICENSE", "https://github.com/cosZone/MoePeek/releases/tag/v0.20.0"]
 icon: "./assets/icon.png"
 assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/cosZone/MoePeek/main/Resources/AppIcon.icon/Assets/MoePeek.png", "credit": "cosZone and MoePeek contributors", "license": "AGPL-3.0 repository asset; trademarks retained"}]
 screenshots: []
 ---
 
-MoePeek sits in the menu bar and translates whatever you point it at: selected text in another app, a captured screen region read with OCR, the clipboard, or text typed into a small input box. Results appear in a panel that does not take focus away from the window you are working in, and each action can be bound to its own shortcut.
+Press Option-D after selecting text in any app to see a translation in a floating panel without losing focus. You can also capture a screen region with OCR using Option-S, translate the clipboard with Option-V, or type text manually with Option-A. An opt-in smart mode falls back through selection, clipboard, and manual input. Text grabbing tries the Accessibility API first, then AppleScript, then the clipboard. Apple speech synthesis can read results aloud, and LLM output renders Markdown. Optional extensions connect with OpenClip and PopClip.
 
-It can use free web translators, paid APIs such as DeepL, large language model providers including local Ollama and LM Studio, or Apple's on-device translation on macOS 15 and later. The author describes it as a personal side project rather than a polished tool. Builds are published as DMG and ZIP files on GitHub.
+The developer describes MoePeek as a personal, AI vibe-coded side project rather than a polished tool. Expect edge cases in text selection and window handling. It is also not notarized with Apple, so Gatekeeper may block the first launch and call the app damaged. You then need to clear the quarantine attribute in Terminal before opening it.
+
+First launch prompts you for Accessibility permission to grab text and Screen Recording permission for OCR screenshots. Sparkle handles automatic updates. The source code is open under AGPL-3.0, so derivative works must stay open source too.
+
+Apple Translation on macOS 15 or later runs on your Mac, as do local LLM tools including Ollama, LM Studio, and Rapid-MLX. Web services such as Google, Bing, and Youdao, cloud LLM providers, and API services like DeepL send text off the Mac.

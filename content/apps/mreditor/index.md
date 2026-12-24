@@ -16,7 +16,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/MR-TABATA/MrEditor
@@ -30,6 +30,13 @@ assets:
     license: "MIT repository asset; MrEditor name and icon retained by the author"
 ---
 
-MrEditor is aimed at text you receive rather than write: server logs, CSV exports, dumps and JSON responses. It memory-maps files and indexes lines in the background, so even multi-gigabyte logs open and scroll without loading everything into memory. Around that it offers full-file search, a filtered live-grep view, column alignment for CSV and fixed-width data, JSON pretty-printing, file comparison, `tail -f`-style following, and opening remote files over SSH.
+Press ⌥⌘F to follow a growing 10 GB server log while editing it in place, without reloading the whole file. MrEditor targets text you receive from elsewhere, such as logs, CSV exports, dumps, and JSON, instead of source code.
 
-Unlike most large-file viewers it also edits and saves in place. The editor in this repository is free and MIT licensed; a separately sold companion, MrkEditor, adds analysis features and is not part of this listing. MrEditor requires macOS 13 or later and is published as a disk image on GitHub.
+- Maps files with `mmap` and builds a sparse line index, drawing only visible lines so multi-gigabyte files open without loading everything into memory.
+- Detects and converts UTF-8, Shift-JIS, and EUC-JP, edits large files through a piece table, and saves atomically through a temporary file.
+- Streams regex and multi-term search across the file with live grep filtering, context lines, bookmarks, and ANSI color rendering that strips raw escape sequences.
+- Opens remote logs over SSH by fetching only the viewed range, running `grep` and `tail -f` on the server, and overwriting same-length edits in place or rebuilding via a copy.
+
+It skips autocomplete and LSP features. Remote mode depends on `head`, `wc`, `tail`, and `grep` on the server, and does not yet support Structured View, diff, or bookmarks. Side-by-side compare diffs files, open tabs, the clipboard, or an HTTPS URL, with character-level highlights and merge arrows.
+
+Authentication for remote hosts goes through `/usr/bin/ssh`, so no private keys are stored. MrEditor checks for newer versions once a day on launch and opens the download page; you can disable that check in Preferences.

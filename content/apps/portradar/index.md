@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/joeystdio/PortRadar"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-PortRadar lists the TCP ports your Mac is listening on, in the menu bar, with the owning process, a guess at its framework (such as Next.js, Vite, Postgres or Docker), and CPU and memory figures. You can pin the ports you care about, open them in a browser, copy their URLs, and stop a process with SIGTERM or SIGKILL. It is for developers who hit EADDRINUSE and want to free a port without digging through lsof and kill in Terminal.
+If a stuck dev server triggers an `EADDRINUSE` error, PortRadar shows every listening TCP port from your menu bar so you can inspect or stop it. A counter badge tracks active dev servers, and Control-Command-P summons the menu from anywhere.
 
-The README says it needs macOS 14 or later and is universal. It does not say whether the DMG is notarized, and it warns that Gatekeeper may block the first launch, with a right-click Open or an xattr command as the workaround. The SIGKILL option ends a process without giving it a chance to clean up. The README describes the app as free and MIT licensed.
+Each entry identifies its process ID, CPU usage, and RAM in megabytes. It also tags stacks such as Next.js, Vite, Node.js, Bun, FastAPI, Go, Rust, Docker, PostgreSQL, Redis, and Ollama.
+
+- Pin common ports like `:3000`, `:5173`, `:8080`, `:5000`, `:5432`, or `:6379` to a watchlist bar with live status indicators.
+- Open `http://localhost:PORT` directly in your browser or copy the URL to your clipboard in one click.
+- End a process with `SIGTERM`, or force-stop it with `SIGKILL -9`.
+- Install through Homebrew via the `joeystdio/tap` tap, or download the release archive.
+
+The universal binary supports both Apple silicon and Intel Macs. Building from source requires macOS 14.0 or later, Swift 5.10 or later, and Xcode 15 or later. Because macOS Gatekeeper may warn on first launch, the README advises right-clicking the app and choosing Open, or clearing quarantine attributes with `xattr -cr /Applications/PortRadar.app`.

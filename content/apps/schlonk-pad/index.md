@@ -1,6 +1,6 @@
 ---
 name: "schlonk-pad"
-summary: "Native macOS app that wraps yt-dlp to download social media videos, then lets you drag them into chats or folders."
+summary: "Wraps yt-dlp to download social media videos for dragging into chats, composers, or folders."
 category: "Media"
 tags:
   - video
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/crux/schlonk-pad"
@@ -30,6 +30,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-schlonk-pad is a small window for saving videos from social media posts. You paste a post's URL, it downloads the video with yt-dlp, and you can drag the file into a chat, a post composer or any folder, so the recipient gets the video itself. Downloads are saved to `~/Downloads/schlonk-pad/`. It suits people who want to share a clip without sending the recipient to the original site.
+Paste a post URL into schlonk-pad and press Enter, or drop a link onto the window, to save videos from Bluesky, X, TikTok, LinkedIn, and Facebook through yt-dlp. Once the download finishes, drag the thumbnail straight into a chat app, a browser composer, or any folder. Saved files go to ~/Downloads/schlonk-pad/.
 
-It needs macOS 13 or later and is a universal build. The app is not notarized, and the project says so on purpose, so the first launch has to be allowed in System Settings (the Homebrew cask removes the quarantine flag for you). ffmpeg is not bundled yet, so sites that need separate video and audio streams merged may produce lower quality or fail, and the App Sandbox is disabled.
+The main trade-offs involve security and media handling. The App Sandbox is disabled, so schlonk-pad has full access to your file system and network. It also ships without ffmpeg, which means videos that need separate audio and video streams merged may download at lower quality or fail.
+
+First-time manual launches trigger a Gatekeeper warning because the project deliberately skips Apple notarization. On macOS 15 or later, allow it under System Settings, Privacy & Security, Open Anyway. On macOS 14 and earlier, right-click the app in Finder and choose Open. Installing through the Homebrew cask (crux/tap/schlonk-pad) strips the quarantine attribute automatically, and a separate dev channel cask installs alongside the stable app.
+
+The app runs on macOS 13 or later. Clicking a "Post to" button opens a site's compose page in your browser, where you still drag the video file in manually because web composers ignore media URL parameters.

@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/QuentinCar0n/multiclaude"
@@ -32,6 +32,8 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-MultiClaude runs several Claude desktop accounts at once. Each account gets its own profile with its own sign-in, chats and settings. A menu bar panel opens or focuses an account, shows which ones are running, and quits them one at a time. Profiles can also open Claude Code in Terminal under the matching account. It is for people who keep separate personal, work and client Claude accounts on one Mac.
+Click the menu bar icon to open separate Claude desktop accounts at the same time, each with its own profile, sign-in, chats, and settings. You can see which accounts are running, bring a window forward, quit one account at a time, and keep Google or SSO sign-ins landing in the right window. MultiClaude also adds a `multiclaude` command-line tool. An optional recolored launcher app per account helps you tell windows apart in the Dock.
 
-It requires macOS 15 or later, the Claude desktop app in Applications, and either Apple silicon or Intel. The release zip is not notarized, so right-click the app and choose Open the first time. It checks GitHub for updates once a day and installs them unless you turn that off. It has no analytics; the optional Show Chat Limits setting reads usage numbers from claude.ai. It is an independent project, not affiliated with Anthropic.
+For Claude Code, each profile opens Terminal under its own `CLAUDE_CONFIG_DIR`, and account groups let chosen profiles share memory, skills, and session history. You can copy MCP servers between profiles, view daily and six-month token usage, and keep transcripts past their 30-day cleanup. Optional Keep Awake settings hold off sleep during long runs, including with the lid closed.
+
+MultiClaude requires macOS 15 or later, runs on Apple silicon and Intel, and expects the Claude desktop app in `/Applications`. Release builds are signed with a Developer ID and notarized by Apple. The app checks GitHub once a day for updates and installs them automatically unless you set it to Ask First to prompt before installing, or Off to stop checking. The developer says there are no analytics. MultiClaude contacts `claude.ai` only if you enable Show Chat Limits.

@@ -1,6 +1,6 @@
 ---
 name: "Mactokio"
-summary: "Native two-factor authenticator; secrets are AES-256 encrypted on the device, with no sync or account."
+summary: "Generates TOTP and HOTP codes offline with AES-256 hardware-bound encryption, camera QR import, and no cloud sync."
 category: "Privacy & security"
 tags:
   - two-factor
@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/dalirnet/mactokio"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon (converted from .icns to PNG), trademarks retained"
 ---
 
-Mactokio generates TOTP and HOTP one-time codes for two-factor sign-in, the same kind of codes a phone authenticator app shows. You add accounts by scanning a QR code with the Mac's camera or by scanning a Google Authenticator bulk export in one go. Secrets are AES-256 encrypted and bound to the device, and Touch ID or your device password is asked for on every launch. It suits people who want their codes on the Mac without a cloud account or sync.
+Point your Mac's webcam at the export QR code on your phone to move two-factor sign-in accounts over without taking a screenshot or sending a file. Mactokio tracks the code across multiple frames before saving it, then encrypts it immediately. You can also import a QR image or text file, or paste an otpauth:// URI or QR screenshot from the clipboard.
 
-It requires macOS 13.0 or later. The release is a universal binary for Apple silicon and Intel, shipped as a zip. The build is ad-hoc signed and not notarized, so the first launch needs a right-click and then Open. The README says the app has no network access and no telemetry.
+Once imported, it generates TOTP and HOTP codes with SHA-1, SHA-256, or SHA-512 algorithms. It supports standard otpauth:// URIs and Google Authenticator bulk migration exports. As an offline alternative to Authy, it requires no account and skips cloud sync completely.
+
+- Locks your codes behind Touch ID or your device password on every launch.
+- Auto-locks displayed codes after 3 cycles and offers one-tap clipboard copy.
+- Encrypts stored secrets with AES-256 using a key derived from your device's hardware UUID via SHA-256.
+- Sets POSIX permissions of 700 and 600 on its encrypted storage files.
+
+Mactokio needs macOS 13 or later and ships as a universal binary for Intel and Apple silicon Macs. On first launch, you need to right-click the app and choose Open to bypass Gatekeeper. The README states that it has zero network access and no telemetry.

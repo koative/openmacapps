@@ -15,7 +15,7 @@ homebrew: "music-decoy"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/FuzzyIdeas/MusicDecoy
@@ -29,6 +29,14 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Music Decoy keeps macOS from opening Apple's Music app when you press Play on the keyboard or headphones and nothing else is playing. It runs in the background under the same bundle identifier as Music, so the system passes the Play key to it instead of launching Music. It has no window, Dock icon or menu bar icon, and does no work while it sits there.
+Press Play on your keyboard when nothing is playing, and Music Decoy catches the signal before macOS can open Apple's Music app. It registers the same bundle identifier as Music, `com.apple.Music`, so the `rcd` daemon routes the media key to the decoy instead. The app sits idle with no Dock icon or menu bar icon, using 0% CPU.
 
-While it runs, Music cannot be opened at all, even on purpose. Quit Music Decoy first from Activity Monitor or with `killall 'Music Decoy'`, or use the Shortcut the project provides to do both steps. A Terminal `defaults` setting can make the Play key open another player, such as Spotify, instead. Homebrew lists macOS 12 as the minimum, and the README describes a VLC setting to change if VLC crashes while Music Decoy is running.
+- Stops the Music app from launching on Play presses and blocks manual launches while active.
+- Launches another player such as Spotify when you press Play after you set `mediaAppPath` with `defaults write com.lowtechguys.MusicDecoy mediaAppPath /Applications/Spotify.app`.
+- Resets that redirect to idle behavior when you run `defaults delete com.lowtechguys.MusicDecoy mediaAppPath`.
+- Quits through Activity Monitor or by running `killall 'Music Decoy'` in Terminal, since it has no visible controls.
+- Pairs with the project's `Music.shortcut`, which quits the decoy and launches Music after a brief pause and fits in your Dock.
+
+Because it holds the `com.apple.Music` identifier, Apple's Music app cannot open at all while Music Decoy runs. Use the Shortcut or quit the process first whenever you want to play Music.
+
+The release includes the ScriptingBridge definitions VLC looks for in Music so VLC keeps working alongside it. You can also install the app through Homebrew with `brew install --cask music-decoy`.

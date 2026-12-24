@@ -12,11 +12,13 @@ website: https://janhuelsmann.com/sanesidebuttons
 license: "GPL-2.0"
 licenseUrl: https://github.com/thealpa/SaneSideButtons/blob/master/LICENSE
 download: https://github.com/thealpa/SaneSideButtons/releases/latest
+macos: "15"
+arch: both
 homebrew: "sanesidebuttons"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/thealpa/SaneSideButtons
@@ -29,6 +31,12 @@ assets:
     license: "GPL-2.0; upstream project asset, trademarks retained"
 ---
 
-SaneSideButtons gives the back and forward buttons on third-party mice a use across macOS. Rather than mapping them to keyboard shortcuts that only some apps understand, it turns each press into a two-finger swipe, so the buttons move through history in Finder, browsers and most other apps that respond to swiping.
+Press the back or forward side button on a third-party mouse, and SaneSideButtons turns it into a two-finger swipe across macOS. Unlike apps that map M4 and M5 buttons to `Command+[` and `Command+]`, swipe gestures navigate almost any window that keeps a history.
 
-It is a maintained fork of the abandoned SensibleSideButtons, with native support for Apple silicon as well as Intel, and runs from the menu bar on macOS 13 or later. The app does not start itself at login; add it under Login Items in System Settings if you want it running all the time.
+The menu bar utility is a maintained fork of the abandoned SensibleSideButtons project. It runs natively on both Intel and Apple silicon Macs and is licensed under GPL-2.0.
+
+- Converts side button presses into two-finger swipes for back and forward navigation.
+- Offers a setting to reverse the side button direction.
+- Installs from GitHub releases or via the `sanesidebuttons` Homebrew cask.
+
+The README says it works on macOS Ventura 13.0 and above, whereas the 1.4.1 release notes state macOS Sequoia 15.0 and above. The app does not launch automatically at login, so you must add it under System Settings > General > Login Items & Extensions.

@@ -1,6 +1,6 @@
 ---
 name: "SuperCorners"
-summary: "Turn screen corners and edge zones into triggers for apps, shortcuts, scripts, hotkeys and system commands."
+summary: "Turns screen corners and edge zones into triggers for apps, shortcuts, scripts, hotkeys, and system commands."
 category: "Utilities"
 tags:
   - mouse
@@ -16,7 +16,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/daniyalmaster693/SuperCorners"
@@ -30,6 +30,13 @@ assets:
     license: "GPL-3.0 repository asset; app name and icon retained by Daniyal Master and SuperCorners contributors"
 ---
 
-SuperCorners extends the idea of macOS hot corners. Each screen corner, plus additional zones at the middle of each edge, can launch an app, open a file, folder or website, run a Shortcut or AppleScript, send a keyboard shortcut or execute a system command when the pointer reaches it.
+Move your pointer into a screen corner or the middle of an edge, and SuperCorners fires an action you picked. You can keep one global setup or build separate action sets for different frontmost apps, each with its own trigger rules.
 
-Actions can be grouped into sets that change with the frontmost app, and activation sensitivity, delay and visual feedback are adjustable. The project lists macOS 13 or later as a requirement and distributes a disk image through its GitHub releases, with a Homebrew cask in the developer's own tap as an alternative.
+Every action set lives in a local JSON config file created on first launch, and a button in settings reveals it in Finder. You can require a modifier key to avoid accidental hits, click to trigger, or fire actions from the menu bar. An ignored-app list lets you skip any `.app` you choose.
+
+- Launch apps, open files, folders, or websites from any corner or edge zone.
+- Run Shortcuts, AppleScripts, terminal commands, or in-app actions, and simulate keyboard shortcuts.
+- Show toast notifications (including terminal command outputs and errors), visual overlays, or play sound effects when a trigger fires.
+- Adjust corner and zone sensitivity separately, and set trigger delay in 0.1-second steps from 0 to 5 seconds.
+
+SuperCorners requires macOS 13 or later. Certain system actions need Accessibility permission. The app is not signed. Because the app is not signed, macOS may warn on first launch; click Done and choose Open Anyway in System Settings under Privacy & Security. The project also offers a Homebrew cask from its own tap, whose instructions include removing the macOS quarantine attribute.

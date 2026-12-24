@@ -20,13 +20,19 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/shaozhengmao/TapBuddy"
   - "https://github.com/shaozhengmao/TapBuddy/blob/main/LICENSE"
   - "https://github.com/shaozhengmao/TapBuddy/releases"
 ---
 
-TapBuddy is a small desktop pet in a floating window that lifts its paws as you type and opens its mouth when you click. A right-click menu switches skins, and you can add your own skins as folders of PNG frames. It is meant for people who like a light, animated companion while they code or write.
+Press a key on the left side of your keyboard and a small pet in the bottom-right corner lifts its left paw. Hit a right-side key and the right paw rises; click the mouse and its mouth opens. Like Bongo Cat, TapBuddy reacts to keyboard and mouse input as you work.
 
-Requires macOS 13 or later and Accessibility permission, which it needs to watch keyboard and mouse input. The v1.0.0 DMG is ad-hoc signed and not notarized, so the first launch must be allowed; the README describes removing the quarantine flag or using Open Anyway in Privacy & Security settings. The README is written in Chinese.
+TapBuddy stays in the status bar without taking a Dock spot, and you can drag its floating window anywhere on screen. A right-click menu switches skins, opens the skin folder in Finder, refreshes the list, or quits.
+
+- Includes three built-in skins: an orange cat, a Shiba Inu, and a donkey.
+- Supports custom skins stored in folders with transparent 448 by 320 PNG files for idle, left paw, and right paw states, plus an optional `skin.json`.
+- Builds from source with Xcode 15 or later if you prefer not to download the release DMG.
+
+Running TapBuddy needs Accessibility permission to watch global keyboard and mouse events through CGEvent Tap. The macOS 13 or later requirement is listed under building from source, and the app is a Chinese-language project. The developer says it does not record or upload any keystrokes. macOS quarantines the downloaded DMG, so you may need to right-click and choose Open, use Open Anyway in Privacy & Security, or clear the quarantine attribute in Terminal. The README is in Chinese.

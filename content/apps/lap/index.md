@@ -23,7 +23,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/julyx10/lap
@@ -36,6 +36,10 @@ assets:
     license: "GPL-3.0-or-later repository asset; trademarks retained"
 ---
 
-Lap catalogues photo and video libraries where they already live, keeping originals as ordinary files in their folders rather than importing them into a closed database. Libraries can be browsed by date, folder, place, camera, tags, ratings or faces, and text, similarity and face search run on the Mac with local models. Google Photos searches the copies in your Google Account; Lap reads the originals in place.
+Point Lap at existing photo and video folders to browse them in place, keeping your originals as ordinary files rather than importing them into a closed database. You can organize libraries by date, folder, location, camera, lens, tags, ratings, and faces. Search works on your Mac through local AI models for text prompts, visual similarity, and face clustering. Unlike Google Photos, Lap requires no cloud account and leaves originals in place.
 
-It is aimed at large personal collections and adds smart albums, duplicate cleanup, a comparison view for culling, basic edits, a map of geotagged shots, and paired handling of RAW plus JPEG files and Live Photos. The project publishes notarized DMGs for Apple silicon and Intel alongside Windows and Linux builds.
+For culling, Lap pairs RAW with JPEG or HEIC files, plays Live Photos and Motion Photos, offers four-pane comparison with histograms, and removes duplicates using keep rules. Built-in tools cover cropping, straightening, rotating, resizing, and basic image adjustments, plus Smart Albums and a map of geotagged shots. Cloud-only files from OneDrive or macOS stay indexed without downloading automatically.
+
+Edits, tags, ratings, collections, Smart Albums, and AI indexes stay in Lap's local database. You can write supported fields to XMP sidecars manually or through opt-in automatic writeback, while leaving originals untouched. Moving or renaming files outside Lap can break database-only organization, so back up the database alongside your folders.
+
+Notarized macOS downloads cover both Apple silicon and Intel under the GPL-3.0-or-later license. Download only from GitHub Releases or Homebrew (`brew install --cask lap`), as the project warns that `lapphotos.com` is unaffiliated and unofficial.

@@ -1,6 +1,6 @@
 ---
 name: 'Purge'
-summary: 'Find and clear caches and junk files on your Mac, with safety labels and Trash-first removal.'
+summary: "Finds and clears caches, developer build folders, and junk files on your Mac with safety labels and Trash-first removal."
 category: 'Utilities'
 tags:
   - cleanup
@@ -16,11 +16,13 @@ website: https://purgemac.com/
 license: MIT
 licenseUrl: https://github.com/jithin-sabu/purge-app/blob/main/LICENSE
 download: https://github.com/jithin-sabu/purge-app/releases
+macos: "13"
+arch: both
 freeDownload: true
 homebrew: "purge"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/jithin-sabu/purge-app
@@ -35,6 +37,10 @@ assets:
     license: 'MIT repository asset; Purge name and icon retained by the project'
 ---
 
-Purge scans for the caches and leftovers a Mac accumulates on its own, from app caches to developer tool data such as Xcode derived data, package manager caches and stale `node_modules` folders, and sorts the results into categories with their sizes. Every item carries a plain-language explanation and a safety label, so you can check what something is before clearing it.
+Before you delete random folders to reclaim disk space, scan your Mac to see what each cache and build artifact actually is. Purge groups findings into App Caches, Dev Tools, Large Files, and an App Uninstaller, tagging each row as Safe to Clean or Check First with a plain-language note. Unlike CleanMyMac, Purge is free and open source. Folders it does not recognize never appear on the list.
 
-Files are moved to the Trash rather than deleted, and the app never empties the Trash itself; a few things, such as iOS simulator runtimes and Time Machine local snapshots, are removed through their own system tools and cannot be restored that way. It is distributed through GitHub releases and the `purge` Homebrew cask.
+Files and folders go to the Trash by default, and Purge never empties it. A few items are deleted permanently instead: iOS simulators, Xcode's Metal Toolchain, Time Machine local snapshots, Apple Intelligence models on macOS 27, and package-managed CLI tools. An optional Delete Now setting, which needs Full Disk Access, permanently removes only what that run trashed. Scheduled cleans handle Safe to Clean items the next time you open Purge, never in the background.
+
+Purge runs on macOS 13 or later on Apple silicon and Intel Macs, and the app is notarized by Apple. Without Full Disk Access, it scans only App Caches and Dev Tools; grant access to include Large Files, App Store caches, and app leftovers. A root helper for admin-installed apps stays off until you enable it.
+
+Scanning and cleaning stay entirely on your Mac with no uploads and no AI. Purge goes online once a day only to check for updates, sending its version number; you can turn that off in Settings.

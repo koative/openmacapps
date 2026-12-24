@@ -1,6 +1,6 @@
 ---
 name: "PsychoPy"
-summary: "Build and run precisely timed psychology and neuroscience experiments, visually or in Python, locally or online."
+summary: "Builds and runs timed psychology and neuroscience experiments visually or in Python, locally or in a browser."
 category: "Education"
 tags:
   - science
@@ -17,7 +17,7 @@ homebrew: "psychopy"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/psychopy/psychopy
@@ -33,8 +33,8 @@ assets:
     license: "MIT (psychopy-studio repository); PsychoPy is a registered trademark, trademarks retained"
 ---
 
-PsychoPy is a long-established package for creating experiments in the behavioural sciences, used both in research labs and for teaching. Its Builder lets you lay out an experiment as routines of stimuli and responses on a timeline without writing code, while the Coder view and the underlying Python library give full control when you need it.
+Lay out behavioral science experiments visually in Builder or script them in Python, then run them locally or as JavaScript in a browser. PsychoPy targets teaching labs and psychophysics research that require timed visual, audio, or microphone tasks.
 
-It is designed for precise timing of visual and auditory stimuli and keyboard or device responses, and Builder experiments can also be exported to JavaScript and run online in a web browser through Pavlovia.
+On macOS, you can pick between PsychoPy Standalone, with separate Apple silicon and Intel disk images for Python 3.10 or 3.11, and PsychoPy Studio, the web-based interface. The main repository holds only the Python library, while the interfaces live in separate repositories for PsychoPy Studio and the legacy wxPython PsychoPy App.
 
-For macOS the project offers PsychoPy Standalone, the stable Python app, with Apple silicon and Intel builds, and PsychoPy Studio, a rebuilt Electron interface that is still in beta. The Standalone app and library are under GPL-3.0; the Studio interface code is under MIT.
+If you downloaded an original Standalone installer for this release, replace it with the rebuilt `2026.2.5post1` file because the first build had a fault. In release 2026.2.5, GitLab group lookups refresh the token and Coder handles project authentication errors. PsychoPy is licensed under GPL-3.0, and documentation, a user forum, and a textbook are linked from the project.

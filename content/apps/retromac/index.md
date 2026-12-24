@@ -1,6 +1,6 @@
 ---
 name: "RetroMac"
-summary: "Menu bar app with CRT and retro shaders plus classic desktop themes such as Mac OS 9 and Windows XP."
+summary: "Overlays your screen with CRT and retro shaders and switches to classic Mac OS, Windows, BeOS, and Unix desktop themes."
 category: "Utilities"
 tags:
   - menu-bar
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/klotzbrocken/RetroMac"
@@ -31,6 +31,8 @@ assets:
     license: "GPL-3.0; upstream app icon (converted from AppIcon.icns), trademarks retained"
 ---
 
-RetroMac overlays the screen with CRT effects such as scanlines, curvature and phosphor bloom, and can switch the desktop to classic themes including Mac OS 9, Windows 98 and Windows XP. It also has a retro TV window for YouTube and IPTV streams, a shader for webcams in video calls, and game ports for Doom, Quake and Duke Nukem 3D through their free engines. It is for people who want a nostalgic look on everyday screens.
+Cover your Mac display with real-time CRT scanlines, phosphor bloom, or VHS tracking, or switch the desktop to Mac OS 9, Windows XP, or BeOS. Using ScreenCaptureKit and Metal, RetroMac renders shaders over the whole screen, one display, one window, or only the desktop so app windows stay sharp.
 
-It requires macOS 14 or later on Apple silicon or Intel; the DMG is universal. On first launch it asks for Screen Recording for the shader, and Accessibility and Camera for optional features. The README says the DMG is signed and notarized. The app is free to use. An optional Pro unlock, sold through Gumroad, lifts limits on premium themes and effects. Warcraft I and II need your own game data.
+Themes bundle docks, taskbars, cursors, boot screens, and screensavers, including fictional concepts like Mac OS X Luna and Windows XP Aqua. You can stream YouTube and IPTV in Retro TV and apply shaders to your webcam for Zoom, Meet, Teams, or OBS. An iPhone or iPad on the same Wi-Fi can act as a Stream Deck after you approve a six-digit code. Free game engines run Doom, Quake, and Duke Nukem 3D with downloaded shareware episodes; Warcraft I and II require your own game data.
+
+Press Control-Option-Command-R to turn off all themes and rescue lost windows. Simulated crashes leave apps untouched, and Esc ends them. RetroMac runs unsandboxed on macOS 14 or later for Apple silicon or Intel, signed and notarized with Hardened Runtime. Screen Recording, Accessibility, and Camera permissions are optional. It is free under GPL-3.0, with an optional Pro unlock on Gumroad that lifts limits on premium themes and effects. The developer says there is no account, tracking, or subscription. Updates arrive via Sparkle from GitHub Releases.

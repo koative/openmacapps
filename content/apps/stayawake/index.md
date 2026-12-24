@@ -1,6 +1,6 @@
 ---
 name: "StayAwake"
-summary: "Menu bar app that keeps a Mac awake, including with the lid closed, for long-running AI agent jobs."
+summary: "Keeps a Mac awake from the menu bar, even with the lid closed, during long-running AI agent jobs."
 category: "Utilities"
 tags:
   - menu-bar
@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/TY-teo/StayAwake"
@@ -33,6 +33,14 @@ assets:
     license: "MIT (repository); upstream app icon, trademarks retained"
 ---
 
-StayAwake keeps a Mac from sleeping while a long job runs, including with the lid closed and no external display. It is aimed at overnight runs of Claude Code, Codex and Cursor. You can keep the Mac awake indefinitely or pick a timer of 30 to 300 minutes, and choose whether the display may switch off. Lid-closed mode uses `pmset disablesleep`. An optional scoped sudoers rule avoids repeated password prompts, and quitting the app restores normal sleep.
+Before you close the lid on an overnight Claude Code, OpenAI Codex, or Cursor run, turn on StayAwake from the menu bar. It prevents idle system sleep on battery or power, with no Dock icon. Unlike Amphetamine, which is closed-source, StayAwake is MIT-licensed.
 
-It requires macOS 26 or later on Apple silicon or Intel. The build is ad-hoc signed and not notarized, so the first launch needs approval under System Settings, Privacy & Security. The README notes that lid-closed sleep on Apple silicon is partly limited by hardware. Reliability is best on power or with an external display, and it recommends testing with a real running job before relying on it.
+- Let the display dim and sleep while tasks keep running, or force the screen to stay on.
+- Pick a timer of 30, 60, 120, or 300 minutes, or leave it on indefinitely.
+- Enable lid-closed mode to run `pmset -a disablesleep 1`, keeping the Mac awake without an external display.
+- Add an optional `/etc/sudoers.d/stayawake` rule for password-free `pmset -a disablesleep 1` and `0` toggles, removable in the same panel.
+- Quit to restore normal sleep; after a crash, relaunching automatically resets `disablesleep`.
+
+On Apple silicon, lid-closed sleep is partly hardware-gated. Reliability is highest on power or with an external display, so test with a real job first. Overnight, heat is the main risk; keep airflow open and prefer allowing the screen off.
+
+StayAwake requires macOS 26 or later on Apple silicon or Intel. The release is ad-hoc signed and not notarized, so Gatekeeper blocks the first launch until you approve it in System Settings or run `xattr` in Terminal.

@@ -17,7 +17,7 @@ maintenance: "unmaintained"
 maintenanceNote: "No release since March 2018."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/hql287/Manta"
   - "https://github.com/hql287/Manta/blob/master/LICENSE"
@@ -30,6 +30,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Manta makes invoices, estimates and receipts from templates you can customize. You can switch fields on and off, save defaults, drag line items into order, add custom statuses, use SVG logos and export PDFs for print or email. It suits freelancers and small sellers who issue invoices now and then and do not want a web account or a bookkeeping suite. The README says it is free and that financial data stays on your machine.
+Build invoices, estimates, and receipts from customizable templates without setting up a web account. Manta turns fields on or off per form and saves your choices as defaults, so repeat billing takes less editing. You can drag line items into order, attach SVG logos for sharp printing, assign custom invoice statuses, and export PDFs for print or email. Profile changes appear immediately in templates, and the app supports German date formatting alongside translations managed through Crowdin.
 
-The README calls the app beta and says it is built with Electron. It states macOS 10.9 or later and also lists Windows and Linux builds. The last release, v1.1.4, is from March 2018, and the default branch's last commit is from January 2025.
+Unlike web invoicing tools, Manta runs as an Electron app directly on your Mac without needing a server or an internet connection. The developer says it does not touch your data and that financial information stays on your computer. The release notes also mention built-in auto-updates.
+
+Manta requires macOS 10.9 or later and also ships Windows and Linux builds. The README describes the project as beta software. Its latest packaged release is from March 2018, even though the repository received a push in February 2025. If you want to modify or run the source yourself, clone the repository and start it with yarn.
