@@ -13,11 +13,11 @@ tags:
 alternativeTo:
   - potplayer
   - quicktime-player
-repository: "https://github.com/frameplayer/frame-player"
+repository: "https://github.com/risenxxx/frame-player"
 website: "https://frameplayer.app"
 license: "GPL-3.0"
-licenseUrl: "https://github.com/frameplayer/frame-player/blob/main/LICENSE"
-download: "https://github.com/frameplayer/frame-player/releases/latest"
+licenseUrl: "https://github.com/risenxxx/frame-player/blob/main/LICENSE"
+download: "https://github.com/risenxxx/frame-player/releases/latest"
 macos: "15"
 arch: apple-silicon
 notarized: true
@@ -27,15 +27,15 @@ featured: false
 added: "2026-12-04"
 verified: "2026-12-04"
 sources:
-  - "https://github.com/frameplayer/frame-player"
-  - "https://github.com/frameplayer/frame-player/blob/main/LICENSE"
-  - "https://github.com/frameplayer/frame-player/releases/tag/v1.52.0"
+  - "https://github.com/risenxxx/frame-player"
+  - "https://github.com/risenxxx/frame-player/blob/main/LICENSE"
+  - "https://github.com/risenxxx/frame-player/releases/tag/v1.52.0"
   - "https://github.com/risenxxx/homebrew-tap/blob/main/Casks/frame-player.rb"
   - "https://frameplayer.app"
   - "https://potplayer.tv/"
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/frameplayer/frame-player/releases/download/v1.52.0/FramePlayer_1.52.0_aarch64.dmg
+    source: https://github.com/risenxxx/frame-player/releases/download/v1.52.0/FramePlayer_1.52.0_aarch64.dmg
     credit: risenxxx
     license: GPL-3.0; upstream app icon, trademarks retained
 icon: ./assets/icon.png

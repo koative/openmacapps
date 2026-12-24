@@ -6,7 +6,7 @@ Every repository, release, license file, website, source link and image in the c
 
 - **Removed (`research/held-out.json`).** BetterWispr became a paid app in version 0.2 and withdrew its source. Cockpit's repository says it holds the code of an earlier project, not of the released app. Lumilo is the former name of Syntha, which already has a page.
 - **Voxt.** Its download link now served a different app, VoxtMini. It points to the project's own download page, which links the SGLang-Omni release.
-- **Renamed.** Mac Vision Tools is now Percept and SpecWithCode is now Persi; both have new pages under the new name. The repositories of 15 other apps moved and their links follow.
+- **Renamed.** Mac Vision Tools is now Percept and SpecWithCode is now Persi; both have new pages under the new name. The repositories of 14 other apps moved and their links follow. Frame Player keeps its old address, which redirects, until its Homebrew cask follows.
 - **Maintenance.** 14 apps gained `maintenance: "unmaintained"`: the developer said so, the repository is archived, or there has been no release and no commit for over two years.
 - **Dead websites.** Nine websites are closed, for sale, or have an invalid certificate; the record links the repository instead. Four moved to a new address.
 - **Not changed.** Sites that refuse automated requests, and sites the checking network could not reach, were left alone.
