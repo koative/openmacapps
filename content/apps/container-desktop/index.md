@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/sembsa/ContainerDesktop"
@@ -33,6 +33,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Container Desktop is a native graphical front end for Apple's `container` command-line tool. Its window covers containers, images, volumes, networks and machines, a Run dialog sets ports, environment variables, volumes and resources, and a menu bar extra stops containers without opening the window. An optional section manages Helm repositories and releases. It is for people who want a graphical view of Apple's container runtime instead of Docker Desktop.
+Manage containers, images, volumes, networks, and machines in a window instead of Terminal. Every action runs Apple's `container` CLI and parses its JSON output, offering an MIT-licensed graphical front end instead of Docker Desktop.
 
-It requires macOS 26 (Tahoe) on Apple silicon and the `container` CLI installed, by default at `/usr/local/bin/container`. Releases are not notarized, so the first launch has to be allowed under System Settings > Privacy & Security. By default the update check sends a random installation identifier, the app version and the macOS version; this can be turned off under Settings > Privacy > Anonymous statistics.
+- Inspect containers as cards or rows, with live statistics, color-coded logs, a file browser, and an embedded terminal.
+- Set ports, mounts, environment variables, and resources in the Run dialog, or paste a `docker-compose.yml` to launch grouped stacks.
+- Manage local Kubernetes clusters and Helm releases with an app-managed kubeconfig readable only by your account; `~/.kube/config` stays untouched.
+- Connect AI agents through the bundled `cd-mcp` server. Agent control of virtual machines stays off by default.
+- Check CPU, memory, and running virtual machines in the menu bar popover, and start or stop containers in one click.
+
+Container Desktop requires macOS 26 (Tahoe) on Apple silicon and Apple's `container` CLI at `/usr/local/bin/container` (configurable in Settings). Local Kubernetes needs `container` 1.2.1 or newer, and experimental Windows 11 ARM64 or Ubuntu 24.04 virtual machines require QEMU. Building with SSH forwarding recreates the builder and aborts other active builds.
+
+Releases are not notarized, so allow the first launch in System Settings > Privacy & Security. Update checks send a random install ID, app version, and macOS version; turn off that telemetry under Settings > Privacy > Anonymous statistics while keeping updates enabled.

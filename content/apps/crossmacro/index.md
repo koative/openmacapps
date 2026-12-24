@@ -1,6 +1,6 @@
 ---
 name: CrossMacro
-summary: Record mouse and keyboard actions once, then replay them from hotkeys, schedules or window-based triggers.
+summary: "Records mouse and keyboard actions for replay through hotkeys, schedules, window triggers, or text expansion."
 category: Productivity
 tags:
   - automation
@@ -22,7 +22,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/alper-han/CrossMacro
@@ -36,6 +36,10 @@ assets:
     license: GPL-3.0-only repository asset; project name and icon retained by the project
 ---
 
-CrossMacro captures a sequence of clicks, pointer movement and keystrokes and plays it back on demand, so repetitive form filling or routine desktop chores can be done once and replayed. Saved macros can be edited visually, bound to shortcuts, run on a schedule, or started when a matching window gains focus, and a text-expansion feature turns short abbreviations into longer text.
+Press F8 to record mouse clicks, movements, scrolling, and keystrokes, then press F9 to replay them and F10 to pause or resume. All three default hotkeys can be changed in Settings. CrossMacro saves recordings as `.macro` files you can edit visually, reordering steps or adding variables, loops, conditions, clipboard actions, and waits for colors, images, or windows.
 
-The same app runs on Linux, Windows and macOS. The project publishes separate Apple silicon and Intel DMGs for macOS 14 or later; they are unsigned, so the macOS setup guide walks through Gatekeeper and the Accessibility and Input Monitoring permissions needed before recording.
+The macOS DMGs are unsigned and not notarized, so you have to follow the setup guide for Gatekeeper and privacy permissions before recording or replaying. CrossMacro needs macOS 14 or later and ships separate Apple silicon and Intel downloads. Automation also requires an active desktop session rather than a display-less server.
+
+You can trigger macros from global keyboard or mouse shortcuts, schedules set to run once, at intervals, daily, or weekly, or rules that match the focused window. Text expansion turns short abbreviations into saved text or runs a macro. Named profiles keep separate macro libraries, shortcuts, schedules, triggers, expansions, and settings apart.
+
+A CLI with structured JSON output and a local MCP server share the same automation engine. Because MCP lets trusted local agents perform real desktop actions, start in restricted mode and review permissions first. As a GPL-3.0-only alternative to Keyboard Maestro, CrossMacro also runs on Linux and Windows.

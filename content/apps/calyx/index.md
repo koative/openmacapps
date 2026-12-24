@@ -18,7 +18,7 @@ freeDownload: true
 homebrew: "calyx"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/yuuichieguchi/Calyx
@@ -33,6 +33,13 @@ assets:
     license: "MIT repository asset; trademarks retained"
 ---
 
-Calyx is a terminal aimed at running coding agents such as Claude Code, Codex and OpenCode side by side. A sidebar shows which agent is working, blocked or finished, permission prompts from every pane collect in a single approval panel, and an overview lays all panes out as cards.
+To supervise several coding agents in parallel, point Calyx at your existing CLI tools and track every pane from one sidebar and approval inbox.
 
-A Git sidebar shows working changes and history, and comments left on individual diff lines can be sent to an agent as a review. Agents can in turn inspect panes, command output and each other through MCP and a bundled CLI. The project states that Calyx requires macOS 26 on Apple silicon; it is available from GitHub releases or as a Homebrew cask.
+Built on libghostty with Metal rendering, it supports Claude Code, Codex, OpenCode, Hermes, Grok, pi, MomongaCode 0.5.0 or later, and Google Antigravity. Turn on AI Agent IPC in Settings to wire up each installed agent. Terminals stay persistent across restarts, including SSH sessions.
+
+- Approval Inbox collects permission prompts from every pane in one panel and never auto-approves unless you opt in.
+- Mission Map displays each pane as a card with agent state, Git branch, current tool, and lines linking agents that message each other.
+- Git review lets you send per-line diff comments to an agent pane, while Worktree Tasks isolate an agent on its own branch.
+- AI Agent IPC uses a built-in MCP server for agent messaging and driving panes, while separate features provide command logs and `lsp_*` language server tools.
+
+Calyx requires macOS 26 or later on Apple silicon (arm64 only). Building from source needs macOS 26.6 or later, Xcode 27 or later, Zig, and XcodeGen. Direct downloads update through Sparkle; Homebrew installs update via `brew upgrade`. External pull requests are not accepted, though issues are welcome.

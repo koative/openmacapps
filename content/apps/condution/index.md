@@ -16,7 +16,7 @@ download: "https://github.com/Shabang-Systems/Condution/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No commit since September 2023 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -32,6 +32,10 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Condution is a task dashboard for checklists and project lists. You can put tasks in projects, tag them, set start and due times, filter and sort by those fields, and share workspaces that others can use without an account. It is built with Electron, and the README links to iOS and Android apps as well. It suits people who want a plain task list that they can share, rather than a full project-management suite.
+Organize checklists and project tasks with start times, due times, and weighted tags in Condution, an Electron desktop app that also ships on iOS and Android. You can group tasks into sequential or parallel projects, hide blocked steps until earlier ones finish, and repeat tasks on a schedule.
 
-The README says the app is free, with optional Patreon donations. To build from source you need a Firebase configuration file, and the README says the production build command is not yet written for v1.0. The badge says actively developed, but the last commit on the beta-v1.2.0 branch is from September 2023. The README does not state macOS requirements or whether the builds are notarized.
+Filters narrow lists by tag, project, and due date, and you can sort tasks by defer date while hiding unavailable ones. Assign numeric weights to tags so project progress bars reflect how demanding tasks feel. Customizable global keybinds, a command palette, and a quickswitcher let you move around without a mouse. You can also change themes in Settings.
+
+To collaborate, share a workspace link from the upcoming view. Anyone can work in a shared workspace without creating an account. Compared with Todoist, Condution is open source under the GPL-3.0 license.
+
+Building from source requires Node 12 or later, git submodules, Yarn, the Ionic CLI, and a Firebase configuration file in `src/backend/secrets.json`. The README notes that the production build command is not written yet. Last pushed in September 2023, the project has seen no new releases since July 2023, and the app is free with optional Patreon donations.

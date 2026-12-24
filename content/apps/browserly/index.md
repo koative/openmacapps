@@ -1,6 +1,6 @@
 ---
 name: "Browserly"
-summary: "Menu bar app that sends each link to the browser you choose, based on your own URL rules."
+summary: "Sends each clicked link to the browser and profile you choose, based on your own URL rules."
 category: "Internet"
 tags:
   - browser
@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/andyzasl/browserly"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Browserly registers as the default browser and forwards each link to the browser you pick. Rules match the link's domain, a regular expression over the full URL, or the app that sent the link. A rule can target a specific Chrome, Edge or Brave profile or open a private window. It also unwraps redirect links from Teams, Outlook, Proofpoint and Slack. It suits people who split work and personal browsing across different browsers or profiles.
+Click a link in Slack or Mail, and Browserly sends it to the browser and profile you picked. It registers as your default browser, lives in the menu bar without a Dock icon, and matches macOS appearance changes.
 
-It needs macOS 14 or later and runs as a universal binary for Apple silicon and Intel. The README says the app is not notarized, so macOS blocks the first launch; it tells you to remove the quarantine flag with `xattr`, or to build from source. Rules are stored in a JSON file under Application Support.
+You configure routing in a JSON file at `~/Library/Application Support/Browserly/config.json`. From a source checkout, you can test a rule before changing your default browser by passing a URL to `swift run Browserly`.
+
+- Domain rules match a hostname, while regex rules match any part of the full URL.
+- Source app rules route links based on the bundle ID of the app that opened them.
+- Redirect wrappers from Teams, Outlook, Proofpoint, and Slack are decoded before routing runs.
+- Rules can target a specific Chrome, Edge, or Brave profile or open links in a private window.
+
+Browserly runs on macOS 14 or later as a universal binary for Apple silicon and Intel Macs. Building from source requires Swift 5.9 or later. It shows update notifications when a new version is released on GitHub. Because the release is not notarized, macOS blocks the first launch until you run `xattr -d -r com.apple.quarantine /Applications/Browserly.app` or build it yourself.

@@ -14,7 +14,7 @@ download: "https://github.com/jaywcjlove/dock-lift/releases/latest"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/jaywcjlove/dock-lift"
   - "https://github.com/jaywcjlove/dock-lift/blob/main/LICENSE"
@@ -28,6 +28,12 @@ assets:
 icon: ./assets/icon.png
 ---
 
-DockLift is for Macs with more than one display. When you click an app's Dock icon, it moves that app's recent window to the screen you are using and brings it to the front, and it can restore minimized windows. Holding Shift while clicking pulls every window of that app over from the other displays. You can list apps that should never be moved. It lives in the menu bar and suits people who keep the Dock on a different screen from the one they work on.
+When you work across multiple displays, clicking a Dock icon often leaves the app's window on the other screen. DockLift moves that app's recent window to the display where you clicked and brings it to the front.
 
-DockLift needs the Accessibility permission, which macOS asks for on first use; without it the app cannot move windows. The README does not state a minimum macOS version or whether the build is notarized, so check System Settings > Privacy & Security if macOS blocks the first launch.
+- Move an app's recent window to the screen where you clicked its Dock icon.
+- Hold Shift while clicking to pull that app's windows from other displays onto the current screen.
+- Restore minimized windows when bringing an open app to your active display.
+- Toggle DockLift on or off from the menu bar.
+- Exclude apps you do not want moved.
+
+DockLift needs Accessibility permission to move windows, which macOS prompts for when you first open the app. Keep DockLift enabled in the menu bar for Dock clicks to lift windows. You can install it through Homebrew (`brew install --cask jaywcjlove/tap/dock-lift`) or download the release zip.

@@ -16,7 +16,7 @@ arch: both
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/s1ntoneli/Copi"
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Copi offers copy and paste that does not go through the system clipboard. It can be used from an Action Bar that appears over selected text, from dedicated copy and paste shortcuts, or by overriding the system copy and paste shortcuts. The project says it uses a macOS service to move text, so other apps cannot read it. It is aimed at people who often copy sensitive information and do not trust the system clipboard.
+If you own digital currencies or copy sensitive text and do not trust the system clipboard, Copi moves that text without placing it on the macOS pasteboard. It relies on a custom macOS service instead of the standard clipboard, so the developer says third-party apps cannot read what you copy.
 
-Copi requires macOS 13 or later and is a universal build. The app is notarized. Its roadmap lists history, cut and obfuscated paste as not yet done, so it is not a clipboard manager with a history.
+You can use it in three ways. Turning on the Action Bar shows copy and paste buttons above selected text, and long-pressing a text field brings up the paste button. You can also assign dedicated copy and paste shortcuts, or override the system copy and paste shortcuts so text moves through Copi automatically.
+
+Copi is an open-source MIT-licensed app for macOS 13 or later on both Apple silicon and Intel Macs. It is not a full clipboard manager yet: its roadmap lists clipboard history, Command-X cut, and automatic obfuscated paste as unfinished. The latest release is from May 2024, though code was pushed more recently in July 2025.

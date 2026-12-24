@@ -12,11 +12,12 @@ website: https://claudexor.ai/
 license: MIT
 licenseUrl: https://github.com/razzant/claudexor/blob/main/LICENSE
 download: https://github.com/razzant/claudexor/releases
+macos: "26"
 notarized: true
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/razzant/claudexor
@@ -30,6 +31,13 @@ assets:
     license: "MIT repository asset; Claudexor name and icon retained by the project"
 ---
 
-Claudexor sits above the coding-agent command-line tools you already use and pay for, such as Codex CLI, Claude Code, Cursor CLI and OpenCode, and drives them through one chat-style workspace. Edits arrive as patches you can inspect, several agents can attempt the same task with independent review choosing a result, and subscription quotas and spending are tracked per account, including named profiles for several subscriptions.
+When you juggle subscriptions across Claude Code, Codex CLI, Cursor CLI, OpenCode, Antigravity CLI, or Grok Build, Claudexor brings them into one local chat workspace.
 
-The Mac app is a signed and notarized DMG that bundles its own background engine, can run threads on a remote macOS or Linux machine over SSH, and still needs Git plus at least one vendor CLI or provider API key to do any work. A separate command-line version is published on npm.
+Read-only questions resume each vendor's native session, while write turns arrive as inspectable patches or full file manifests. You can also run threads on a remote macOS or Linux machine over SSH with the system ssh binary, keeping the UI on your Mac.
+
+- Runs best-of-N races across agents with independent reviewers and arbitration.
+- Tracks named credential profiles per subscription and rotates unpinned runs off spent Antigravity, Claude, or Codex accounts.
+- Tracks budgets without treating unknown costs as $0, paired with deterministic gates and protected paths.
+- Updates its bundled engine in place from a signed, SHA-256-verified manifest and rolls back if the new engine fails to answer.
+
+The signed and notarized Mac app requires macOS 26 or newer and bundles Node, though Git-backed worktrees need Git and you need a vendor CLI or API key. Log in through Claudexor, not the bare vendor CLI. The separate npm CLI needs Node.js 24.15 or newer, and `claudexor doctor` on a cold cache can contact configured providers and incur charges. The developer says everything runs locally with no telemetry. Once 6.10.0 serves a data root, older engines refuse it, with no automatic backup.

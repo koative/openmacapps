@@ -16,7 +16,7 @@ homebrew: "creality-print"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/CrealityOfficial/CrealityPrint
@@ -30,8 +30,10 @@ assets:
     license: "AGPL-3.0 repository asset; Creality trademarks retained"
 ---
 
-Creality Print turns 3D models into G-code for filament (FDM) printers. You arrange parts on the build plate, choose printer, filament and process profiles, add supports, and preview each layer's toolpaths before sending the job to a printer or saving it to a file. It includes automatic calibration routines, a sandwich wall-ordering mode, polyhole conversion and support for Klipper-based printers.
+Slice 3D models from the desktop. You can also automate FDM print jobs from the command line with the --slice flag. You can slice all plates or a single plate, load printer and filament presets from JSON files, and save G-code and debug logs to a chosen folder.
 
-Creality, the printer maker, publishes it and tunes it for its own machines, but other brands' profiles are included. The code is a fork of OrcaSlicer, which descends from Bambu Studio, PrusaSlicer and Slic3r, and keeps their AGPL-3.0 license. An optional networking plugin for Bambu Lab printers is based on non-free libraries.
+Creality Print includes automatic calibrations for printers, a sandwich inner-outer-inner wall mode, and polyhole conversion, while for Klipper firmware, the README recommends adding object exclusion and arc support to printer.cfg. The latest release also merges time-based pre-purging with filament-change purging in a single prime tower on SPARK i8 to avoid oversized towers.
 
-macOS builds come as separate DMGs for Apple silicon and Intel.
+Forked from OrcaSlicer, which descends from Bambu Studio, PrusaSlicer, and Slic3r, the app also incorporates SuperSlicer features under the AGPL-3.0 license. An optional networking plugin for Bambu Lab printers relies on non-free libraries from Bambu Lab.
+
+Separate Mac builds are published for Apple silicon and Intel processors. Pull-request test builds trigger Gatekeeper on first launch. They need approval in System Settings or removal of the quarantine flag. Compiling from source on macOS requires Xcode, CMake, git, gettext, libtool, automake, autoconf, and texinfo before running build_release_macos.sh.

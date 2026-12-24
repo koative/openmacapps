@@ -16,7 +16,7 @@ macos: "14"
 arch: both
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/tobymarks/esp32-ai-monitor"
   - "https://github.com/tobymarks/esp32-ai-monitor/blob/main/LICENSE"
@@ -30,6 +30,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-AI Monitor is the Mac side of a desk display. It asks the local CodexBar CLI for usage limits from providers such as Claude, ChatGPT, Gemini, Copilot and Cursor, then sends a compact frame over USB to a Cheap Yellow Display or a Guition ESP32-S3 board, which draws the dashboard. It is for people who want their limits on a second screen instead of a browser tab. The app does not talk to any AI service directly; CodexBar does.
+Keep Claude, ChatGPT, Antigravity, Gemini CLI, GitHub Copilot, and Cursor usage limits on a desk screen instead of a browser tab. You plug an ESP32 display into your Mac over USB, and AI Monitor sends current limits there.
 
-It is not useful on its own. You need an ESP32 display board, CodexBar installed with its providers set up, and a USB data cable. The Mac app is a universal build for macOS 14 or later. The newest GitHub release is a Windows build, so use the `app-v` release for the Mac DMG. The README marks the display plugin and Claude Code window features as in development.
+It supports a 2.8" Cheap Yellow Display (CYD) or a square 4" Guition ESP32-S3-4848S040. You can set up to eight provider or clock windows, tap the screen to switch views, and pick Classic, Neon Coast, or Office 98 skins per device. An intelligent mode surfaces a window when usage jumps five percentage points, crosses 80%, 90%, or 100%, or resets. It also offers a standby clock, ChatGPT credit badges, per-device orientation and brightness, a menu bar switcher, and firmware flashing. Display plugins and a Claude Code window remain in development.
+
+The app cannot run alone. You need a supported board, a USB data cable, macOS 14 or later on Apple Silicon or Intel, and CodexBar with a provider enabled. Pick an `app-v` release on GitHub because the latest release is a Windows build. Flashing firmware over USB resets device settings and saved Wi-Fi credentials. Skins require firmware 2.25.0 or later with Mac app 1.34.0 or later.
+
+Usage data travels only over USB; CodexBar contacts AI providers, not AI Monitor. The Mac app checks GitHub Releases for updates and is signed and notarized by Apple. Optional plugins are unsigned and fetch HTTPS JSON data, while Claude Code hooks post locally to `127.0.0.1`.

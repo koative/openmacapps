@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/XiaoLuoLYG/agent-beacon"
@@ -29,6 +29,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Agent Beacon shows from the menu bar which of your coding-agent tasks are done, waiting for review, failed or running. Clicking a row jumps back to the app that ran it. It reads task state from CLI-launched Codex, Claude Code, Cursor and Gemini CLI sessions, and from a status file you can write yourself. It does not show prompts, responses or logs. It is for people running several agents at once.
+When several coding agents run at once, you can glance at the menu bar to see which tasks are done, need review, failed, or are still running. Click the icon to open the four-light panel, hover to expand the task list, and click a row to jump back to the originating app. An optional floating desktop strip is also included.
 
-The README does not state a macOS version. The recommended install is a one-line script from the repository that downloads the release, removes the quarantine flag and opens the app. The DMG is unsigned and triggers Gatekeeper's first-launch warning. This is a preview build (v0.1.0), and the README says more agent integrations are still in progress.
+Agent Beacon only reports states it can verify and does not guess from private app UI. Because it is a first preview release, integrations beyond Codex, Claude Code, Cursor, and Gemini CLI are still in progress. It reads local session metadata for Codex, composer header metadata for Cursor, and explicit updates in `~/.agent-beacon/status.json`.
+
+Local shims track CLI-launched agents and generic commands, paired with `agent-beacon-run` for wrapping commands and `AgentBeaconStatus` for diagnostics and manual updates. Restart your terminal after connecting agents. The preview DMG is unsigned and triggers Gatekeeper, so right-click the app and choose Open. The README also suggests piping a remote `curl` script to `bash`, which installs to `~/Applications`, adds helpers, and clears macOS quarantine. You can build from source with `make`.
+
+Agent Beacon stays local by default and avoids showing prompts, model responses, conversation bodies, source files, terminal output, or logs.

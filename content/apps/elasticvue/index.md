@@ -12,12 +12,13 @@ website: https://elasticvue.com
 license: "MIT"
 licenseUrl: https://github.com/cars10/elasticvue/blob/master/LICENSE
 download: https://github.com/cars10/elasticvue/releases
+macos: "10.15"
 arch: both
 homebrew: "elasticvue"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/cars10/elasticvue
@@ -31,6 +32,10 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Elasticvue is a graphical client for managing Elasticsearch. It gives an overview of cluster health and nodes, manages indices, aliases and shards, lets you search, view and edit documents, and has a REST console for sending raw queries. Snapshot repositories and snapshots can be managed from the same window, and the project supports old, end-of-life Elasticsearch versions as well as current ones.
+Connect to an Elasticsearch cluster from a single window to inspect cluster health, review node details, and handle day-to-day operations. Elasticvue manages indices, aliases, index templates, shards, rerouting, and recovery alongside cluster tools for allocation, draining nodes, index blocks, and disk watermarks.
 
-The desktop app is the recommended way to run it, because it talks to clusters directly and needs no CORS changes on the server; it also accepts self-signed certificates and updates itself. Mac DMGs are published for Apple silicon and Intel. The same interface is available as a browser extension, a hosted web version and a Docker image.
+You can search, filter, and edit documents directly, or send raw REST queries and keep reusable ones in a saved query library. The same interface handles snapshot repositories, snapshots, snapshot policies, users, and roles.
+
+Elasticsearch 7, 8, and 9 receive full support, while end-of-life versions 1 through 6 get limited support. OpenSearch 1, 2, and 3 work for shared features, though users, roles, and snapshot policies are disabled. Other compatible products are not supported.
+
+The desktop app runs on Apple silicon and Intel Macs via Homebrew or separate DMGs, needs no CORS setup on the server, accepts self-signed SSL certificates, and updates itself. It requires macOS 10.15 or newer and relies on the system webview, so Safari must be at least 15.4. Elasticvue also ships as a browser extension, a hosted web version, a self-hosted build, and a Docker image; only the web, self-hosted, and Docker options need CORS setup.

@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/0xzerolight/anki_miner"
   - "https://github.com/0xzerolight/anki_miner/blob/main/LICENSE"
@@ -29,6 +29,8 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Anki Miner reads the subtitles of a video, an audiobook or a book, splits the text into words, and skips the ones you already know. For each remaining word it can attach a screenshot, an audio clip and a dictionary definition, then sends the finished cards to Anki. Definitions come from offline dictionaries you add, such as Yomitan dictionaries. It has a desktop GUI and is aimed at people learning a language from native media.
+Feed Anki Miner a subtitled video, an audiobook, a manga, or an EPUB novel to turn unfamiliar words into Anki cards. It splits the text, skips words you already know, and sends cards with screenshots, audio clips, and offline Yomitan dictionary definitions to Anki. You can filter by frequency rank, blacklist, regex, or sentence rules up to i+3. Before creating cards, inspect candidates in the Word Curator next to their scene, manga page, and dictionary entry. If a run goes wrong, delete its notes from the results dialog.
 
-The Apple silicon DMG in this entry needs Anki with the AnkiConnect add-on. The README also lists an Intel DMG and does not state a minimum macOS version. The README says the app is not notarized, so the first launch is blocked until you open it again from the dialog and choose Open Anyway in System Settings. The source is GPL-3.0, so modified copies must stay under the same license.
+It also pulls YouTube, Bilibili, and other yt-dlp URLs, reads pasted text and web articles, and logs history in Analytics. Utilities cover local Whisper subtitles, subtitle retiming, dialogue-only audio condensing, mokuro manga OCR, and audiobook syncing. Card Backfill fills gaps on older notes, while volume leveling replaces existing audio clips with no undo.
+
+You need Anki with the AnkiConnect add-on. Separate macOS builds cover Apple silicon and Intel, though the Intel build skips AVIF screenshots and silence removal for generated subtitles. The app is not notarized, so macOS blocks the first launch until you reopen it and pick Open Anyway in System Settings. Japanese, Indonesian, and Hebrew need no extra language engine, while other languages download theirs in the app. It uses the network to fetch URLs or articles, download language packs, or fetch optional audio from JapanesePod101, Google TTS, Microsoft Edge TTS, or Naver Papago.

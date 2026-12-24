@@ -17,7 +17,7 @@ homebrew: "atv-remote"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/bsharper/atv-desktop-remote
@@ -30,6 +30,8 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-ATV Remote puts an Apple TV remote in the menu bar. Click the small remote icon, or press Command-Shift-R from anywhere, and an on-screen remote opens; while it is open, keyboard keys act as remote buttons, such as Return for select and Delete for Menu. Hold Option to see the key mappings, and long presses work the same as on the real remote.
+Press Command-Shift-R from anywhere, or click the small remote icon in your menu bar, to open an Apple TV remote. While it is open, your keyboard drives the buttons: Return or Enter selects, and Delete acts as Menu. Press Option to see which keys map to which controls. Hold buttons to send long presses.
 
-The first launch pairs the app with an Apple TV on your network, and you can pair more than one. It is built on the open-source pyatv library. Mac DMGs are provided for Apple silicon and Intel, alongside a Windows installer; the author describes it as a small personal project.
+Keyboard shortcuts for the remote only work while the window is open, not in the background. On first launch, ATV Remote requires pairing with an Apple TV. You can pair more than one. If you do not want a global shortcut, you can save an empty hotkey configuration.
+
+You can install ATV Remote through Homebrew with `brew install atv-remote`, or download builds for Apple silicon and Intel Macs, and Windows builds and local Ubuntu support are also available. Built on pyatv, the MIT-licensed app is packaged with `electron-builder` from Node dependencies. The developer describes it as pieced together from earlier projects for daily personal use.

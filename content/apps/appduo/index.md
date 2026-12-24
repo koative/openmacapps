@@ -1,6 +1,6 @@
 ---
 name: 'AppDuo'
-summary: 'Clone a Mac app into separate copies, each with its own name, icon and data, to run two accounts side by side.'
+summary: "Clones Mac apps into separate copies with their own names, icons, and data so multiple accounts run side by side."
 category: 'Utilities'
 tags:
   - app-management
@@ -15,7 +15,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/tamia6/AppDuo
@@ -29,6 +29,10 @@ assets:
     license: 'GPL-3.0 repository asset; project name and icon retained by the author'
 ---
 
-AppDuo makes additional copies of an installed app, each with its own bundle name, icon and data, so that two or more instances can run at once and stay signed in to different accounts. The project's own example is running a second WeChat with a different icon and separate Dock badges and notifications. A "hard clone" mode also renames the process, which lets compatible proxy clients route each copy differently.
+When you need two accounts open in the same Mac app, AppDuo clones the installed app with its own name, icon, and data folder. Each copy keeps separate notifications and Dock unread badges if the target app allows it.
 
-Cloning rewrites and re-signs app bundles, so it depends on the target app tolerating that. Releases are separate Apple silicon and Intel DMGs with ad-hoc signatures that are not notarized, and a Homebrew tap is offered; the README is primarily in Chinese with an English version.
+Pick a hard clone that copies and re-signs the bundle, or a soft clone that wraps the original with a launcher. Hard clones rename main and helper executables unless a rule preserves the original name, letting compatible proxy clients route copies separately after you verify matching. Override YAML rules, set launch arguments, change the app language, and configure HTTP, HTTPS, or SOCKS5 proxies with Keychain passwords. A native command-line tool checks your environment and manages clones without storing plain-text proxy passwords.
+
+Cloned copies live in ~/AppDuo/ and stay separate from the original data. On launch, AppDuo flags hard clones of updated apps with an upgrade button, building a temporary copy and swapping it in while keeping your data. Closing the last window quits the app, with no menu bar icon.
+
+The app interface is in Chinese, though cloned apps support other languages. Prebuilt Apple silicon and Intel downloads are ad-hoc signed and not notarized, so Gatekeeper warns on first launch until you approve the app in System Settings. Cloning needs Apple clang and codesign, and building from source requires macOS 14 or newer with Swift 6. Third-party app updates can break clone patches. On launch, builds check signed Sparkle feeds for updates.

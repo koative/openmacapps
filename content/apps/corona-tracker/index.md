@@ -18,7 +18,7 @@ maintenance: unmaintained
 maintenanceNote: "No release since August 2020 and no commit since October 2020, as checked on 2026-11-06."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/mhdhejazi/CoronaTracker"
@@ -33,6 +33,13 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Corona Tracker shows confirmed COVID-19 cases, recoveries and deaths on a world map and in charts. You can search for countries and cities, compare trend lines from the 100th case onward, switch charts to a logarithmic scale and share stats or charts as images. The README credits Johns Hopkins CSSE, Germany's Robert Koch Institute and Austria's health ministry as data sources.
+Zoom across a world map to check confirmed COVID-19 cases, recoveries, deaths, and percentages by country or city. Zooming out reduces clutter to countries, and zooming in shows city detail. A red color scale and larger circles reflect confirmed case counts.
 
-The macOS build is an Intel (x86_64) app that declares macOS 10.15 as its minimum, and Gatekeeper accepts it as notarized with a Developer ID signature. The project is unmaintained: the last release is version 1.7.2 from August 2020 and the last commit is from October 2020. The Homebrew cask for the app is marked deprecated as discontinued.
+Corona Tracker fetches updated figures automatically and runs on Intel Macs, distributed as a zip archive from GitHub releases. You can also build the macOS target yourself in Xcode by opening Corona.xcodeproj.
+
+- Track spread with timeline, current state, top affected countries, daily new cases, and cases since the 100th case charts.
+- Switch charts to a logarithmic scale.
+- Search for specific countries or cities and share stats or charts as images.
+- Check worldwide totals from a Today widget.
+
+Data comes from Johns Hopkins University CSSE, the Robert Koch Institute, Austria's BMSGPK, and Bing COVID-19 Tracker, plus state-level data for Germany and Austria. The most recent release is v1.7.2 from August 2020, and the repository received its last push in March 2023.

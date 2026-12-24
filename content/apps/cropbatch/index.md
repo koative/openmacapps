@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Xpycode/CropBatch"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-CropBatch edits a folder of images with one set of choices. You set a crop once, then add blur regions, rounded corners, a grid split or a text or image watermark, and export every file with the same resize, format and naming rules. Export covers PNG, JPEG, HEIC, TIFF and WebP. It suits people who prepare screenshots or photos for publishing and want consistent output without editing each file by hand.
+Drag a folder of screenshots or photos into CropBatch to trim, blur sensitive details, watermark, and resize every file in one pass. You can adjust crop edges with handles or exact pixel values, apply global blur or pixelate regions with per-image overrides, round corners, and split images into tiled grids.
 
-It needs macOS 15 or later and is a universal build. The disk image is signed with a Developer ID but is not notarized, so the first launch has to be allowed in System Settings. Image processing stays on the Mac, but update checks contact the update service. The repository's README describes version 1.7 as in final testing; this entry covers the public 1.6 download.
+CropBatch requires macOS 15.0 or later. Note that the repository README previews a 1.7 interface in final testing, while the public GitHub download is still 1.6. Using Save in Place overwrites your original files after confirmation, so use standard export when you need to keep originals or convert formats.
+
+Export supports PNG, JPEG, HEIC, TIFF, and WebP, including lossy or lossless WebP, while PNG and WebP preserve transparency for rounded corners. You can resize to fixed dimensions, cap width or height, scale by percentage, preview estimated output sizes, and automate processing with a watched folder. Keyboard shortcuts handle navigation, edge snapping, blur drawing, undo, and fine 1-pixel or 10-pixel crop tweaks.
+
+The 1.6 release is notarized and stapled, and building from source requires Xcode 16 or later. Image processing stays local on your Mac with no uploads, though update checks contact the update service.

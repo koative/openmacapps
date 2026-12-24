@@ -21,7 +21,7 @@ maintenance: unmaintained
 maintenanceNote: "No commit since November 2021 and no release since May 2015 (checked 2026-11-06)."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/xiaozi/awake-app"
@@ -34,6 +34,8 @@ assets:
     license: "MIT; app icon, trademarks retained"
 ---
 
-Awake keeps your Mac awake from a menu bar icon: a left click toggles the setting and a right click opens the menu. The README also shows AppleScript commands to switch it on or off, and says that "run at login" only works when the app is in the Applications folder. It is modelled on the Caffeine utility and suits anyone who wants a single switch rather than a scheduler.
+Left-click the menu bar icon in Awake to keep your Mac from going to sleep, and click again to turn sleep back on. Right-click the icon to open the app menu. Inspired by Caffeine, Awake also supports AppleScript, so your scripts can turn it on for a set duration or turn it off.
 
-The latest release, 1.5.2, dates from May 2015, and its bundle reports version 1.6. It is an Intel (x86_64) build with a minimum of macOS 10.10, so Apple silicon Macs run it through Rosetta 2. It is unsigned and not notarized, so the first launch has to be allowed in System Settings. The last commit is from November 2021.
+The latest published release dates from May 2015, and the app is neither signed nor notarized, so you have to allow the first launch in System Settings. It ships as an Intel build with a minimum requirement of macOS 10.10, meaning Apple silicon Macs run it through Rosetta 2. In addition, the option to run at login works only if you place Awake in the Applications folder.
+
+Unlike Amphetamine, Awake is open source under the MIT license. The repository is not archived and recorded a push in August 2026, though the downloadable zip still comes from that 2015 release.

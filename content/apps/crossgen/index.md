@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Bliveren/CrossGen"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-CrossGen is a local-first workspace for generating, editing and organizing images. You connect your own image-model API keys and work in a desktop app. The same engine is available as a JSON command-line tool and as an MCP server, so coding agents can discover models and run jobs. Its README describes three permission levels, from read-only discovery to paid generation, which need explicit confirmation. It suits people who want image generation inside a local, scriptable workflow.
+Generate, edit, and organize AI images inside one desktop workspace, then reuse your outputs as reference images for the next run. The same runtime powers a JSON CLI and a local stdio MCP server, sharing your API profiles, queue, History, and Gallery. Once you install the app, CLI and MCP use require no separate Node.js, npm, pnpm, global package, or local HTTP service.
 
-The macOS download is an Apple silicon DMG. According to the README, it is Developer ID signed and Apple notarized; if Gatekeeper still blocks a local build, right-click the app and choose Open. The README does not name a minimum macOS version. Generation is billed by your image provider, and the same desktop app is also published for Windows and Linux.
+You must supply your own API keys, and the Mac release only ships Apple silicon builds. The released v0.3.4 version does not support real video generation or video editing, though you can import and preview GIF and video assets. A newer release is still in development.
+
+Image controls cover quality from auto through max, custom dimensions in multiples of 16 up to 4K, background options, and PNG, JPEG, or WebP output. Edits accept up to 16 reference images, masks, and inpainting, and requests can return up to 10 images with streaming previews. Model discovery probes exact provider IDs before enabling a launch. Separating GPT Image 2, 2.5 variants, and Gemini models is planned for the unreleased v0.3.5.
+
+The Codex plugin defaults to readonly mode; paid generation, asset export, destructive actions, queue changes, and local path disclosure need explicit confirmation. CrossGen also handles `crossgen://` AppLink provider imports with a confirmation dialog. It stores API keys with local protection, never logs them, and never shows them in full.

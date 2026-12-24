@@ -18,7 +18,7 @@ arch: both
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/demiaochen/caffeinate-disablesleep"
@@ -32,6 +32,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-A small menu bar app that keeps a Mac awake while a download, build or other long task runs. Pick a duration from 15 minutes to eight hours, or choose unlimited, and optionally keep the screen on. The lid option sets `pmset disablesleep`, so the Mac keeps running with its lid closed. The app replaces typing `caffeinate` and `pmset` commands by hand, and its panel shows the equivalent commands.
+Start a timed session from the menu bar to keep your Mac awake, or pick infinity to run until you stop it. Choosing a duration begins the session immediately. Right-click the menu bar icon to toggle it without opening the panel. Turn on "Also keep screen on" when the display should stay lit; otherwise it can still sleep. The icon shows the state: a filled or hollow moon for the screen, a dot for a timer, and an underline for lid lock.
 
-It requires macOS 14 or later and is a universal build for Apple silicon and Intel. The DMG is Developer ID signed and notarized. The first time you enable the lid option, macOS asks for an administrator password, and the app then installs a sudoers rule that only allows turning `disablesleep` on and off. The README warns that a closed Mac can trap heat, so keep it ventilated.
+A normal session does not stop sleep when you shut the lid. Turn on "Stay awake with lid closed" to set `pmset -a disablesleep 1`. That setting persists until you disable it or quit normally, even after a timed session ends. The first time you use it, macOS asks for an administrator password to install a sudoers rule limited to toggling `disablesleep`. Manage or remove that rule in settings (`⌘,`). A closed Mac can trap heat while running, so keep it ventilated.
+
+Sessions hold the same power assertions as `caffeinate -disu` directly, with no separate process, so macOS releases them if the app exits. The panel shows the equivalent commands and follows Terminal changes. It runs no polling when closed, requires macOS 14 or later on Apple silicon or Intel, and is an open-source alternative to Amphetamine.

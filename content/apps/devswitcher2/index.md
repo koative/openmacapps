@@ -14,7 +14,7 @@ download: "https://github.com/vaspike/DevSwitcher2/releases/latest"
 macos: "12"
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/vaspike/DevSwitcher2"
@@ -27,6 +27,10 @@ assets:
     license: "MIT (repository); upstream app icon, trademarks retained"
 ---
 
-DevSwitcher2 changes two shortcuts. Command-` cycles through windows of the current app, and an optional inter-app switcher takes over Command-Tab. Window titles can be trimmed by strategy, so Xcode projects and VS Code workspaces show their project name, and you can set per-app rules and custom hotkeys. It suits developers who keep many windows of the same app open at once. Its interface is available in English and Simplified Chinese.
+When you keep many windows open in the same app, DevSwitcher2 upgrades Command-` to jump between them and adds an optional Command-Tab switcher across apps. Hold the modifier keys and repeatedly press the trigger key to cycle. Add Shift to reverse. Press Escape to cancel, or click an item directly.
 
-It requires macOS 12.0 or later and Accessibility permission, which the app requests on first launch. The inter-app switcher is off by default and must be enabled in Preferences. The README does not say whether the build is notarized.
+It requires macOS 12.0 or later and Accessibility permission, which the app guides you through at first launch, while the inter-app switcher starts off disabled. Turn it on manually in Preferences if you want it.
+
+To keep crowded switchers readable, three title strategies show the first part, the last part, or text extracted using a custom separator. That surfaces project names for apps like Xcode and VS Code, and you can assign per-app rules by bundle ID. Custom hotkeys support conflict warnings, and hiding the menu bar icon still lets you reopen Preferences from Applications, Finder, or Spotlight.
+
+Fresh installs default to a circular layout with a transparent outer ring and Graphite colors. Selecting the next item on open is enabled by default, and disabling it keeps the current window or app highlighted. The interface supports English and Simplified Chinese; switching languages takes effect after a restart.

@@ -16,7 +16,7 @@ freeDownload: true
 homebrew: "cd-to"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/jbtule/cdto"
@@ -29,6 +29,10 @@ assets:
     license: "MIT repository asset; app name and icon retained by Jay Tuley"
 ---
 
-cd to… is a tiny app meant to live in the Finder toolbar. Drag it there once, and clicking it opens a new Terminal window already changed to the directory of the frontmost Finder window; if an app package is selected it uses the containing folder. It works through Terminal's scripting interface, so it does not care which shell you use.
+Command-drag the app into the Finder toolbar from Applications, and one click opens a new Terminal window at the current folder. If you select a package, it opens the parent directory; if you browse inside a package, it opens the package itself. It uses Apple events and is shell agnostic, working with bash, fish, or zsh.
 
-A couple of hidden preferences, set with `defaults write`, can close Terminal's automatically opened default window and choose the window profile. It is a long-standing utility with a deliberately small scope; the most recent release is version 3.1.3 from April 2022, published as a universal binary zip on GitHub releases.
+The main limit is terminal support. Version 3.0 dropped plugins, so the app works only with Terminal.app and no longer supports third-party terminals. The latest packaged release, 3.1.3, is from April 2022, though the repository still receives pushes.
+
+Two `defaults write` preferences customize behavior under `name.tuley.jay.cd-to`. Set `cdto-close-default-window` to `true` to close Terminal's extra default window when clicking the button. Set `cdto-new-window-setting` to a theme name like `Red Sands` to apply that Terminal profile.
+
+The app ships as a universal binary for Apple silicon and Intel Macs, hides its Dock icon, and has been hardened and notarized since version 3.0.

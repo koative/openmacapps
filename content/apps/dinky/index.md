@@ -13,12 +13,12 @@ license: "MIT"
 licenseUrl: "https://github.com/heyderekj/dinky/blob/main/LICENSE"
 download: "https://github.com/heyderekj/dinky/releases"
 macos: "15"
-arch: both
+arch: apple-silicon
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/heyderekj/dinky"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Dinky makes image, video and PDF files smaller. Images can be converted to WebP, AVIF, lossless PNG, HEIC or JPEG, with a maximum width or target file size. Videos are re-encoded to MP4 with H.264 or HEVC and quality presets. PDFs can be flattened, or rewritten to keep their text and links, with optional on-device OCR for scanned pages. Presets save these settings, and watch folders compress new files automatically. It suits people who regularly shrink files for websites, uploads or storage.
+Drop images, videos, PDFs, or folders onto the window, Dock icon, or optional corner dropzone to save smaller copies next to the originals. You can also paste an image with Command-Shift-V, pass a direct file link up to 500 MB, or pull images from a web page address. Dinky exports images as WebP, AVIF, lossless PNG, HEIC, or JPEG, with max width, scaling, and target file size options.
 
-Dinky 2.x needs an Apple silicon Mac and macOS 15 or later. Intel Macs can use the 1.x line, which handles only images and remains on the releases page. The app is not notarized, so the first launch must be allowed under System Settings, Privacy & Security, with Open Anyway.
+Videos export to MP4 using H.264 or HEVC, with quality presets and an optional file size limit that lowers quality and resolution to fit. PDFs flatten by default or rewrite via qpdf to keep text and links, with optional on-device Vision OCR for scanned pages.
+
+Named presets bundle formats, output folders, and watch folders that compress new files automatically. A menu bar panel, before-and-after slider, Finder Quick Action, Shortcuts action, and optional CLI or loopback API (`dinky serve` with a token) handle batch and scripted workflows.
+
+Current 2.x builds require Apple silicon and macOS 15 or later. Intel Macs cannot run 2.x. Older image-only 1.x releases stay on GitHub. The app is not notarized. macOS may block the first launch until you allow it in System Settings under Privacy & Security, or remove the quarantine attribute. Compression runs locally; network downloads happen when you supply a URL, load images from a web page, or install an update.

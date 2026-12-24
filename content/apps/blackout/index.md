@@ -15,7 +15,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/norgera/Blackout"
@@ -29,6 +29,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Blackout turns the Touch Bar black while leaving Apple's Control Strip and app controls in place, so the strip stops showing content without losing the controls underneath. You can toggle it from the Touch Bar, the menu bar, Settings or a double-press keyboard shortcut. It can also control the keyboard backlight and start at login. It is for MacBook Pro owners who want a dark Touch Bar without losing Apple's controls.
+When a lit Touch Bar distracts you, Blackout covers the strip in black while leaving Apple's Control Strip and app controls intact. Dismissing it restores the original bar because it uses Apple's Touch Bar system instead of replacing those controls.
 
-It requires a MacBook Pro with a Touch Bar, with the Touch Bar set to App Controls and Show Control Strip enabled. The README does not state a minimum macOS version. The build is not notarized: the README has you run `xattr -cr` on the app after moving it to Applications, which removes the quarantine flag. Its terminal installer does the same.
+You can start Blackout at login without opening Settings. Choose separately whether to show a Touch Bar button, a menu bar icon, or a Dock icon.
+
+- Toggle from the Touch Bar, menu bar, Settings, or a double-press shortcut.
+- Pick any key, including modifier keys, and tune the double-press timing.
+- Require a second toggle so a stray Touch Bar tap leaves the bar dark.
+- Control the keyboard backlight and restore its previous brightness afterward.
+
+It requires a MacBook Pro with a Touch Bar set to App Controls and Show Control Strip enabled. The shortcut uses Input Monitoring permission. The build is unsigned and unnotarized, so allow it under Privacy & Security or run `xattr -cr /Applications/Blackout.app`. Update checks run manually from Settings against GitHub.

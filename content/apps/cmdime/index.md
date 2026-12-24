@@ -13,12 +13,12 @@ license: "MIT"
 licenseUrl: "https://github.com/ShunmeiCho/cmd-ime/blob/main/LICENSE"
 download: "https://github.com/ShunmeiCho/cmd-ime/releases"
 macos: "13"
-arch: both
+arch: apple-silicon
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/ShunmeiCho/cmd-ime"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-CmdIME gives each of your input sources its own key. For example, a tap of Left Command can select English, Right Command Chinese and Right Shift Japanese. It checks that macOS actually switched and retries when it did not, and shows a small indicator near the text caret. After a password field, it can switch back to the input source you were using, where macOS would otherwise leave ABC selected. It suits people who switch between several languages many times a day.
+Assign each installed input source its own modifier tap or shortcut so one press selects the exact language you want, without cycling. CmdIME confirms that macOS switched and retries when it does not. Normal chords like Command+C stay separate from modifier taps, and holds past 0.8 seconds do not trigger a switch.
 
-It requires an Apple silicon Mac running macOS 13 or later; Intel Macs are not supported. The README calls it a preview build. The release is signed but not notarized, so the first launch has to be allowed in System Settings, and a zip downloaded in a browser can be blocked as damaged. The README's one-line installer is the smoother path.
+An indicator near the caret confirms every change, including switches from Control+Space, the Globe key, or the menu bar. On macOS 14 and later, it hides the system's own badge while its switch indicator is turned on.
+
+- Slot board: organize input sources into slots, bind single taps, double taps, or shortcuts, and pair two slots on a toggle key.
+- Context rules: switch per app, per terminal program (with pane tracking in Herdr), or per website in Safari and Chrome, and restore your source after password fields.
+- Themes: choose built-in indicator styles, including Liquid Glass on macOS 26 and later, or add custom JSON themes and fonts.
+- Tools: export and import settings, automate switches with keyboardctl, and install in-app updates checked every six hours.
+
+CmdIME requires macOS 13 or later on Apple silicon; Intel Macs are not supported. Grant Accessibility and Input Monitoring permissions. Because this preview build is signed but not notarized, browser zip downloads trigger Gatekeeper; the README's shell installer checks the SHA-256 checksum instead. Website rules read only the active page address without saving it, and per-app history stays in memory only.

@@ -16,7 +16,7 @@ download: https://github.com/AwalTerminal/Awal-terminal/releases
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/AwalTerminal/Awal-terminal
@@ -30,6 +30,12 @@ assets:
     license: MIT repository asset; project name and icon retained by the project
 ---
 
-Awal Terminal is a macOS terminal emulator aimed at people who spend their day driving command-line coding agents such as Claude Code, Codex CLI or Gemini CLI. Each tab can start from a saved model profile, and a side panel follows token use, cost, context size and the git changes an agent makes, while tool calls, diffs and code blocks collapse into regions you can expand.
+Press `Cmd+Shift+S` to grab a screen region and drop its file path straight into a running Claude Code, Gemini CLI, or Codex CLI session. Built with Swift and Rust on top of Metal rendering, Awal Terminal runs at 120fps with a 10,000-line scrollback buffer and keeps all settings in `~/.config/awal/config.toml`.
 
-Around that sit the usual terminal features: tabs and windows, a drop-down quick terminal, scrollback search, push-to-talk voice input and a dashboard of running agents across windows. The project builds it with Swift and Rust and renders through Metal; releases are published as a zipped app on GitHub.
+- Per-model profiles let you switch between Claude, Gemini, Codex, or a plain shell, while a separate AI side panel tracks token usage, costs, context window, and git changes.
+- Tool calls, diffs, and code blocks fold automatically with syntax highlighting, and you can copy output as Markdown or record sessions to GIF.
+- A Mission Control window (`Cmd+Shift+D`) lists active agents across tabs and windows with elapsed time, total cost, and kill switches.
+- On-device speech recognition handles push-to-talk voice input, while a dropdown quick terminal opens from anywhere with ``Ctrl+` ``.
+- AI components detect your project stack and inject rules, skills, agents, and MCP servers from git, localskills, or local directories, with a hook approval gate and security scan.
+
+A Danger Mode toggle skips all AI tool confirmation prompts, though it resets whenever the app relaunches. Direct GitHub downloads are not notarized by Apple, so macOS blocks the first launch unless you right-click to open or clear quarantine with `xattr -cr AwalTerminal.app`; Homebrew skips that step. The app checks GitHub Releases for updates and pulls AI components from any registry you configure.

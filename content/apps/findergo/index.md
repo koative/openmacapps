@@ -11,12 +11,13 @@ website: "https://github.com/onmyway133/FinderGo"
 license: "MIT"
 licenseUrl: "https://github.com/onmyway133/FinderGo/blob/master/LICENSE.md"
 download: "https://github.com/onmyway133/FinderGo/releases/latest"
+macos: "10.12"
 arch: intel
 notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/onmyway133/FinderGo"
@@ -31,6 +32,13 @@ maintenance: "unmaintained"
 maintenanceNote: "No release since October 2018 and no commit since November 2023, as of 6 November 2026."
 ---
 
-FinderGo puts a button for Terminal, iTerm or Hyper in Finder. It comes as a small app you drag onto the Finder toolbar and as a Finder Sync extension, whose scripts the README asks you to copy into place with an install.sh command. The default terminal is chosen with a defaults write command.
+You open Terminal, iTerm, or Hyper at your current Finder folder with a click from the toolbar or Finder menu. FinderGo ships as both a standalone app and a Finder Sync extension.
 
-The README lists macOS 10.12 support, and the bundle's minimum is 10.12. The executable is x86_64 only, and the build is ad-hoc signed and not notarized, so macOS blocks the first launch. Allow it in System Settings under Privacy & Security, or right-click the app and choose Open, as the README suggests. The last release is from October 2018, and the last commit from November 2023.
+- Cmd+Drag the app icon onto the Finder toolbar after choosing Customize Toolbar.
+- Use Terminal, iTerm, or Hyper in the extension; the standalone app supports iTerm only for now.
+- Set the default terminal with `defaults write com.onmyway133.FinderGo terminal` followed by the app name.
+- Copy sandbox scripts to `/Library/Application Scripts/com.onmyway133.FinderGo.FinderSyncExtension` using the project's `install.sh` script.
+
+The README lists macOS 10.12 support. After copying the scripts, turn on FinderGo under Extensions, then Finder in System Preferences. Because the app is not distributed through the App Store, macOS requires you to right-click and choose Open on first launch.
+
+The latest release dates from October 2018, with the last repository push in November 2023. Inspect `install.sh` before running the README's `curl` command that pipes directly to `sh`.

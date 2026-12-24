@@ -20,7 +20,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-08"
+verified: "2026-12-24"
 sources:
   - "https://github.com/egoist/eme"
   - "https://github.com/egoist/eme/blob/dev/LICENSE"
@@ -37,10 +37,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-EME edits Markdown and lets you choose what the window shows: the source, the rendered preview, or both at once. A focus mode clears everything else away while you write.
+Write Markdown in EME while choosing whether the window shows the source editor, the rendered preview, or both side by side. A focus mode hides the rest of the interface when you want fewer distractions.
 
-It typesets math formulas, and it exports a document to HTML or PDF. If you turn on Gist sync, each file you save is also uploaded to a GitHub Gist. The project wiki lists the key bindings.
+The project wiki documents its keyboard shortcuts. Unlike Typora, EME is open source under the MIT license, and you can build it from source with Yarn.
 
-EME is an Electron app, and the last release also has Linux packages. That release, 0.15.1 from July 2020, ships an Intel-only Mac DMG that needs macOS 10.10 or later, so Apple silicon Macs run it through Rosetta 2. The app has no code signature, and Gatekeeper rejects it.
+- Switch between source, preview, and split views at any time.
+- Typeset math formulas inside your Markdown documents.
+- Export finished notes from Markdown to HTML or PDF.
+- Turn on optional GitHub Gist sync to upload each file after saving.
 
-Typora hides the Markdown syntax and renders it in place as you type. EME keeps the source visible and shows the formatted result in its own preview.
+The repository is archived and has had no push since December 2022. Its final release from July 2020 runs on Electron 7.2.3 and ships a single Mac DMG alongside Linux packages.

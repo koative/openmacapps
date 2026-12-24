@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/itsabhishekolkha/AlwaysOnTop"
@@ -29,6 +29,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-AlwaysOnTop keeps one window above all the others. You open a popup with a keyboard shortcut, pick the app whose window should stay on top, and press the shortcut again to unpin it. It lives in the menu bar, and you can have it launch at login and restore the last pinned app. Appearance can follow light or dark mode, with a choice of accent colours.
+Press Ctrl+Z or Ctrl+A to open a popup, click a running app, and keep its window on top of others. Press the same shortcut to unpin it or dismiss the popup without picking anything. You can customize the hotkey in preferences.
 
-It requires macOS 13.0 or later and Accessibility permission for window management. The DMG is not notarized. The README tells users to clear the quarantine flag with `xattr` or to choose Open Anyway in System Settings, so the first launch has to be allowed there. The last release, v1.0.0, dates from May 2025.
+From the menu bar pin icon, you can pick an app in a submenu, toggle pinning, open preferences, or refresh the running app list. You can turn on launch at login and restore the last pinned app after a restart. Appearance follows Light, Dark, or Auto mode with selectable accent colors.
+
+AlwaysOnTop needs macOS 13.0 or later, about 5 MB of disk space, and Accessibility permission to manage windows. Restart it after enabling that checkbox in Privacy & Security. Because macOS flags the download as from an unidentified developer, the first launch requires Open Anyway in Privacy & Security or clearing the quarantine flag with `xattr`. The latest release dates from May 2025.

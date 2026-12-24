@@ -21,7 +21,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/robsonpbr/copperlight"
   - "https://github.com/robsonpbr/copperlight/blob/main/LICENSE"
@@ -35,6 +35,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Copperlight is a launcher opened with ⌥ Space. One field opens apps and files, does math, currency and unit conversions, keeps a searchable clipboard history, moves windows, runs your own commands and snippets, and shows the next meeting and running timers. Settings live in a plain-text file you can keep in git. It suits people who want a keyboard launcher with more built-in tools and no account.
+Hit Option-Space anywhere to open one search field for apps, files, math, and commands. Unlike Spotlight, Copperlight is open-source software under the GPL-3.0 license. It ranks frequent picks higher, turns tool names into chips when you press Tab, and places actions like window moves behind a colon prefix.
 
-It requires macOS 15 or later, on Apple silicon or Intel. The release is signed with a self-signed certificate and is not notarized, so the first launch needs Open Anyway in System Settings, once. Some features need permissions or contact outside services: stock prices come from Yahoo Finance, and translation needs macOS 26. The README says the app has no telemetry and no account. It is GPL-3.0 licensed, so modified versions you distribute must remain GPL-3.0.
+Opening the launcher surfaces upcoming calls, due reminders, running timers, and apps you typically open at that hour. Settings live in one plain-text file you can track in git, alongside your own snippets, quicklinks, and scripts.
+
+- Clipboard history searches text and images without recording passwords; floating Markdown notes save as you type.
+- Built-in tools cover percentages, units, dates, live currency rates, JSON formatting, colors, and QR codes.
+- Calendar views, reminders, contacts, browser tabs, open ports, and processes stay searchable in one place.
+- On-screen text capture reads dragged areas locally, and on-device translation works on macOS 26.
+
+Copperlight requires macOS 15 or later on Apple silicon or Intel. It has no account, telemetry, or AI service, and keeps data like contacts on your Mac. Some tools contact outside services when used: stocks query Yahoo Finance, weather uses Open-Meteo, and the speed test hits Apple's servers through macOS.

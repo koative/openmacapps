@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/Ender-Wang/EdgeMark
@@ -31,6 +31,14 @@ assets:
     license: "GPL-3.0 repository asset; EdgeMark name and icon retained by the project"
 ---
 
-EdgeMark keeps a full-height notes panel parked against the left or right edge of the screen. Pushing the pointer to that edge, or pressing a global shortcut, slides it over whatever app is in front; it can be pinned open while you copy text back and forth, and it follows you across Spaces and full-screen apps.
+Push the pointer to the outer screen edge, or press Ctrl+Shift+Space, and a full-height notes panel slides over any app, Space, or full-screen window. Pin it open with Cmd+P while you copy text back and forth, or leave auto-hide on.
 
-Notes are ordinary `.md` files in a folder you choose, organized with nested folders, Finder-style colour tags and search, and edited in a live-formatted Markdown editor with task lists, tables, pasted images and LaTeX. Releases offer separate Apple silicon and Intel DMGs plus a cask in the developer's own Homebrew tap; the builds are unsigned, so the README explains how to clear the quarantine flag after installing. The README lists macOS 15.7 as the minimum.
+- Notes stay as plain `.md` files with no injected headers; metadata lives in `.edgemark/meta.json` so other editors can share the folder.
+- The TextKit 2 editor formats Markdown without JavaScript or WebKit, supporting tables, task lists, slash commands, LaTeX, and pasted images stored beside each note.
+- Nested folders, color tags, tag-filtered search, and Quick Look via Space help organize files. Deleted notes sit in Trash with 30-day auto-purge.
+- Switch between multiple note folders from the menu bar or Settings. Edits auto-save after one second, and external changes prompt on conflicts.
+- Copy selections as plain text, Markdown, or rich text, and pick Default, Column, or Card views.
+
+Releases provide separate Apple silicon and Intel DMGs plus a Homebrew cask. Because the builds are unsigned, the README instructs you to clear the quarantine flag with `xattr -cr /Applications/EdgeMark.app`.
+
+Liquid Glass turns on by default on macOS 26 or later, while macOS 15.7 uses the Classic design. EdgeMark checks GitHub Releases every 24 hours for updates, verifies SHA256 checksums, and can install and restart itself.

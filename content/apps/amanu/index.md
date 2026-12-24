@@ -20,7 +20,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/gsamat/amanu"
@@ -34,6 +34,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Amanu records online meetings automatically when a call starts in apps such as Zoom, Google Meet, Telegram or WhatsApp, without sending a bot into the meeting. It separates the speakers, writes a summary and keeps each meeting as an ordinary folder on your computer. Transcription can run locally with Parakeet, Whisper or GigaAM models, or through AssemblyAI, OpenAI or ElevenLabs. Summaries can come from Claude Code, Codex, Anthropic, OpenAI or a local Ollama model.
+When a call starts in Zoom, Google Meet, Telegram, or WhatsApp, Amanu captures your microphone and the call audio with no bot joining. Each session lands as ordinary files in ~/Recordings. Unlike Granola, Amanu is MIT-licensed with no account or hosted library.
 
-It requires macOS 14.2 or later. The app is a universal build, but local transcription and the live transcript need Apple silicon, and the README says Intel has not been validated on physical hardware. According to the README, the macOS release is signed with a Developer ID and notarized. Anonymous product-usage reporting is on by default, and you can turn it off during setup or in Settings.
+- Uses a Core Audio process tap, needing no virtual audio device or kernel extension, and records crash-recoverable PCM until transcription finishes.
+- Transcribes locally with Parakeet, Whisper, or GigaAM, or through AssemblyAI, OpenAI, or ElevenLabs, with an optional local live transcript.
+- Summarizes with Claude Code, Codex, Anthropic, OpenAI, an OpenAI-compatible API, or Ollama, preferring CLI subscriptions over metered API keys.
+- Names speakers from transcript evidence and optional calendar participants, and can delete source audio after transcription succeeds.
+
+Amanu requires macOS 14.2 or later and ships as a signed, notarized universal app. Parakeet, live transcription, and local speaker diarization require Apple silicon. Intel Macs can record and run cloud transcription or CPU Whisper and GigaAM, though Intel has not been validated on physical hardware.
+
+When transcription, summaries, and naming run locally, with Ollama on localhost or loopback, no meeting content leaves your Mac. Cloud and CLI summary backends receive the transcript plus available meeting context, such as its title and optional calendar participants. Anonymous usage reporting uses a random install UUID and is on by default; disable it in setup or Settings.

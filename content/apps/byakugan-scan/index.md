@@ -19,7 +19,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/halcyon-past/byakugan-scan"
@@ -33,6 +33,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Byakugan Scan lives in the menu bar. You select a region of any screen, and it runs Apple's Vision text and barcode recognition on the captured pixels, then copies the result to the clipboard: recognised text, or the payload of a QR code or barcode. The README says the capture stays in memory rather than being written to a temporary file, and that the app makes no network calls. It is for people who need to copy text from a paused video, a protected PDF or an on-screen code without retyping it.
+Press Command-Shift-2 and drag a box over a paused video or image to copy its text to your clipboard. Byakugan Scan uses Apple Vision for text, QR codes, and barcodes, with separate global shortcuts for each mode and Escape to cancel. You can also trigger scans from Raycast, Alfred, BetterTouchTool, Stream Deck, or Shortcuts through `byakugan://` URLs.
 
-It requires macOS 14.0 or later and Screen Recording permission. The DMG is ad hoc signed and not notarized, so the first launch has to be allowed in System Settings under Privacy & Security. The binary in the 1.0.14 release is Apple silicon only, even though the project website describes a universal build.
+Byakugan Scan requires macOS 14 or later and Screen Recording permission in System Settings before it can capture any region. It checks that permission quietly to avoid repeating system prompts. Building from source also requires Xcode 15, Swift 6, and XcodeGen.
+
+Beyond plain text, Byakugan Scan detects table layouts and formats them as Markdown tables or CSV. It rejoins hyphenated words split across line breaks and lets you preserve line breaks, join paragraphs, or append scans to the clipboard. A floating HUD pill shows word and character counts plus actions for links, emails, and phone numbers, paired with selectable shutter or system sounds.
+
+Captures go straight to memory instead of temporary disk files, and scan history stays locally in `~/Library/Application Support/ByakuganScan/history.json`. The developer says the app has no network client entitlements, no analytics SDKs, and no external Swift package dependencies. You can install it via Homebrew cask or GitHub release downloads.

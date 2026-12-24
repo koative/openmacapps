@@ -16,7 +16,7 @@ macos: "14"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/megootronic/Blink
@@ -29,6 +29,8 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Blink watches the TCP ports listening on your Mac and lists each local development server with its port, project name, and detected framework, from Next.js and Vite to Django and Rails. A server can be stopped or restarted from the menu bar, and when a restart fails the row shows the reason with the output ready to copy. Clicking an entry opens it in the browser.
+Click a row in the menu bar to jump to a local dev server in your browser, or restart it without finding its terminal. Every few seconds, Blink scans listening TCP ports with `lsof` and lists each server's port, detected framework, and project name from `package.json`, `Cargo.toml`, or the folder name. It recognizes frameworks including Next.js, Vite, Nuxt, Remix, Astro, Django, Flask, and Rails.
 
-It also tracks booted iOS simulators, including the app running inside, and can relaunch that app without returning to Xcode. Blink relies on standard tools such as `lsof` and `xcrun simctl`, makes no network requests, and does not check for updates itself. It requires macOS 14 and is distributed as a DMG on GitHub Releases.
+You can stop one server, stop a whole section, or restart in one click. Because tools like Next.js and npm rewrite their launch arguments, Blink reads the real arguments and binary from the kernel and walks up parent processes inside that project folder. When a restart fails, the row explains why and puts the full output one click from your clipboard.
+
+Using `xcrun simctl`, Blink also lists booted iOS simulators with their device name, runtime, and running app so you can relaunch the app without switching back to Xcode. It supports starting at login. Blink requires macOS 14 or later, runs no background daemons, needs no extra permissions, and makes no network requests, including update checks. Watch the GitHub repository releases to hear about new versions.

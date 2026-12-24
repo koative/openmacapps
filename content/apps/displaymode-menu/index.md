@@ -16,7 +16,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/peaz/displaymodemenu"
@@ -29,6 +29,13 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-DisplayMode Menu lists the modes of each connected display in the menu bar. You can save favourites in its Settings, and each display gets a submenu filtered to 60 Hz and above by default. Clicking a mode switches the display at once, and clicking a display name copies it for use in a shortcut. It also adds a Set Display Mode action to Shortcuts, which accepts either a `width,height,refresh,HiDPI` string or the older `WIDTHxHEIGHT@REFRESH` form, with an optional display name. It suits people who regularly need a specific mode, such as a HiDPI resolution that macOS does not offer by default.
+Click the menu bar icon to change a connected display's resolution and refresh rate without opening System Settings. DisplayMode Menu organizes modes per display, highlights the active mode in bold blue, and reloads the list whenever you open the menu.
 
-Requires macOS 13 or later. The README says the release is signed and notarized, so first launch should not need the Open Anyway step; it gives an `xattr` command if macOS still warns. Building from source needs Xcode 14 or later.
+When you connect or swap monitors, the Refresh Displays command forces a reload. You can save preferred modes as favorites in Settings and trigger mode switches automatically through Apple Shortcuts.
+
+- Save favorite display modes in Settings for quick per-display access, and copy any line directly into a shortcut.
+- Browse all modes in a submenu per display, filtered to 60 Hz or higher by default, with low-resolution modes configurable in Settings.
+- Click a display name in the menu to copy it for Shortcuts; macOS asks for notification permission to confirm the copy, which you can deny.
+- Use the Set Display Mode Shortcuts action with either `width,height,refreshRate,hiDPI` or `WIDTHxHEIGHT[@REFRESH]`, leaving Display Name blank for the main screen.
+
+DisplayMode Menu requires macOS 13 or later. You can install it with Homebrew or download the signed, notarized release zip. If macOS still warns, run the `xattr -cr` command from the README to clear quarantine. Building from source requires Xcode 14 or later, Swift 5.7 or later, and the macOS Command Line Tools.

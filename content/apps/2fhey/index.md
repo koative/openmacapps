@@ -15,7 +15,7 @@ download: https://2fhey.com
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/SoFriendly/2fhey
@@ -29,6 +29,13 @@ assets:
     license: "CC0-1.0 repository asset (Icon Composer artwork layer); name and logo retained by the project"
 ---
 
-2FHey watches the Messages database for incoming one-time codes from iMessage and SMS. When a message looks like a verification text, it pulls out the code, recognizes the sending service where it can, copies the code to the clipboard and shows a notification; it can also paste the code for you, and a shortcut re-reads recent messages if one was missed.
+When a two-factor text arrives in iMessage or SMS, 2FHey pulls out the code, copies it to your clipboard, and shows a notification overlay. It checks incoming messages for keywords like verification, code, OTP, or PIN, and it identifies sending services such as Google, Apple, or banks when it can.
 
-Detection happens on the Mac using keyword and pattern files that the community extends through pull requests. It needs Full Disk Access to read Messages and Accessibility for auto-paste. The app is distributed from the official website through Gumroad on a pay-what-you-want basis; the source is dedicated to the public domain under CC0.
+- Extracts 4-8 digit codes, spaced or dashed numbers, alphanumeric codes, Google-format codes like G-12345, and Chinese bracketed codes.
+- Pastes the detected code automatically if you enable auto-paste, or leaves it ready on your clipboard.
+- Resyncs recent messages and copies the latest code with Shift+Command+E; you can disable that shortcut in Settings if it conflicts with other apps.
+- Matches multilingual texts across English, French, Spanish, Portuguese, German, and Chinese by merging keywords from all language files together.
+
+You need to grant Full Disk Access so 2FHey can read the Messages database, plus Accessibility permission for auto-paste and the global keyboard shortcut. Downloads come from 2fhey.com via Gumroad, and the source code is under the CC0-1.0 license.
+
+On each launch, the app contacts raw.githubusercontent.com in the background to fetch updated language files and custom service patterns without requiring a new app release. It caches those downloads in ~/Library/Caches/OTPKeywords/ and falls back to cached or bundled files whenever GitHub is unreachable.

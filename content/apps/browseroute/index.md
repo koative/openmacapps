@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/TerrifiedBug/browseroute"
   - "https://github.com/TerrifiedBug/browseroute/blob/main/LICENSE"
@@ -31,6 +31,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Browseroute registers as the default web browser and hands each `http` and `https` link to the browser you choose. Rules match a host suffix, a host glob or a host plus path glob, and are tried from top to bottom; a link that matches nothing goes to a Default browser you mark. It can also appear as an Open With option in Finder for common document and image types. It suits people who keep work and personal accounts in separate browsers and want links to open in the right one.
+Set Browseroute as your default web browser to send every http and https link to the browser you assign. You edit browsers and rules inside the menu bar popover, and a Routing switch pauses matching so every link goes to your Default catch-all browser.
 
-Requires macOS 14 or later. Builds are signed with a Developer ID certificate and notarized by Apple. Turn on Launch at Login so that routing stays instant instead of starting the app on every click. Default-browser registration works only when the app runs from `/Applications`, and the popover has a switch that pauses rule matching.
+Rules run top to bottom and are case-insensitive. A pattern can match a domain and its subdomains, a host glob such as `*.corp.com`, or a host and path prefix. Outlook SafeLinks are unwrapped before matching runs. When you open several links or files at once, Browseroute groups them by destination and preserves arrival order.
+
+Unmatched links, local files, and other URL schemes go to the Default catch-all browser, or the first listed browser, or Safari if the list is empty. Browseroute also appears under Open With in Finder for common web, text, image, and PDF files. If a target browser fails or goes missing, a notification alerts you and the item falls back to the Default browser.
+
+You need macOS 14 or later, and builds are Developer ID signed and notarized by Apple. Run the app from `/Applications` so default-browser registration works, and enable Launch at Login to avoid cold starts on each click. Zip installs check for updates from Settings, while Homebrew cask installs update through Homebrew. Building from source needs Swift 6.2.

@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yaroshevych/desktopctl"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-DesktopCtl is a local runtime for AI agents that need to act on a Mac's screen. It reads text with OCR, finds menu items through the macOS Accessibility interface, and runs clicks, typing and waits from a command-line tool that returns JSON. A menu-bar app and launcher handle permissions and settings. It is for developers building or testing desktop automation, and the author says any model can drive it, including models without vision.
+Press `Option-Space` to open DesktopCtl's overlay launcher, or drive its CLI from an AI agent to read your screen and control the mouse and keyboard. It combines a menu bar app (`DesktopCtl.app`), a headless service (`desktopctld`) for perception and execution, and a stateless `desktopctl` command-line tool over local IPC. GPU-accelerated OCR converts screen contents into text tokens, so any AI model can use it without vision.
 
-The build is Apple silicon only: the binary is arm64, and the bundle declares macOS 12.0 as its minimum. The app needs Accessibility and Screen Recording permission. It is not notarized; release builds are ad-hoc signed, so the first launch must be allowed in System Settings. The install script removes the quarantine attribute from the installed app and CLI. The project describes itself as in active development, with macOS as the only supported platform.
+The project is in active development with macOS as its primary target.
+
+- Automates clicks, typing, and waits with `--text` and `--token` selectors, coordinate fallback, and post-action verification.
+- Lists and invokes native macOS menus through Accessibility using returned `#menu_*` IDs.
+- Returns JSON output with window context including selected text, document URLs, and bounded accessibility content.
+- Connects the launcher to Pi, Codex CLI, Goose, and OpenCode with session history and resume support in Kitty and Terminal.
+
+DesktopCtl supports Apple silicon Macs only and needs Accessibility and Screen Recording permissions for `DesktopCtl.app`. Releases are ad-hoc signed, not Developer ID signed or notarized; the install script strips the quarantine attribute from only the installed app and CLI. Everything runs locally without a cloud dependency or sending screenshots to the cloud. Settings, logs, and disposable screenshots stay under `DESKTOPCTL_HOME`, `XDG_DATA_HOME/desktopctl`, or `~/.local/share/desktopctl`.

@@ -21,7 +21,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/ente/ente/tree/main/mobile/apps/auth
@@ -36,8 +36,13 @@ assets:
     license: "AGPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Ente Auth stores the six-digit codes that websites use for two-factor sign-in. You add each account's setup key and the app shows its current code, with icons for many common services. The same app runs on Mac, Windows, Linux, iPhone and Android.
+Scan a QR code or type in a setup key, and Ente Auth shows the six-digit code that a website asks for at sign-in. The next code appears beside the current one, which helps when the timer is about to run out. Codes can be searched, pinned, tagged and given notes.
 
-It works offline and can be used without an account. Signing up for a free Ente account adds backups and sync between devices, and the secrets are end-to-end encrypted before they leave the device; codes can also be viewed, but not edited, at auth.ente.com. Ente Auth lives in the same repository as Ente's photo storage service.
+You can use it offline with no account. If you sign up for a free one, your codes are backed up and synced between devices, encrypted end to end before they leave the Mac. Ente says its cryptography has been audited by an outside firm. Unlike Google Authenticator, the app has a desktop version, and all of its code is public under AGPL-3.0.
 
-On the Mac, a native desktop build is published on GitHub Releases, and Apple silicon Macs can also install the iPhone and iPad version from the App Store.
+- Bulk import brings in tokens from other authenticator apps, and you can export them again.
+- A single code can be shared with someone through a link.
+- The same app runs on iPhone, Android, Windows and Linux.
+- The website auth.ente.com shows your codes, but adding or changing them needs the app.
+
+The Mac app is on GitHub Releases, in the repository that also holds Ente's photo service. Apple silicon Macs can install the iPhone version from the App Store instead.

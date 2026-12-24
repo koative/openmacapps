@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/SuveenE/activity-bar"
@@ -31,6 +31,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Activity Bar sits in the menu bar and tallies your keystrokes, clicks, scrolling, screen time per app and talk time from microphone activity. A range picker covers the last day, week, two weeks or month, and an all-time panel adds top apps and category totals. For Claude Code, Cursor and Codex it also measures how long those tools spend working, using hooks the app registers when you install it. It suits people who want to review their own work habits.
+Open the menu bar panel to check how many keystrokes, clicks, scrolls, and minutes of talk time you logged today. Activity Bar breaks those totals down by app alongside screen time, and it tracks talk time by monitoring microphone activity through CoreAudio. You can group apps into categories for combined screen time totals, and you can toggle which sections appear on the main panel.
 
-It needs macOS 14.0 or later and runs on Apple silicon and Intel. The release is notarized, so it opens normally after download, but the first run asks for Input Monitoring permission. The README says data is stored only in the app's preferences on your Mac and that no telemetry is sent. Coding-tool stats only appear for tools that are installed and have their hooks active.
+For longer trends, the range picker switches between 1-day, 7-day, 14-day, and 30-day charts. Daily persistence keeps a rolling 7-day history. An All Time panel rolls up aggregated totals, top apps, category breakdowns, and total time spent in AI coding tools.
+
+Activity Bar also tracks how long Claude Code, Cursor, and Codex spend working on your machine. During installation, it registers hooks for those three tools. When they emit events such as prompts, tool use, or session start and end, the hook scripts send JSON payloads over a local Unix socket. Activity Bar parses those events to calculate execution time and tool call counts, and also tracks words sent for Claude Code and Cursor.
+
+You need macOS 14 or later on either Apple silicon or Intel, and you must grant Input Monitoring permission on first launch. The developer says no telemetry or usage data leaves your Mac. All stats are computed locally and saved in `UserDefaults` at `~/Library/Preferences/com.suveene.MacInputStats.plist`.

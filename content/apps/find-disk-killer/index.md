@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/jianyintang/find-disk-killer"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-FindDiskKiller is for the moment when the disk is busy and the process list does not explain why. It compares CPU, disk, network, memory and time-range trends for each app, then lists the folders and files that app touches. When you need direct evidence, you can start a time-limited trace of a folder or file that records requested reads and writes and the processes behind them. Monitoring and analysis run on your Mac, and the README says the current release has no telemetry, analytics or ads.
+When your disk stays busy, you use FindDiskKiller to track down the app, file, or device behind the activity. It compares CPU, disk I/O, network, memory, and time-range trends for each application. You can pause the Now dashboard, step through samples with the arrow keys, and search or sort apps while sampling continues.
 
-It requires macOS 14 or later and runs natively on Apple silicon and Intel. The DMG is Developer ID signed and notarized. Basic monitoring needs no administrator approval. File tracing asks macOS for approval the first time you start it, and protected locations may also need Full Disk Access. The app is MIT licensed and its source is on GitHub.
+From an app view, you inspect related folders, open files, and recent changes. If you need direct evidence, you start a time-limited trace on a file or folder. It logs requested reads, writes, rates, and the verified process sessions behind them. You can reopen saved trace reports locally, though you should review them before sharing because they may contain private paths.
+
+- Storage Map breaks down disk space across volumes, apps, developer tools, simulators, containers, and AI agent data.
+- Conversation review inspects local sessions from Codex, Claude Code, OpenCode, Gemini CLI, and Pi before you delete anything.
+- Disks and History link mounted volumes to physical devices and keep longer-term trends.
+- Separate metrics distinguish process-requested I/O from physical device throughput and mark missing data as unavailable.
+
+FindDiskKiller requires macOS 14 or later on Apple silicon or Intel Macs. Basic monitoring needs no administrator approval, while file tracing asks for permission when started and protected locations may need Full Disk Access. The developer says everything runs locally with no ads, telemetry, analytics, or tracking SDKs, and no uploads of process names, file paths, or disk serial numbers.

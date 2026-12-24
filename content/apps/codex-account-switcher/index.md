@@ -1,6 +1,6 @@
 ---
 name: "Codex Account Switcher"
-summary: "Menu bar app for switching between several Codex accounts, with local usage tracking and a confirmed Codex Desktop handoff."
+summary: "Switches between multiple Codex and Antigravity accounts with local usage tracking and Desktop rollback."
 category: "AI"
 tags:
   - coding-agents
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/liuzhao1225/codex-account-switcher"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; app icon, trademarks retained"
 ---
 
-Codex Account Switcher keeps several Codex accounts on one Mac, such as personal, work and client logins. You add each account once through the browser, then pick one from the menu bar. After you confirm, the app closes Codex Desktop, switches the saved credentials, checks the selected account and reopens Desktop. It does not rotate accounts on its own, and the menu bar shows weekly usage, with the 5-hour window available as an option.
+Sign in to personal, work, or client Codex and Antigravity accounts once, then move between them without editing config files or running Terminal commands.
 
-It requires macOS 14 or later and runs on Apple silicon and Intel. The README says the DMG is signed and notarized, and the app updates through Sparkle; the Windows version is outside this entry. Each saved account is a complete reusable credential file protected by file permissions, and the README warns that backups or other tools with access to your files can copy it. The project is independent and not affiliated with OpenAI.
+Switching Codex closes Codex Desktop if it is running, swaps `~/.codex/auth.json` atomically, verifies the target identity, and reopens Desktop. If verification fails, the previous credential returns automatically. Antigravity switches update the macOS Keychain item without touching Codex Desktop.
+
+- Tracks 7-day usage by default, optional 5-hour windows, Codex banked resets, and credit balances, with configurable low-usage alerts.
+- Refreshes Codex subscription validity and renewal dates, and blocks switching on accounts whose workspace reverted.
+- Includes opt-in automation that uses expiring Codex reset credits 10, 5, and 1 minute before expiry.
+- Groups accounts with custom notes, within-group drag reordering, and English, Simplified Chinese, Italian, or system-default language options.
+
+It runs on macOS 14 or later across Apple silicon and Intel. Saved profiles stay under Application Support with `0700` folder and `0600` file permissions. Idle Codex quota sessions expire after 90 seconds between 5-minute background polls, and Antigravity checks run in isolated temporary `HOME` directories. No developer-operated proxy, telemetry, or third-party forecast polling is included, and the project is not affiliated with OpenAI or Google.

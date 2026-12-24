@@ -1,6 +1,6 @@
 ---
 name: "Achico"
-summary: "Native macOS app that shrinks PDFs, images and videos through a minimal drag-and-drop window."
+summary: "Compresses PDFs, images, videos, and audio locally through a minimal drag-and-drop window."
 category: "Utilities"
 tags:
   - compression
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: "unmaintained"
 maintenanceNote: "No release since November 2024."
 icon: "./assets/icon.png"
@@ -32,6 +32,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Achico compresses PDFs, images and videos. You drag files onto the window or pick them from a dialog, then choose a quality level, an optional maximum size for images and videos, and whether metadata is kept. It shows how much space each file saved. It suits people who want to shrink files before sending them without learning a separate tool for each format.
+Drop heavy PDFs, images, videos, or audio files into the window for smaller copies before sending them. Achico runs locally on your Mac. It uses PDFKit, AVFoundation, and Core Graphics, processing files in parallel through a SwiftUI interface.
 
-It requires macOS 14.0 or later and is a universal build. The app is signed with a Developer ID, notarized and stapled, so it opens without a first-launch workaround. The last release, 3.2.1, dates from November 2024.
+Drag multiple files in at once or choose them from a file dialog, and a progress indicator tracks each file before reporting the space saved afterward. System light or dark appearance works.
+
+- Supported images and documents: Accepts PDF, JPEG, PNG, HEIC, TIFF, still and animated GIF, BMP, WebP, SVG, ICO, and CR2, NEF, or ARW RAW files.
+- Supported video and audio: Handles MP4, MOV, AVI, MPEG, M4V, WAV, MP3, and AIFF.
+- Compression controls: Adjusts quality levels, sets maximum dimensions for images and videos, and keeps or removes metadata.
+- Automatic conversion: Converts less efficient formats automatically as part of shrinking them.
+
+Achico requires macOS 14.0 or later and ships as a zipped app under the MIT license, with its last release arriving in November 2024 to fix replacing existing files. The repository calls it a local compressor. Folder monitoring, custom presets, Quick Look integration, and progress notifications remain planned rather than built in.
