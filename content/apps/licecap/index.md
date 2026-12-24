@@ -18,7 +18,7 @@ freeDownload: true
 homebrew: "licecap"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/justinfrankel/licecap
@@ -32,6 +32,10 @@ assets:
     license: "GPL-2.0-or-later repository asset; LICEcap name and icon retained by Cockos"
 ---
 
-LICEcap puts a resizable frame over the screen and records whatever happens inside it to an animated GIF, or to its own LCF format. You can move the frame or pause while recording, insert text messages and a title frame, and record mouse button presses, which makes it handy for short bug reports and tutorials.
+Drag a frame over part of the screen, press record, and everything inside it becomes an animated GIF. LICEcap can also save to its own LCF format. It suits short bug reports and tutorials, where a video file would be too much.
 
-It comes from Cockos, the makers of REAPER, and each download includes the source. The latest version, 1.32, was released in February 2022; Cockos lists support for Intel Macs and Apple silicon from v1.31 onward. Downloads are on the Cockos website and through the `licecap` Homebrew cask.
+You can move the frame or pause while recording. Text messages and a title frame can be inserted along the way, and mouse button presses can be recorded so viewers see where you click.
+
+The app comes from Cockos, the makers of REAPER, and also runs on Windows. It is licensed under GPL-2.0-or-later, and each download includes the source code.
+
+Version 1.32 from February 2022 is the latest, so do not count on frequent updates. Cockos lists support for both Intel Macs and Apple silicon from version 1.31 onward. Get the app from the Cockos website or through the `licecap` Homebrew cask, because the GitHub repository has no release files.

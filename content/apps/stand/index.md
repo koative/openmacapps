@@ -1,6 +1,6 @@
 ---
 name: "Stand"
-summary: "Menu bar app that times sitting and standing at a standing desk, with an idle mode for off-computer tasks."
+summary: "Times sitting and standing at a standing desk from the menu bar, with an idle mode for off-computer tasks."
 category: "Productivity"
 tags:
   - menu-bar
@@ -16,7 +16,7 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/a35hie/Stand"
@@ -31,6 +31,10 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Stand runs in the menu bar and records how long you sit and how long you stand at a standing desk. Its idle mode is meant for desk activities that do not involve the computer. It suits people who want a simple record of their sitting and standing time rather than a full health tracker. The interface is available in English, French, German, Spanish and Simplified Chinese.
+Record how long you sit and how long you stand at a standing desk, from the menu bar. An idle mode covers the time you spend at the desk without the computer, for example on paperwork.
 
-It needs macOS 13.5 or later and is a universal build. The Releases page offers the Mac App Store build of version 3.5, which Apple signs, and the App Store listing is free. The last release was published in March 2025.
+Stand is a simple log of two positions and not a full health tracker. It can start when you log in, and its notifications are drawn around the notch. The interface is available in English, French, German, Spanish and Simplified Chinese.
+
+You can get the app for free from the Mac App Store, through the developer's Homebrew tap with `brew install asboy2035/apps/stand`, or from the Releases page on GitHub. That page offers the App Store build of version 3.5, which Apple signs. A copy from the App Store gets its updates there.
+
+The app is a universal build and needs macOS 13.5 or later. The last release is from March 2025, and the repository has been quiet since May 2025. The code is under the Apache-2.0 license.

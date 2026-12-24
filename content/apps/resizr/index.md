@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/onurgenes/Resizr"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Resizr takes one source image and exports the icon set and image assets an iOS app needs into a folder you choose. It is meant for developers and designers who would otherwise cut each size by hand. The README lists Android icon sets and a warning for source images that are too small as unfinished, so the tool covers only the iOS side.
+Drop in one image, and Resizr writes the icon set and the image sizes an iOS app needs into a folder you choose. It saves developers and designers from cutting each size by hand.
 
-The 1.3.2 build is signed with a Developer ID and notarized by Apple, and its binary is Intel only (x86_64). Its Info.plist declares macOS 10.13 or later. The project has had no commits or releases since December 2019, so expect no fixes or updates.
+Start from a large picture. The README suggests a PNG of 1536 by 1536 pixels, and the planned warning for images that are too small was never finished. Check the dimensions yourself, because a small source gives you blurry icons. Icon sets for Android are also still on the to-do list, so the tool covers only the iOS side.
+
+The project is unmaintained and has had no commits or releases since December 2019. Apple has changed the icon requirements of its platforms since then, so compare the output with what your version of Xcode asks for.
+
+Version 1.3.2 is signed with a Developer ID and notarized by Apple. It needs macOS 10.13 or later and is built for Intel only, which means Rosetta 2 on Apple silicon.

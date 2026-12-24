@@ -16,7 +16,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/maxthegray/Perch"
@@ -29,6 +29,10 @@ assets:
     license: "MIT; upstream app icon from AppIcon.icns in Perch.app, trademarks retained"
 ---
 
-Perch is a shelf for files you are moving. Drop files on it to hold them while you go to another window or app, then drag them back out. Recent release notes mention Quick Look and Share from the shelf, and tucking the shelf away at a screen edge. It suits people who often move files between windows or apps.
+Drop files on Perch to hold them while you switch to another window or app, then drag them back out where you need them. It helps when the source and the destination are not on screen at the same time.
 
-It needs macOS 14 or newer. The 1.7.4 release is signed with a Developer ID and notarized, so it opens without a Gatekeeper workaround. The README is short and does not describe settings or data handling, so check those in the app before relying on it.
+The shelf offers Quick Look and Share for the files it holds, and it can tuck itself away at a screen edge. With the Notch edge option on, the larger shelves spread across the top of the screen.
+
+Perch also keeps a clipboard history. You choose between 10 and 1000 clips in the settings, and a lower number removes the oldest ones right away. Remember that such a history can hold passwords and other private text you copied. The README is short and does not describe how this data is stored.
+
+The app needs macOS 14 or newer and comes as a ZIP on GitHub under the MIT license. Version 1.7.4 carries a Developer ID signature and is notarized. New releases come often.

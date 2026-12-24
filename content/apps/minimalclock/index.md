@@ -19,7 +19,7 @@ maintenance: unmaintained
 maintenanceNote: "No commit since January 2022 (checked 2026-11-06)."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/mattiarossini/MinimalClock"
   - "https://github.com/mattiarossini/MinimalClock/blob/master/LICENSE"
@@ -27,6 +27,10 @@ sources:
   - "https://mattiarossini.github.io/MinimalClock/"
 ---
 
-MinimalClock is a screen saver that fills the display with the current time and nothing else. You unzip the download, open the screen saver file and choose Install, then select MinimalClock as the screen saver in System Settings. It suits people who want a quiet clock on an idle screen rather than a configurable display.
+Leave your Mac idle and MinimalClock fills the display with the current time, and nothing else. It is a screen saver for people who want a quiet clock across the room, without settings to adjust.
 
-The bundle contains only an Intel (x86_64) binary and its Info.plist sets the minimum at macOS 11.0, so on Apple silicon it runs through Rosetta 2. The release is ad-hoc signed and not notarized. The README says that if the screen saver does not run, it has to be allowed under Privacy & Security. The last commit is from January 2022.
+To install it, unzip the download, open the screen saver file and choose Install. Then select MinimalClock among the screen savers in System Settings. The project's own instructions still use the older name, System Preferences. A right-click on the screen saver in that list removes it again.
+
+The release is ad-hoc signed and not notarized. If the screen saver does not run, you have to allow it under Privacy & Security first.
+
+The bundle holds only an Intel binary, which runs through Rosetta 2 on Apple silicon, and it sets the minimum at macOS 11.0. A separate file is offered for macOS 10.15. The project is unmaintained: its last commit is from January 2022, and the code is under the MIT license.
