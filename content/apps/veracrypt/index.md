@@ -18,13 +18,19 @@ homebrew: "veracrypt"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/veracrypt/VeraCrypt"
   - "https://github.com/veracrypt/VeraCrypt/blob/master/License.txt"
   - "https://github.com/veracrypt/VeraCrypt/releases"
   - "https://veracrypt.jp"
+  - "https://veracrypt.jp/en/Downloads.html"
+  - "https://veracrypt.jp/en/VeraCrypt%20Volume.html"
+  - "https://veracrypt.jp/en/Hidden%20Volume.html"
+  - "https://veracrypt.jp/en/System%20Encryption.html"
+  - "https://veracrypt.jp/en/Encryption%20Algorithms.html"
+  - "https://formulae.brew.sh/cask/veracrypt"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/veracrypt/VeraCrypt/master/src/Resources/Icons/VeraCrypt.icns"
@@ -32,6 +38,12 @@ assets:
     license: "Apache-2.0 AND LicenseRef-TrueCrypt-3.0; upstream app icon, trademarks retained"
 ---
 
-VeraCrypt creates and opens encrypted volumes and container files, which keep their contents encrypted on disk until they are mounted with a password or key file. It is based on TrueCrypt and presents itself as a more secure successor. It suits people who want local disk encryption without a cloud service, for example for a portable drive or a folder of sensitive files.
+VeraCrypt keeps files in an encrypted volume that you mount with a password or key file and then use like any other drive. The volume can be a single container file, or a whole partition, external disk or USB stick. Dismount it and the contents stay encrypted.
 
-The macOS build needs macFUSE or FUSE-T installed first; a separate FUSE-T image is published, and the installer package is notarized. The licence combines Apache 2.0 and TrueCrypt 3.0 terms, so read the notes before redistributing a modified build.
+Encryption uses AES, Serpent, Twofish, Camellia or Kuznyechik, alone or in cascades of two or three. You can also create a hidden volume inside another one. It is meant for situations where someone forces you to reveal a password.
+
+Encrypting the drive the operating system boots from is documented for Windows only, so on a Mac FileVault remains the tool for that job. VeraCrypt is based on TrueCrypt 7.1a with security changes.
+
+The Mac version requires Monterey 12 or later and a FUSE layer. There are two downloads: one for macFUSE and one for FUSE-T, which the project recommends on Apple silicon. Install that layer before VeraCrypt. The Homebrew cask pulls in macFUSE.
+
+The license combines Apache 2.0 with TrueCrypt 3.0 terms. A modified version cannot use the VeraCrypt or TrueCrypt names, and it has to keep its source public.

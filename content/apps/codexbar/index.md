@@ -1,6 +1,6 @@
 ---
 name: 'CodexBar'
-summary: 'A menu bar app that shows usage limits, credits and reset times for AI coding services such as Codex and Claude Code.'
+summary: 'Shows usage limits, credits and reset times for AI coding services such as Codex and Claude Code in the menu bar.'
 category: 'AI'
 tags:
   - coding-agents
@@ -17,7 +17,7 @@ freeDownload: true
 homebrew: "codexbar"
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/steipete/CodexBar
@@ -31,6 +31,15 @@ assets:
     license: 'MIT repository asset; CodexBar name and icon retained by the author'
 ---
 
-CodexBar puts the usage windows of AI coding providers in the menu bar, with session, weekly and monthly limits and a countdown to each reset. Depending on what a provider exposes, it can also show credit balances, spending and local cost estimates, and it flags provider status incidents on the icon. It reuses sign-ins you already have, such as OAuth sessions, API keys or browser cookies, instead of asking for passwords.
+CodexBar keeps your AI coding limits in the menu bar, so you can see what is left in a session before starting a long task. Enable the providers you use in Settings, then read their session, weekly or monthly windows and the countdown to each reset. Codex, Claude, Gemini and Copilot are among the more than 100 listed.
 
-Each provider can get its own menu bar item, or they can be merged behind one switcher. The macOS app requires macOS 14 and is published as a universal build on GitHub releases and through Homebrew; the project also offers a command-line tool and a Linux desktop version.
+What it shows depends on what each provider exposes:
+
+- credit balances, spend charts and local cost estimates for Codex and Claude
+- incident badges from provider status pages
+- one menu bar item per provider, or a merged item with a switcher
+- widgets, quota notifications and a `codexbar` command for scripts
+
+It reuses access you already have, such as OAuth logins, API keys, browser cookies and local log files, and stores no passwords. Cookie reading is opt-in. Full Disk Access is needed only for Safari cookies, and macOS may prompt for Keychain access when Chrome-style cookies are imported.
+
+The developer says parsing happens on the Mac by default and the app reads a small set of known locations rather than crawling the disk. It needs macOS 14 or later and ships as a universal build. A Linux desktop version also exists.
