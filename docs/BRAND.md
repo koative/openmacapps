@@ -21,7 +21,7 @@ The home page is the same idea with real icons: every app in the catalog, sorted
 | `glyph-black.svg`, `glyph-white.svg` | The mark for one-colour printing. |
 | `lockup-light.svg`, `lockup-dark.svg` | Mark and name, for light and dark backgrounds. |
 
-`public/` also holds the site icons, the social card (`social-card.png`) and the README badge (`badge.svg`). The badge keeps its 171 × 20 size, because other projects embed it.
+`public/` also holds the site icons, the social card (`social-card.png`) and two README badges: `badge.svg` for a row of other badges and `badge-large.svg` (192 × 52) for use on its own. The small one keeps its 171 × 20 size, because other projects embed it.
 
 ## Colour
 

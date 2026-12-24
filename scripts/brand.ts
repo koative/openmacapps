@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { arrange, type Row } from '../src/client/wall-layout';
+import { set } from '../src/lib/card';
 import { getApps } from '../src/lib/catalog';
 import { markCells, spectrum } from '../src/lib/spectrum';
 import { sprite, spriteSheet } from '../src/lib/tone';
@@ -52,16 +53,14 @@ save('brand/glyph-black.svg', svg(100, 100, tiles(100, 0, 0, '#000')));
 save('brand/glyph-white.svg', svg(100, 100, tiles(100, 0, 0, '#fff')));
 
 // 16 px version: 3 px tiles and 1 px gaps on the pixel grid, one spare pixel left and below.
-const small = svg(
-  16,
-  16,
+const smallTiles = (x: number, y: number) =>
   markCells
     .map(
       ([column, row], index) =>
-        `<rect x="${1 + column * 4}" y="${row * 4}" width="3" height="3" rx=".7" fill="${spectrum[index].color}"/>`,
+        `<rect x="${x + column * 4}" y="${y + row * 4}" width="3" height="3" rx=".7" fill="${spectrum[index].color}"/>`,
     )
-    .join(''),
-);
+    .join('');
+const small = svg(16, 16, smallTiles(1, 0));
 save('brand/favicon.svg', small);
 save('favicon.svg', small);
 
@@ -109,6 +108,45 @@ const lockup = (ink: string) => {
 };
 save('brand/lockup-light.svg', lockup(INK));
 save('brand/lockup-dark.svg', lockup(PAPER));
+
+// README badges: outlined text, because GitHub shows them as images without web fonts.
+// The hairline keeps the ink body visible on dark pages.
+const badge = (width: number, height: number, radius: number, body: string) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Listed on OpenMacApps"><title>Listed on OpenMacApps</title><rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="${radius}" fill="${INK}" stroke="#44474f"/>${body}</svg>\n`;
+const listedOn = set('Listed on', 'text');
+const words = (
+  paths: string,
+  x: number,
+  y: number,
+  size: number,
+  ink: string,
+) =>
+  `<g transform="translate(${n(x)} ${n(y)}) scale(${n(size / 1000)})" fill="${ink}">${paths}</g>`;
+const wordmark = `<path d="${type.wordmark.d}"/>`;
+// 171 × 20, the size other projects already embed, in a row of other badges.
+save(
+  'badge.svg',
+  badge(
+    171,
+    20,
+    4.5,
+    smallTiles(5, 3) +
+      words(listedOn.paths, 26, 14, 11, '#b4b8c0') +
+      words(wordmark, 164 - type.wordmark.width * 0.0118, 14, 11.8, '#fff'),
+  ),
+);
+// On its own: the mark beside two lines.
+save(
+  'badge-large.svg',
+  badge(
+    192,
+    52,
+    12.5,
+    tiles(28, 13, 12) +
+      words(listedOn.paths, 54, 20.5, 11.5, '#b4b8c0') +
+      words(wordmark, 53.5, 38.5, 17, '#fff'),
+  ),
+);
 
 await Promise.all([
   png(mark, 512, 'brand/mark-512.png'),

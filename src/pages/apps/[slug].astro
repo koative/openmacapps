@@ -196,7 +196,13 @@ const checks: {
         ]
       : []),
 ];
-const badgeMarkdown = `[![Listed on ${site.name}](${absoluteUrl('badge.svg')})](${pageUrl})`;
+const badges = [
+  { file: 'badge-large.svg', width: 192, height: 52, label: 'large badge' },
+  { file: 'badge.svg', width: 171, height: 20, label: 'small badge' },
+].map((badge) => ({
+  ...badge,
+  markdown: `[![Listed on ${site.name}](${absoluteUrl(badge.file)})](${pageUrl})`,
+}));
 ---
 
 <Layout
@@ -384,16 +390,24 @@ const badgeMarkdown = `[![Listed on ${site.name}](${absoluteUrl('badge.svg')})](
       <details class="evidence">
         <summary>Is this your app?</summary>
         <p style="margin:12px 0">
-          Link to this page from your README with a badge.
+          Link to this page from your README with a badge. The small one fits in
+          a row with other badges.
         </p>
-        <img
-          src={`${base}badge.svg`}
-          alt={`Listed on ${site.name}`}
-          width="171"
-          height="20"
-          style="margin-bottom:12px"
-        />
-        <CopyCommand text={badgeMarkdown} label="Copy badge Markdown" />
+        {badges.map((badge) => (
+          <div style="margin-bottom:18px">
+            <img
+              src={`${base}${badge.file}`}
+              alt={`Listed on ${site.name}`}
+              width={badge.width}
+              height={badge.height}
+              style="margin-bottom:10px"
+            />
+            <CopyCommand
+              text={badge.markdown}
+              label={`Copy ${badge.label} Markdown`}
+            />
+          </div>
+        ))}
       </details>
       <p style="margin-top:22px">
         <a

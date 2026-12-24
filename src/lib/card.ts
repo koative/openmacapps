@@ -24,7 +24,7 @@ const alphabet = letters as unknown as Record<
 >;
 
 /** Width of a line and its drawing at 1000 units per em. Characters the font lacks are skipped. */
-function set(line: string, style: Style) {
+export function set(line: string, style: Style) {
   const { glyphs, kern } = alphabet[style];
   let x = 0;
   let previous = '';
