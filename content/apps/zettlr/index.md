@@ -15,9 +15,13 @@ homebrew: "zettlr"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-screenshots: []
 sources: ["https://github.com/Zettlr/Zettlr", "https://github.com/Zettlr/Zettlr/blob/develop/LICENSE", "https://github.com/Zettlr/Zettlr/blob/develop/README.md", "https://github.com/Zettlr/Zettlr/releases", "https://github.com/Zettlr/Zettlr/releases/tag/v4.9.0", "https://www.zettlr.com/", "https://typora.io/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/Zettlr/Zettlr/blob/develop/resources/icons/icns/icon.iconset/icon_512x512.png", "credit": "Zettlr contributors", "license": "GPL-3.0; project trademarks remain with their owners"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Zettlr editing a Markdown paper, with a folder tree on the left and a list of references on the right."
+    source: "https://github.com/Zettlr/Zettlr/blob/661e6292c85dc60fe6ad73b0b10a9d9fdf08d6aa/resources/screenshots/zettlr_view.png"
+    credit: "Zettlr contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/Zettlr/Zettlr/blob/develop/resources/icons/icns/icon.iconset/icon_512x512.png", "credit": "Zettlr contributors", "license": "GPL-3.0; project trademarks remain with their owners"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/Zettlr/Zettlr/blob/661e6292c85dc60fe6ad73b0b10a9d9fdf08d6aa/resources/screenshots/zettlr_view.png", "credit": "Zettlr contributors", "license": "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

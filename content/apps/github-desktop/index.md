@@ -16,7 +16,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/desktop/desktop", "https://github.com/desktop/desktop/blob/development/LICENSE", "https://desktop.github.com/download", "https://github.com/desktop/desktop/blob/development/README.md", "https://github.com/desktop/desktop/blob/development/docs/process/what-is-desktop.md", "https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop", "https://docs.github.com/en/desktop/overview/supported-operating-systems-for-github-desktop", "https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop", "https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/viewing-a-pull-request-in-github-desktop", "https://www.git-tower.com/", "https://fork.dev/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/desktop/desktop/blob/development/app/static/common/logo-64x64%402x.png", "credit": "GitHub Desktop contributors", "license": "MIT; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "GitHub Desktop showing three changed files, a side by side diff and the commit box in the light theme."
+    source: "https://user-images.githubusercontent.com/634063/202742985-bb3b3b94-8aca-404a-8d8a-fd6a6f030672.png"
+    credit: "GitHub Desktop contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/desktop/desktop/blob/development/app/static/common/logo-64x64%402x.png", "credit": "GitHub Desktop contributors", "license": "MIT; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://user-images.githubusercontent.com/634063/202742985-bb3b3b94-8aca-404a-8d8a-fd6a6f030672.png", "credit": "GitHub Desktop contributors", "license": "MIT (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

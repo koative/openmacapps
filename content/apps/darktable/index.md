@@ -24,7 +24,6 @@ freeDownload: true
 featured: false
 added: 2026-10-17
 verified: "2026-11-08"
-screenshots: []
 sources:
   - https://github.com/darktable-org/darktable
   - https://github.com/darktable-org/darktable/blob/master/LICENSE
@@ -33,11 +32,20 @@ sources:
   - https://raw.githubusercontent.com/darktable-org/darktable/master/README.md
   - https://raw.githubusercontent.com/darktable-org/darktable/master/src/common/darktable.c
   - https://github.com/darktable-org/darktable/releases/tag/release-5.6.2
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "darktable in lighttable view, showing a grid of photo thumbnails between collection and editing side panels."
+    source: "https://github.com/darktable-org/darktable/blob/45980b69bf45617097508ffc25bb575b0199b0e1/.github/screenshot_lighttable.jpg"
+    credit: "darktable contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/darktable-org/darktable/blob/master/data/pixmaps/dt_logo_128x128.png
     credit: darktable contributors
     license: GPL-3.0; project trademarks remain with their owners
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/darktable-org/darktable/blob/45980b69bf45617097508ffc25bb575b0199b0e1/.github/screenshot_lighttable.jpg"
+    credit: "darktable contributors"
+    license: "GPL-3.0-or-later (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

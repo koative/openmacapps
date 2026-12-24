@@ -24,17 +24,25 @@ notarized: true
 featured: false
 added: "2026-12-23"
 verified: "2026-12-23"
-screenshots: []
 sources:
   - "https://github.com/openbot-hub/openbot"
   - "https://github.com/openbot-hub/openbot/blob/main/LICENSE"
   - "https://github.com/openbot-hub/openbot/releases/tag/v0.95.0"
   - "https://openbot.run/"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "OpenBot showing a launch channel where several agents reply, with the chat list on the left."
+    source: "https://github.com/openbot-hub/openbot/blob/2e8039f57173e03bdac195cfea521c3d64b628c3/apps/auth-api/public/openbot-demo.png"
+    credit: "OpenBot contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/openbot-hub/openbot/blob/main/build/icon-production-macos-safe-area.png
     credit: OpenBot contributors
     license: PolyForm-Noncommercial-1.0.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/openbot-hub/openbot/blob/2e8039f57173e03bdac195cfea521c3d64b628c3/apps/auth-api/public/openbot-demo.png"
+    credit: "OpenBot contributors"
+    license: "PolyForm-Noncommercial-1.0.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

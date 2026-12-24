@@ -28,11 +28,20 @@ sources:
   - "https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.15.9"
   - "https://orchestrator.inc"
   - "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/docs/telemetry.md"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Agent Orchestrator showing a board of coding agent tasks in Building, Validating, In review and Ready columns."
+    source: "https://github.com/OrchestratorInc/agent-orchestrator/blob/3abbb4e92c12a6ca8dd118243c3d54057c1dbf28/docs/assets/readme/hero.png"
+    credit: "Agent Orchestrator contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/OrchestratorInc/agent-orchestrator/blob/main/frontend/assets/icon.icns
     credit: "Agent Orchestrator contributors"
     license: "Apache-2.0; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/OrchestratorInc/agent-orchestrator/blob/3abbb4e92c12a6ca8dd118243c3d54057c1dbf28/docs/assets/readme/hero.png"
+    credit: "Agent Orchestrator contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

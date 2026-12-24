@@ -32,11 +32,20 @@ sources:
   - https://github.com/rizinorg/cutter/releases/tag/v2.5.0
   - https://cutter.re/docs/user-docs/menus.html
   - https://cutter.re/docs/user-docs/menus/disassembly-context-menu.html
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Cutter analyzing a binary, with functions, disassembly, a control flow graph, decompiler and hexdump panels."
+    source: "https://github.com/rizinorg/cutter/blob/c3e3b33caec1775d949120670418b9d4d10c7064/docs/source/images/screenshot.png"
+    credit: "Cutter contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/rizinorg/cutter/blob/dev/dist/macos/cutter.icns
     credit: "Cutter contributors"
     license: "GPL-3.0; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/rizinorg/cutter/blob/c3e3b33caec1775d949120670418b9d4d10c7064/docs/source/images/screenshot.png"
+    credit: "Cutter contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Cutter opens an executable as disassembly, a control-flow graph or raw bytes, and you rename functions and add comments as you work out what the code does. It is a graphical front end to rizin, the reverse engineering framework, and its built-in rizin console takes rizin commands directly. With IDA Pro, the decompilers you get depend on the edition you buy; Cutter ships one in every release build.

@@ -27,11 +27,20 @@ sources:
   - https://github.com/browseros-ai/BrowserOS/blob/main/LICENSE
   - https://github.com/browseros-ai/BrowserOS/blob/main/README.BrowserOS.md
   - https://github.com/browseros-ai/BrowserOS/releases
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "BrowserOS showing a new tab page with a search box and an Assistant side panel for chatting with the page."
+    source: "https://github.com/browseros-ai/BrowserOS/blob/1d0b63baa427aaead56ec1e57f763b8e992e0c99/docs/images/hero-dark.png"
+    credit: "BrowserOS contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/packages/browseros/resources/browseros/icons/mac/Assets.xcassets/AppIcon.appiconset/appicon_1024.png
     credit: "Felafax, Inc."
     license: "AGPL-3.0; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/browseros-ai/BrowserOS/blob/1d0b63baa427aaead56ec1e57f763b8e992e0c99/docs/images/hero-dark.png"
+    credit: "BrowserOS contributors"
+    license: "AGPL-3.0 (repository license); upstream project screenshot, trademarks retained"
 ---
 
 BrowserOS is a Chromium fork meant as an everyday browser, with an AI assistant built into the new tab page and side panel. You can ask it to summarise or question the page you are on, click through multi-step flows, pull structured data out of pages or run tasks on a schedule, and it can be exposed as an MCP server so tools such as Claude Code can drive it.

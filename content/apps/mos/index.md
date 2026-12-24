@@ -25,8 +25,12 @@ sources: ["https://github.com/Caldis/Mos", "https://github.com/Caldis/Mos/blob/m
 sourceAvailability: source-available
 licenseNotes: CC BY-NC 4.0 allows sharing and adaptation with attribution but restricts commercial use. It is not an open-source software license.
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/Caldis/Mos/master/Mos/Assets.xcassets/AppIcon.appiconset/Base-256.png", "credit": "Mos contributors", "license": "CC-BY-NC-4.0; upstream project asset, trademarks retained"}]
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Mos preferences on the Buttons tab, mapping mouse buttons to Mission Control and moving between Spaces."
+    source: "https://github.com/Caldis/Mos/blob/35ce46ca26b937ba22c380cfb6e467deecde978e/assets/readme/en-us/buttons.png"
+    credit: "Mos contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/Caldis/Mos/master/Mos/Assets.xcassets/AppIcon.appiconset/Base-256.png", "credit": "Mos contributors", "license": "CC-BY-NC-4.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/Caldis/Mos/blob/35ce46ca26b937ba22c380cfb6e467deecde978e/assets/readme/en-us/buttons.png", "credit": "Mos contributors", "license": "CC-BY-NC-4.0 (repository license); upstream project screenshot, trademarks retained"}]
 ---
 
 Mos takes over the wheel of an ordinary mouse and turns its coarse steps into smooth, gliding movement, while the trackpad keeps its own behaviour. You set the step size, gain and duration in its settings, or switch on a mode that imitates trackpad scrolling.

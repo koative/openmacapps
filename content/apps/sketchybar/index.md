@@ -14,7 +14,16 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/FelixKratz/SketchyBar", "https://github.com/FelixKratz/SketchyBar/blob/master/LICENSE.md", "https://felixkratz.github.io/SketchyBar/setup", "https://raw.githubusercontent.com/FelixKratz/SketchyBar/master/README.md", "https://felixkratz.github.io/SketchyBar/config/events", "https://felixkratz.github.io/SketchyBar/config/components", "https://github.com/FelixKratz/SketchyBar/releases"]
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "SketchyBar as a custom macOS menu bar with numbered spaces, app icons, system stats and an open Apple menu."
+    source: "https://github.com/FelixKratz/SketchyBar/blob/6b11356e646cdf719acd7391cf50956b059f7f89/images/example.png"
+    credit: "SketchyBar contributors"
+assets:
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/FelixKratz/SketchyBar/blob/6b11356e646cdf719acd7391cf50956b059f7f89/images/example.png"
+    credit: "SketchyBar contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 SketchyBar draws its own status bar, at the top of the screen by default or at the bottom, and builds it from `sketchybar` commands and shell scripts. You run `sketchybar --add` and `--set` to place icons, labels and scripts, and any item can be added, changed or removed while the bar is running. To use it in place of the macOS menu bar, you set the system bar to hide automatically.

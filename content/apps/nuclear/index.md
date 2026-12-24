@@ -16,9 +16,13 @@ freeDownload: true
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-screenshots: []
 sources: ["https://github.com/nukeop/nuclear", "https://github.com/nukeop/nuclear/blob/master/LICENSE", "https://github.com/nukeop/nuclear/blob/master/README.md", "https://github.com/nukeop/nuclear/releases", "https://nuclearplayer.com/", "https://github.com/nukeop/nuclear/releases/tag/player%401.54.2"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/nukeop/nuclear/blob/master/packages/player/src-tauri/icons/icon.png", "credit": "Nuclear contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Nuclear showing the Circuit Breaker album with its track list, the play queue and playback controls."
+    source: "https://github.com/nukeop/nuclear/blob/bbb8e529b18fe00d5a426da0a5bbaba814bcfa4d/packages/docs/.gitbook/assets/album.png"
+    credit: "Nuclear contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/nukeop/nuclear/blob/master/packages/player/src-tauri/icons/icon.png", "credit": "Nuclear contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/nukeop/nuclear/blob/bbb8e529b18fe00d5a426da0a5bbaba814bcfa4d/packages/docs/.gitbook/assets/album.png", "credit": "Nuclear contributors", "license": "AGPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

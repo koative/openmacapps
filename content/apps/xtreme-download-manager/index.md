@@ -19,12 +19,15 @@ arch: both
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/subhra74/xdm"
   - "https://github.com/subhra74/xdm/blob/master/LICENSE"
   - "https://github.com/subhra74/xdm/releases"
   - "https://xtremedownloadmanager.com/"
+  - "https://github.com/subhra74/xdm/blob/master/PRIVACY.md"
+  - "https://github.com/subhra74/xdm/blob/master/README.md"
+  - "https://www.internetdownloadmanager.com/"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/subhra74/xdm/releases/download/v9.0.9/xdm-app-9.0.9-arm64.dmg
@@ -33,6 +36,16 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Xtreme Download Manager (XDM) splits each download across several connections and resumes broken ones. A browser extension hands downloads and detected videos to the app, and it can save HLS and DASH streams, merging audio and video into an MP4 without ffmpeg. It also has a command-line mode for downloading from a terminal. It suits people who regularly fetch large files or stream videos, on Windows, macOS or Linux.
+Xtreme Download Manager (XDM) takes a download from your browser, fetches it over several connections and picks it up again if the connection drops. Its extension for Chrome, Firefox and related browsers passes links and detected videos to the app.
 
-XDM 9 is a rewrite that the README describes as in active development, so expect changes between releases. The Mac builds are for Apple silicon and Intel. The README says the project does not support YouTube or DRM-protected content. The README does not state a minimum macOS version.
+- HLS and DASH streams are saved with your choice of quality and audio track, merged into MP4 without ffmpeg.
+- Torrent files and magnet links are supported, with file selection and seeding limits.
+- Queues and a scheduler start and stop transfers, and can shut the machine down afterwards.
+- You can grab every file of one type from a page, or verify a finished file's checksum.
+- A headless mode downloads from Terminal.
+
+XDM does not download DRM-protected content. Version 9 is a rewrite that the project calls active development, so behavior may change between releases.
+
+Where Internet Download Manager is made for Windows, XDM runs on macOS and Linux as well. The Mac downloads are separate builds for Apple silicon and Intel. Finished files are quarantined like browser downloads, so Gatekeeper still checks them.
+
+The privacy policy lists no accounts, analytics or crash reporting. Apart from your downloads, the app asks GitHub for the latest version number at startup. The extension talks to the app only on your own computer. Headers and cookies needed to resume a file are stored in the app's data folder.

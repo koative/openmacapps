@@ -26,11 +26,20 @@ sources:
   - https://github.com/openchamber/openchamber/blob/main/LICENSE
   - https://github.com/openchamber/openchamber/releases/latest
   - https://github.com/openchamber/openchamber/blob/main/packages/electron/package.json
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "OpenChamber showing a coding session, with a list of sessions, the agent's reply and a session side panel."
+    source: "https://github.com/openchamber/openchamber/blob/27fc74839d86cd03dd3c4def9f48c38c2647a272/docs/references/desktop_dark.png"
+    credit: "OpenChamber contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/openchamber/openchamber/blob/main/packages/electron/resources/icons/icon.icns
     credit: "OpenChamber contributors"
     license: "MIT; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/openchamber/openchamber/blob/27fc74839d86cd03dd3c4def9f48c38c2647a272/docs/references/desktop_dark.png"
+    credit: "OpenChamber contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 OpenChamber is a graphical front end for the OpenCode coding agent. It organises agent sessions by project, shows the diffs each run produces, and helps take a change through review to a GitHub pull request. You can send one task to several models at once and compare what each built, set a goal that the agent keeps working toward, preview a running web app beside the chat, and schedule recurring prompts.

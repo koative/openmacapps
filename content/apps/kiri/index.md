@@ -29,11 +29,20 @@ sources:
   - "https://github.com/libracoder/kiri/releases/tag/v0.3.0"
   - "https://github.com/libracoder/kiri/blob/main/docs/features.md"
   - "https://github.com/libracoder/homebrew-kiri/blob/main/Casks/kiri.rb"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Kiri listing Docker containers and Compose groups with their ports, sizes and action buttons."
+    source: "https://github.com/libracoder/kiri/blob/140d5bc103575a338fefd47460fa82fea7608b07/docs/images/kiri-window.png"
+    credit: "Kiri contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/libracoder/kiri/blob/main/brand/icon/png/kiri-app-icon-1024.png
     credit: Kiri contributors
     license: Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/libracoder/kiri/blob/140d5bc103575a338fefd47460fa82fea7608b07/docs/images/kiri-window.png"
+    credit: "Kiri contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

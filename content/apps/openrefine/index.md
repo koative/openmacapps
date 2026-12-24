@@ -16,7 +16,7 @@ homebrew: "openrefine"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/OpenRefine/OpenRefine
@@ -24,6 +24,8 @@ sources:
   - https://openrefine.org/download
   - https://openrefine.org/docs/manual/installing
   - https://github.com/OpenRefine/OpenRefine/releases/tag/3.10.1
+  - https://openrefine.org/privacy
+  - https://openrefine.org/docs/manual/starting
 assets:
   - path: ./assets/icon.png
     source: https://github.com/OpenRefine/OpenRefine/blob/master/graphics/icon/openrefine.icns
@@ -31,8 +33,12 @@ assets:
     license: "BSD-3-Clause; upstream project asset, trademarks retained"
 ---
 
-OpenRefine is for cleaning up tabular data such as CSV, TSV, Excel, JSON or XML files. Facets and filters show the spread of values in a column so you can find typos, duplicates and inconsistent spellings, clustering groups near-identical values for merging in one step, and transformations split, join or rewrite columns with expressions. Every change is recorded in an undoable history that can be reapplied to other datasets.
+Load a messy CSV, TSV, Excel, ODS, JSON or XML file into OpenRefine and it helps you find what is wrong and fix it in bulk. Facets and filters show which values a column holds, so misspellings and stray variants stand out. Clustering then groups near-identical entries for you to merge.
 
-It can also reconcile names against external databases such as Wikidata, fetch extra data from web APIs, and export the result to common formats. The project began at Google as Google Refine.
+You can split, join and rewrite columns with expressions, or match names against services such as Wikidata through reconciliation. Every edit is kept in the project history, and your original file is never changed.
 
-On a Mac it runs as an app that starts a local server and opens its interface in your web browser; your data stays on your computer. The macOS download is a DMG that includes the Java runtime it needs, and the 3.10.1 build is notarized.
+It runs as a small web server on your Mac, with the interface in your browser. Safari, Chrome and other WebKit-based browsers work best. Projects and history are stored locally, and basic use needs no internet connection.
+
+Some operations do send data out: fetching URLs into a column, reconciliation, and import from or export to Google Drive, Google Sheets or a database. Check which service you are calling before using them on private records.
+
+The Mac download includes Java, and the 3.10.1 build is notarized. Back up your workspace folder before upgrading, since installed extensions may not carry over to a newer version.

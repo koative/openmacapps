@@ -29,11 +29,20 @@ sources:
   - "https://github.com/storytold/wordcraft/blob/main/ROADMAP.md"
   - "https://github.com/storytold/wordcraft/releases/tag/v0.20.0"
   - "https://getartcraft.com/apps/wordcraft"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "WordCraft editing a studio handbook, with the ribbon toolbar and a heading navigation pane."
+    source: "https://github.com/storytold/wordcraft/blob/e737c4cdd0c628e72edffba04243a0e3121b040a/docs/images/hero.png"
+    credit: "WordCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/wordcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.wordcraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/wordcraft/blob/e737c4cdd0c628e72edffba04243a0e3121b040a/docs/images/hero.png"
+    credit: "WordCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

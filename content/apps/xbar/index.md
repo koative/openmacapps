@@ -21,12 +21,20 @@ featured: false
 added: 2026-10-17
 verified: "2026-11-08"
 sources: ["https://github.com/matryer/xbar", "https://github.com/matryer/xbar/blob/main/LICENSE.txt", "https://github.com/matryer/xbar/blob/main/README.md", "https://github.com/matryer/xbar/releases", "https://raw.githubusercontent.com/matryer/xbar/main/README.md", "https://xbarapp.com", "https://raw.githubusercontent.com/matryer/xbar-plugins/main/CONTRIBUTING.md", "https://github.com/matryer/xbar/releases/tag/v2.1.7-beta"]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "xbar plugin browser showing an earthquake plugin with its install button and source code."
+    source: "https://github.com/matryer/xbar/blob/d624239058997c80118eaebe2e7f8331b3c765e0/xbarapp.com/public/img/xbar-app-preview.png"
+    credit: "xbar contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/matryer/xbar/blob/d624239058997c80118eaebe2e7f8331b3c765e0/app/build/appicon.png
     credit: xbar contributors
     license: MIT; upstream app artwork, trademark rights retained.
-screenshots: []
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/matryer/xbar/blob/d624239058997c80118eaebe2e7f8331b3c765e0/xbarapp.com/public/img/xbar-app-preview.png"
+    credit: "xbar contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

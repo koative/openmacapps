@@ -30,12 +30,20 @@ sources:
   - https://www.getthaw.app/faq
   - https://www.macbartender.com/
 icon: ./assets/icon.png
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Thaw showing its Layout settings, with menu bar icons sorted into Visible, Hidden and Always-Hidden rows."
+    source: "https://github.com/thaw-app/Thaw/blob/b4613f864e6232e746aca4718a8ff40536dcf3d4/docs/images/readme-hero-light.jpeg"
+    credit: "Thaw contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/thaw-app/brand-assets/main/icons/app-new.png
     credit: Thaw project
     license: "Proprietary brand asset of the Thaw project (brand-assets README: do not reuse or redistribute without permission); not covered by the GPL-3.0 code license; used unmodified (resized only) only to identify the app in a non-commercial directory"
-screenshots: []
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/thaw-app/Thaw/blob/b4613f864e6232e746aca4718a8ff40536dcf3d4/docs/images/readme-hero-light.jpeg"
+    credit: "Thaw contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Thaw splits your menu bar into a visible section and a hidden one. You keep the items you check often in view, and the rest wait until you click an empty part of the bar, hover, scroll or press a shortcut. A keyboard search finds any item, hidden ones included, and opens it.

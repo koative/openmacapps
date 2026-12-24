@@ -20,7 +20,7 @@ homebrew: "robbietilton-compositor"
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/robbietilton/Compositor"
@@ -34,6 +34,15 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Compositor is an image editor for compositing and post-processing. It works with layers and folders that have blend modes, layer and clipping masks, adjustment and filter layers, selections, painting tools, a Camera Raw filter and text. It imports JPEG, PNG, RAW, SVG, PDF, and Photoshop PSD and PSB files (8-bit RGB), and exports PNG, JPEG, PDF and animated GIF. The author built it for people who used Photoshop for compositing and want a free editor whose source they can change.
+Open a photo or a Photoshop file in Compositor and build up a composite in layers, then export the result. It is made for compositing and retouching, with shortcuts that follow Photoshop and can be remapped.
 
-Requires macOS 26 or later on a Mac with Apple silicon. The interface is English only. The README says releases are signed and notarized. The project is maintained by one person, who is not accepting translation pull requests.
+- Layer and clipping masks, folders, blend modes, adjustment layers and layer effects
+- Marquee, lasso and magic selections, Select Subject and Content-Aware Fill
+- Brushes with pen pressure, spot healing, clone stamp, warp and gradient tools
+- A Camera Raw filter, blurs, lens effects and background removal
+
+It imports RAW, HEIC, SVG, PDF and 8-bit RGB PSD or PSB files, but not CMYK. A conversion report lists changes before anything is applied. Exports include PNG, JPEG, WebP, PDF, animated GIF and, for documents with movie layers, MOV.
+
+Unlike Photoshop, it is free and MIT licensed, so you can change its code in Xcode. AI apps that speak MCP can edit projects once you allow it in Settings. The Volumetric Light filter downloads a depth model the first time you open it.
+
+Compositor requires macOS 26 or later on Apple silicon. The interface is English only, and one person maintains it. Releases are signed, notarized and update themselves.

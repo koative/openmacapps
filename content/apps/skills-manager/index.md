@@ -18,12 +18,14 @@ homebrew: "skills-manager"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/xingkongliang/skills-manager
   - https://github.com/xingkongliang/skills-manager/blob/main/LICENSE
   - https://github.com/xingkongliang/skills-manager/releases
+  - https://skillsmanager.dev
+  - https://github.com/xingkongliang/skills-manager/blob/main/README.md
 assets:
   - path: ./assets/icon.png
     source: https://github.com/xingkongliang/skills-manager/blob/main/src-tauri/icons/icon.png
@@ -31,8 +33,15 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Skills Manager collects the skill folders used by AI coding agents into one central library and copies or links them into each tool's skills directory. Skills can come from Git repositories, local folders, archives or the skills.sh marketplace, and presets switch a group of skills on or off for one agent at a time, globally or per project.
+Skills Manager keeps the skills for your AI coding agents in one library and puts each one into the agents you choose, by symlink or copy. Add skills from a Git repository, a local folder, a zip archive or the skills.sh marketplace.
 
-It shows what each agent actually has installed, including skills added outside the app, can check Git-based skills for upstream updates, and offers a command-line helper that agents can call to install or move skills themselves. An optional backup feature signs in to GitHub and keeps the library in a private repository, which also syncs it between Macs.
+- Presets add a named group of skills to an agent in one click.
+- Each agent has a page listing everything in its folder, including skills installed by other means.
+- Project workspaces compare a repository's local skills with your library and sync either way.
+- Git-based skills can be checked for upstream updates, and you are asked before your own edits are overwritten.
 
-Builds are provided for Apple silicon and Intel Macs. Releases from 1.29.0 onward are signed and notarized, and the app only installs updates when you confirm them.
+It knows dozens of agents out of the box, among them Claude Code, Codex and GitHub Copilot, and you can add others by pointing it at their folders. Agents can also drive the app themselves through a bundled command-line tool, after a one-time setup from the library page.
+
+Backup is optional. Sign in with GitHub and the app creates a private repository, pushes changes in the background and keeps several computers in step. API keys and tokens are not included, and skills over 100 MB stay local. Any other Git remote works too.
+
+Downloads cover Apple silicon and Intel Macs, and releases since 1.29.0 are signed and notarized. Update checks only notify you. Installing and restarting each need a click. The project does not manage MCP servers or skills on remote machines.

@@ -1,6 +1,6 @@
 ---
 name: "magpie"
-summary: "A menu bar app and local gateway that points each coding agent at any model, API key or subscription, with failover."
+summary: "Points each coding agent at any model, API key or subscription from the menu bar, with failover."
 category: "AI"
 tags:
   - coding-agents
@@ -18,13 +18,14 @@ homebrew: "magpie"
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: '2026-12-24'
 icon: ./assets/icon.png
 sources:
   - https://github.com/yetone/magpie
   - https://github.com/yetone/magpie/blob/main/LICENSE
   - https://github.com/yetone/magpie/releases
   - https://usemagpie.ai
+  - https://usemagpie.ai/docs/privacy
 screenshots:
   - src: ./assets/screenshot.webp
     alt: "magpie listing coding agents such as Claude Code and Codex, each with a model picker and an on switch."
@@ -41,6 +42,15 @@ assets:
     license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
-magpie lets you choose which model each coding agent uses, such as Claude Code, Codex, Gemini CLI or OpenCode, from one list in the menu bar. It edits the relevant setting in each agent's own config and runs a local gateway that translates between the OpenAI, Anthropic and Gemini APIs, so an agent can run on another vendor's model, a local model or a subscription you are signed in to elsewhere.
+Click an agent's model in the magpie menu and pick another from one list. Claude Code can then run on a ChatGPT plan, or Codex on a GLM coding plan. The app changes that setting in the agent's own config file and sends requests through a gateway on your Mac, which translates between the OpenAI, Anthropic and Gemini APIs.
 
-Routing groups and multiple accounts per provider let requests move on when a quota runs out, and optional masking replaces keys and personal data in prompts before they leave the computer. You still need your own API keys or subscriptions. It is written in Go and also offers a window, terminal UI, web UI and CLI on macOS, Windows and Linux; the website lists macOS 12 or later, and the Mac builds are signed and notarized.
+- Sources include subscriptions you are signed in to, API keys and local models.
+- With several accounts, the next one takes over when a quota runs out.
+- A routing group treats several models as one choice.
+- Profiles switch every agent's setup at once.
+
+It supplies no model access of its own. To find existing subscriptions it reads other agents' sign-ins, including items in the Keychain, and you can turn that off.
+
+Prompts go to the providers you select. Masking can replace API keys, passwords and email addresses with placeholders before a request leaves, but it is off until you enable it. Released builds also report usage once a day, such as a random ID, version and the agents and models used. Settings or the DO_NOT_TRACK=1 variable turn that off.
+
+The app needs macOS 12 or later, and Mac builds are signed and notarized. A window, terminal interface, web interface and command line are included alongside the menu bar.

@@ -11,13 +11,13 @@ website: https://clashmi.app
 license: "GPL-3.0"
 licenseUrl: https://github.com/KaringX/clashmi/blob/main/LICENSE
 download: https://clashmi.app/download
-macos: "12"
+macos: "13"
 arch: both
 homebrew: "clash-mi"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/KaringX/clashmi
@@ -25,6 +25,10 @@ sources:
   - https://clashmi.app/guide/macos
   - https://github.com/KaringX/clashmi/releases
   - https://clashmi.app/download
+  - https://github.com/KaringX/clashmi/releases/tag/v1.0.35.3002
+  - https://github.com/KaringX/clashmi/blob/main/README.en.md
+  - https://clashmi.app
+  - https://formulae.brew.sh/cask/clash-mi
 assets:
   - path: ./assets/icon.png
     source: https://github.com/KaringX/clashmi/blob/main/assets/images/app_icon_256.png
@@ -32,8 +36,12 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-Clash Mi is a graphical client for the mihomo proxy core, the maintained fork of Clash also known as Clash.Meta. It runs configurations in mihomo's YAML format and can import subscription links from a proxy provider, then routes traffic according to the rules in that configuration. The zashboard web panel is bundled for people who prefer a browser dashboard.
+Import a subscription link or a YAML configuration into Clash Mi, connect, and your traffic is routed by the rules that file defines. The work is done by the mihomo core, also known as Clash.Meta, which ships inside the app.
 
-The app does not provide proxy servers; you need your own configuration or a subscription from a provider. The same Flutter app is published for iOS, Android, Windows and Linux.
+The zashboard web panel is bundled too, for those who would rather watch and control the core from a browser-style dashboard. The project's site offers a user manual covering configuration terms, inbound and outbound settings, routing rules and DNS. Most of that material is written in Chinese.
 
-On the Mac it needs macOS 12 or later and ships as a universal disk image. The project's guide says the first launch has to be allowed in the Security & Privacy settings. Most GitHub releases are tagged as pre-releases, and the website links to separate stable and beta builds.
+No proxy servers come with the app. You bring your own configuration or a subscription from a provider, and any charge for that service is set by the provider. The README carries paid promotions for several providers, which you can ignore.
+
+The same Flutter app is published for iOS, Android, Windows and Linux. Two download tracks exist, stable and beta, and on GitHub the beta builds are marked as pre-releases.
+
+On the Mac, version 1.0.35.3002 raised the minimum to macOS 13. The project's download page and macOS guide still say 12, so check this if you run Monterey. The disk image is universal, covering Apple silicon and Intel. According to the guide, you have to allow the app under Security & Privacy the first time you open it.

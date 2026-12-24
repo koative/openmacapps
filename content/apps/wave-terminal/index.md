@@ -31,11 +31,20 @@ sources:
   - https://raw.githubusercontent.com/wavetermdev/waveterm/main/README.md
   - https://github.com/wavetermdev/waveterm/releases/tag/v0.14.5
   - https://www.chiark.greenend.org.uk/~sgtatham/putty/
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Wave Terminal with tiled blocks showing a shell, a CPU graph, a web page, a file list and an AI chat."
+    source: "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/assets/wave-screenshot.webp"
+    credit: "Wave Terminal contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/wavetermdev/waveterm/main/build/icons/512x512.png
     credit: "Command Line Inc. and Wave Terminal contributors"
     license: "Apache-2.0; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/assets/wave-screenshot.webp"
+    credit: "Wave Terminal contributors"
+    license: "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Wave Terminal lays out shells, editors, file previews, web pages and an AI chat as blocks in one window. You drag blocks to arrange them and expand any one to full screen, then drop back to the tiled view.

@@ -30,11 +30,20 @@ sources:
   - "https://github.com/Foundry376/Mailspring-Sync"
   - https://raw.githubusercontent.com/Foundry376/Mailspring/master/README.md
   - https://support.microsoft.com/en-US/Outlook/get-help-with-outlook-for-mac
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Mailspring calendar in week view, with an event being placed and its details in the side panel."
+    source: "https://github.com/Foundry376/Mailspring/blob/c1b76cb4f8e04be963a77c6249ce17207964c2d7/screenshots/calendar.webp"
+    credit: "Mailspring contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/Foundry376/Mailspring/master/app/build/resources/mac/mailspring.icns"
     credit: "Foundry 376, LLC"
     license: "Mailspring app icon; trademarks retained, distributed in the GPL-3.0 repository"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/Foundry376/Mailspring/blob/c1b76cb4f8e04be963a77c6249ce17207964c2d7/screenshots/calendar.webp"
+    credit: "Mailspring contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Add IMAP or Office 365 accounts to Mailspring, including Gmail, iCloud, FastMail, Outlook.com and Yahoo, and read them together in one unified inbox. It indexes your mail so you can run Gmail-style search queries across every connected account.
