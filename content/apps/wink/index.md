@@ -1,6 +1,6 @@
 ---
 name: "Wink"
-summary: "Menu bar app that binds global shortcuts to apps, so one press launches, focuses or hides them, with window cycling."
+summary: "Binds global keyboard shortcuts to launch, focus, hide, or cycle windows of individual apps."
 category: "Utilities"
 tags:
   - keyboard-shortcuts
@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-07"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/hey-yvan/Wink"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Wink binds keyboard shortcuts to individual apps. A shortcut launches the app if it is not running, brings it forward if it is, or hides it when it is already frontmost. It can also cycle through an app's windows, open a window picker, show a search palette and use Caps Lock as a Hyper key. It suits people who switch between a fixed set of apps all day and do not want a launcher.
+Assign a global shortcut to an app so Wink launches it, focuses it, or hides it when it is already in front. Bind letters, function keys, arrows, or Space with normal modifiers or a Caps Lock Hyper key, and hold Hyper to view your cheat sheet.
 
-It requires macOS 15 or later, and the release binary is built for Apple silicon. The DMG is not notarized by Apple, so the first launch needs Open Anyway in Privacy & Security. Wink needs Accessibility permission to route shortcuts, and Input Monitoring for Hyper and function-row shortcuts. The README notes that reliable activation relies on a private macOS API.
+Repeat presses cycle through a target app's windows, including minimized ones, with a HUD, while holding opens a window picker. A separate shortcut opens a search palette for installed apps.
+
+- Exception rules pause capture in virtual machines or remote desktops, and Secure Input degradation shows in the menu bar.
+- Focus Filters switch profiles or pause bindings during a macOS Focus mode, then restore your previous profile.
+- Shortcuts actions and a restricted `wink://` URL scheme let scripts drive Wink, validating installed bundle IDs.
+- You can import and export `.winkrecipe` shortcut sets, launch at login, and update in-app via Sparkle.
+
+Wink requires macOS 15 or later, Accessibility permission, and Input Monitoring for Hyper or Fn+F-row bindings. The release DMG is ad-hoc signed and not notarized, so first launch needs Open Anyway in Privacy & Security. Activation relies on SkyLight, a private macOS API, and building from source needs Swift 6. Usage data in the Insights tab stays on your Mac.

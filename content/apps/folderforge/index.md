@@ -1,6 +1,6 @@
 ---
 name: "FolderForge"
-summary: "Design custom Finder folder icons with colours, symbols, emoji or images, and apply them across folder trees by rule."
+summary: "Designs custom Finder folder icons with colors, symbols, emoji, or images and applies them by rule."
 category: "Utilities"
 tags:
   - finder
@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: '2026-10-29'
-verified: '2026-10-29'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/KeplSiv/FolderForge
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-FolderForge replaces Finder folder icons with your own designs: colours and gradients on each layer of the folder shape, image fills, SF Symbols, emoji, text or another app's icon as an overlay, or a full ICNS file. Designs can be saved as styles and applied from a Finder Services menu, and the original icon is kept so it can be restored.
+Replace plain Finder folder icons with layered color fills, gradients, images, SF Symbols, emoji, text, or other app icons. You can also import full ICNS files, save custom designs under My Styles, and undo the last batch if you change your mind.
 
-Smart Style rules match folders by name, path, marker files or file types and preview every change before styling a whole workspace, and a command-line mode in the app binary does the same from scripts. It is a SwiftUI app for macOS 14 or later, offered as a notarized download on GitHub and free on the Mac App Store.
+After you turn on the Finder Services actions in System Settings, right-click any folder to pick a style visually or restore its original icon. The editor warns you when an overlay may be hard to read at small Finder sizes, and a Refresh Finder option clears stale icon caches.
+
+- Smart Style rules match folders by name, path, marker files, or file types and preview every change before applying it.
+- Workspace themes let you pick built-in Coolors palettes, paste a Coolors URL, or save current folder looks for quick switching.
+- Export Complete Setup saves your styles, themes, saved looks, rules, workspace assignments, and original icon backups to a local JSON file; import previews matching folders for reapplying them.
+- The app binary doubles as a CLI supporting `--apply`, `--recursive`, `--exclude`, `--dry-run`, and `--reset`.
+
+FolderForge requires macOS 14 or later and ships on the Mac App Store and as a notarized DMG. Smart Style scans default to one level deep and stop at 2,000 folders; theme scans skip symlinked folders. It runs locally with no accounts, analytics, telemetry, or network features, and only requests Finder Automation when importing your current Finder selection.

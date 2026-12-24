@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 sources:
   - "https://github.com/gitlares/fs-pdf-compressor"
   - "https://github.com/gitlares/fs-pdf-compressor/blob/main/LICENSE"
@@ -32,6 +32,13 @@ assets:
 icon: ./assets/icon.png
 ---
 
-FS PDF Compressor makes PDFs smaller by dropping files onto its window, onto an optional always-on-desktop Drop Zone, or through a Finder Quick Action. Compression uses Ghostscript bundled inside the app, so no website upload and no separate install are needed. It replaces the original only when the result is smaller, and an optional Keep original mode writes a compressed copy beside it. It suits people who regularly shrink scanned or exported PDFs before mailing or uploading them.
+Drop PDFs or a folder onto the window, drop PDFs onto the optional Drop Zone, or use the Finder Quick Action on selected PDFs. The app bundles Ghostscript internally, so you do not need Homebrew or a separate install. By default it replaces the original only when the output is smaller, or you can toggle Keep original to save a separate copy.
 
-The Mac build needs macOS 14 or later on Apple silicon. The README says it is Developer ID signed and notarized by Apple, so it opens normally with Gatekeeper enabled. The project also ships Linux and Windows builds, which this entry does not cover. The README describes the app as free, with no accounts, analytics or telemetry, and an optional donation link.
+- Uses Balanced compression by default, alongside Preserve, Maximum, and an optional Smart scans profile for high-resolution black-and-white documents.
+- Converts high-confidence, page-sized monochrome scans to 1-bit encoding while keeping native text, vectors, and color marks untouched.
+- Keeps the Drop Zone accessible across every virtual desktop without polling the filesystem, and supports optional launch at login.
+- Remembers your Keep original choice and Drop Zone position between launches.
+
+The Mac build needs macOS 14 or later on Apple silicon and runs under the AGPL-3.0 license. It is Developer ID signed and notarized by Apple, so Gatekeeper opens it normally. The latest release tag on GitHub carries only Linux files, while the macOS DMG remains on the previous release. Building from source requires Homebrew and Python 3.12.
+
+PDFs never leave your computer, and there are no accounts, analytics, or telemetry. Network access is limited to documented update checks and links you open.

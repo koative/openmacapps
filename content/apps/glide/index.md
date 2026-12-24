@@ -17,7 +17,7 @@ homebrew: "glide"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/tmandry/glide
@@ -32,6 +32,13 @@ assets:
     license: "Apache-2.0 OR MIT; upstream project asset, trademarks retained"
 ---
 
-Glide arranges windows into tiled layouts in the style of i3, Sway and Hyprland. You turn tiling on per Space with a shortcut, then move, resize and group windows into rows, columns, tabs or stacks from the keyboard. Optional focus-follows-mouse and mouse-follows-focus speed up trackpad use, and layouts are saved so they can come back after a restart of the app in the same login session.
+Press Option+Z in any Space to tile its open windows, then press it again to stop. Glide works alongside Mission Control, so you can adopt tiling one Space at a time.
 
-Key bindings and settings live in a TOML file, and a bundled command-line tool reloads the configuration and can install Glide as a login service. It needs Accessibility permission and expects the macOS "Displays have separate Spaces" setting to stay on. Releases include Apple silicon and Intel builds; the project is still at 0.x versions.
+Edit settings and key bindings in `~/.config/glide/glide.toml` or `~/.glide.toml`, then run `glide config update` (or add `--watch`) to reload. The CLI also installs Glide as a login service; Option+Shift+E exits the app.
+
+- Bind hotkeys to left or right modifiers only (like `AltLeft + H`), leaving the opposite key free for accented letters.
+- Enable focus-follows-mouse and mouse-follows-focus to pair keyboard control with trackpad navigation and interactive resizing.
+- Check the menu bar badge when macOS Secure Input pauses shortcuts; an alert names the likely culprit.
+- Try experimental group bars with titles, icons, clickable tabs, drag reordering, and Liquid Glass (or translucent blur before macOS 26).
+
+Glide needs Accessibility permission and requires "Displays have separate Spaces" to stay on for multi-monitor setups; changing it requires logging out and back in. Saved layouts restore only within the same login session and clear on logout or restart. Both Apple silicon and Intel builds ship on GitHub, and building from source needs Rust and Xcode command line tools.

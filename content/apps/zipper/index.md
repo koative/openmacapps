@@ -21,7 +21,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/kshah00/zipper"
@@ -34,6 +34,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Zipper is a SwiftUI archive tool. It creates zip and 7z archives, can leave out selected files and folders, can encrypt the result, and since version 1.0.1 can skip the files listed in a .gitignore when it makes a zip. It extracts zip, rar and 7z files, but it cannot create RAR archives. It suits people who want to package folders or open archives without the command line, and unlike The Unarchiver it also creates archives.
+Select files and folders to package into an encrypted zip or 7z archive, leaving out specific items or anything listed in a `.gitignore` file. Zipper extracts zip, rar, and 7z archives as well, giving you one SwiftUI app for both packing and unpacking. Unlike The Unarchiver, it also creates archives.
 
-Zipper's Info.plist sets macOS 13 or later as the minimum version, although the README does not state one. The 1.0.1 DMG is a universal build signed with a Developer ID and notarized by Apple. The README also lists a Mac App Store version and a Homebrew cask from a third-party tap.
+The main limit is format direction: Zipper extracts rar files, but it only exports zip and 7z archives, not rar. The `.gitignore` exclusion feature also applies only when creating a zip.
+
+Zipper requires macOS 13 or later and runs on both Intel and Apple silicon Macs. Alongside the GitHub release disk image, you can install it from the Mac App Store or with Homebrew using the third-party tap command `brew install --cask kshah00/tap/zipper`. Its latest release fixes window management when extracting files and is licensed under the MIT License.

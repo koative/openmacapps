@@ -1,6 +1,6 @@
 ---
 name: "wechsel"
-summary: "Switch Bluetooth audio devices from a keyboard-driven, Spotlight-style window instead of the menu bar."
+summary: "Switches Bluetooth audio devices from a keyboard-driven, Spotlight-style window instead of the menu bar."
 category: "Utilities"
 tags:
   - bluetooth
@@ -17,7 +17,7 @@ maintenance: "unmaintained"
 maintenanceNote: "No release since May 2022; the repository is archived."
 featured: false
 added: '2026-10-17'
-verified: '2026-11-07'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/friedrichweise/wechsel
@@ -30,6 +30,8 @@ assets:
     license: "GPL-3.0 repository asset; name and logo retained by the project"
 ---
 
-wechsel opens a small search window on a global hotkey and lists your paired Bluetooth devices, so you can connect or disconnect headphones and speakers without reaching for the Bluetooth menu. It is a lightweight, open alternative to paid utilities that do the same job.
+Press a global hotkey to open a Spotlight-style search window and switch Bluetooth audio devices with your keyboard instead of the built-in menu bar. Its implementation follows blueutil and relies on Apple's IOBluetooth framework.
 
-It is built on the system IOBluetooth framework and the approach used by blueutil. The most recent release, 1.0.2, dates from May 2022; builds are unsigned, so macOS may need the quarantine flag cleared before first launch, as the README explains. Downloads are on the GitHub releases page, and the author also maintains a Homebrew tap.
+The repository is archived and received its last push in May 2022. The latest release, v1.0.2, replaced `recentDevices()` with `IOBluetoothDevice.pairedDevices` to fix an empty device list on macOS 12.4.
+
+macOS may report the downloaded app as damaged and refuse to open it. The README instructs you to clear that warning by running `xattr -cr /Applications/wechsel.app` before launching. You can also install from the developer's Homebrew tap (`friedrichweise/wechsel/wechsel`), though the README still lists the older `brew cask install` command. To build from source, run `carthage update --platform macos` to fetch MASShortcut, LaunchAtLogin, and swift-timeago, then open `wechsel.xcodeproj` in Xcode.

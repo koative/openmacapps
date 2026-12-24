@@ -1,6 +1,6 @@
 ---
 name: "Gemini Collector"
-summary: "Back up Google Gemini conversations, attachments and generated media locally, then browse and export them."
+summary: "Backs up Google Gemini chats, attachments, and generated media locally for offline browsing and export."
 category: "AI"
 tags:
   - backup
@@ -16,7 +16,7 @@ arch: apple-silicon
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - "https://github.com/FirenzeLor/gemini-collector"
@@ -30,6 +30,10 @@ assets:
     license: "AGPL-3.0-only repository asset; app name and icon retained by FirenzeLor"
 ---
 
-Gemini Collector downloads your Google Gemini chat history into a local archive: conversation text, uploaded attachments and generated images, audio, video, Deep Research reports and canvas files. On macOS it picks up the Gemini accounts already signed in to Chrome, syncs incrementally, and supports several accounts side by side.
+Pull your Google Gemini history into an offline local archive instead of relying on Google Takeout. It saves conversation text, uploaded attachments, Deep Research reports, Canvas files, and generated images, music, and video.
 
-The archive can be read in the app with Markdown, code and LaTeX rendering, and exported to Markdown or JSON. On macOS it authorises through Chrome's local Gemini sign-in, so Chrome must be installed and signed in. The source is AGPL-3.0-only, with a separate commercial licence offered by the author; Apple silicon disk images are published on GitHub releases and the README lists macOS 12 or later.
+Gemini Collector supports multiple accounts with incremental updates, resumable transfers, and a timeline for navigating long histories. Inside the app, it renders Markdown, syntax-highlighted code, and LaTeX math with automatic light or dark theme switching, and right-clicking deletes individual conversations. You can filter exports by time range (all, last 3 days, 7 days, or 1 month) and preview file count and size. Output formats include raw data, Kelivo, and split Kelivo packages for iOS.
+
+The Mac build requires macOS 12 or later on Apple silicon. You also need Google Chrome installed and signed in to Gemini. If macOS shows an unverified developer warning, click Open Anyway in Privacy & Security; if it says the app is damaged, run xattr -cr /Applications/gemini-collector.app.
+
+On macOS, Gemini Collector reads local Chrome cookies to authorize with Gemini. The developer says synced content stays on your machine with no third-party servers or extra account registration. It is AGPL-3.0, with a separate commercial license offered for proprietary or hosted use.

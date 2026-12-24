@@ -17,7 +17,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/TerrifiedBug/tickerbar"
@@ -31,6 +31,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-TickerBar keeps one stock price in the menu bar, either pinned or rotating through a watchlist while closed markets are skipped. Click it to open the watchlist with intraday charts, price alerts, portfolio holdings and extended-hours prices where Yahoo provides them. It suits people who want market prices in view without a browser tab, and it can show private display names instead of ticker symbols.
+When you want stock prices visible without leaving a browser tab open, TickerBar keeps one quote in the menu bar. Pin a single symbol or let it rotate through a watchlist while closed markets are skipped.
 
-TickerBar needs macOS 14 or later. The 1.5.2 zip is a universal build signed with a Developer ID and notarized, so it opens without a Gatekeeper workaround. Quotes come from Yahoo Finance for personal use and can be delayed or incomplete, and the project says it is not affiliated with Yahoo. The app is free with no paid tier. Homebrew installs use a third-party tap, which Homebrew asks you to trust before it loads.
+Open the watchlist to search tickers as you type, check intraday charts, review portfolio holdings, and see price alerts. You can switch between a single-line or compact two-line layout, replace real symbols with private display names, and read pre-market, after-hours, or overnight prices when Yahoo provides them.
+
+- Adjusts text size, refresh timing, rotation speed, percentage changes, and dropdown background
+- Supports portfolio currency selection, backup and restore, and launch at login
+- Signs builds with an Apple Developer ID certificate and notarization, avoiding Gatekeeper prompts
+- Installs via Homebrew with per-cask trust, or compiles locally with Xcode 15 on macOS 14 or newer
+
+Network requests fetch quote data from Yahoo Finance for personal use, and the project is not affiliated with or endorsed by Yahoo. Prices can be delayed or incomplete, and Yahoo's terms govern your use of that data. Sparkle handles updates inside the app, and you can also update through Homebrew.

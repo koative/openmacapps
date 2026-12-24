@@ -1,6 +1,6 @@
 ---
 name: "GoogleDriveSync"
-summary: "A menu bar app that syncs chosen local folders to one or more Google Drive accounts using rclone."
+summary: "Syncs chosen local folders to one or more Google Drive accounts using a bundled rclone engine."
 category: "Utilities"
 tags:
   - sync
@@ -17,7 +17,7 @@ arch: both
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/saihgupr/GoogleDriveSync
@@ -30,6 +30,13 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-GoogleDriveSync is a small alternative to Google's own desktop client for people who only want specific folders copied to Drive. Each local folder is paired with a destination path and account, several Google accounts can be connected at once, and syncs run on a schedule from every 15 minutes to daily or on demand. Ignore patterns exclude files such as build output.
+Pair specific local folders with destination paths on Google Drive so you avoid mirroring an entire Drive onto your Mac. GoogleDriveSync runs from the menu bar using a bundled rclone engine. It supports two-way sync across multiple Google accounts at once.
 
-Transfers are handled by a bundled rclone engine, with live progress and error reporting in the menu bar. It also copes with external volumes that macOS remounts under a different name. It is an independent project, not a Google product; separate Apple silicon and Intel builds are published on GitHub Releases and require macOS 14.
+- Schedule syncs every 15 minutes, every few hours, or daily. Manual runs work per folder or for all.
+- Exclude unwanted files and directories with rclone ignore patterns relative to the folder root, such as `node_modules/**`, `.git/**`, or `*.tmp`.
+- Track live progress, transfer speeds, file counts, and error reports directly in the menu bar.
+- Keep syncing external drives even when macOS remounts them under a changed volume name like `/Volumes/Drive-1`.
+
+The app needs macOS 14 or later on Apple silicon or Intel Macs, and checks for updates on launch. Because it is not signed or notarized by Apple, Gatekeeper warns on first launch. Control-click the app and choose Open, or run `xattr -cr /Applications/GoogleDriveSync.app` if macOS says it is damaged.
+
+The Google sign-in ID that rclone users share is being retired during 2026, so new accounts should use your own Google Cloud Console Client ID and Client Secret. Set the OAuth consent screen publishing status to In production, or Google expires sign-ins after 7 days. If a token is revoked with `invalid_grant`, reconnect from the menu bar without removing the account. Removing it deletes attached folders.

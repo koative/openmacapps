@@ -19,7 +19,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/frostbar/frost"
@@ -32,6 +32,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Frost hides the menu bar icons you rarely use and brings them back with one click on its snowflake icon. Hidden items can close again after a delay or once you are done with them, and a layout editor lets you drag icons between sections. On notched Macs it can show the hidden icons in a Frost Bar panel instead. It suits anyone with a crowded menu bar who wants an alternative to Bartender.
+Click the snowflake in your menu bar to show Hidden icons, or Option-click to reveal Always Hidden items too. Icons can hide again after a delay, when a menu closes, or when you switch apps. Unlike Bartender, Frost is open source under the MIT license, with no accounts or analytics.
 
-It requires macOS 26 or macOS 27, on Apple silicon or Intel. The release is signed with a Developer ID and notarized. Frost needs Accessibility permission to identify and move icons; Screen Recording is optional and only adds real icon images. Its only network access is a daily Sparkle update check against GitHub Releases. The README says that on macOS 27 some behavior has been verified on one unnotched display only.
+- Sorts icons into Visible, Hidden, and Always Hidden sections using a drag-and-drop layout editor.
+- Shows hidden icons in the Frost Bar glass grid on notched displays, or expands them inline elsewhere.
+- Keeps relaunched icons in their assigned sections and routes new apps into Hidden.
+- Supports multiple displays, launch at login, and English or Simplified Chinese.
+- Lacks global hotkeys, hover or scroll triggers, menu bar styling, and icon search.
+
+Frost requires macOS 26 Tahoe or macOS 27 on Apple silicon or Intel and leaves macOS 28 and later untouched. Hiding needs no permissions; the Frost Bar and editor need Accessibility, while optional Screen Recording shows real icon images. It is Developer ID signed and notarized.
+
+Its only network call is a daily EdDSA-verified Sparkle check against GitHub Releases, and cached icons expire after 30 days in `~/Library/Caches/dev.frost.Frost/items/`. On macOS 27, some actions briefly reveal the menu bar, Option-clicks act as plain clicks, and notched or multi-display setups still need verification.

@@ -17,7 +17,7 @@ maintenance: unmaintained
 maintenanceNote: "No release since February 2016 and no commit since July 2020, as checked on 2026-11-06."
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/yingDev/Tickeys"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Tickeys plays a short sound each time you press a key, which gives typing an instant audible response. It ships with sound packs stored in its data folder, including sets named bubble and mechanical. To add your own, copy a pack folder, add an entry to its schemes.json file and drop in WAV files. The app runs in the background without a Dock icon.
+Press any key and Tickeys answers with a short sound effect, built as a macOS demo for learning Rust. If you want your own typing sounds, copy an effect folder inside the app bundle's data directory, add WAV files, and update schemes.json to map key codes to file indices.
 
-It has no declared minimum macOS version: the 0.5.0 app bundle omits that key, and the repository's Xcode project targets macOS 10.10. The app is notarized according to Gatekeeper, which accepted it when checked on 2026-11-06. The project is unmaintained: the last release is from February 2016 and the last commit from July 2020.
+The latest release dates back to February 2016 and targets Yosemite in its filename, and the repository last saw a push in April 2023. Treat it as older software without recent release maintenance, and note that compiling it yourself requires Homebrew packages for freealut and openssl.
+
+Each custom scheme matches its folder name, sets a display name, and lists its WAV files. The non_unique_count value auto-maps leading sounds to regular keys, while key_audio_map pins specific keys like enter, space, or backspace. Relaunch the app to load your edits.
+
+Tickeys carries an MIT license and links to separate community versions for Linux and Windows. The repository is not archived on GitHub, though no new Mac release has shipped since that 2016 DMG.

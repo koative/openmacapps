@@ -16,7 +16,7 @@ macos: "12"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/lihaoyun6/xHistory
@@ -30,6 +30,8 @@ assets:
     license: "AGPL-3.0 repository asset"
 ---
 
-xHistory collects the command history from the shells you use and shows it in a panel you can open from the menu bar, a keyboard shortcut or the command line. Commands are syntax highlighted, can be searched with regular expressions, pinned, and filled back into the terminal; the auto-fill feature needs Accessibility permission because it simulates typing.
+Recall earlier terminal commands by opening xHistory from the menu bar, a shortcut, or the command line. It reads history from different shells automatically without changing your terminal settings, and you can hide the menu bar icon. Commands display with syntax highlighting, and you can search with regular expressions, pin entries, use Magic Slice, or archive them to the cloud.
 
-It works with common shells without changing terminal settings, though a new shell session is needed after first launch. xHistory requires macOS 12 or later and is available as a disk image on GitHub or through the author's Homebrew tap. The latest release, 0.1.9, was published in June 2025.
+Auto Fill simulates keyboard input to insert a command into your terminal, so it requires Accessibility permission. After your first launch, executed commands will not appear until you open a new shell session.
+
+xHistory requires macOS 12 or later and installs from GitHub Releases or via Homebrew with `lihaoyun6/tap/xhistory`. Its release notes state that the developer certificate was refreshed and a Magic Slice search bug was fixed. The source code is released under AGPL-3.0, with the latest push in June 2025.

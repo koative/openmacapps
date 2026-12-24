@@ -16,7 +16,7 @@ macos: "13"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/olivierzol/fob
@@ -30,6 +30,13 @@ assets:
     license: "AGPL-3.0 repository asset; fob name and icon retained by the author"
 ---
 
-fob generates SSH keys inside the Mac's Secure Enclave, so no usable private key file sits in `~/.ssh`. Each SSH login, Git push or pull, and commit signature asks for Touch ID, Apple Watch or the account password, and the prompt names the verified host it is connecting to.
+Run ssh or git push and approve with Touch ID, Apple Watch, or your password instead of a key file in `~/.ssh`. The app generates P-256 keys inside your Mac's Secure Enclave, so nothing usable sits on disk. Nothing can be copied.
 
-Keys can be pinned to a single host, a short touch-reuse window covers bursts of Git commands, and a hash-chained log records every decision. A menu bar app and a command-line tool guide setup and migration of existing hosts, and a read-only checkup reports risky SSH configuration. It requires macOS 13 and installs from the project's Homebrew tap or GitHub releases.
+You manage keys through a menu bar app and a matching `fob` command-line tool that share `~/.fob`. Both use the same destination-aware prompt, naming the verified host before you touch the sensor. `fob setup` adds new hosts. `fob adopt` moves existing servers and Git hosts over, next to your old key, until you retire it.
+
+- Per-host pinning blocks a key when the destination does not match.
+- Opt-in touch reuse lets one approval cover up to 300 seconds of repeated Git or rsync calls.
+- Commit signing runs through a `gpg.ssh.program` wrapper so only Git signing requests reach fob, with optional namespace limits.
+- A read-only SSH checkup flags unencrypted keys and risky config rules. A hash-chained log records decisions.
+
+The app requires macOS 13 and installs through its Homebrew cask. The notarized release stores key policies as files in `~/.fob/keys` rather than Keychain. Pinning and SSH touch reuse require OpenSSH 8.9 or newer, and fob cannot import existing keys. Because enclave keys cannot be exported, register a backup key so losing your Mac does not lock you out.

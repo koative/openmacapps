@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/justadityaraj/folderglass"
@@ -32,6 +32,10 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Folderglass adds a Quick Look preview for folders. Select a folder in Finder and press Space to see its real size, the kinds of files it holds, its largest and newest files and, for code projects, the git branch, last commit and rendered README. It is useful for checking what a folder contains before you open it. It also renders Markdown files with the same renderer. It suits anyone who browses project and download folders in Finder.
+Press Space on a folder in Finder to preview its full size, file-type breakdown, and largest or newest files without opening it. For Git repositories, it shows the branch, last commit, uncommitted changes, and a rendered README. Photo folders open as thumbnails, and zip archives and Markdown files preview too.
 
-It needs macOS 14 or later, on Apple silicon or Intel. The project says releases from 0.1.3 onward are signed with a Developer ID and notarized. The Quick Look extension is read-only and does not use the network. The app checks GitHub for a newer version when you open it, and you can turn that off in its settings.
+Scans stop after 15 seconds or one million items so huge folders stay responsive, showing whatever was counted so far. macOS also blocks access to Mail, Messages, cloud-drive folders, and other app data, so Folderglass skips those instead of prompting. Because macOS runs one Quick Look extension per file type, disable competing folder previews in System Settings if another one appears.
+
+You can install Folderglass from Homebrew, which builds from source and needs Xcode Command Line Tools or Xcode 16 or later, or download a release. Open the app once to enable the extension. Settings let you show hidden files, pick a starting tab, tune scan duration, count only top-level items on network drives, and reset Quick Look.
+
+Folderglass requires macOS 14 or later on Apple silicon or Intel and ships in English and Simplified Chinese. Releases from 0.1.3 on are notarized under the Apple Developer account of Swagloop Ventures Private Limited. The Quick Look extension is read-only, uses no network, and collects no analytics, while the app checks GitHub for updates on launch unless you disable that check.

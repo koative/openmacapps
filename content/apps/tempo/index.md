@@ -20,7 +20,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/Crows-Storm/Tempo"
@@ -33,6 +33,10 @@ assets:
     license: "CC-BY-NC-4.0; upstream app icon, trademarks retained"
 ---
 
-Tempo is a native macOS app with a pomodoro timer, kanban boards for tasks and a calendar of past sessions. Cards can carry hour estimates and Markdown notes, and the statistics view shows trends and the mix of apps used. During a focus session it samples the frontmost app, and it reads window titles only if you have already granted Accessibility. It suits people who work in timed blocks and want a private record of their time, stored locally.
+Start a 25-minute focus block, bind it to a task card, and track where your hours go. Tempo pairs an adjustable pomodoro clock (5-minute short breaks, 15-minute long breaks every 4 sessions) with kanban boards that hold custom columns, hour estimates, actual hours and Markdown notes. You can toggle Markdown checkboxes in card previews, drag cards between columns, and use a mini timer or menu-bar clock. A block counts as a pomodoro if it finishes naturally or you complete it after at least 10 minutes; shorter manual completions stay in history marked rotten.
 
-It requires macOS 26 or later on Apple silicon. The DMG is ad-hoc signed and not notarized, so macOS warns on first launch and you have to choose Open from the context menu. The code is licensed under CC BY-NC 4.0, which rules out commercial use without separate permission. The author describes it as a clean-room rewrite inspired by PomodoroLogger rather than a fork of it.
+History displays a session calendar, heatmap and Sankey flow chart of apps and windows. Statistics plots trends and application mix. On first launch, Tempo can merge an older Tempo or Pomodoro Logger library without deleting the original folders. It supports English, Simplified Chinese and Japanese, with optional launch at login.
+
+Tempo requires macOS 26.0 or later on Apple silicon, plus Xcode 26 if you build from source. Its DMG is ad-hoc signed and not notarized, so Gatekeeper warns until you right-click and choose Open. CC BY-NC 4.0 bars commercial use without separate permission.
+
+Data stays under Application Support on your Mac, and nothing is uploaded. During a focus session, Tempo samples the frontmost app name and reads window titles only if Accessibility is already granted. App Sandbox and hardened runtime are on.

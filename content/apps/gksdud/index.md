@@ -15,7 +15,7 @@ download: "https://github.com/codingnoye/gksdud/releases"
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-07"
+verified: "2026-12-24"
 sources:
   - "https://github.com/codingnoye/gksdud"
   - "https://github.com/codingnoye/gksdud/blob/main/LICENSE"
@@ -29,6 +29,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-gksdud switches between Korean and English input with a key you choose, such as right Command. It remaps that key to F19 and sends the macOS "previous input source" shortcut, rather than changing input sources directly, so switching has no visible delay. It also adds press-and-hold for case switching, keeps English capitals through a round trip, and has a CLI for scripting. It is for Korean and English typists who want quicker switching.
+Tap right Command, Option, Caps Lock, or a Space shortcut to switch between Korean and English. It avoids waiting for the macOS Caps Lock delay. gksdud remaps your key to F19 and matches the previous input source shortcut, sending press and release events right away. You can assign different keys per keyboard or turn switching off for specific devices.
 
-Requires Accessibility permission, which you grant before turning the switcher on. The README and interface are mainly in Korean, and other input sources are in beta. The README does not state a macOS version. It says donations paid for Apple certificate signing, but does not say the build is notarized.
+Before turning switching on, you must grant Accessibility permission in System Settings. The project's documentation and release notes are written in Korean, and it relies on macOS key mapping rather than installing a custom input method.
+
+Pressing the key switches language right away. Keeping it held toggles case. English capitals stay intact after switching back. Beyond Korean and English, gksdud can cycle or assign dedicated keys for Chinese and Japanese. In Korean mode, it enters Option symbols and a backtick instead of the won sign. A CLI lets Hammerspoon, Raycast, or scripts change settings and input sources.
+
+Version 2.3.0 adds Tailscale input-source syncing, Command switching during Parsec remote sessions, and a Shift + Space correction option. Universal Control is also supported. You can install or upgrade through Homebrew cask `codingnoye/tap/gksdud` or update in the app. Version v2.3.0 includes `SHA256SUMS`. The developer says donations paid for an Apple signing certificate.

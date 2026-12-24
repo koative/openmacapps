@@ -1,6 +1,6 @@
 ---
 name: "GithubNotify"
-summary: "Changes a menu bar icon's colour when you have unread GitHub notifications, checking once a minute."
+summary: "Changes a menu bar icon's color when you have unread GitHub notifications."
 category: "Developer tools"
 tags:
   - github
@@ -17,7 +17,7 @@ arch: both
 notarized: false
 featured: false
 added: "2026-11-06"
-verified: "2026-11-08"
+verified: "2026-12-24"
 maintenance: "unmaintained"
 maintenanceNote: "No release or commit since October 2017, as of 2026-11-06."
 sources:
@@ -29,10 +29,10 @@ sources:
   - "https://github.com/erik/github-notify/releases/tag/v0.1.3"
 ---
 
-GithubNotify puts an icon in the menu bar that changes colour when you have unread GitHub notifications. Hover over it and a tooltip gives the unread count, so you can leave github.com closed until something arrives.
+Leave github.com closed while you work and watch a single icon in your menu bar instead. GithubNotify changes that icon's color when you have unread GitHub notifications, then leaves everything else out of the way.
 
-The app checks your notifications every 60 seconds. Its menu has three commands: refresh now, open github.com/notifications in your browser, and quit. Sign-in goes through GitHub OAuth.
+Building yourself needs Carthage and Xcode. First register a GitHub OAuth application with permission to read notifications and set its callback URL to `github-notify://oauth`, then save the resulting client ID and secret in a `.secrets` file. Run `carthage update`, and build with `xcodebuild` or `GithubNotify.xcodeproj`.
 
-Building it yourself takes Carthage and an OAuth application of your own, registered on GitHub with permission to read notifications. Its callback URL has to be github-notify://oauth. The client ID and secret go into a .secrets file before you build with Xcode.
+They are only for source builds. Put them in the .secrets file so your copy can read notifications. The prebuilt release is a zip archive requiring macOS 10.10 or later.
 
-The last release, 0.1.3 from October 2017, has had no change since. It is an Intel app for macOS 10.10 or later, so Apple silicon Macs run it through Rosetta 2. The app has only an ad hoc signature, and Gatekeeper rejects it.
+Both the last commit and the last release date from October 2017, so the project has seen no updates in years. You can review or fork the code under the MIT license.

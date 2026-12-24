@@ -14,7 +14,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-10-17"
-verified: "2026-11-08"
+verified: "2026-12-24"
 maintenance: "unmaintained"
 maintenanceNote: "No release since April 2020."
 sources: ["https://github.com/rkbhochalya/grayscale-mode", "https://github.com/rkbhochalya/grayscale-mode/blob/master/LICENSE", "https://github.com/rkbhochalya/grayscale-mode/releases", "https://raw.githubusercontent.com/rkbhochalya/grayscale-mode/master/README.md", "https://github.com/rkbhochalya/grayscale-mode/releases/tag/v2.1.0", "https://github.com/rkbhochalya/grayscale-mode/commits/master"]
@@ -23,10 +23,8 @@ assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.
 screenshots: []
 ---
 
-Grayscale Mode puts the macOS grayscale display filter behind a menu bar icon. One click drains the color from your screen, on any display, and the next brings it back. Option-Command-G does the same from the keyboard, and you can change that shortcut.
+Press Option-Command-G to switch your display to grayscale and back, or toggle it from the menu bar on any screen. Grayscale Mode lets you remap that global shortcut and choose specific apps where grayscale stays disabled. It also includes an option named Enable on right-click.
 
-You can also pick apps that should keep their color. Grayscale Mode then leaves the filter off for them.
+Activity stopped several years ago: the latest release came out in April 2020, and the last push to the repository was in September 2021. Updating from an older version resets the Enable on right-click setting because its UserDefaults key was renamed.
 
-Version 2.1.0, from April 2020, is the last release, and the repository has had no commit since September 2021. The download is a DMG with an Intel-only app, signed with a Developer ID and notarized, which asks for macOS 10.14 or later.
-
-The code is MIT-licensed. Its README excludes images and other assets from that license, so the icon and screenshots may not be reused.
+It requires macOS 10.14 and targets Intel Macs, shipping as a disk image on GitHub releases. Under the hood, it pulls in LaunchAtLogin, Defaults, and MASShortcut. The source code uses the MIT license, though the README excludes images and other assets and forbids reusing, modifying, or distributing them.

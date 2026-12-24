@@ -18,7 +18,7 @@ homebrew: "frescobaldi"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/frescobaldi/frescobaldi
@@ -33,8 +33,14 @@ assets:
     license: "GPL-2.0-or-later; upstream project asset, trademarks retained"
 ---
 
-Frescobaldi is an editor for LilyPond, the text-based music engraving system. You type music in LilyPond's language with syntax highlighting, completion and automatic indentation, run LilyPond with a shortcut, and see the engraved score beside the source. Clicking a note in the score jumps to its place in the text and the other way round, and errors link straight to the offending line.
+Open a `.ly` file or use the Score Wizard, run LilyPond, and click notes in the score to jump back to their source lines. Frescobaldi pairs a LilyPond text editor with a score preview that updates when you run LilyPond, so you can fix engraving errors beside the output.
 
-It also has tools aimed at music rather than plain text: a score wizard for setting up new pieces, transposition, conversion between relative and absolute pitch entry, rhythm changes, lyric hyphenation, quick insertion of articulations and dynamics, MIDI playback for proof-listening and MIDI input for entering notes. ABC, MIDI and MusicXML files can be imported through LilyPond's own converters.
+- Write music with syntax highlighting, autocomplete, auto-indent, code formatting, and a configurable outline view for long scores.
+- Proof-listen LilyPond MIDI output with the built-in player, or capture notes directly from a MIDI input device.
+- Transpose passages, switch between relative and absolute pitches, change note-name languages, adjust rhythms, and hyphenate lyrics using word-processor dictionaries.
+- Insert dynamics, spanners, and articulations from the Quick Insert panel, store reusable code in the Snippet Manager, and update syntax with `convert-ly` diffs.
+- Import ABC, MIDI, and MusicXML through LilyPond's converters, or try the experimental MusicXML export.
 
-Frescobaldi does not include LilyPond, which has to be installed separately. The macOS releases come as signed disk images for Apple silicon and for Intel.
+Frescobaldi works with multiple versions of LilyPond and picks the right one automatically. When a piece is finished, you can run LilyPond without point-and-click links to produce a smaller PDF. It also includes a built-in LilyPond documentation browser, dark and light icon themes on macOS, and customizable colors, fonts, and shortcuts.
+
+Built in Python and PyQt under the GPL-2.0-or-later license, Frescobaldi publishes separate disk images for Apple silicon and Intel Macs. MusicXML export remains experimental.

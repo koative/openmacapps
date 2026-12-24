@@ -16,7 +16,7 @@ macos: "14.4"
 notarized: false
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/ricardoleal/TimeMachineTrimmer"
@@ -29,6 +29,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-TimeMachineTrimmer is a small native SwiftUI app that deletes old Time Machine backups and snapshots from a backup volume, so the space they hold can be reused. It suits people whose Time Machine disk is full and who want to remove older backups without working through Terminal.
+Clear old Time Machine backups and snapshots from a full backup disk with TimeMachineTrimmer instead of running deletion commands by hand. The MIT-licensed utility uses SwiftUI and targets people managing storage on a Time Machine volume.
 
-The README says the app is tested only on macOS 26 Tahoe and that macOS 27 is not yet supported; the app bundle declares a minimum of macOS 14.4. The DMG is not notarized: it is signed with an Apple Development certificate rather than Developer ID, so the README tells you to right-click the app, choose Open and confirm the first launch. The project is MIT-licensed.
+- Deletes old backups from any Time Machine volume to reclaim disk space
+- Removes unwanted snapshots to free up disk space
+- Does not yet support macOS 27 Golden Gate, where issues are known and a future update is planned
+- Installs via a third-party Homebrew tap after you run `brew trust ricardoleal/tap/time-machine-trimmer`
+- Compiles from source with Xcode 26 or newer on macOS 26 Tahoe
+
+Although the recorded minimum is macOS 14.4, the developer tests only on macOS 26 Tahoe, and known macOS 27 issues are to be addressed in a future update. When building from source, change the Xcode signing team to your own, otherwise entitlements may not persist.
+
+Release downloads are not signed with a paid Apple Developer ID certificate, so macOS may block the first launch. Right-click the app in Applications, choose Open, and confirm the prompt to start it.

@@ -1,6 +1,6 @@
 ---
 name: "TeX Live Utility"
-summary: "A native Mac front end for TeX Live Manager that updates, installs and removes TeX packages and manages backups."
+summary: "Updates, installs and removes TeX packages and manages backups as a graphical front end for TeX Live Manager."
 category: "Writing"
 tags:
   - latex
@@ -16,7 +16,7 @@ homebrew: "tex-live-utility"
 freeDownload: true
 featured: false
 added: "2026-11-02"
-verified: "2026-11-02"
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/amaxwell/tlutility
@@ -31,8 +31,10 @@ assets:
     license: "Distributed in the BSD-3-Clause TeX Live Utility repository; trademarks retained"
 ---
 
-TeX Live Utility gives TeX Live's `tlmgr` package manager a Mac interface. It lists installed and available packages, updates everything or a selection, installs and removes packages, shows package details and documentation, sets the default paper size, chooses a download mirror, and restores packages from backups.
+When you maintain a TeX installation on a Mac, you can run TeX Live Manager tasks in a window instead of typing `tlmgr` commands in Terminal. TeX Live Utility covers the most commonly used functions of TeX Live Manager, which ships with TeX Live 2008 and later.
 
-When TeX Live's own infrastructure needs updating, it runs the project's disaster-recovery script so `tlmgr` does not break while replacing itself. It is a front end only: TeX Live must already be installed, through MacTeX or the standard Unix installer.
+TeX Live already ships with a cross-platform Perl/Tk graphical tool. That built-in tool looks less native on macOS, but it exposes more features than TeX Live Utility does. If you need less common `tlmgr` options, you will still fall back to the Perl/Tk interface or the command line.
 
-The app runs on Apple silicon and 64-bit Intel Macs with macOS 10.9 or later, and is downloaded as a zipped app from the GitHub releases page. Beta builds are posted there as pre-releases.
+It is a graphical front end, not a standalone TeX distribution. To compile it yourself, clone the repository, fetch its Git submodules, and build the project in Xcode on macOS 10.8 or later.
+
+Prebuilt releases are under the BSD-3-Clause license; the record lists macOS 10.9 or later. Updates continue on GitHub. The project publishes each release as a zipped app archive.

@@ -22,7 +22,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/timurverevkin/Vasa"
@@ -35,6 +35,10 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Vasa is a canvas for people who organise research by spreading it out. You place text, sticky notes, images, links, audio, video, YouTube embeds and freehand ink on a pannable, zoomable board, and cards snap to each other with alignment guides. Each project is a single file, and the library lives in a Vasa Library folder under Documents. It suits people who otherwise collect this kind of material across browser tabs, folders and sticky-note apps.
+Spread notes, images, links, and media across a single zoomable board instead of juggling browser tabs and folders. Text, sticky notes, images, links, audio clips, video, YouTube embeds, folders, shortcuts, and freehand ink all behave as cards on the same canvas. Cards snap together using vertical and horizontal alignment guides with equal-gap detection. Audio cards show waveforms with playback controls, and a minimap tracks boards that grow past the viewport.
 
-It requires macOS 14 or later on Apple silicon; the release notes say Apple silicon only. The README does not mention notarization, so do not assume the DMG is notarized. Caveats: the README lists some AI provider workflows as still being wired up. AI features are opt-in and use a provider key that you set in Settings.
+A dedicated drawing toolbar puts the pen, eraser, color, and thickness controls together. You can scale groups proportionally, rename them in place, tick off redrawn checklists, and flip through project covers in the sidebar without opening each project. Each project is a single file. The library lives under ~/Documents/Vasa Library, and existing projects convert on first launch.
+
+As a local-first option next to Miro, Vasa needs no account and runs outside a browser. Nothing leaves your Mac unless you enable optional AI features in Settings by supplying your own provider key, such as DeepSeek. Additional AI providers and deeper prompt workflows over board content are still being wired up.
+
+The prebuilt download requires macOS 14 or later on Apple silicon, and if you build from source, you need macOS 14 or later and Xcode 15 or later. The build script accepts arm64 and x86_64. The released DMG is Apple silicon only.

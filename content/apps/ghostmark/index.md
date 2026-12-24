@@ -18,7 +18,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/markksantos/Ghostmark"
@@ -32,6 +32,14 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Ghostmark keeps a tiled, customizable watermark on your desktop, so anything you record, share or teach with shows it live, with no export step. You set the text, an optional logo, font, opacity, rotation and layout, and choose whether the mark sits behind app windows, above them or above full-screen apps. It is for presenters, teachers and anyone who needs a visible mark on captured screens.
+During screen recordings, video calls, or online classes, Ghostmark keeps a live watermark across every connected display so you do not have to burn one in after exporting. It creates a borderless, click-through window on each monitor and joins every Space.
 
-Requires macOS 26 or later on Apple silicon; the v1.0.0 binary is arm64. The app is ad-hoc signed and not notarized, so macOS may call it damaged. The README says to clear the quarantine flag once with `xattr -cr`, which keeps Gatekeeper on. It asks for no Accessibility or Screen Recording access and makes no network calls. On first launch macOS may ask about local networks; the README says choosing Don't Allow has no effect on the app.
+- Combine custom text with an optional image or logo, tiled across the screen, centered, or pinned to any corner.
+- Insert live {date}, {time}, {datetime}, {user}, and {host} tokens that update automatically.
+- Adjust rotation, opacity, font, color, stroke, drop shadow, spacing, margin, offset, and brick-style stagger.
+- Place the mark behind app windows, above normal windows, or above full-screen apps.
+- Toggle the watermark from a menu bar icon with no Dock icon, and enable launch at login.
+
+Ghostmark requires macOS 26 or later on Apple silicon. The release build is ad-hoc signed and not notarized, so macOS may report it as damaged until you run `xattr -cr /Applications/Ghostmark.app` once in Terminal. Building from source uses swiftc and does not require Xcode.
+
+It asks for no Accessibility or Screen Recording access, and the developer says it makes no network calls, uses no telemetry, and needs no account. On first launch, macOS may prompt about local network access due to display enumeration; choosing Don't Allow has no effect.

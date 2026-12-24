@@ -17,7 +17,7 @@ notarized: false
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 maintenance: unmaintained
 maintenanceNote: "No release since October 2018 (checked 2026-11-06)."
 icon: "./assets/icon.png"
@@ -33,6 +33,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Touch Bar Preview displays an image you drop onto it on the Touch Bar of a MacBook Pro. The README gives the expected size as 2170 by 60 pixels, equivalent to 1085 by 30 points, and images of other sizes are stretched to fit. The app places the design over the system Esc button and Control Strip, so the design does not need to leave room for them, and the README explains why the right-hand system buttons cannot be hidden.
+Drag a PNG or JPEG image onto Touch Bar Preview or its Dock icon to see your design on a MacBook Pro Touch Bar.
 
-The README says the app requires macOS 10.12.2 or later, and the binary is built for Intel (x86_64) only. The download is signed with a Developer ID certificate but is not notarized by Apple, so the first launch may need to be allowed under System Settings > Privacy & Security. The project has had no release since October 2018, and its last commit is from July 2019.
+- Expects files sized 2170 by 60 pixels, equal to 1085 by 30 points on the Retina Touch Bar.
+- Stretches larger or smaller images to fit the app region instead of cropping or padding them.
+- Overlays the system Esc button and Control Strip on top of your design, so you don't need to leave room for them.
+- Supports macOS Mojave dark mode and points to the author's macOS UI Kit, which is also linked in the app.
+
+Apps cannot hide the system Control Strip on the right side of the Touch Bar. According to Apple documentation quoted in the README, only the user can hide it to give the frontmost app the full width.
+
+The download requires macOS 10.12.2 or higher and targets Intel Macs. Development stopped years ago: the latest release shipped in October 2018, and the last push to the repository was in July 2019.

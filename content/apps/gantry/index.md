@@ -16,7 +16,7 @@ macos: "26"
 freeDownload: true
 featured: false
 added: '2026-10-17'
-verified: '2026-10-17'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/getgantry/gantry
@@ -29,6 +29,13 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-Gantry is a graphical front end for Docker that talks to the local daemon, to any number of servers reached over SSH, and to hosts running Apple's `container` runtime. It covers the usual chores: starting and inspecting containers, building and pulling images, managing volumes and networks, running Compose projects, following logs with search, and reclaiming disk space from unused resources.
+When you run Docker on your Mac or across SSH servers, Gantry puts containers, images, and Compose stacks in one window. It auto-discovers Docker Desktop, OrbStack, Colima, and local daemon sockets, and manages Apple's `container` runtime alongside them. A fleet dashboard tracks host health, and a menu bar panel gives quick access to running containers.
 
-The app also bundles an MCP server and App Intents, so AI agents, Shortcuts, and scripts can query and act on the same hosts. Current releases require macOS 26; download the zip from GitHub Releases or install it from the project's own Homebrew tap (`getgantry/tap/gantry`).
+Stream live logs with regex search and level filters, view resource charts, and open exec shells, plus debug shells on Docker hosts. Move files between Finder and containers by drag and drop, edit Compose YAML inline, and pull private images through `~/.docker/config.json` credentials.
+
+- Connects over SSH using `~/.ssh/config`, ProxyJump, and key or password auth, keeping secrets in the macOS Keychain.
+- Forwards remote ports locally or shares a port over a Cloudflare Tunnel using `cloudflared`.
+- Bundles an MCP server and App Intents for AI agents, Shortcuts, Siri, and scripts.
+- Sends macOS alerts on crashes, out-of-memory exits, and failed health checks.
+
+Gantry needs macOS 26 or later. It is ad-hoc signed and not notarized, so clear quarantine with `xattr -dr com.apple.quarantine /Applications/Gantry.app` or use right-click Open on first launch. Gatekeeper blocks Sparkle's updater, so update with Homebrew. Headless MCP SSH calls only use hosts whose keys you already trusted.

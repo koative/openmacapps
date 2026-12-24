@@ -16,7 +16,7 @@ homebrew: "yacreader"
 freeDownload: true
 featured: false
 added: '2026-11-02'
-verified: '2026-11-02'
+verified: "2026-12-24"
 icon: ./assets/icon.png
 sources:
   - https://github.com/YACReader/yacreader
@@ -30,6 +30,10 @@ assets:
     license: "GPL-3.0; upstream project asset, trademarks retained"
 ---
 
-YACReader is a comic book reader that comes with YACReaderLibrary, a companion app for organising a collection. The reader opens comic archives such as CBZ and CBR and offers single-page and double-page views. The library leaves your folders as they are on disk and builds a browsable catalogue on top, with covers, reading progress and metadata from Comic Vine or ComicInfo.xml files.
+The reader shows the series, volume, number, and title in the window title. The library has reading lists, labels, smart lists, and search, and you can set a library type: comic, manga, western-manga, web-comic, or yonkoma.
 
-YACReaderLibrary includes a server, so the project's iOS and Android apps or a web browser can browse the collection remotely and keep reading progress in sync; the mobile apps are separate downloads. The macOS download is a universal build for Apple silicon and Intel Macs, and Homebrew lists macOS 12 as the minimum. It is built with Qt and also runs on Windows and Linux.
+Custom themes may need updating after you install an update. The appearance settings mark incompatible themes, and the theme editor highlights the missing values. The release page offers two Mac DMGs, which are a Qt6 build and a Qt6 legacy build.
+
+YACReader also includes a server and a WebUI. The API of that server covers favorites, continue reading, search, ratings, library types, and downloads of the original comic files.
+
+YACReader is written in C++ and Qt and is released under GPL-3.0. It also runs on Windows and Linux.

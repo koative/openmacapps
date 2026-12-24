@@ -11,10 +11,12 @@ website: "https://github.com/alexiosus/WandelBar"
 license: "GPL-3.0-only"
 licenseUrl: "https://github.com/alexiosus/WandelBar/blob/master/LICENSE"
 download: "https://github.com/alexiosus/WandelBar/releases/latest"
+macos: "14"
+arch: apple-silicon
 notarized: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/alexiosus/WandelBar"
@@ -27,6 +29,14 @@ assets:
     license: "GPL-3.0-only; upstream app icon, trademarks retained"
 ---
 
-WandelBar draws a blurred, tinted copy of your wallpaper behind the menu bar and sets that copy as the desktop wallpaper, so the menu bar looks different without changing your original image. You can start from a preset or adjust strength, shadows and textures, and choose one design for every desktop or a separate design for the current Space. It suits people on macOS Tahoe who want a customized menu bar.
+When macOS Tahoe hides the menu bar background over a busy wallpaper, WandelBar restores contrast by setting a processed copy as your desktop wallpaper. Your original image file is never modified.
 
-Prebuilt releases are Apple silicon only; the README says no Intel release is currently provided. It runs on macOS 14 Sonoma or later, but the README warns that before Tahoe the system menu bar background cannot be disabled, so the app adds little there. The README says the build is signed with Developer ID and notarized. It has no accounts or analytics, and its optional Community Gallery downloads content from GitHub.
+- Adjust blur radius, band height, edge fade, and shadows, or add solid and gradient tints with opacity and saturation controls.
+- Layer bundled or imported PNG, JPEG, and HEIC textures with blend, layout, position, and strength controls.
+- Preview built-in and personal presets on your current wallpaper, search by name or tag, filter favorites, and undo the last change.
+- Set one default style or override it per Space, with options to launch at login and leave the lock screen unchanged.
+- Export and import preset packages with their textures, or prepare drafts for GitHub Discussions.
+
+Prebuilt releases are notarized and Apple silicon only; Intel builds are not currently provided. Building from source requires Swift 6, and Homebrew installs are also available. It runs on macOS 14 Sonoma or later, though releases before Tahoe cannot hide the system menu bar background. Full-screen Spaces and animated wallpapers stay untouched, and Photos shuffle items render as still frames. Undocumented SkyLight APIs may break after macOS updates, and optional wallpaper cache cleanup stays off by default.
+
+No accounts or analytics are used, and rendering stays local. The optional Community Gallery downloads approved packages from GitHub, which sees normal connection details like your IP address, without uploading your wallpaper or settings.

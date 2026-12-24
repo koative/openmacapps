@@ -1,6 +1,6 @@
 ---
 name: "Home Rec"
-summary: "Records whatever your Mac is playing to a lossless WAV in one click, with no drivers, routing or account."
+summary: "Records whatever your Mac is playing to WAV, FLAC or M4A in one click, with no drivers, routing or account."
 category: "Media"
 tags:
   - audio
@@ -18,7 +18,7 @@ notarized: true
 freeDownload: true
 featured: false
 added: "2026-11-06"
-verified: "2026-11-06"
+verified: "2026-12-24"
 icon: "./assets/icon.png"
 sources:
   - "https://github.com/melissa-pereira-deel/home-rec"
@@ -32,6 +32,14 @@ assets:
     license: "Apache-2.0; upstream app icon, trademarks retained"
 ---
 
-Home Rec records the system audio your Mac is playing and saves it as a lossless WAV with one click from the menu bar or the main window. It uses ScreenCaptureKit directly, so it needs no virtual audio driver, no audio routing and no account. You can also record a single running app or a microphone. It suits anyone who wants a quick, unedited recording of what the Mac plays.
+Press Start recording to capture everything your Mac plays, one running app, or a microphone without installing a virtual audio driver. Audio converts to stereo 48 kHz before encoding, and the app remembers your chosen source.
 
-It needs macOS 15 or later, on Apple silicon or Intel in one universal build. It asks for Screen Recording permission, which ScreenCaptureKit requires even for audio-only capture, and for Microphone permission only if you record a microphone. The DMG is signed and notarized. The README says there is no telemetry: the only network request is a periodic check for updates, which can install them, and updates wait until a recording ends.
+- Save lossless WAV (16-bit PCM) or FLAC (24-bit), or smaller lossy AAC files in an M4A container at 44.1 kHz and 256 kbps.
+- Close the main window while recording continues from the menu bar, complete with a live waveform.
+- Drag the latest filename into Finder or an editor to copy the take, or hover for duration and size.
+- Set a save folder with Save to; if an external drive disappears, Desktop is shown until the folder returns.
+- Check for interrupted takes with Recover Recordings in the menu bar.
+
+Each take accepts one source. You cannot mix a microphone with system audio. WAV recordings cap at about six hours at these settings, so switch to FLAC or M4A for longer sessions. MP3 export is not available, and an interrupted FLAC may need recovery before playback.
+
+macOS 15 or later is required on Apple silicon or Intel. System and app capture need Screen Recording permission even though no video is saved, while microphones need Microphone permission. The developer says there is no analytics, and recordings stay on your Mac. The signed, notarized app uses Sparkle to check for signed updates, waiting until an active recording ends.
