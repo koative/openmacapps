@@ -18,7 +18,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/CherryHQ/cherry-studio", "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE", "https://github.com/CherryHQ/cherry-studio/releases", "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/README.md", "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.1.10", "https://chatgpt.com/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/CherryHQ/cherry-studio/blob/main/build/icons/256x256.png", "credit": "Cherry Studio contributors", "license": "AGPL-3.0; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Cherry Studio window with a list of assistants and a chat reply containing a Gantt chart of DeepSeek milestones."
+    source: "https://github.com/CherryHQ/cherry-studio/blob/a59eb17360324d243023d6a6f57679871463ef33/.github/images/readme/chat-light-en.webp"
+    credit: "Cherry Studio contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/CherryHQ/cherry-studio/blob/main/build/icons/256x256.png", "credit": "Cherry Studio contributors", "license": "AGPL-3.0; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/CherryHQ/cherry-studio/blob/a59eb17360324d243023d6a6f57679871463ef33/.github/images/readme/chat-light-en.webp", "credit": "Cherry Studio contributors", "license": "AGPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

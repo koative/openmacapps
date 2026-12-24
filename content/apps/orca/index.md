@@ -23,11 +23,20 @@ sources:
 - https://github.com/stablyai/orca/blob/main/LICENSE
 - https://github.com/stablyai/orca/releases
 - https://onorca.dev/download
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Orca window with a list of bots on the left, a chat about a checkout bug in the middle and an issue panel on the right."
+    source: "https://github.com/stablyai/orca/blob/c6c8a7e0fe87bff4a6f78fb23d2700db3d402b70/docs/assets/readme-features/bots.poster.jpg"
+    credit: "Orca contributors"
 assets:
 - path: ./assets/icon.png
   source: https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png
   credit: Lovecast Inc. and Orca contributors
   license: MIT repository asset; Orca name and logo retained by Lovecast Inc.
+- path: ./assets/screenshot.webp
+  source: "https://github.com/stablyai/orca/blob/c6c8a7e0fe87bff4a6f78fb23d2700db3d402b70/docs/assets/readme-features/bots.poster.jpg"
+  credit: "Orca contributors"
+  license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Orca is a desktop workspace for supervising terminal-based coding agents such as Claude Code, Codex and OpenCode. Each agent gets an isolated git worktree, so one prompt can be sent to several agents and the results compared before merging the best one. Split terminals, diff annotation that feeds comments back to the agent, and GitHub and Linear browsing keep review in the same window.

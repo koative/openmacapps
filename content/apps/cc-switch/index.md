@@ -27,11 +27,20 @@ sources:
   - "https://raw.githubusercontent.com/farion1231/cc-switch/main/README.md"
   - "https://ccswitch.io"
   - "https://github.com/farion1231/cc-switch/releases/tag/v4.0.28"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "CC Switch window listing Claude Code providers with their remaining quota and the active provider highlighted."
+    source: "https://github.com/farion1231/cc-switch/blob/2773c2fee01245384f3eafdd8cf0339f2baf7248/assets/release-notes/v4.0.0/main-en.png"
+    credit: "CC Switch contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://raw.githubusercontent.com/farion1231/cc-switch/main/src-tauri/icons/icon.png"
     credit: "Jason Young and CC Switch contributors"
     license: "MIT; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/farion1231/cc-switch/blob/2773c2fee01245384f3eafdd8cf0339f2baf7248/assets/release-notes/v4.0.0/main-en.png"
+    credit: "CC Switch contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 CC Switch rewrites the config files of AI coding tools for you. Pick a saved provider in its window or tray menu, and Claude Code, Codex or Gemini CLI starts sending requests to that endpoint, key and model. Only those connection fields change; your plugins, hooks, MCP entries and comments stay in the file.

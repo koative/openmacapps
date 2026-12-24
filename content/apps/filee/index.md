@@ -30,12 +30,20 @@ sources:
   - "https://github.com/KnifeLemon/Filee/releases/tag/v2.7.0"
   - "https://github.com/KnifeLemon/Filee/blob/main/docs/ENGINES.md"
   - "https://filee.sh"
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Filee on the Donut toolbar page, with file type profiles, a radial menu of formats and a list of presets."
+    source: "https://github.com/KnifeLemon/Filee/blob/3c34ab3f62a3829e83de70b9a45ee6e860740341/docs/media/page-toolbar-en.png"
+    credit: "Filee contributors"
 assets:
   - path: ./assets/icon.png
     source: "https://github.com/KnifeLemon/Filee/blob/main/src/Filee.App/Assets/Icons/filee.png"
     credit: "KnifeLemon"
     license: "MIT; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/KnifeLemon/Filee/blob/3c34ab3f62a3829e83de70b9a45ee6e860740341/docs/media/page-toolbar-en.png"
+    credit: "Filee contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

@@ -23,11 +23,20 @@ featured: false
 added: 2026-10-17
 verified: "2026-11-08"
 sources: ["https://www.internetdownloadmanager.com/", "https://github.com/agalwood/Motrix", "https://github.com/agalwood/Motrix/blob/main/LICENSE", "https://github.com/agalwood/Motrix/blob/master/README.md", "https://github.com/agalwood/Motrix/releases", "https://github.com/agalwood/Motrix/releases/tag/v2.4.0", "https://motrix.app"]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Motrix window showing the dashboard with engine status, speed limit, upload, download and activity cards."
+    source: "https://github.com/agalwood/Motrix/blob/c96ed0e0d2d16d445268cef91838f86d7e0206ef/screenshots/motrix-dashboard-en-dark.webp"
+    credit: "Motrix contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/agalwood/Motrix/blob/main/public/app-icon.png
     credit: Motrix contributors
     license: MIT; project trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/agalwood/Motrix/blob/c96ed0e0d2d16d445268cef91838f86d7e0206ef/screenshots/motrix-dashboard-en-dark.webp"
+    credit: "Motrix contributors"
+    license: "MIT (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

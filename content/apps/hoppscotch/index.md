@@ -16,7 +16,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/hoppscotch/hoppscotch", "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE", "https://docs.hoppscotch.io/documentation/clients/desktop/overview#download-hoppscotch-desktop-app", "https://github.com/hoppscotch/hoppscotch/blob/main/README.md", "https://docs.hoppscotch.io/documentation/clients/desktop/setup", "https://docs.hoppscotch.io/documentation/self-host/getting-started", "https://github.com/hoppscotch/releases/releases/tag/v26.10.1-0", "https://www.postman.com/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/hoppscotch/hoppscotch/blob/main/packages/hoppscotch-desktop/src-tauri/icons/128x128%402x.png", "credit": "Hoppscotch Desktop contributors", "license": "MIT; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Hoppscotch showing a collection of API requests and the JSON response to a GET request."
+    source: "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/packages/hoppscotch-common/public/images/banner-dark.png"
+    credit: "Hoppscotch Desktop contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/hoppscotch/hoppscotch/blob/main/packages/hoppscotch-desktop/src-tauri/icons/128x128%402x.png", "credit": "Hoppscotch Desktop contributors", "license": "MIT; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/packages/hoppscotch-common/public/images/banner-dark.png", "credit": "Hoppscotch Desktop contributors", "license": "MIT (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

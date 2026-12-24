@@ -25,8 +25,12 @@ sources:
   - "https://docs.lizardbyte.dev/projects/sunshine/latest/md_docs_2getting__started.html"
   - "https://github.com/LizardByte/Sunshine/releases/tag/v2026.914.233613"
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/LizardByte/Sunshine/master/sunshine.png", "credit": "LizardByte and Sunshine contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}]
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Sunshine web interface on the Applications page with Desktop and Steam Big Picture entries."
+    source: "https://github.com/LizardByte/Sunshine/blob/75d5886528dd11aece7153979f2592e2a3bd3621/docs/images/applications.png"
+    credit: "Sunshine contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/LizardByte/Sunshine/master/sunshine.png", "credit": "LizardByte and Sunshine contributors", "license": "GPL-3.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/LizardByte/Sunshine/blob/75d5886528dd11aece7153979f2592e2a3bd3621/docs/images/applications.png", "credit": "Sunshine contributors", "license": "GPL-3.0 (repository license); upstream project screenshot, trademarks retained"}]
 ---
 
 Sunshine turns a computer into a game streaming host for Moonlight, and any Moonlight client on another device can connect to it. You configure Sunshine and pair clients in a web interface, opened in a browser on the host or from a mobile device.

@@ -32,11 +32,20 @@ sources:
   - https://www.woxlauncher.com
   - https://github.com/Wox-launcher/Wox/releases/tag/v2.4.9
   - https://www.alfredapp.com/
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Wox launcher showing an emoji picker with frequently used and smiley grids over a moon wallpaper."
+    source: "https://github.com/Wox-launcher/Wox/blob/fe3c274b2e945688628f7d50bff04f4c09217f1b/screenshots/readme-emoji.webp"
+    credit: "Wox contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/Wox-launcher/Wox/master/assets/mac/app.icns
     credit: "Wox contributors"
     license: "GPL-3.0; upstream project asset, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/Wox-launcher/Wox/blob/fe3c274b2e945688628f7d50bff04f4c09217f1b/screenshots/readme-emoji.webp"
+    credit: "Wox contributors"
+    license: "GPL-3.0 (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Wox puts a search box behind a hotkey, and you type into it to open apps, find files and folders, or run a command without touching the mouse. Most of what it does comes from built-in plugins.

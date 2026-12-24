@@ -15,9 +15,13 @@ homebrew: "appflowy"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-screenshots: []
 sources: ["https://github.com/AppFlowy-IO/AppFlowy", "https://github.com/AppFlowy-IO/AppFlowy/blob/main/LICENSE", "https://github.com/AppFlowy-IO/AppFlowy/blob/main/README.md", "https://github.com/AppFlowy-IO/AppFlowy/releases", "https://appflowy.com", "https://appflowy.com/download", "https://appflowy.com/pricing", "https://appflowy.com/what-is-new", "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.0", "https://www.notion.com/help/intro-to-databases"]
-assets: [{"path": "./assets/icon.svg", "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/resources/flowy_icons/40x/app_logo.svg", "credit": "AppFlowy contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "AppFlowy window with a Weekly Brief page of links next to an AI briefing chat panel."
+    source: "https://github.com/user-attachments/assets/619ea154-f714-4859-ad28-4f0bdf5028f7"
+    credit: "AppFlowy contributors"
+assets: [{"path": "./assets/icon.svg", "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/resources/flowy_icons/40x/app_logo.svg", "credit": "AppFlowy contributors", "license": "AGPL-3.0; project trademarks remain with their owners"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/user-attachments/assets/619ea154-f714-4859-ad28-4f0bdf5028f7", "credit": "AppFlowy contributors", "license": "AGPL-3.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.svg"
 ---
 

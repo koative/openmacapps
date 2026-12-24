@@ -14,9 +14,13 @@ freeDownload: true
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-screenshots: []
 sources: ["https://github.com/marktext/marktext", "https://github.com/marktext/marktext/blob/develop/LICENSE", "https://github.com/marktext/marktext/blob/develop/README.md", "https://github.com/marktext/marktext/releases", "https://github.com/marktext/marktext/releases/tag/v0.23.0", "https://marktext.me/docs/basics", "https://marktext.me/docs/editing", "https://marktext.me/docs/themes", "https://typora.io/", "https://formulae.brew.sh/cask/mark-text"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/marktext/marktext/blob/develop/packages/desktop/build/icons/icon.png", "credit": "MarkText contributors", "license": "MIT; project trademarks remain with their owners"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "MarkText window editing a Markdown document with a heading, table, code block and formatting toolbar."
+    source: "https://github.com/marktext/marktext/blob/b35418715b83cc1f83b66014a1d12c52886966fb/docs/assets/marktext.png"
+    credit: "MarkText contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/marktext/marktext/blob/develop/packages/desktop/build/icons/icon.png", "credit": "MarkText contributors", "license": "MIT; project trademarks remain with their owners"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/marktext/marktext/blob/b35418715b83cc1f83b66014a1d12c52886966fb/docs/assets/marktext.png", "credit": "MarkText contributors", "license": "MIT (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

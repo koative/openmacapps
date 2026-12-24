@@ -19,7 +19,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/kovidgoyal/kitty", "https://github.com/kovidgoyal/kitty/blob/master/LICENSE", "https://sw.kovidgoyal.net/kitty/binary", "https://sw.kovidgoyal.net/kitty/", "https://sw.kovidgoyal.net/kitty/overview/", "https://github.com/kovidgoyal/kitty/releases/tag/v0.50.0"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/kovidgoyal/kitty/blob/master/logo/kitty-128.png", "credit": "kitty contributors", "license": "GPL-3.0; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "kitty showing a side by side diff of two images and a Python file inside the terminal."
+    source: "https://github.com/kovidgoyal/kitty/blob/f9a4e171d979842769341886392226e403de3fc9/docs/screenshots/diff.png"
+    credit: "kitty contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/kovidgoyal/kitty/blob/master/logo/kitty-128.png", "credit": "kitty contributors", "license": "GPL-3.0; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/kovidgoyal/kitty/blob/f9a4e171d979842769341886392226e403de3fc9/docs/screenshots/diff.png", "credit": "kitty contributors", "license": "GPL-3.0 (repository license); upstream project screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

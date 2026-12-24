@@ -26,11 +26,20 @@ sources:
   - "https://github.com/manaflow-ai/cmux/blob/main/LICENSE"
   - "https://github.com/manaflow-ai/cmux/releases/latest"
   - "https://cmux.com"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "cmux window with a sidebar of agent sessions and four terminal panes, one outlined in blue."
+    source: "https://github.com/manaflow-ai/cmux/blob/3a02cb3a75ffa606428e23b88965964bb9634bfb/docs/assets/screenshot.png"
+    credit: "cmux contributors"
 assets:
   - path: "./assets/icon.png"
     source: "https://raw.githubusercontent.com/manaflow-ai/cmux/main/Assets.xcassets/AppIcon.appiconset/512%402x.png"
     credit: "Manaflow, Inc."
     license: "GPL-3.0-or-later; upstream app icon, trademarks retained"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/manaflow-ai/cmux/blob/3a02cb3a75ffa606428e23b88965964bb9634bfb/docs/assets/screenshot.png"
+    credit: "cmux contributors"
+    license: "GPL-3.0-or-later (repository license); upstream project screenshot, trademarks retained"
 ---
 
 cmux is a native Swift and AppKit terminal that draws its panes with libghostty and picks up fonts, colours and themes from an existing Ghostty config. Workspaces live in a vertical sidebar that shows each one's git branch, linked pull request, working directory and listening ports. Panes split in both directions, a browser pane can sit next to a shell, and a CLI and socket API can open workspaces, send keystrokes and drive that browser.

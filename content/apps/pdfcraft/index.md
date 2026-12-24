@@ -32,11 +32,20 @@ sources:
   - "https://github.com/storytold/pdfcraft/blob/main/ROADMAP.md"
   - "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2"
   - "https://getartcraft.com/apps/pdfcraft"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "PDFCraft viewing a showcase PDF, with the tools list on the left and review comments on the right."
+    source: "https://github.com/storytold/pdfcraft/blob/f38a5d82557b94dabdfa3ad7aad930fffa246597/docs/images/pdfcraft-viewer.png"
+    credit: "PdfCraft contributors"
 assets:
   - path: ./assets/icon.png
     source: https://github.com/storytold/pdfcraft/blob/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png
     credit: ArtCraft contributors
     license: MIT OR Apache-2.0; upstream app icon, trademarks retained
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/storytold/pdfcraft/blob/f38a5d82557b94dabdfa3ad7aad930fffa246597/docs/images/pdfcraft-viewer.png"
+    credit: "PdfCraft contributors"
+    license: "MIT OR Apache-2.0 (repository license); upstream README screenshot, trademarks retained"
 icon: ./assets/icon.png
 ---
 

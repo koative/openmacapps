@@ -31,11 +31,20 @@ sources:
   - "https://opencode.ai"
   - "https://github.com/anomalyco/opencode/releases/tag/v1.19.5"
   - "https://docs.anthropic.com/en/docs/claude-code/overview"
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "OpenCode desktop window with a chat about adding a dark mode toggle beside a panel showing the changed code."
+    source: "https://github.com/anomalyco/opencode/blob/da459356658cc5b30365c74962bfa09eeb7ced4a/services/site/public/brand/screenshots/opencode-desktop.png"
+    credit: "OpenCode contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/desktop/icons/prod/icon.png
     credit: "OpenCode contributors"
     license: "MIT repository asset; OpenCode name and logo retained by the project"
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/anomalyco/opencode/blob/da459356658cc5b30365c74962bfa09eeb7ced4a/services/site/public/brand/screenshots/opencode-desktop.png"
+    credit: "OpenCode contributors"
+    license: "MIT (repository license); upstream project screenshot, trademarks retained"
 ---
 
 OpenCode works through a coding task with you: it reads the project, edits files and runs shell commands. You type a request in its terminal interface or in the desktop app, choose which actions run on their own and which wait for your approval, and roll back recent changes with `/undo`.

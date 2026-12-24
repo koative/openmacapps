@@ -27,11 +27,20 @@ sources:
   - https://www.warp.dev/blog/warp-is-now-open-source
   - https://www.warp.dev/download
   - https://formulae.brew.sh/cask/warp
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Warp window with an agent running tasks on the left and a code diff review panel on the right."
+    source: "https://github.com/user-attachments/assets/9976b2da-2edd-4604-a36c-8fd53719c6d4"
+    credit: "Warp contributors"
 assets:
   - path: ./assets/icon.png
     source: https://raw.githubusercontent.com/warpdotdev/warp/master/app/channels/stable/icon/no-padding/256x256.png
     credit: Denver Technologies, Inc. (Warp)
     license: Warp name and logo are trademarks of Denver Technologies, Inc.; not covered by the code licenses
+  - path: ./assets/screenshot.webp
+    source: "https://github.com/user-attachments/assets/9976b2da-2edd-4604-a36c-8fd53719c6d4"
+    credit: "Warp contributors"
+    license: "AGPL-3.0-only AND MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 Warp is a terminal built around blocks: each command and its output form a unit you can select, copy, share or search, and input is edited like text in an editor rather than a single shell line. On top of that it adds a file tree, diff views and a panel for running Warp's own agent or third-party command-line agents side by side.

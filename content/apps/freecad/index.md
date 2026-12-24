@@ -21,9 +21,13 @@ homebrew: "freecad"
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
-screenshots: []
 sources: ["https://github.com/FreeCAD/FreeCAD", "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE", "https://github.com/FreeCAD/FreeCAD/blob/main/README.md", "https://github.com/FreeCAD/FreeCAD/releases", "https://www.freecad.org/downloads.php", "https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/src/App/Document.cpp", "https://github.com/FreeCAD/FreeCAD/releases/tag/1.1.4", "https://www.sketchup.com/en/plans-and-pricing", "https://www.freecad.org/"]
-assets: [{"path": "./assets/icon.svg", "source": "https://github.com/FreeCAD/FreeCAD/blob/main/src/Gui/Icons/freecad.svg", "credit": "FreeCAD contributors", "license": "LGPL-2.1-or-later; project trademarks remain with their owners"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "FreeCAD in the Assembly workbench with an excavator arm model, its part tree and joint tools."
+    source: "https://github.com/FreeCAD/FreeCAD/blob/a98869b38b41610780199fcbc162e72b7d86cee2/.github/images/assembly.jpg"
+    credit: "FreeCAD contributors"
+assets: [{"path": "./assets/icon.svg", "source": "https://github.com/FreeCAD/FreeCAD/blob/main/src/Gui/Icons/freecad.svg", "credit": "FreeCAD contributors", "license": "LGPL-2.1-or-later; project trademarks remain with their owners"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/FreeCAD/FreeCAD/blob/a98869b38b41610780199fcbc162e72b7d86cee2/.github/images/assembly.jpg", "credit": "FreeCAD contributors", "license": "LGPL-2.1-or-later (repository license); upstream project screenshot, trademarks retained"}]
 icon: "./assets/icon.svg"
 ---
 

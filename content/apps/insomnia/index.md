@@ -15,7 +15,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/Kong/insomnia", "https://github.com/Kong/insomnia/blob/develop/LICENSE", "https://raw.githubusercontent.com/Kong/insomnia/develop/README.md", "https://insomnia.rest", "https://github.com/Kong/insomnia/releases", "https://github.com/Kong/insomnia/releases/tag/core%4013.4.0", "https://www.postman.com/"]
-assets: [{"path": "./assets/icon.svg", "source": "https://github.com/Kong/insomnia/blob/develop/packages/insomnia/src/ui/images/insomnia-logo.svg", "credit": "Insomnia contributors", "license": "Apache-2.0; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Insomnia showing a POST request with a JSON body and autocomplete menu beside a 200 OK response."
+    source: "https://github.com/Kong/insomnia/blob/4b31dc089c426610262c1e53fc97c29d627a4946/screenshots/main.png"
+    credit: "Insomnia contributors"
+assets: [{"path": "./assets/icon.svg", "source": "https://github.com/Kong/insomnia/blob/develop/packages/insomnia/src/ui/images/insomnia-logo.svg", "credit": "Insomnia contributors", "license": "Apache-2.0; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/Kong/insomnia/blob/4b31dc089c426610262c1e53fc97c29d627a4946/screenshots/main.png", "credit": "Insomnia contributors", "license": "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.svg"
 ---
 

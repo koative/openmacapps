@@ -17,7 +17,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/DevToys-app/DevToys", "https://github.com/DevToys-app/DevToys/blob/main/LICENSE.md", "https://devtoys.app/download", "https://raw.githubusercontent.com/DevToys-app/DevToys/main/README.md", "https://github.com/DevToys-app/DevToys/releases"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/DevToys-app/DevToys/blob/main/assets/logo/MacOS/Stable/256-mac.png", "credit": "DevToys contributors", "license": "MIT; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "DevToys converting a YAML file to JSON in a window on a macOS desktop."
+    source: "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/screenshots/screenshot2.png"
+    credit: "DevToys contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/DevToys-app/DevToys/blob/main/assets/logo/MacOS/Stable/256-mac.png", "credit": "DevToys contributors", "license": "MIT; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/DevToys-app/DevToys/blob/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/screenshots/screenshot2.png", "credit": "DevToys contributors", "license": "MIT (repository license); upstream project screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

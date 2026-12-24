@@ -30,11 +30,20 @@ sources:
 - https://github.com/asmvik/yabai/wiki/Installing-yabai-(latest-release)
 - https://github.com/asmvik/yabai/wiki/Configuration
 - https://github.com/asmvik/yabai/releases/tag/v7.1.25
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "yabai tiling two code editor windows side by side, with a floating terminal on top."
+    source: "https://github.com/asmvik/yabai/blob/b96339d1f8c2bbb45387154da830e96c987a116c/assets/screenshot.png"
+    credit: "yabai contributors"
 assets:
 - path: ./assets/icon.png
   source: https://raw.githubusercontent.com/asmvik/yabai/master/assets/icon/2x/icon-256px%402x.png
   credit: Logo by fools-mate (https://github.com/fools-mate), made freely available for yabai by Åsmund Vikane
   license: MIT; upstream project asset, trademarks retained
+- path: ./assets/screenshot.webp
+  source: "https://github.com/asmvik/yabai/blob/b96339d1f8c2bbb45387154da830e96c987a116c/assets/screenshot.png"
+  credit: "yabai contributors"
+  license: "MIT (repository license); upstream README screenshot, trademarks retained"
 ---
 
 yabai tiles your windows as you open them, splitting the screen by binary space partitioning so nothing overlaps. It works alongside the window manager built into macOS rather than replacing it. You drive it with `yabai -m` commands in Terminal and bind the ones you use to keys with skhd or other hotkey software.

@@ -23,7 +23,12 @@ featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/zed-industries/zed", "https://github.com/zed-industries/zed/blob/main/LICENSE-APACHE", "https://zed.dev/download", "https://github.com/zed-industries/zed/blob/main/LICENSE-GPL", "https://zed.dev/docs/macos", "https://zed.dev/docs/telemetry", "https://zed.dev/docs/collaboration/overview", "https://zed.dev/docs/remote-development", "https://zed.dev/pricing", "https://github.com/zed-industries/zed/blob/main/README.md", "https://zed.dev", "https://raw.githubusercontent.com/zed-industries/zed/main/assets/settings/default.json", "https://zed.dev/docs/migrate/vs-code", "https://zed.dev/releases/stable"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/zed-industries/zed/blob/main/crates/zed/resources/app-icon.png", "credit": "Zed contributors", "license": "GPL-3.0-or-later; project trademarks retained"}]
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "Zed window with Rust code, a git commit graph, a project file tree and a terminal open together."
+    source: "https://github.com/zed-industries/zed/blob/51241d4560e98778bbf56a645655652b45993e96/assets/readme/screenshot.png"
+    credit: "Zed contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/zed-industries/zed/blob/main/crates/zed/resources/app-icon.png", "credit": "Zed contributors", "license": "GPL-3.0-or-later; project trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/zed-industries/zed/blob/51241d4560e98778bbf56a645655652b45993e96/assets/readme/screenshot.png", "credit": "Zed contributors", "license": "GPL-3.0-or-later AND Apache-2.0 (repository license); upstream README screenshot, trademarks retained"}]
 icon: "./assets/icon.png"
 ---
 

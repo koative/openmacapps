@@ -18,8 +18,12 @@ added: "2026-10-17"
 verified: "2026-11-08"
 sources: ["https://github.com/oldj/SwitchHosts", "https://github.com/oldj/SwitchHosts/blob/master/LICENSE", "https://github.com/oldj/SwitchHosts/releases", "https://raw.githubusercontent.com/oldj/SwitchHosts/master/README.md", "https://switchhosts.app", "https://github.com/oldj/SwitchHosts/releases/tag/v5.0.3"]
 icon: "./assets/icon.png"
-assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/oldj/SwitchHosts/master/src-tauri/icons/icon.icns", "credit": "oldj and SwitchHosts contributors", "license": "Apache-2.0; upstream project asset, trademarks retained"}]
-screenshots: []
+screenshots:
+  - src: ./assets/screenshot.webp
+    alt: "SwitchHosts with a list of host profiles and the Local Development hosts file open in the editor."
+    source: "https://github.com/oldj/SwitchHosts/blob/fe7fcf60f28abd70f3c4f0ed85371c461f52606c/screenshots/switchhosts-light.png"
+    credit: "SwitchHosts contributors"
+assets: [{"path": "./assets/icon.png", "source": "https://raw.githubusercontent.com/oldj/SwitchHosts/master/src-tauri/icons/icon.icns", "credit": "oldj and SwitchHosts contributors", "license": "Apache-2.0; upstream project asset, trademarks retained"}, {"path": "./assets/screenshot.webp", "source": "https://github.com/oldj/SwitchHosts/blob/fe7fcf60f28abd70f3c4f0ed85371c461f52606c/screenshots/switchhosts-light.png", "credit": "SwitchHosts contributors", "license": "Apache-2.0 (repository license); upstream README screenshot, trademarks retained"}]
 ---
 
 SwitchHosts stores sets of hosts-file entries side by side and writes the ones you switch on into the system hosts file. You might keep one set that points a domain at a local server and another for staging, then flip between them from the main window or the menu bar.
