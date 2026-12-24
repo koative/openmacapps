@@ -37,4 +37,4 @@ TeX Live already ships with a cross-platform Perl/Tk graphical tool. That built-
 
 It is a graphical front end, not a standalone TeX distribution. To compile it yourself, clone the repository, fetch its Git submodules, and build the project in Xcode on macOS 10.8 or later.
 
-Prebuilt releases are under the BSD-3-Clause license; the record lists macOS 10.9 or later. Updates continue on GitHub. The project publishes each release as a zipped app archive.
+Prebuilt releases are zipped app archives on GitHub for macOS 10.9 or later, under the BSD-3-Clause license.

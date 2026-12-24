@@ -46,4 +46,4 @@ The project wiki documents its keyboard shortcuts. Unlike Typora, EME is open so
 - Export finished notes from Markdown to HTML or PDF.
 - Turn on optional GitHub Gist sync to upload each file after saving.
 
-The repository is archived and has had no push since December 2022. Its final release from July 2020 runs on Electron 7.2.3 and ships a single Mac DMG alongside Linux packages.
+The repository is archived and has had no push since December 2022. Its final release from July 2020 runs on Electron 7.2.3 and ships a single Mac DMG alongside Linux packages. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings. It is an Intel build, which Apple silicon Macs run through Rosetta 2.

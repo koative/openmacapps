@@ -17,7 +17,7 @@ added: "2026-10-17"
 verified: "2026-11-08"
 screenshots: []
 sources: ["https://github.com/Stellarium/stellarium", "https://github.com/Stellarium/stellarium/blob/master/COPYING", "https://github.com/Stellarium/stellarium/blob/master/README.md", "https://github.com/Stellarium/stellarium/releases", "https://stellarium.org/", "https://github.com/Stellarium/stellarium/releases/tag/v26.3", "https://github.com/Stellarium/stellarium/blob/master/src/main.cpp"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/Stellarium/stellarium/blob/master/doc/images/stellarium-logo.png", "credit": "Stellarium contributors", "license": "GPL-2.0; project trademarks remain with their owners"}]
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/Stellarium/stellarium/blob/master/data/icons/256x256/stellarium.png", "credit": "Stellarium contributors", "license": "GPL-2.0; project trademarks remain with their owners"}]
 icon: "./assets/icon.png"
 ---
 

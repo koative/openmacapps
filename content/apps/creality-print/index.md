@@ -32,7 +32,7 @@ assets:
 
 Slice 3D models from the desktop. You can also automate FDM print jobs from the command line with the --slice flag. You can slice all plates or a single plate, load printer and filament presets from JSON files, and save G-code and debug logs to a chosen folder.
 
-Creality Print includes automatic calibrations for printers, a sandwich inner-outer-inner wall mode, and polyhole conversion, while for Klipper firmware, the README recommends adding object exclusion and arc support to printer.cfg. The latest release also merges time-based pre-purging with filament-change purging in a single prime tower on SPARK i8 to avoid oversized towers.
+Creality Print includes automatic calibrations for printers, a sandwich inner-outer-inner wall mode, and polyhole conversion. For Klipper firmware, the README recommends adding object exclusion and arc support to printer.cfg.
 
 Forked from OrcaSlicer, which descends from Bambu Studio, PrusaSlicer, and Slic3r, the app also incorporates SuperSlicer features under the AGPL-3.0 license. An optional networking plugin for Bambu Lab printers relies on non-free libraries from Bambu Lab.
 

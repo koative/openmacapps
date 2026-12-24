@@ -38,4 +38,4 @@ Filters narrow lists by tag, project, and due date, and you can sort tasks by de
 
 To collaborate, share a workspace link from the upcoming view. Anyone can work in a shared workspace without creating an account. Compared with Todoist, Condution is open source under the GPL-3.0 license.
 
-Building from source requires Node 12 or later, git submodules, Yarn, the Ionic CLI, and a Firebase configuration file in `src/backend/secrets.json`. The README notes that the production build command is not written yet. Last pushed in September 2023, the project has seen no new releases since July 2023, and the app is free with optional Patreon donations.
+Building from source requires Node 12 or later, git submodules, Yarn, the Ionic CLI, and a Firebase configuration file in `src/backend/secrets.json`. The README notes that the production build command is not written yet. The project was last pushed in September 2023 and has seen no new releases since July 2023. The app is free, with optional Patreon donations.

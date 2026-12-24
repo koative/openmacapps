@@ -49,4 +49,4 @@ The project relies on the MASShortcut library and takes its interface idea from 
 - Build from source with Xcode 13.1 or later and CocoaPods after running `pod install`.
 - Licensed under MIT, with active releases still published on GitHub.
 
-The record lists macOS 12 or later and both Apple silicon and Intel Macs. Because the repository uses CocoaPods for dependency management, building it yourself takes an extra setup step beyond Xcode.
+Thor runs on macOS 12 or later on Apple silicon and Intel Macs. Because the repository uses CocoaPods for dependency management, building it yourself takes an extra setup step beyond Xcode. The build is notarized, so macOS opens it normally.

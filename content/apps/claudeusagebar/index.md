@@ -28,4 +28,4 @@ Press Cmd+U anywhere on your Mac to pull up your Claude.ai five-hour and weekly 
 
 The main catch is that ClaudeUsageBar depends on Claude.ai internal API endpoints, which can change without warning and break the readout. Setting it up also requires copying the full Cookie header from a usage request in your browser's developer tools, so the app holds a live session credential. It is not affiliated with or endorsed by Anthropic.
 
-ClaudeUsageBar requires macOS 12.0 or later, and the developer says all data stays locally on your Mac. Notifications use NSUserNotification, so no extra permission prompt is needed. If you build from source instead of using the DMG installer, you need Xcode Command Line Tools to run the included shell scripts.
+ClaudeUsageBar requires macOS 12.0 or later, and the developer says all data stays locally on your Mac. Notifications use NSUserNotification, so no extra permission prompt is needed. If you build from source instead of using the DMG installer, you need Xcode Command Line Tools to run the included shell scripts. Releases are signed with a Developer ID and notarized.

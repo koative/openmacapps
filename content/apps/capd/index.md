@@ -41,6 +41,6 @@ Press Control-Option-C anywhere on your Mac to save a web page, text selection, 
 - On-device tagging organizes captures automatically without sending their contents off your Mac.
 - The `capd` CLI exports data and runs `capd mcp` for read-only AI assistant access, while the Raycast extension adds search and capture commands.
 
-Capd requires macOS 26 or later on Apple silicon or Intel Macs. All data sits in a local SQLite database and assets folder, with no account, subscription, cloud service, analytics, or telemetry.
+Capd requires macOS 26 or later on Apple silicon or Intel Macs. All data sits in a local SQLite database and assets folder, with no account, subscription, cloud service, analytics, or telemetry. The build is notarized, so macOS opens it normally.
 
 Page fetching, favicon requests, and update checks are documented in the project's privacy guide, including which network features can be turned off.

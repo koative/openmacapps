@@ -31,8 +31,8 @@ sources:
 
 Leave github.com closed while you work and watch a single icon in your menu bar instead. GithubNotify changes that icon's color when you have unread GitHub notifications, then leaves everything else out of the way.
 
-Building yourself needs Carthage and Xcode. First register a GitHub OAuth application with permission to read notifications and set its callback URL to `github-notify://oauth`, then save the resulting client ID and secret in a `.secrets` file. Run `carthage update`, and build with `xcodebuild` or `GithubNotify.xcodeproj`.
+The prebuilt release is a zip archive that requires macOS 10.10 or later. macOS blocks the first launch because the app is not notarized; you can allow it in System Settings. It is an Intel build, which Apple silicon Macs run through Rosetta 2.
 
-They are only for source builds. Put them in the .secrets file so your copy can read notifications. The prebuilt release is a zip archive requiring macOS 10.10 or later.
+Building it yourself needs Carthage and Xcode. First register a GitHub OAuth application with permission to read notifications and set its callback URL to `github-notify://oauth`. Save the resulting client ID and secret in a `.secrets` file, which only source builds need. Then run `carthage update` and build with `xcodebuild` or `GithubNotify.xcodeproj`.
 
 Both the last commit and the last release date from October 2017, so the project has seen no updates in years. You can review or fork the code under the MIT license.

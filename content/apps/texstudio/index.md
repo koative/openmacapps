@@ -16,7 +16,7 @@ added: "2026-10-17"
 verified: "2026-11-08"
 screenshots: []
 sources: ["https://github.com/texstudio-org/texstudio", "https://github.com/texstudio-org/texstudio/blob/master/COPYING", "https://github.com/texstudio-org/texstudio/blob/master/README.md", "https://github.com/texstudio-org/texstudio/releases", "https://raw.githubusercontent.com/texstudio-org/texstudio/master/README.md", "https://texstudio-org.github.io/getting_started.html", "https://texstudio-org.github.io/compiling.html", "https://texstudio-org.github.io/viewing.html", "https://github.com/texstudio-org/texstudio/releases/tag/4.9.9"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/texstudio-org/texstudio/blob/master/images/appicon.png", "credit": "TeXstudio contributors", "license": "GPL-3.0; project trademarks remain with their owners"}]
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/texstudio-org/texstudio/blob/master/utilities/texstudio.icns", "credit": "TeXstudio contributors", "license": "GPL-3.0; project trademarks remain with their owners"}]
 icon: "./assets/icon.png"
 ---
 

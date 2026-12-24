@@ -37,6 +37,6 @@ Select a file in Finder and press Command+X to cut it. Then press Command+V in a
 - Permission status: check in the menu whether Accessibility access is granted; cmdX starts working without a relaunch once you enable it.
 - Update schedule: check GitHub Releases for updates hourly, daily, weekly, or never.
 
-cmdX requires macOS 14.6 or later and runs natively on both Apple silicon and Intel Macs. You need to grant Accessibility permission under System Settings > Privacy & Security > Accessibility. You can install it through the official Homebrew tap, which tracks releases more closely than the community tap.
+cmdX requires macOS 14.6 or later and runs natively on both Apple silicon and Intel Macs. You need to grant Accessibility permission under System Settings > Privacy & Security > Accessibility. You can install it through the official Homebrew tap, which tracks releases more closely than the community tap. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.
 
 It watches for shortcuts only while Finder is frontmost, without installing global hooks elsewhere. The README says there are no accounts, tracking, analytics, or data collection, and your files never leave your Mac.

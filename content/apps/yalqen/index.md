@@ -41,4 +41,4 @@ Organize your tabs into vertical spaces and open two sites side by side in Yalqe
 
 Ad blocker lists, threat lists, and exchange rates are downloaded through the proxy that you configured. An agent connection also shares data, as described in the settings.
 
-The Mac release files are arm64 builds made for Apple silicon. Yalqen is licensed under the MIT license. It is also available for Windows and Linux.
+Extensions from the Chrome Web Store work. The Mac release is for Apple silicon. Yalqen is licensed under the MIT license. It is also available for Windows and Linux. The build is notarized, so macOS opens it normally.

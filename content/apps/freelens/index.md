@@ -27,7 +27,8 @@ Switch between Kubernetes clusters with color-coded windows so a production cont
 - Inspect Pods, containers, workloads, storage, VolumeAttachments, and CertificateSigningRequests with details covering Kubernetes up to 1.38.
 - Page through large cluster lists without freezing, jump to pages using `kubectl` short names in the command palette, and keep back and forward history inside the active cluster.
 - Assign a separate `kubectl` and `helm` binary per cluster, view node images, and cordon or drain nodes without opening a shell.
-- Forked from Open Lens, Freelens carries forward the open-source line of Lens Desktop under the MIT license.
+
+Forked from Open Lens, Freelens carries forward the open-source line of Lens Desktop under the MIT license.
 
 Freelens requires macOS 13 or later and ships PKG and DMG downloads for both Apple silicon and Intel Macs. Packages are built on macOS 15. You can also install it with Homebrew.
 

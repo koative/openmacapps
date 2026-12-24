@@ -32,7 +32,7 @@ assets:
 
 Type a line like "Pickleball next Friday from 10 to 12 /sport" and Calendr fills in the date, time, duration, and calendar as you type. It highlights recognized text and removes it from the saved title.
 
-The parser supports English and Czech automatically and can be turned off in Settings. Other localizations can opt into English parsing. It serves as an open-source, MIT-licensed alternative to Fantastical.
+The parser supports English and Czech automatically and can be turned off in Settings. Other localizations can opt into English parsing. Calendr is an open-source, MIT-licensed alternative to Fantastical.
 
 - Enter dates and durations with phrases like `tomorrow`, `in 3 days`, `at 2pm`, `for 30 minutes`, or `all day`.
 - Type `/` plus part of a calendar name, such as `/sport`, to fuzzy-match it.

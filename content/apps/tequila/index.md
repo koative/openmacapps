@@ -24,7 +24,7 @@ sources:
   - "https://github.com/caiyuyou1227-glitch/tequila/releases"
 ---
 
-Plan your day, time a work block, check your calendar and read email without switching between separate Mac apps. Tequila brings six modules into one native SwiftUI and AppKit window, with adjustable backgrounds, colors and typography. You can also configure and drag the upper-right region of the interface.
+Plan your day, time a work block, check your calendar and read email without switching between separate Mac apps. Tequila brings six modules into one native SwiftUI and AppKit window, with adjustable backgrounds, colors and typography.
 
 Focus tracks tasks, subtasks and priorities with progress stored separately for each selected date, so checking off a recurring item today leaves other days untouched. You can set all-day or weekday-fixed schedules, track days elapsed and remaining for deadlines, hide tasks without deleting them, and export daily task lists.
 
@@ -33,4 +33,4 @@ Focus tracks tasks, subtasks and priorities with progress stored separately for 
 - Mail unifies multiple inboxes, including Gmail, Outlook, iCloud Mail, Proton Mail, Yahoo Mail, 163 Mail and QQ Mail.
 - Logs stores notes and research in folders, combining text with images and tables.
 
-The record lists macOS 15.2 or later, and the project uses the MIT license. The download's notarization and first-launch steps are not confirmed by the sources.
+Tequila requires macOS 15.2 or later, and the project uses the MIT license. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings.

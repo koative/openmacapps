@@ -32,6 +32,6 @@ assets:
 
 Keep the current week number visible in your menu bar so you can check it without opening a calendar. Choose a label style such as a bare number, `W#`, `Week #`, `WEEK #`, `ISO`, or `x/y`. You can also pad single-digit weeks with a leading zero like `04`. Turning on ISO-8601 week rules starts each week on Monday and can change the week-year near New Year.
 
-WeekNumber needs an Apple silicon Mac with macOS 13 or later. It does not start by itself. To launch it at startup, add `WeekNumber.app` by hand under System Settings, General, Login Items, then click the plus button under Open at Login.
+WeekNumber needs an Apple silicon Mac with macOS 13 or later. It does not start by itself. To launch it at startup, open System Settings, General, Login Items, click the plus button under Open at Login, and add `WeekNumber.app`.
 
 If macOS blocks the first launch, go to System Settings, Privacy & Security, scroll to the WeekNumber warning, and click Open Anyway. Click Open Anyway again in the confirmation dialog to run it.

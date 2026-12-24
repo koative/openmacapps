@@ -37,4 +37,4 @@ You install companion extensions from the Chrome Web Store or Firefox Add-ons, w
 - Active tabs appear across browsers with incognito tabs, non-HTTP pages, and duplicate URLs filtered out.
 - Sync strategies cover one-way master-slave, last-write-wins, and two-way merging, with whitelist and blacklist rules per site.
 
-Requires macOS 14 or later; building from source also needs Xcode 15+, Swift 5.10+, and XcodeGen 2.40+. Browsing data stays local through a WebSocket listener on `127.0.0.1:62333` and `[::1]:62333`, with no external servers. Local native programs can forge an extension Origin, and registration uses a self-reported browser ID. Routing rules and settings sync across Macs through iCloud.
+BrowSync requires macOS 14 or later; building from source also needs Xcode 15+, Swift 5.10+, and XcodeGen 2.40+. Browsing data stays local through a WebSocket listener on `127.0.0.1:62333` and `[::1]:62333`, with no external servers. Local native programs can forge an extension Origin, and registration uses a self-reported browser ID. Routing rules and settings sync across Macs through iCloud.

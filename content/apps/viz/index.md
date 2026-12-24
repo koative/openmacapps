@@ -38,6 +38,6 @@ Select any region of your screen to grab text from images or videos, decode QR c
 
 Customizable hotkeys trigger the main actions, and an optional launch-at-login setting keeps the tool ready. For automation, you can run a shell command after each capture with the recognized text passed through the `[ocr]` token. Captures are saved in a history that persists across restarts.
 
-Viz requires macOS 13 or later, and release builds ship for both Intel and Apple silicon Macs. You can also install it with `brew install viz`. It uses Apache 2.0 with the Commons Clause, so it is source-available rather than open source: you can read and modify the source, but any monetization of Viz or modified versions is prohibited.
+Viz requires macOS 13 or later, and release builds ship for both Intel and Apple silicon Macs. You can also install it with `brew install viz`. It uses Apache 2.0 with the Commons Clause, so it is source-available rather than open source: you can read and modify the source, but any monetization of Viz or modified versions is prohibited. Releases are signed with a Developer ID and notarized.
 
 Development is on hold indefinitely. The developer explains they no longer have time or a personal Mac to build, test, or ship updates, so issues, pull requests, and releases are paused. For network activity, enabling history sync writes captures to iCloud Drive, and the built-in auto-updater fetches release notes and binaries from GitHub Releases.

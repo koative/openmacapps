@@ -41,4 +41,4 @@ A dedicated drawing toolbar puts the pen, eraser, color, and thickness controls 
 
 As a local-first option next to Miro, Vasa needs no account and runs outside a browser. Nothing leaves your Mac unless you enable optional AI features in Settings by supplying your own provider key, such as DeepSeek. Additional AI providers and deeper prompt workflows over board content are still being wired up.
 
-The prebuilt download requires macOS 14 or later on Apple silicon, and if you build from source, you need macOS 14 or later and Xcode 15 or later. The build script accepts arm64 and x86_64. The released DMG is Apple silicon only.
+The prebuilt DMG requires macOS 14 or later and is Apple silicon only. Building from source needs macOS 14 or later and Xcode 15 or later, and the build script accepts arm64 and x86_64.

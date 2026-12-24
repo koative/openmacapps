@@ -43,4 +43,4 @@ Open a `.ly` file or use the Score Wizard, run LilyPond, and click notes in the 
 
 Frescobaldi works with multiple versions of LilyPond and picks the right one automatically. When a piece is finished, you can run LilyPond without point-and-click links to produce a smaller PDF. It also includes a built-in LilyPond documentation browser, dark and light icon themes on macOS, and customizable colors, fonts, and shortcuts.
 
-Built in Python and PyQt under the GPL-2.0-or-later license, Frescobaldi publishes separate disk images for Apple silicon and Intel Macs. MusicXML export remains experimental.
+Built in Python and PyQt under the GPL-2.0-or-later license, Frescobaldi publishes separate disk images for Apple silicon and Intel Macs.

@@ -29,7 +29,7 @@ assets:
 
 When you keep many windows open in the same app, DevSwitcher2 upgrades Command-` to jump between them and adds an optional Command-Tab switcher across apps. Hold the modifier keys and repeatedly press the trigger key to cycle. Add Shift to reverse. Press Escape to cancel, or click an item directly.
 
-It requires macOS 12.0 or later and Accessibility permission, which the app guides you through at first launch, while the inter-app switcher starts off disabled. Turn it on manually in Preferences if you want it.
+It requires macOS 12.0 or later and Accessibility permission, which the app guides you through at first launch. The inter-app switcher starts off disabled, so turn it on in Preferences if you want it.
 
 To keep crowded switchers readable, three title strategies show the first part, the last part, or text extracted using a custom separator. That surfaces project names for apps like Xcode and VS Code, and you can assign per-app rules by bundle ID. Custom hotkeys support conflict warnings, and hiding the menu bar icon still lets you reopen Preferences from Applications, Finder, or Spotlight.
 

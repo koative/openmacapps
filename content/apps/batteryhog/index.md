@@ -41,4 +41,4 @@ Per-app rankings use Estimated Impact, a relative score from current CPU and mem
 - Optional Agent Mode queues heavy commands on battery through `batteryhog-gate` and runs them unrestricted on AC power.
 - An optional `enable-no-password.sh` script installs a scoped `sudoers` rule so toggling Low Power Mode skips admin prompts.
 
-Battery Hog requires macOS 11 or later on Apple silicon. Monitoring reads only built-in macOS tools with no analytics or uploads. Its only network request checks GitHub's signed update feed manually or on an opt-in daily schedule, while Homebrew installs stay managed by `brew upgrade`.
+Battery Hog requires macOS 11 or later on Apple silicon. Monitoring reads only built-in macOS tools with no analytics or uploads. Its only network request checks GitHub's signed update feed manually or on an opt-in daily schedule, while Homebrew installs stay managed by `brew upgrade`. The build is notarized, so macOS opens it normally.

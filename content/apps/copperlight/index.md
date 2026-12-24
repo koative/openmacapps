@@ -44,4 +44,4 @@ Opening the launcher surfaces upcoming calls, due reminders, running timers, and
 - Calendar views, reminders, contacts, browser tabs, open ports, and processes stay searchable in one place.
 - On-screen text capture reads dragged areas locally, and on-device translation works on macOS 26.
 
-Copperlight requires macOS 15 or later on Apple silicon or Intel. It has no account, telemetry, or AI service, and keeps data like contacts on your Mac. Some tools contact outside services when used: stocks query Yahoo Finance, weather uses Open-Meteo, and the speed test hits Apple's servers through macOS.
+Copperlight requires macOS 15 or later on Apple silicon or Intel. It has no account, telemetry, or AI service, and keeps data like contacts on your Mac. Some tools contact outside services when used: stocks query Yahoo Finance, weather uses Open-Meteo, and the speed test hits Apple's servers through macOS. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

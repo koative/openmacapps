@@ -32,6 +32,6 @@ assets:
 
 Copy a screenshot to your clipboard, open ClipZilla, and mark it up before putting the edited image back on the clipboard. The editor provides four tools: rectangles, arrows, freehand drawing, and text. When you finish, click Done or press Enter to copy the result back.
 
-ClipZilla requires macOS 13.0 or later. It works around the clipboard instead of opening image files directly, so take a screenshot to the clipboard first, for instance with Command-Shift-4 and Control. Pressing Enter saves and quits, and pressing Esc quits without saving.
+ClipZilla requires macOS 13.0 or later. It works around the clipboard instead of opening image files directly, so take a screenshot to the clipboard first, for instance with Command-Shift-4 and Control. Pressing Enter saves and quits, and pressing Esc quits without saving. macOS blocks the first launch because the app is not notarized; you can allow it in System Settings.
 
 Automation tools or launchers can open the editor with the `clipzilla://annotate` URL scheme. Inside the editor, Command-Z undoes, Command-Shift-Z redoes, and Delete removes the selected annotation. Text boxes cap their width, accept Command-V pasting, and close when you switch tools. Clicking elsewhere on the canvas returns to the select tool.

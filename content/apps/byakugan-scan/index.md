@@ -10,7 +10,7 @@ tags:
   - menu-bar
 repository: "https://github.com/halcyon-past/byakugan-scan"
 website: "https://byakugan-scan.aritro.cloud"
-license: "MIT"
+license: "Apache-2.0"
 licenseUrl: "https://github.com/halcyon-past/byakugan-scan/blob/main/LICENSE"
 download: "https://github.com/halcyon-past/byakugan-scan/releases/latest"
 macos: "14"
@@ -39,4 +39,4 @@ Byakugan Scan requires macOS 14 or later and Screen Recording permission in Syst
 
 Beyond plain text, Byakugan Scan detects table layouts and formats them as Markdown tables or CSV. It rejoins hyphenated words split across line breaks and lets you preserve line breaks, join paragraphs, or append scans to the clipboard. A floating HUD pill shows word and character counts plus actions for links, emails, and phone numbers, paired with selectable shutter or system sounds.
 
-Captures go straight to memory instead of temporary disk files, and scan history stays locally in `~/Library/Application Support/ByakuganScan/history.json`. The developer says the app has no network client entitlements, no analytics SDKs, and no external Swift package dependencies. You can install it via Homebrew cask or GitHub release downloads.
+Captures go straight to memory instead of temporary disk files, and scan history stays locally in `~/Library/Application Support/ByakuganScan/history.json`. The developer says the app has no network client entitlements, no analytics SDKs, and no external Swift package dependencies. Homebrew and GitHub both offer it. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings.

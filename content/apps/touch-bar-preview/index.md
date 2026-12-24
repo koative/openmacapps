@@ -42,4 +42,4 @@ Drag a PNG or JPEG image onto Touch Bar Preview or its Dock icon to see your des
 
 Apps cannot hide the system Control Strip on the right side of the Touch Bar. According to Apple documentation quoted in the README, only the user can hide it to give the frontmost app the full width.
 
-The download requires macOS 10.12.2 or higher and targets Intel Macs. Development stopped years ago: the latest release shipped in October 2018, and the last push to the repository was in July 2019.
+The download requires macOS 10.12.2 or higher and targets Intel Macs. Development stopped years ago: the latest release shipped in October 2018, and the last push to the repository was in July 2019. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings.

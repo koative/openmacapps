@@ -38,4 +38,4 @@ In Terminal, iTerm2, and Ghostty, FlowPeek frames printed diagrams and rejoins w
 
 Press Option-Shift-Command-H to search past diagrams saved locally in Application Support. When exact text misses, the macOS language model finds the three closest matches on your Mac.
 
-FlowPeek runs on macOS 14 or later on Apple silicon or Intel. Accessibility is the only requested permission; without it, copying diagrams still works. Mermaid is bundled locally, so rendering sends no network requests. The optional AI generator stays off until you switch it on, and sends data only when you press Generate using your own key.
+FlowPeek runs on macOS 14 or later on Apple silicon or Intel. Accessibility is the only requested permission; without it, copying diagrams still works. Mermaid is bundled locally, so rendering sends no network requests. The optional AI generator stays off until you switch it on, and sends data only when you press Generate using your own key. The build is notarized, so macOS opens it normally.

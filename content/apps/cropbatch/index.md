@@ -34,7 +34,7 @@ assets:
 
 Drag a folder of screenshots or photos into CropBatch to trim, blur sensitive details, watermark, and resize every file in one pass. You can adjust crop edges with handles or exact pixel values, apply global blur or pixelate regions with per-image overrides, round corners, and split images into tiled grids.
 
-CropBatch requires macOS 15.0 or later. Note that the repository README previews a 1.7 interface in final testing, while the public GitHub download is still 1.6. Using Save in Place overwrites your original files after confirmation, so use standard export when you need to keep originals or convert formats.
+CropBatch requires macOS 15.0 or later. The README previews a 1.7 interface in final testing, while the public GitHub download is still 1.6. Using Save in Place overwrites your original files after confirmation, so use standard export when you need to keep originals or convert formats.
 
 Export supports PNG, JPEG, HEIC, TIFF, and WebP, including lossy or lossless WebP, while PNG and WebP preserve transparency for rounded corners. You can resize to fixed dimensions, cap width or height, scale by percentage, preview estimated output sizes, and automate processing with a watched folder. Keyboard shortcuts handle navigation, edge snapping, blur drawing, undo, and fine 1-pixel or 10-pixel crop tweaks.
 

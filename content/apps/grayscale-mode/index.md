@@ -27,4 +27,4 @@ Press Option-Command-G to switch your display to grayscale and back, or toggle i
 
 Activity stopped several years ago: the latest release came out in April 2020, and the last push to the repository was in September 2021. Updating from an older version resets the Enable on right-click setting because its UserDefaults key was renamed.
 
-It requires macOS 10.14 and targets Intel Macs, shipping as a disk image on GitHub releases. Under the hood, it pulls in LaunchAtLogin, Defaults, and MASShortcut. The source code uses the MIT license, though the README excludes images and other assets and forbids reusing, modifying, or distributing them.
+It requires macOS 10.14 and targets Intel Macs, shipping as a disk image on GitHub releases. Under the hood, it pulls in LaunchAtLogin, Defaults, and MASShortcut. The source code uses the MIT license, though the README excludes images and other assets and forbids reusing, modifying, or distributing them. Releases are signed with a Developer ID and notarized. It is an Intel build, which Apple silicon Macs run through Rosetta 2.

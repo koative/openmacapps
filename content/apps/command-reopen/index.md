@@ -39,4 +39,4 @@ The free direct build comes from GitHub. The Mac App Store version adds automati
 - Lets you hide the menu bar icon while it runs in the background.
 - Adds options in the direct build to restore all minimized windows and cycle windows from a Dock click.
 
-Command Reopen requires macOS 13 or later. Every app decides whether to answer the reopen request, so not every switch opens a window. Window handling stays on your Mac. Both builds send anonymous product analytics (the GitHub build since version 1.5.5); the developer says these exclude app names, window titles, and personal data.
+Command Reopen requires macOS 13 or later. Every app decides whether to answer the reopen request, so not every switch opens a window. Window handling stays on your Mac. Both builds send anonymous product analytics (the GitHub build since version 1.5.5); the developer says these exclude app names, window titles, and personal data. The download is signed and notarized by Apple.

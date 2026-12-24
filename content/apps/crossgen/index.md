@@ -33,8 +33,8 @@ assets:
 
 Generate, edit, and organize AI images inside one desktop workspace, then reuse your outputs as reference images for the next run. The same runtime powers a JSON CLI and a local stdio MCP server, sharing your API profiles, queue, History, and Gallery. Once you install the app, CLI and MCP use require no separate Node.js, npm, pnpm, global package, or local HTTP service.
 
-You must supply your own API keys, and the Mac release only ships Apple silicon builds. The released v0.3.4 version does not support real video generation or video editing, though you can import and preview GIF and video assets. A newer release is still in development.
+You must supply your own API keys. The Mac release is Apple silicon only. The released app does not support real video generation or video editing, though you can import and preview GIF and video assets. The download is signed and notarized by Apple.
 
-Image controls cover quality from auto through max, custom dimensions in multiples of 16 up to 4K, background options, and PNG, JPEG, or WebP output. Edits accept up to 16 reference images, masks, and inpainting, and requests can return up to 10 images with streaming previews. Model discovery probes exact provider IDs before enabling a launch. Separating GPT Image 2, 2.5 variants, and Gemini models is planned for the unreleased v0.3.5.
+Image controls cover quality from auto through max, custom dimensions in multiples of 16 up to 4K, background options, and PNG, JPEG, or WebP output. Edits accept up to 16 reference images, masks, and inpainting, and requests can return up to 10 images with streaming previews. Model discovery probes exact provider IDs before enabling a launch.
 
 The Codex plugin defaults to readonly mode; paid generation, asset export, destructive actions, queue changes, and local path disclosure need explicit confirmation. CrossGen also handles `crossgen://` AppLink provider imports with a confirmation dialog. It stores API keys with local protection, never logs them, and never shows them in full.

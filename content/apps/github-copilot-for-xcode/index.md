@@ -36,6 +36,6 @@ Press Tab in Xcode to accept the first line of an AI code suggestion, or Option 
 - Agent Mode edits project files, creates files and directories, searches your codebase, runs terminal commands, and calls configured MCP tools.
 - Additional features include Code Review, Next Edit Suggestions, MCP Registry, and Copilot Vision.
 
-You need macOS 13 or later, Xcode 14 or later, and a GitHub account. First launch usually adds a background item automatically and requests Accessibility permission, while you must enable the Xcode Source Editor Extension manually. Signing in opens a browser window. It copies an authorization code to your clipboard. Turn off Xcode's Predictive code completion in Text Editing preferences to avoid conflicting suggestions.
+You need macOS 13 or later, Xcode 14 or later, and a GitHub account. First launch usually adds a background item automatically and requests Accessibility permission, while you must enable the Xcode Source Editor Extension manually. Signing in opens a browser window and copies an authorization code to your clipboard. Turn off Xcode's Predictive code completion in Text Editing preferences to avoid conflicting suggestions.
 
-Use version 0.50.0 or later to stay compatible with upcoming usage-based billing updates in the usage panel and model picker, and install via Homebrew or the DMG. Update inside the app or from a new DMG. Restart Xcode after each update.
+Use version 0.50.0 or later to stay compatible with usage-based billing in the usage panel and model picker. Install via Homebrew or the DMG. Update inside the app or from a new DMG. Restart Xcode after each update.

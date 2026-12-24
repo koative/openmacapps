@@ -39,4 +39,4 @@ Clipfield runs only on Apple silicon Macs with macOS 14 or later. The global sho
 
 Entries marked private by password managers are ignored, and you can exclude specific apps in Settings. Optional encryption at rest seals clip and snippet contents with AES-GCM using a 256-bit key in the macOS Keychain. Metadata such as timestamps, source app, tags, and a content hash stays unencrypted so search and deduplication continue to work. That key is device-local and never syncs across Macs.
 
-As an open-source alternative to Paste under the MIT License, Clipfield keeps your history on the Mac. The developer says nothing leaves your machine and asks contributors to avoid network code, analytics, and telemetry, and the release DMG is signed with a Developer ID and notarized.
+As an open-source alternative to Paste under the MIT License, Clipfield keeps your history on the Mac. The developer says nothing leaves your machine and asks contributors to avoid network code, analytics, and telemetry. The release DMG is signed with a Developer ID and notarized.

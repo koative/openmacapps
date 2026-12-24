@@ -38,4 +38,4 @@ Select files and folders to package into an encrypted zip or 7z archive, leaving
 
 The main limit is format direction: Zipper extracts rar files, but it only exports zip and 7z archives, not rar. The `.gitignore` exclusion feature also applies only when creating a zip.
 
-Zipper requires macOS 13 or later and runs on both Intel and Apple silicon Macs. Alongside the GitHub release disk image, you can install it from the Mac App Store or with Homebrew using the third-party tap command `brew install --cask kshah00/tap/zipper`. Its latest release fixes window management when extracting files and is licensed under the MIT License.
+Zipper requires macOS 13 or later and runs on both Intel and Apple silicon Macs. Alongside the GitHub release disk image, you can install it from the Mac App Store or with Homebrew using the third-party tap command `brew install --cask kshah00/tap/zipper`. Zipper is licensed under the MIT License. The download is signed and notarized by Apple.

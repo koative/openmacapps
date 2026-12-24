@@ -23,7 +23,7 @@ sources:
   - "https://github.com/pavloshargan/whoisbadai/releases"
 ---
 
-Hold your left AirPod in one hand and flick it like a whip to lash an animated whip across the screen. Using Core Motion to read the accelerometer and gyroscope, the app plays a sound and draws a rope-physics whip over a transparent, click-through overlay before fading it out. The whip is drawn in code with no images or third-party dependencies, and closing the window leaves it running in the menu bar.
+Hold your left AirPod in one hand and flick it like a whip to crack an animated whip across the screen. Using Core Motion to read the accelerometer and gyroscope, the app plays a sound and draws a rope-physics whip over a transparent, click-through overlay before fading it out. The whip is drawn in code with no images or third-party dependencies, and closing the window leaves it running in the menu bar.
 
 It requires macOS 14 or later plus AirPods Pro, AirPods 3rd generation, AirPods Max, or Beats Fit Pro. To keep the sensor active in your hand, open Bluetooth settings, turn off Automatic Ear Detection, and set Microphone to Always Left AirPod. On first launch, approve Motion & Fitness access and check Enable.
 

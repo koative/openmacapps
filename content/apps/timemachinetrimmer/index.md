@@ -32,11 +32,11 @@ assets:
 Clear old Time Machine backups and snapshots from a full backup disk with TimeMachineTrimmer instead of running deletion commands by hand. The MIT-licensed utility uses SwiftUI and targets people managing storage on a Time Machine volume.
 
 - Deletes old backups from any Time Machine volume to reclaim disk space
-- Removes unwanted snapshots to free up disk space
+- Removes unwanted snapshots as well
 - Does not yet support macOS 27 Golden Gate, where issues are known and a future update is planned
 - Installs via a third-party Homebrew tap after you run `brew trust ricardoleal/tap/time-machine-trimmer`
 - Compiles from source with Xcode 26 or newer on macOS 26 Tahoe
 
-Although the recorded minimum is macOS 14.4, the developer tests only on macOS 26 Tahoe, and known macOS 27 issues are to be addressed in a future update. When building from source, change the Xcode signing team to your own, otherwise entitlements may not persist.
+The app requires macOS 14.4 or later, but the developer tests only on macOS 26 Tahoe. When building from source, change the Xcode signing team to your own, otherwise entitlements may not persist.
 
 Release downloads are not signed with a paid Apple Developer ID certificate, so macOS may block the first launch. Right-click the app in Applications, choose Open, and confirm the prompt to start it.

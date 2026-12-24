@@ -35,6 +35,6 @@ When you copy text or code and keep switching to a browser chatbot, ClipAI moves
 
 AI prompts need your own API key from OpenAI or Google Gemini, entered in Settings. Any item you run through a prompt goes to that chosen provider.
 
-ClipAI includes prompt templates for code reviews, JIRA ticket drafts, and text rewrites. You can also write custom prompts using the `{input}` placeholder for the copied content and assign each one a global hotkey. The release notes add support for Gemini 3 models.
+ClipAI includes prompt templates for code reviews, JIRA ticket drafts, and text rewrites. You can also write custom prompts using the `{input}` placeholder for the copied content and assign each one a global hotkey.
 
-As an open-source alternative to Paste under the MIT License, ClipAI runs on both Apple silicon and Intel Macs. Homebrew users can run `brew install --cask michaelh03/clipai/clipai`.
+As an open-source alternative to Paste under the MIT License, ClipAI runs on both Apple silicon and Intel Macs. Homebrew users can run `brew install --cask michaelh03/clipai/clipai`. The build is notarized, so macOS opens it normally.

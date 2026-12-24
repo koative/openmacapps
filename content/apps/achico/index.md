@@ -34,11 +34,11 @@ assets:
 
 Drop heavy PDFs, images, videos, or audio files into the window for smaller copies before sending them. Achico runs locally on your Mac. It uses PDFKit, AVFoundation, and Core Graphics, processing files in parallel through a SwiftUI interface.
 
-Drag multiple files in at once or choose them from a file dialog, and a progress indicator tracks each file before reporting the space saved afterward. System light or dark appearance works.
+Drag multiple files in at once or choose them from a file dialog, and a progress indicator tracks each file before reporting the space saved afterward. The window follows your system's light or dark appearance.
 
 - Supported images and documents: Accepts PDF, JPEG, PNG, HEIC, TIFF, still and animated GIF, BMP, WebP, SVG, ICO, and CR2, NEF, or ARW RAW files.
 - Supported video and audio: Handles MP4, MOV, AVI, MPEG, M4V, WAV, MP3, and AIFF.
 - Compression controls: Adjusts quality levels, sets maximum dimensions for images and videos, and keeps or removes metadata.
 - Automatic conversion: Converts less efficient formats automatically as part of shrinking them.
 
-Achico requires macOS 14.0 or later and ships as a zipped app under the MIT license, with its last release arriving in November 2024 to fix replacing existing files. The repository calls it a local compressor. Folder monitoring, custom presets, Quick Look integration, and progress notifications remain planned rather than built in.
+Achico requires macOS 14.0 or later and ships as a zipped app under the MIT license. Its last release arrived in November 2024. Folder monitoring, custom presets, Quick Look integration, and progress notifications remain planned rather than built in. The download is signed and notarized by Apple.

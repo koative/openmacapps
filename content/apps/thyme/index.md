@@ -30,13 +30,10 @@ assets:
 icon: ./assets/icon.png
 ---
 
-Thyme is a task timer for OS X. Thyme stays focused on basic task timing for OS X without adding project management or extra tracking layers.
+Press start and Thyme counts how long you spend on a task. It keeps a record of the time you logged, so you can look back later without writing anything down. There are no projects, reports or accounts around it.
 
-A separate web version, Thyme Web, runs at a Netlify link if you also work on non-Mac systems. The repository itself stays open under the MIT license and has not been archived on GitHub.
+The timer can pause by itself when the Mac sleeps, the screen saver starts or the screen locks. That keeps a coffee break out of the total. Your data exports to JSON.
 
-- Times individual tasks in a minimal OS X app
-- Fixed a bug where pause on sleep resumed even if the timer was not paused
-- Points non-Mac users to the Thyme Web companion site
-- Ships as a standalone DMG release under the MIT license
+Thyme also responds to AppleScript with four commands: start, stop, pause and toggle. A script or a launcher can therefore control the timer without opening its menu.
 
-Activity on the repository stopped in January 2020, and the latest packaged release dates back to May 2015. Treat it as an older, unmaintained project rather than software that tracks recent macOS releases.
+The project is finished rather than active. Version 0.5.1 is the last release, and the code has not changed since January 2020. The project does not name a minimum macOS version, and macOS may ask you to approve the first launch in System Settings. The source is under the MIT license, and the same author runs Thyme Web for people who are not on a Mac.

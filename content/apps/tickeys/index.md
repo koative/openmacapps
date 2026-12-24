@@ -38,4 +38,4 @@ The latest release dates back to February 2016 and targets Yosemite in its filen
 
 Each custom scheme matches its folder name, sets a display name, and lists its WAV files. The non_unique_count value auto-maps leading sounds to regular keys, while key_audio_map pins specific keys like enter, space, or backspace. Relaunch the app to load your edits.
 
-Tickeys carries an MIT license and links to separate community versions for Linux and Windows. The repository is not archived on GitHub, though no new Mac release has shipped since that 2016 DMG.
+Tickeys carries an MIT license and links to separate community versions for Linux and Windows. The repository is not archived on GitHub, though no new Mac release has shipped since that 2016 DMG. The build is notarized, so macOS opens it normally.

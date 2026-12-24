@@ -30,7 +30,7 @@ assets:
     license: "AGPL-3.0 repository asset; fob name and icon retained by the author"
 ---
 
-Run ssh or git push and approve with Touch ID, Apple Watch, or your password instead of a key file in `~/.ssh`. The app generates P-256 keys inside your Mac's Secure Enclave, so nothing usable sits on disk. Nothing can be copied.
+Run ssh or git push and approve with Touch ID, Apple Watch, or your password instead of a key file in `~/.ssh`. The app generates P-256 keys inside your Mac's Secure Enclave, so nothing usable sits on disk and nothing can be copied.
 
 You manage keys through a menu bar app and a matching `fob` command-line tool that share `~/.fob`. Both use the same destination-aware prompt, naming the verified host before you touch the sensor. `fob setup` adds new hosts. `fob adopt` moves existing servers and Git hosts over, next to your old key, until you retire it.
 

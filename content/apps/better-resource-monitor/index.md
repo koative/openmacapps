@@ -43,4 +43,4 @@ Glance at the menu bar to track CPU, memory, GPU, free disk space, and network s
 
 Better Resource Monitor runs on Intel and Apple Silicon Macs with macOS 13 or newer. Warning thresholds are fixed and cannot be customized, though you can disable the orange highlight from the tray menu. Hidden metrics and network speed never trigger warnings. Unlike iStat Menus, it runs without a root helper or analytics, and it leaves out hardware controls and deep sensor history.
 
-The GitHub DMG and Homebrew cask do not update automatically, while the Mac App Store version includes automatic updates. The GitHub and Mac App Store distributions include the same monitoring features. The developer says the app makes zero network requests and sends no analytics or telemetry.
+The GitHub DMG and Homebrew cask do not update automatically, while the Mac App Store version includes automatic updates. The GitHub and Mac App Store distributions include the same monitoring features. The developer says the app makes zero network requests and sends no telemetry.

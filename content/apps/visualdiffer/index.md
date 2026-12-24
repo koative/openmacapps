@@ -42,4 +42,4 @@ Drag two folders into a VisualDiffer window to see which files are added, modifi
 
 Because the app is sandboxed, it can only access files and folders you explicitly grant, and visdiff is not added to your PATH automatically. Create a symlink from `/Applications/VisualDiffer.app/Contents/Helpers/visdiff` to `/usr/local/bin/visdiff` if you want to run it from the shell. You can also install the app with `brew install visualdiffer`.
 
-VisualDiffer requires macOS 13.5 or later, is notarized, and checks for updates automatically each time it launches. This release is a from-scratch Swift rewrite of the older Objective-C app, and the project warns that regressions or new bugs are possible.
+VisualDiffer requires macOS 13.5 or later, is notarized, and checks for updates automatically each time it launches. The current app is a from-scratch Swift rewrite of the older Objective-C app, and the project warns that regressions or new bugs are possible.

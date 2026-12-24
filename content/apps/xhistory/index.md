@@ -34,4 +34,4 @@ Recall earlier terminal commands by opening xHistory from the menu bar, a shortc
 
 Auto Fill simulates keyboard input to insert a command into your terminal, so it requires Accessibility permission. After your first launch, executed commands will not appear until you open a new shell session.
 
-xHistory requires macOS 12 or later and installs from GitHub Releases or via Homebrew with `lihaoyun6/tap/xhistory`. Its release notes state that the developer certificate was refreshed and a Magic Slice search bug was fixed. The source code is released under AGPL-3.0, with the latest push in June 2025.
+xHistory requires macOS 12 or later and installs from GitHub Releases or via Homebrew with `lihaoyun6/tap/xhistory`. The source code is released under AGPL-3.0, with the latest push in June 2025.

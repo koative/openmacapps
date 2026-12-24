@@ -39,4 +39,4 @@ Native code uses Rizin for quick opens or Ghidra 12.x with Java 21 through REA f
 
 Unlike IDA Pro, Eleven is open source under Apache 2.0 and pairs external analysis engines with your own agent. It requires macOS 14 or later on Apple silicon and is signed and notarized by Apple.
 
-The README's installer is a shell script, and first launch downloads or reuses Rizin, Ghidra 12.x with Java 21, and needed agent adapters. Android analysis also needs jadx.
+The installer is a shell script, and first launch downloads or reuses Rizin, Ghidra 12.x with Java 21, and needed agent adapters. Android analysis also needs jadx.

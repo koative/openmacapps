@@ -37,6 +37,6 @@ If a machine is not detected, create a manual bookmark that points to its Vagran
 
 - Needs VirtualBox and Vagrant installed, with both `VBoxManage` and `vagrant` available on your PATH.
 - Requires `prlctl` on your PATH if you manage machines with Parallels.
-- Supports Dark Mode as of the December 2019 release.
+- Supports Dark Mode.
 
-The app targets OS X 10.8 Mountain Lion or later and runs on Intel Macs only under the MIT license. Its latest release shipped in December 2019, and the last repository push was in May 2020, with no updates since.
+The app targets OS X 10.8 Mountain Lion or later and runs on Intel Macs only. It is released under the MIT license. Its latest release shipped in December 2019, and the last repository push was in May 2020, with no updates since. The download is not notarized, so macOS blocks the first launch until you allow it in System Settings. Apple silicon Macs run this Intel app through Rosetta 2.

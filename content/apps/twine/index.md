@@ -32,11 +32,8 @@ assets:
 
 Map out branching scenes and link them together to build interactive stories. Twine runs as an Electron desktop app on macOS, Windows, and Linux, or in a browser at twinery.org.
 
-The editor comes with minified story formats maintained in separate repositories. You can also build it yourself from source.
-
-- Harlowe and SugarCube ship as minified story formats pulled from their own repositories.
-- Snowman and Paperthin are also bundled as separate story formats.
-- Binary packages on the Releases tab cover macOS, Windows, and Linux, and the same app also runs in a browser.
+- Harlowe, SugarCube, Snowman, and Paperthin ship as minified story formats, each maintained in its own repository.
+- Binary packages on the Releases tab cover macOS, Windows, and Linux, and community builds exist in places such as the Snap Store and Arch User Repository.
 - Building from source uses Node.js commands, and editing documentation separately requires installing mdbook.
 
 Release builds post an autoupdater file to twinery.org for version checks. If a macOS build skips notarization because Apple credentials were omitted, you must right-click the app to open it manually. Running the Electron development build from source can damage your Twine stories folder, so back it up first.

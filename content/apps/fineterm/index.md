@@ -39,4 +39,4 @@ Press Command-N inside Terminal.app to pull up your saved SSH, Telnet, or local 
 
 FineTerm requires macOS 12 or later. Because it intercepts mouse and keyboard events and sends Command-V keystrokes to Terminal, you must grant Accessibility access in System Settings and restart the app.
 
-It drives Terminal.app through AppleScript and stores large clipboard items in an AES-GCM encrypted file named `clipboard_blobs.enc`. You can also build the app bundle with Command Line Tools and the included `build.sh` script instead of installing the release DMG.
+It drives Terminal.app through AppleScript and stores large clipboard items in an AES-GCM encrypted file named `clipboard_blobs.enc`. You can also build the app bundle with Command Line Tools and the included `build.sh` script instead of installing the release DMG. macOS blocks the first launch because the app is not notarized; you can allow it in System Settings.

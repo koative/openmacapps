@@ -36,4 +36,4 @@ The main caveat is the Using Significant Energy list, which is a heuristic rathe
 
 ChargeMonitor reads from system power sources and the smart battery interface, runs with no Dock icon, and needs no extra permissions. It supports Apple silicon and Intel Macs and can be installed with the Homebrew cask `CrashSystemZ/chargemonitor/chargemonitor`.
 
-According to the developer, no data leaves for external servers; update checks contact only the public GitHub Releases API with no personal data.
+According to the developer, no data goes to external servers; update checks contact only the public GitHub Releases API with no personal data.

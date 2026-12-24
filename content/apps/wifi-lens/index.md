@@ -32,8 +32,8 @@ assets:
 
 When a wireless connection drops or slows down, you can inspect nearby networks and trace the fault with WiFi Lens. It scans the 2.4, 5, and 6 GHz bands to map signal strength, channel congestion, security details, and region-aware channel suggestions. Network Check walks through your Mac, the local network, and the internet, testing gateways, DNS, HTTP/HTTPS, optional IPv6, and proxy settings. It lists each detected gateway. It flags the first one that fails to reply.
 
-The open-source edition stops at live diagnostics and exports, while features such as continuous observation, menu bar status, and saved problem records belong to the paid Pro edition. So do network reliability scores, historical baselines, spectrum recording, and the Wi-Fi Calling Test. It requires macOS 14.6 or later on Apple Silicon or Intel, and 6 GHz scanning requires Wi-Fi 6E or Wi-Fi 7 hardware.
+The open-source edition stops at live diagnostics and exports, while features such as continuous observation, menu bar status, and saved problem records belong to the paid Pro edition. So do network reliability scores, historical baselines, spectrum recording, and the Wi-Fi Calling Test. WiFi Lens requires macOS 14.6 or later on Apple Silicon or Intel, and 6 GHz scanning requires Wi-Fi 6E or Wi-Fi 7 hardware.
 
-You also get roaming tests, AP Radar, Bluetooth LE scanning, and chart exports. An optional local MCP server exposes live scan data on `127.0.0.1` for compatible AI tools.
+The open-source edition also includes roaming tests, AP Radar, Bluetooth LE scanning, and chart exports. An optional local MCP server exposes live scan data on `127.0.0.1` for compatible AI tools.
 
 Wi-Fi scan data stays on your Mac. No account, cloud sync, or usage telemetry is required. Network Check does contact public diagnostic endpoints. It also checks your configured proxy when needed. Reading SSIDs requires Location Services permission, though the developer says WiFi Lens does not read GPS location. Review your AI client's privacy practices before connecting it to the local MCP server.

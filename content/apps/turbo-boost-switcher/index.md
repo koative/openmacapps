@@ -38,6 +38,6 @@ To keep an Intel Mac cooler and quieter under load, Turbo Boost Switcher disable
 - Plots charts of temperature, fan speed, load, and clock frequency against Turbo Boost state
 - Launches at login with English and Spanish interfaces, plus beta translations in several other languages
 
-Only Intel Macs with Turbo Boost qualify. The README lists support from macOS 10.6 up to macOS Tahoe. It loads a kernel extension. So it asks for your administrator password when toggling. On macOS High Sierra and later, you must approve the extension once in System Preferences under Security & Privacy.
+Only Intel Macs with Turbo Boost qualify. The README lists support from macOS 10.6 up to macOS Tahoe. Because it loads a kernel extension, it asks for your administrator password when toggling. On macOS High Sierra and later, you must approve the extension once in System Preferences under Security & Privacy.
 
 Move the unzipped app to another folder before opening it on macOS Sierra or later to avoid App Translocation. The developer also sells a separate paid Pro edition that uses a daemon to skip password prompts and adds automatic modes. You can also run the free binary with sudo or build the source yourself in Xcode.

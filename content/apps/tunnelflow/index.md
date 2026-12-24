@@ -27,7 +27,7 @@ assets:
     license: "MIT; upstream app icon (converted from .icns, resized), trademarks retained"
 ---
 
-TunnelFlow keeps SSH port forwards organized in one window instead of scattered terminal sessions. You can switch the interface between English and Simplified Chinese on the fly, and that toggle updates the macOS application menu as well. The README shows screenshots of General, Connection, Advanced, Source Mode, and Mini Mode screens.
+TunnelFlow keeps SSH port forwards organized in one window instead of scattered terminal sessions. You can switch the interface between English and Simplified Chinese on the fly, and that toggle updates the macOS application menu as well.
 
 - Local (`-L`), remote (`-R`), and dynamic SOCKS5 (`-D`) SSH port forwards
 - Vertical drag-and-drop reordering with group hierarchy support
@@ -37,4 +37,4 @@ TunnelFlow keeps SSH port forwards organized in one window instead of scattered 
 
 The app is built with Tauri and React, and releases include macOS builds for Apple silicon (`aarch64`), Intel (`x64`), and universal Macs. Windows and Linux installers are published alongside them.
 
-The repository README gives pnpm commands to preview the web UI on localhost or compile the desktop app yourself under the MIT license.
+With pnpm, you can also preview the web UI on localhost or compile the desktop app yourself. TunnelFlow is under the MIT license.

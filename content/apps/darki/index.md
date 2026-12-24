@@ -30,8 +30,8 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Click the menu bar icon to flip macOS between Light and Dark mode. Or set hours for automatic switching. After a restart, Darki applies Dark mode when the Mac boots during the scheduled dark hours. It offers a launch-at-login option, and the SwiftUI interface is translated into English, French, Spanish, Italian, German, Simplified Chinese, Japanese, and Korean.
+Click the menu bar icon to flip macOS between Light and Dark mode. You can also set hours for automatic switching. After a restart, Darki applies Dark mode when the Mac boots during the scheduled dark hours. It offers a launch-at-login option, and the SwiftUI interface is translated into English, French, Spanish, Italian, German, Simplified Chinese, Japanese, and Korean.
 
-The README calls for macOS 14.0 Sonoma or later, and the minimum recorded for Darki is macOS 14.6. Because Darki comes from outside the App Store, macOS may block the first launch, so go to Security & Privacy settings and click Open Anyway next to the Darki prompt.
+Darki requires macOS 14.6 or later. Because Darki comes from outside the App Store, macOS may block the first launch, so go to Security & Privacy settings and click Open Anyway next to the Darki prompt.
 
 Darki needs Automation permission for System Events. That lets it change system appearance. If no prompt appears at first launch, enable System Events for Darki in the Automation list under Privacy settings. Without that permission, Darki cannot toggle Light or Dark mode.

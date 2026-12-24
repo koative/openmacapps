@@ -29,13 +29,13 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Edit your SSH host entries and Kubernetes cluster configs in a desktop window instead of hand-editing `~/.ssh/config` and `~/.kube/config`. ConfigForge keeps each kubeconfig file separate under `.kube/configs` so clusters do not get merged into one file. It also ships with a `cf` command-line tool for terminal workflows.
+Edit your SSH host entries and Kubernetes cluster configs in a desktop window instead of hand-editing `~/.ssh/config` and `~/.kube/config`.
 
 You can install it through the `samzong/tap` Homebrew tap, which adds `cf` to your PATH automatically, or download a DMG for Intel or Apple silicon Macs. If macOS refuses to open the app, the README instructs you to clear the quarantine attribute with `xattr -dr com.apple.quarantine /Applications/ConfigForge.app`.
 
 - Reads existing host entries from `~/.ssh/config` automatically.
 - Supports standard OpenSSH directives such as `HostName`, `User`, `Port`, `IdentityFile`, `ProxyJump`, and port forwarding.
 - Manages multiple kubeconfig files separately in `.kube/configs` without merging clusters.
-- Connects to hosts and switches configs from the terminal with the `cf` command.
+- Connects to hosts and switches configs from the terminal with the bundled `cf` command-line tool.
 
 ConfigForge requires macOS 10.15 or later and runs on both Intel and Apple silicon Macs. It works on your local SSH and Kubernetes configuration files and is licensed under the MIT License.

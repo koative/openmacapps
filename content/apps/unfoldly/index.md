@@ -28,9 +28,9 @@ assets:
     license: "Apache-2.0; upstream app icon (converted from .icns, resized), trademarks retained"
 ---
 
-When you remember what a file was about but forgot its name, describe the content. Unfoldly then searches the folders you select. Unfoldly indexes documents, spreadsheets, slides, images, audio, video, and structured files such as JSONL or YAML. It extracts text, visual signals, transcripts, and embeddings so searches match meaning and visual content.
+When you remember what a file was about but forgot its name, describe the content. Unfoldly then searches the folders you select. It indexes documents, spreadsheets, slides, images, audio, video, and structured files such as JSONL or YAML. It extracts text, visual signals, transcripts, and embeddings so searches match meaning and visual content.
 
-Once you find a file or a video moment, ask follow-up questions. The source stays in context. You can summarize documents, ask about recordings, or compare notes without an account.
+Once you find a file or a video moment, ask follow-up questions while the source stays in context. You can summarize documents, ask about recordings, or compare notes without an account.
 
 - Indexing covers only the folders and files you explicitly pick.
 - Local retrieval runs on ChromaDB with BGE-family embedding and reranking models.

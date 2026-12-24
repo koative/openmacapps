@@ -42,6 +42,6 @@ Press Shift-Command-V to open a bottom panel holding text, links, images, files,
 - Cards support previews (`Command-Y`), inline edits (`Command-E`), drag and drop, and right-click text rewrites such as case changes or formatted JSON.
 - Retention expires history after 24 hours, 7 days, 30 days, or never, alongside pause controls and per-app exclusions.
 
-Whisk runs on macOS 14 or later as a universal build for Apple silicon and Intel Macs. The Liquid Glass panel requires macOS 26, with translucent materials on older systems. Direct pasting needs Accessibility permission; without it, selecting a card still copies it to the clipboard. Where macOS asks before apps read the clipboard, Whisk opens a Clipboard Access window at every launch until you allow it, and records nothing until then.
+Whisk runs on macOS 14 or later as a universal build for Apple silicon and Intel Macs. The Liquid Glass panel requires macOS 26, with translucent materials on older systems. Direct pasting needs Accessibility permission; without it, selecting a card still copies it to the clipboard. Where macOS asks before apps read the clipboard, Whisk opens a Clipboard Access window at every launch until you allow it, and records nothing until then. Releases are signed with a Developer ID and notarized.
 
 History stays locally in a SQLite file under Application Support, and concealed password-manager entries are never recorded. Two optional features use the network, each with a Settings switch: link previews fetch URL metadata once, and update checks query GitHub releases.

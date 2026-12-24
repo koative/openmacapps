@@ -35,7 +35,7 @@ assets:
 
 Track CPU, GPU, SSD, and battery temperatures alongside fan RPM in the menu bar. Leave cooling to macOS, or switch to a fixed RPM or Silent, Balanced, Performance, or Extreme presets. Each preset has an editable temperature-to-RPM curve and can revert to automatic control after 15, 30, or 60 minutes. On macOS 14 or later, a desktop widget displays snapshots on WidgetKit's schedule rather than every second.
 
-Manual control requires approving a signed root helper. The app needs macOS 11 or later on Apple silicon or Intel Macs exposing readable AppleSMC fan data. AppleSMC is undocumented: lowering fan speeds can increase temperature, and sustained high speeds can increase noise, power use, and mechanical wear. Targets stay within each fan's reported range, and FanBar attempts to restore automatic control on quit, disconnect, or helper failure.
+Manual control requires approving a signed root helper. The app needs macOS 11 or later on Apple silicon or Intel Macs exposing readable AppleSMC fan data. AppleSMC is undocumented: lowering fan speeds can increase temperature, and sustained high speeds can increase noise, power use, and mechanical wear. Targets stay within each fan's reported range, and FanBar attempts to restore automatic control on quit, disconnect, or helper failure. The build is notarized, so macOS opens it normally.
 
 You can stack menu bar metrics into two-row columns and monitor external NVMe drives with native SMART, polled at most once every 30 seconds. Optional alerts fire between 60 and 105°C, CSV logs write every 2 to 60 seconds, and the `fanbar` CLI supports JSON output and Raycast. Unlike Macs Fan Control, FanBar includes a command-line interface for automation.
 

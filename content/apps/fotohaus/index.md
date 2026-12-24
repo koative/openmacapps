@@ -36,7 +36,7 @@ assets:
 
 Point Fotohaus at the photo folders already on your Mac and flip through shots with the arrow keys, with no import into a hidden library. On double-click, a picture opens over your desktop so you can zoom, star, or rotate it and press Esc to go back.
 
-All face recognition, editing, and search stay on your computer. The developer says no pixels are uploaded, with no account, cloud, or tracking. Unlike Google Photos, Fotohaus keeps your originals in their existing folders and runs without a cloud account.
+All face recognition, editing, and search stay on your computer. The developer says no pixels are uploaded, with no account, cloud, or tracking. Unlike Google Photos, Fotohaus keeps your originals in their existing folders.
 
 - Search by person, place, tag, or date, and use Apple's on-device Vision on Mac to find objects, scenes, and text inside images.
 - Edit non-destructively with crop, straighten, light, shadows, highlights, color temperature, retouch, and denoise, then copy a look or batch edit other photos.

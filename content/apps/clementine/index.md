@@ -25,7 +25,7 @@ added: "2026-10-17"
 verified: "2026-11-08"
 screenshots: []
 sources: ["https://github.com/clementine-player/Clementine", "https://github.com/clementine-player/Clementine/blob/master/COPYING", "https://github.com/clementine-player/Clementine/blob/master/src/main.cpp", "https://github.com/clementine-player/Clementine/blob/master/README.md", "https://github.com/clementine-player/Clementine/releases", "https://github.com/clementine-player/Clementine/releases/tag/1.4.4", "https://www.clementine-player.org/", "https://www.clementine-player.org/downloads", "https://www.getmusicbee.com/"]
-assets: [{"path": "./assets/icon.png", "source": "https://github.com/clementine-player/Clementine/blob/master/data/icon.png", "credit": "Clementine contributors", "license": "GPL-3.0; project trademarks remain with their owners"}]
+assets: [{"path": "./assets/icon.png", "source": "https://github.com/clementine-player/Clementine/blob/master/data/icon_large.png", "credit": "Clementine contributors", "license": "GPL-3.0; project trademarks remain with their owners"}]
 icon: "./assets/icon.png"
 ---
 

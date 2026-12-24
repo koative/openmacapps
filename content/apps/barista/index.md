@@ -32,4 +32,4 @@ The main limit is coverage: Barista does not yet expose every `caffeinate` optio
 
 You can turn on Enable on Startup to activate sleep prevention automatically whenever the app launches, then pick which `caffeinate` capabilities to turn on. If you are considering Amphetamine, Barista is an Apache-2.0 open-source wrapper around macOS's built-in `caffeinate` tool.
 
-Barista runs on macOS 13.6 or later on both Apple silicon and Intel Macs. It ships as a DMG on GitHub.
+Barista runs on macOS 13.6 or later on both Apple silicon and Intel Macs. It ships as a DMG on GitHub. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

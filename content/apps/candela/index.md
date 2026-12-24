@@ -30,7 +30,7 @@ assets:
     license: "MIT; upstream project asset, trademarks retained"
 ---
 
-When you run an OLED panel or external monitor all day, Candela tracks wear and gradually dims bright areas that sit unchanged while moving content stays bright. It builds a coarse lit-area map for enrolled panels without storing screen content. It also logs panel hours and per-app time, exporting the record as one integrity-checked file.
+When you run an OLED panel or external monitor all day, Candela tracks wear and gradually dims bright areas that sit unchanged while moving content stays bright. It builds a coarse lit-area map for enrolled panels without storing screen content. It also logs panel hours and per-app time, exporting them as one integrity-checked file.
 
 Several core controls rely on undocumented macOS APIs, including mode switching, virtual displays, the HDR toggle, and menu-bar auto-hide. A future macOS release can break them until fixes land, though a built-in conformance check detects that. Candela requires macOS 14 or later on Apple silicon. Hardware brightness, contrast, and volume need a monitor and cable that support DDC/CI; write-only panels are tracked by the last value sent.
 

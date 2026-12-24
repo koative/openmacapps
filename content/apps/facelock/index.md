@@ -36,4 +36,4 @@ FaceLock runs on Apple Silicon Macs only and requires macOS 14 or later plus cam
 
 Five built-in profiles tune walk-away timeouts, audible alarms, shoulder-surfing checks, and presentation-mode suppression for different settings like cafes, work, or home. A battery-aware mode throttles idle scans when unplugged. The CLI handles enrollment, app lists, profiles, PIN lockouts, and Touch ID fallback; the settings window covers Telegram, PIN, and app lists, while the menu bar handles profiles and calibration.
 
-The developer says there is zero cloud telemetry and that face verification runs on the Apple Neural Engine. You can install it via Homebrew, build from source with `make install`, or download the release archive under the MIT license.
+The developer says there is zero cloud telemetry and that face verification runs on the Apple Neural Engine. You can install it via Homebrew, build from source with `make install`, or download the release archive under the MIT license. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

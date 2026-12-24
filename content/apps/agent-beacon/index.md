@@ -33,6 +33,6 @@ When several coding agents run at once, you can glance at the menu bar to see wh
 
 Agent Beacon only reports states it can verify and does not guess from private app UI. Because it is a first preview release, integrations beyond Codex, Claude Code, Cursor, and Gemini CLI are still in progress. It reads local session metadata for Codex, composer header metadata for Cursor, and explicit updates in `~/.agent-beacon/status.json`.
 
-Local shims track CLI-launched agents and generic commands, paired with `agent-beacon-run` for wrapping commands and `AgentBeaconStatus` for diagnostics and manual updates. Restart your terminal after connecting agents. The preview DMG is unsigned and triggers Gatekeeper, so right-click the app and choose Open. The README also suggests piping a remote `curl` script to `bash`, which installs to `~/Applications`, adds helpers, and clears macOS quarantine. You can build from source with `make`.
+Local shims track CLI-launched agents and generic commands. Use `agent-beacon-run` to wrap commands and `AgentBeaconStatus` for diagnostics and manual updates. Restart your terminal after connecting agents. The preview DMG is unsigned and triggers Gatekeeper, so right-click the app and choose Open. The README also suggests piping a remote `curl` script to `bash`, which installs to `~/Applications`, adds helpers, and clears macOS quarantine. You can build from source with `make`.
 
 Agent Beacon stays local by default and avoids showing prompts, model responses, conversation bodies, source files, terminal output, or logs.

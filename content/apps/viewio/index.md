@@ -40,4 +40,4 @@ Press Command-E to export after trimming and retiming clips, or Command-N to sta
 - Adds motion blur trails on cursor and zoom camera moves.
 - Places bundled wallpapers, a custom image, or a solid color behind the recording, fitted to an exact output resolution.
 
-You need macOS 26 or later and an Apple silicon Mac for the signed, notarized arm64 release disk image. Screen Recording permission is required, while camera and microphone access are used only when enabled. Hiding the cursor while typing requires Input Monitoring, which is only in the direct build because Mac App Store rules forbid it. It reads only the timing. Which keys you press is never stored.
+You need macOS 26 or later and an Apple silicon Mac for the signed, notarized arm64 release disk image. Screen Recording permission is required, while camera and microphone access are used only when enabled. Hiding the cursor while typing requires Input Monitoring, which is only in the direct build because Mac App Store rules forbid it. viewio reads only the timing of your typing and never stores which keys you press.

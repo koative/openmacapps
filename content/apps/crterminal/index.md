@@ -41,4 +41,4 @@ As a replacement for Terminal, it lets you jump across sessions with ⌘K or sea
 - Finder integration: drop a folder on the Dock icon to open a shell there, or drop a script to run it and keep its exit status visible.
 - Appearance: Auto theme follows macOS light and dark schedules, alongside optional CRT mode and Degauss.
 
-CRTerminal requires macOS 26 (Tahoe) or later on Apple silicon. Releases are signed, notarized, and update in place through Sparkle, or you can install via Homebrew. When a program inside crterm needs the microphone, such as Claude Code's `/voice`, macOS asks once and covers all programs you run there. The developer says crterm itself records nothing.
+CRTerminal requires macOS 26 (Tahoe) or later on Apple silicon. Releases are signed, notarized, and update in place through Sparkle, or you can install via Homebrew. When a program inside crterm needs the microphone, such as Claude Code's `/voice`, macOS asks once, and that answer covers all programs you run there. The developer says crterm itself records nothing.

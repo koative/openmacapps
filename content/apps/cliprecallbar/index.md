@@ -38,4 +38,4 @@ The app needs macOS 14 or later, and the release is ad-hoc signed without notari
 
 History holds 20 to 999 items (default 200), skipping text over 1 MB and images over 10 MB. You can pause capture, ignore apps by bundle identifier, and turn on Launch at login. Compared with Paste, ClipRecallBar is MIT-licensed and asks for no account.
 
-Everything stays locally in `~/Library/Application Support/ClipRecallBar/` with no network calls, analytics, or third-party dependencies. Copies marked concealed or transient, used by most password managers, are skipped; Settings lets you turn off the concealed check. The README notes it was generated with Claude Code and has less human review.
+Everything stays local in `~/Library/Application Support/ClipRecallBar/` with no network calls, analytics, or third-party dependencies. Copies marked concealed or transient, used by most password managers, are skipped; Settings lets you turn off the concealed check. The README notes it was generated with Claude Code and has less human review.

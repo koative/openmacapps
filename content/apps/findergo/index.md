@@ -39,6 +39,6 @@ You open Terminal, iTerm, or Hyper at your current Finder folder with a click fr
 - Set the default terminal with `defaults write com.onmyway133.FinderGo terminal` followed by the app name.
 - Copy sandbox scripts to `/Library/Application Scripts/com.onmyway133.FinderGo.FinderSyncExtension` using the project's `install.sh` script.
 
-The README lists macOS 10.12 support. After copying the scripts, turn on FinderGo under Extensions, then Finder in System Preferences. Because the app is not distributed through the App Store, macOS requires you to right-click and choose Open on first launch.
+The README lists macOS 10.12 support. After copying the scripts, turn on FinderGo under Extensions, then Finder in System Preferences. Because the app is not distributed through the App Store, macOS requires you to right-click and choose Open on first launch. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.
 
 The latest release dates from October 2018, with the last repository push in November 2023. Inspect `install.sh` before running the README's `curl` command that pipes directly to `sh`.

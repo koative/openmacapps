@@ -34,4 +34,4 @@ If you own digital currencies or copy sensitive text and do not trust the system
 
 You can use it in three ways. Turning on the Action Bar shows copy and paste buttons above selected text, and long-pressing a text field brings up the paste button. You can also assign dedicated copy and paste shortcuts, or override the system copy and paste shortcuts so text moves through Copi automatically.
 
-Copi is an open-source MIT-licensed app for macOS 13 or later on both Apple silicon and Intel Macs. It is not a full clipboard manager yet: its roadmap lists clipboard history, Command-X cut, and automatic obfuscated paste as unfinished. The latest release is from May 2024, though code was pushed more recently in July 2025.
+Copi is an open-source MIT-licensed app for macOS 13 or later on both Apple silicon and Intel Macs. It is not a full clipboard manager yet: its roadmap lists clipboard history, Command-X cut, and automatic obfuscated paste as unfinished. The latest release is from May 2024, though code was pushed more recently in July 2025. The download is signed and notarized by Apple.

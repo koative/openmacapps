@@ -42,4 +42,4 @@ Unlike Amphetamine, which leaves the screen powered on behind a closed lid, Dopa
 - Switch between eleven translated languages covering timer pickers, badges, extenders, and auto-quit prompts.
 - Install via the Homebrew cask in the project tap, or build it from source with the included scripts.
 
-Releases are signed with an Apple Developer ID, notarized by Apple, and built with the Hardened Runtime. The developer states the app uses no telemetry without consent and has zero idle CPU overhead. Note that the README targets Apple Silicon Macs, while the latest release notes list both Apple Silicon and Intel.
+Releases are signed with an Apple Developer ID, notarized by Apple, and built with the Hardened Runtime. The developer states the app uses no telemetry without consent and has zero idle CPU overhead. The README targets Apple Silicon Macs, while the latest release notes list both Apple Silicon and Intel.

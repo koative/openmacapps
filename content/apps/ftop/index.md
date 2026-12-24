@@ -32,7 +32,7 @@ assets:
     license: "MIT (repository license); upstream project asset"
 ---
 
-When a local model or long build pushes your Mac hard, this floating glass panel replaces a spare terminal tab with live system readings. Drag any edge to resize it. The layout rearranges itself. Right-click the panel or menu bar item to change settings, which stay synced with `~/.config/ftop/config.json5`.
+When a local model or long build pushes your Mac hard, ftop's floating glass panel replaces a spare terminal tab with live system readings. Drag any edge to resize it, and the layout rearranges itself. Right-click the panel or menu bar item to change settings, which stay synced with `~/.config/ftop/config.json5`.
 
 The panel reports current values only, with no history graphs or disk panels, and displays unavailable readings rather than zeros when hardware omits a sensor. When hidden or fully covered, it stops sampling everything except up to three menu bar figures chosen from CPU, memory, swap, GPU, download, upload, or power.
 

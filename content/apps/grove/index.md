@@ -33,8 +33,8 @@ assets:
 
 Track Git worktrees across multiple projects in one window instead of searching folders and terminals. Select a repository or any of its worktrees when adding a project, and Grove discovers the rest automatically. You can keep projects in a sidebar or as tabs across the top, inspect diffs, pull updates, switch branches, and copy worktree paths. It also creates worktrees from an existing or new local branch and removes them with confirmation and checks that protect local changes.
 
-Worktree lists, changed-file counts, and diffs refresh automatically whenever files or Git metadata change. Pull success and failure appear in dismissible toasts, and copying a worktree path shows a toast.
+Worktree lists, changed-file counts, and diffs refresh automatically whenever files or Git metadata change.
 
-Grove requires macOS 14 or later and Git installed on your Mac. The universal build targets both Apple silicon and Intel Macs and ships as a disk image, a ZIP archive, and a SHA256SUMS file you can check with shasum. Both the app and disk image are Developer ID signed, notarized by Apple with stapled tickets, and pass Gatekeeper assessment. Release validation did not have an Intel Mac or a fresh macOS 14 install available for runtime testing.
+Grove requires macOS 14 or later and Git installed on your Mac. The universal build targets both Apple silicon and Intel Macs and ships as a disk image, a ZIP archive, and a SHA256SUMS file you can check with shasum. Both the app and disk image are Developer ID signed, notarized by Apple with stapled tickets, and pass Gatekeeper assessment. The developer had no Intel Mac or fresh macOS 14 install for runtime testing.
 
 If you prefer to build from source, you need a Swift 6 toolchain and Git. The project is released under the Apache 2.0 license.

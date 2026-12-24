@@ -41,4 +41,4 @@ The most important limit is age. The last release, v1.1.5, shipped in October 20
 
 Get the prebuilt Mac zip archive from the GitHub releases page. The README still links to the older jingweno repository path, though the project now lives under owenthereal. If you prefer building from source, you need Node.js or io.js and npm. Packaging a signed build with the release script requires a signing certificate.
 
-The app fetches stories over the network from Hacker News. Only an OS X build is available; Windows and Linux builds were listed as work in progress.
+The app fetches stories over the network from Hacker News. Only an OS X build is available; Windows and Linux builds were listed as work in progress. It is an Intel build, which Apple silicon Macs run through Rosetta 2.

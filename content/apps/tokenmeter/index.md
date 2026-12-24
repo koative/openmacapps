@@ -37,4 +37,4 @@ All dollar figures are API-equivalent estimates, not subscription charges. Subsc
 
 On first launch, macOS asks for Keychain access so TokenMeter can read Claude Code's OAuth token. If Gatekeeper reports the app as damaged, the README instructs you to clear the quarantine attribute with `xattr -cr /Applications/TokenMeter.app`. You can also install it through Homebrew or build from source with Swift.
 
-TokenMeter sends your Claude Code OAuth token to `api.anthropic.com/api/oauth/usage` to fetch live utilization figures, and notifications are throttled to once per hour per window and can be toggled in Settings.
+TokenMeter sends your Claude Code OAuth token to `api.anthropic.com/api/oauth/usage` to fetch live utilization figures. Notifications are throttled to once per hour per window and can be toggled in Settings.

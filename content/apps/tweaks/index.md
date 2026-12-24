@@ -40,4 +40,4 @@ Tweaks sends the selection to your configured OpenAI-compatible endpoint and str
 - Optional automatic app updates powered by Sparkle
 - Local default endpoint at `http://localhost:1337` through Osaurus
 
-You need an Apple silicon Mac running macOS 14.0 or later, Accessibility permission for the hotkey, and a separate Osaurus installation via Homebrew with a downloaded model. Intel Macs are not supported, and apps using Secure Input can block simulated pastes. Clipboard text is sent only to the endpoint you configure, keeping it local when you stick with Osaurus, or sending it to whatever remote server you choose.
+You need an Apple silicon Mac running macOS 14.0 or later, Accessibility permission for the hotkey, and a separate Osaurus installation via Homebrew with a downloaded model. Intel Macs are not supported, and apps using Secure Input can block simulated pastes. Clipboard text is sent only to the endpoint you configure, keeping it local when you stick with Osaurus, or sending it to whatever remote server you choose. Releases are signed with a Developer ID and notarized.

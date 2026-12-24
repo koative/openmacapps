@@ -42,4 +42,4 @@ GitBlamePR is built in SwiftUI and pairs with Xcode. You can jump straight from 
 - The `gitblamepr://{fileFullPath}` URL scheme opens any file by its full path from the command line.
 - URL-encoding the path lets you pass filenames with special characters to the `open` command.
 
-The app requires macOS 10.15 Catalina or later and ships as an Intel build. The latest release is from July 2020, though the repository received a push in September 2024 without a newer release. That release also fixed a failed command in the Xcode extension.
+The app requires macOS 10.15 Catalina or later and ships as an Intel build. The latest release is from July 2020, though the repository received a push in September 2024 without a newer release. Releases are signed with a Developer ID and notarized. Apple silicon Macs run this Intel app through Rosetta 2.

@@ -34,4 +34,4 @@ Open your Mac to a different hand-picked painting each day without hunting for w
 
 On-demand selection by style or artist is marked as coming soon. You get the daily featured image. Running Artify requires Artify Core, a separate Go backend server, and building from source requires starting that server before running pod install.
 
-The app runs on macOS 10.11 or later. It is free under the LGPL-3.0 license. Its last release appeared in October 2018, and the repository last received commits in March 2019, relying on the Artify Core backend for artwork sourced from WikiArt and including Sparkle among its libraries.
+The app runs on macOS 10.11 or later. It is free under the LGPL-3.0 license. Its last release appeared in October 2018, and the repository last received commits in March 2019.

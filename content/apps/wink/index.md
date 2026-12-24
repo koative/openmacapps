@@ -33,7 +33,7 @@ assets:
 
 Assign a global shortcut to an app so Wink launches it, focuses it, or hides it when it is already in front. Bind letters, function keys, arrows, or Space with normal modifiers or a Caps Lock Hyper key, and hold Hyper to view your cheat sheet.
 
-Repeat presses cycle through a target app's windows, including minimized ones, with a HUD, while holding opens a window picker. A separate shortcut opens a search palette for installed apps.
+Repeat presses cycle through a target app's windows, including minimized ones, with a HUD, and holding the shortcut opens a window picker. A separate shortcut opens a search palette for installed apps.
 
 - Exception rules pause capture in virtual machines or remote desktops, and Secure Input degradation shows in the menu bar.
 - Focus Filters switch profiles or pause bindings during a macOS Focus mode, then restore your previous profile.

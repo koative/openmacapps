@@ -31,7 +31,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-When your disk stays busy, you use FindDiskKiller to track down the app, file, or device behind the activity. It compares CPU, disk I/O, network, memory, and time-range trends for each application. You can pause the Now dashboard, step through samples with the arrow keys, and search or sort apps while sampling continues.
+When your disk stays busy, FindDiskKiller helps you track down the app, file, or device behind the activity. It compares CPU, disk I/O, network, memory, and time-range trends for each application. You can pause the Now dashboard, step through samples with the arrow keys, and search or sort apps while sampling continues.
 
 From an app view, you inspect related folders, open files, and recent changes. If you need direct evidence, you start a time-limited trace on a file or folder. It logs requested reads, writes, rates, and the verified process sessions behind them. You can reopen saved trace reports locally, though you should review them before sharing because they may contain private paths.
 
@@ -40,4 +40,4 @@ From an app view, you inspect related folders, open files, and recent changes. I
 - Disks and History link mounted volumes to physical devices and keep longer-term trends.
 - Separate metrics distinguish process-requested I/O from physical device throughput and mark missing data as unavailable.
 
-FindDiskKiller requires macOS 14 or later on Apple silicon or Intel Macs. Basic monitoring needs no administrator approval, while file tracing asks for permission when started and protected locations may need Full Disk Access. The developer says everything runs locally with no ads, telemetry, analytics, or tracking SDKs, and no uploads of process names, file paths, or disk serial numbers.
+FindDiskKiller requires macOS 14 or later on Apple silicon or Intel Macs. Basic monitoring needs no administrator approval, while file tracing asks for permission when started and protected locations may need Full Disk Access. The developer says everything runs locally with no ads, telemetry, analytics, or tracking SDKs, and no uploads of process names, file paths, or disk serial numbers. The download is signed and notarized by Apple.

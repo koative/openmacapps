@@ -29,4 +29,4 @@ Search uses the Homebrew Cask JSON feed instead of the GitHub API, and Homebrew 
 
 A few items remain open on the project's to-do list. The settings window still needs a fix, downloaded files get no SHA-256 hash check, and Command-F search is not built yet. If you want to verify an installer's integrity, check its hash yourself after your browser saves it.
 
-The app runs on macOS 10.13 or later, supports both Apple silicon and Intel Macs, and uses the GPL-3.0-or-later license. Its latest release shipped in March 2023. The repository had a push in January 2026 without a newer packaged build.
+The app runs on macOS 10.13 or later, supports both Apple silicon and Intel Macs, and uses the GPL-3.0-or-later license. Its latest release shipped in March 2023. The repository had a push in January 2026 without a newer packaged build. Releases are signed with a Developer ID and notarized.

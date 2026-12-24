@@ -39,4 +39,4 @@ You assign a keyboard shortcut to summon or hide the window from anywhere. Trans
 - Optionally translate copied text automatically whenever the window appears.
 - Dismiss the window automatically when you copy the translated result to your clipboard.
 
-Float Translator requires macOS 14 Sonoma or later. It is a universal build for Apple silicon and Intel Macs. The source code is licensed under GPL-3.0.
+Float Translator requires macOS 14 Sonoma or later. It is a universal build for Apple silicon and Intel Macs. The source code is licensed under GPL-3.0. Apple has not notarized the build. Allow the first launch in System Settings, under Privacy & Security.

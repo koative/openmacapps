@@ -34,7 +34,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Drafting in plain `.md` files happens in place, as Textus renders Markdown while you type. Tables, task lists, footnotes, code blocks, math, and Mermaid diagrams sit alongside your notes and sources. It also opens UTF-16 and Chinese GBK or GB18030 files, saving them in their original encoding until you convert to UTF-8.
+Write in plain `.md` files while Textus renders the Markdown in place as you type. Tables, task lists, footnotes, code blocks, math, and Mermaid diagrams sit alongside your notes and sources. It also opens UTF-16 and Chinese GBK or GB18030 files, saving them in their original encoding until you convert to UTF-8.
 
 You can export to PDF, Word, and HTML, open Obsidian vaults directly, import from Notion, or apply Typora themes. Plugins add a graph view, version history, quick preview, and a knowledge base, loading only when used.
 

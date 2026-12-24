@@ -34,7 +34,7 @@ assets:
 
 Press Command+Tab to flip through individual windows instead of whole apps, using a 3D stack or a grid view. Hold Command and type to filter by title or app name. Hover a Dock icon to see its windows alongside tabs from browsers, Finder, and Terminal, leaving the real macOS Dock in place.
 
-DockFlip requires macOS 26 or later. It runs on Apple silicon or Intel. The app is not notarized. macOS blocks the first launch and every update until you click Open Anyway under System Settings, Privacy & Security. It needs Accessibility permission to work, and macOS's built-in Command+Tab turns off while DockFlip runs, returning when you quit.
+DockFlip requires macOS 26 or later on Apple silicon or Intel. The app is not notarized. That means macOS blocks the first launch and every update until you click Open Anyway under System Settings, Privacy & Security. It needs Accessibility permission to work, and macOS's built-in Command+Tab turns off while DockFlip runs, returning when you quit.
 
 Window snapping works by dragging to screen edges or the top snap layouts bar, or by pressing Control+Option with arrow keys for halves, quarters, and maximizing. Snap Assist shows your other windows in the remaining space so you can pick one to fill it. Reconnecting an external display returns windows to their previous spots, and clicking an active app's Dock icon minimizes its window.
 

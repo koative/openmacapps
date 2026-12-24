@@ -43,4 +43,4 @@ Inspect PostgreSQL tables, Redis keys, and local SQLite files inside one AppKit 
 
 BerryDB requires macOS 15 or later on Apple silicon only. It refuses SQL Server 2008 R2 and older, libSQL lacks SSH tunneling, and SSH certificates or hardware keys are unsupported. Building from source requires FreeTDS from Homebrew.
 
- Cloud AI mode offers a free trial then prepaid credit, sending your questions, database type, schema names, and up to 100 rows per query to BerryDB's service. On macOS 26 with Apple Intelligence, an on-device model is free and keeps turns off that service. MCP tool output goes to your agent's model provider.
+Cloud AI mode offers a free trial then prepaid credit, sending your questions, database type, schema names, and up to 100 rows per query to BerryDB's service. On macOS 26 with Apple Intelligence, an on-device model is free and keeps turns off that service. MCP tool output goes to your agent's model provider. The download is signed and notarized by Apple.

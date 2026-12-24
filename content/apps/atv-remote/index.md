@@ -34,4 +34,4 @@ Press Command-Shift-R from anywhere, or click the small remote icon in your menu
 
 Keyboard shortcuts for the remote only work while the window is open, not in the background. On first launch, ATV Remote requires pairing with an Apple TV. You can pair more than one. If you do not want a global shortcut, you can save an empty hotkey configuration.
 
-You can install ATV Remote through Homebrew with `brew install atv-remote`, or download builds for Apple silicon and Intel Macs, and Windows builds and local Ubuntu support are also available. Built on pyatv, the MIT-licensed app is packaged with `electron-builder` from Node dependencies. The developer describes it as pieced together from earlier projects for daily personal use.
+You can install ATV Remote through Homebrew with `brew install atv-remote`, or download builds for Apple silicon and Intel Macs. Windows builds and local Ubuntu support are also available. Built on pyatv, the MIT-licensed app is packaged with `electron-builder` from Node dependencies. The developer describes it as pieced together from earlier projects for daily personal use.

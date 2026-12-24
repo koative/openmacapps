@@ -31,7 +31,7 @@ assets:
     license: "MIT; upstream app icon, trademarks retained"
 ---
 
-Press ⌘X and ⌘V in Finder to cut and paste files, or right-click to create documents, open a terminal, copy paths, and batch rename selections. It also moves or copies files to favorite folders, creates UTF-8 ZIP archives, and undoes the last action with ⌘Z.
+Press ⌘X and ⌘V in Finder to cut and paste files, or right-click to create documents, open a terminal, copy paths, and batch rename selections. FinderRight also moves or copies files to favorite folders, creates UTF-8 ZIP archives, and undoes the last action with ⌘Z.
 
 It requires macOS 13 or later on Apple silicon. Intel Macs are not supported. The DMG is self-signed and not notarized, so you must allow the first launch in Privacy & Security or clear the quarantine attribute. Cloud drives, read-only volumes, and folders such as /Applications hide the extension menu; enable FinderRight in Services under Settings to use most actions there.
 

@@ -34,8 +34,12 @@ assets:
     license: "GPL-2.0; upstream project asset, trademarks retained"
 ---
 
-Run Heroes of Might and Magic III on your Mac with an open-source engine. Bring your own copy. VCMI needs the original game data files from Heroes III. Separate Mac downloads are published for Apple silicon and Intel Macs. You can also install the app with Homebrew using `brew install --cask vcmi`, or from the project tap with `brew install --cask vcmi/vcmi/vcmi`.
+Play Heroes of Might and Magic III as a native Mac app instead of running the old Windows version. VCMI is an open-source rebuild of the game's engine. It runs the original maps and campaigns, improves the interface and supports larger windows.
 
-If you are upgrading from the 1.6 release line, saved games from 1.6 load in 1.7. Each release publishes both a player changelog and a full changelog link for reviewing changes before you update.
+The game itself is not included. You need the data files from your own copy of Heroes III, such as the Complete edition sold by GOG, and the launcher can import them from GOG's offline installer.
 
-Beyond macOS, VCMI ships builds for Windows on x86, x64, and arm64, Linux AppImages for arm64 and x64, Flathub, and an Ubuntu PPA. Mobile releases cover Android on Google Play and F-Droid, plus iOS through TestFlight. Source archives are attached to each release under the GPL-2.0 license.
+- Mods add towns, creatures and rule changes, and the launcher installs and updates them.
+- A map editor comes with the app.
+- Saved games usually stop loading after a major version update, so finish a campaign before you upgrade.
+
+Separate Mac downloads are published for Apple silicon and Intel Macs, and Homebrew has a cask. The builds are not notarized. macOS blocks the first launch until you allow it in System Settings, under Privacy & Security. VCMI also runs on Windows, Linux, Android and iOS, and its code is under GPL-2.0.

@@ -35,4 +35,4 @@ Incremental sync works only with a folder destination, because the sync manifest
 
 Beyond the GUI, it ships the `notes-export` command-line tool, Shortcuts actions, and an MCP server. A progress tree tracks each note, letting you retry failures or filter to problems. The app remembers your format, options, reachable destination, and selection between launches. Upgrading from 2.1 requires a manual download once.
 
-Sparkle update checks run at most once a day and only with your permission. No note data is sent during those checks, and you can turn them off under Apple Notes Exporter > Automatically Check for Updates.
+The app needs Full Disk Access to read your notes. Sparkle update checks run at most once a day and only with your permission. No note data is sent during those checks, and you can turn them off under Apple Notes Exporter > Automatically Check for Updates.

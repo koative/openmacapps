@@ -32,7 +32,7 @@ icon: ./assets/icon.png
 
 Tap ⌥⌘ after typing in the wrong keyboard layout to rewrite English as Russian or Russian as English without deleting your words. Ghbdtn converts the current selection, or the last word before the cursor including symbols, and switches the active layout to match the last converted letter.
 
-Because it flips each character individually, mixed Latin and Cyrillic text converts while keeping letter case intact, and the key map comes from the layouts already enabled in macOS via UCKeyTranslate. Your clipboard is restored after each paste. In menu bar apps without Edit menus, it falls back to reading and writing the text field through the Accessibility API. The app runs event-driven. Launch at login is enabled by default, and it uses 0% CPU when idle and about 20 MB of RAM.
+Because it flips each character individually, mixed Latin and Cyrillic text converts while keeping letter case intact, and the key map comes from the layouts already enabled in macOS via UCKeyTranslate. Your clipboard is restored after each paste. In menu bar apps without Edit menus, it falls back to reading and writing the text field through the Accessibility API. Launch at login is enabled by default. The app is event-driven, using 0% CPU when idle and about 20 MB of RAM.
 
 Ghbdtn requires macOS 13 or later. You need one Latin and one Cyrillic keyboard layout enabled. It also needs Accessibility permission to watch the global hotkey and send ⌘C and ⌘V. If you build from source with ad-hoc signing, macOS resets that permission after each rebuild.
 

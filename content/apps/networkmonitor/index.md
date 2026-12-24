@@ -9,7 +9,7 @@ tags:
   - menu-bar
 repository: "https://github.com/kevinabouhanna/NetworkMonitor"
 website: "https://kevinabouhanna.github.io/NetworkMonitor/"
-license: "MIT"
+license: "Apache-2.0"
 licenseUrl: "https://github.com/kevinabouhanna/NetworkMonitor/blob/main/LICENSE"
 download: "https://github.com/kevinabouhanna/NetworkMonitor/releases/latest"
 macos: "13"

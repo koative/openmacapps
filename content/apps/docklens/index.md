@@ -35,6 +35,6 @@ Pause the pointer over an app's Dock icon to inspect every open window in a prev
 
 Hovering Calendar displays today's and tomorrow's agenda with Join buttons for Zoom, Meet, and Teams links, even when Calendar is closed. Spotify and Music gain a playback bar right in the preview.
 
-DockLens runs as a universal binary on Apple silicon and Intel, and it requires macOS 26 or later. It is not notarized yet, so macOS blocks the first launch until you click Open Anyway in System Settings, Privacy & Security. Accessibility is required, while Screen Recording is optional; skipping Screen Recording falls back to icon-and-title rows. Calendars and Automation permissions are requested only when you use those features. From version 1.0.4 on, releases share a signing certificate so permissions stay intact across updates.
+DockLens runs as a universal binary on Apple silicon and Intel, and it requires macOS 26 or later. It is not notarized yet, so macOS blocks the first launch until you click Open Anyway in System Settings, Privacy & Security. Accessibility is required, while Screen Recording is optional; skipping Screen Recording falls back to icon-and-title rows. Calendars and Automation permissions are requested only when you use those features.
 
 The app makes no network connections unless you click Check for Updates or turn on weekly checks in Settings, which sends a single request to the GitHub API. Thumbnails remain local, and the Recently Closed document list stays in memory only until DockLens quits.

@@ -32,7 +32,7 @@ assets:
 
 Check how long your Mac battery will last and get alerts at charge levels you pick. Apple Juice shows estimated remaining time in its SwiftUI menu view. Extra details stay hidden until needed.
 
-A Today Widget puts your current battery status where you can glance at it without crowding your screen. It uses the MIT license.
+A Today Widget puts your current battery status where you can glance at it without crowding your screen. Apple Juice uses the MIT license.
 
 - Trigger notifications at several charge percentages you choose.
 - Install via Homebrew with `brew install --cask apple-juice`, or build the source yourself with Carthage and `carthage bootstrap`.

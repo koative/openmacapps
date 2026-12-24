@@ -37,6 +37,6 @@ Before you burn a banked Codex reset credit, check the menu bar for your remaini
 - Keeps local snapshots of previously seen Codex accounts in the desktop window, labeled as cached or stale.
 - Shares Light, Dark, and Auto appearance modes across the menu dropdown and main window.
 
-Requires macOS 14 or newer and a signed-in Codex Desktop app, with no API key. The app is read-only. It does not redeem resets, change your account, or send analytics. It calls two internal HTTPS endpoints on `chatgpt.com` with your saved bearer token and active account ID when present. Local snapshots omit tokens, raw auth files, and cookies, and while Codex omits the former 5-hour window, the menu bar title tracks weekly capacity only.
+Requires macOS 14 or newer and a signed-in Codex Desktop app, with no API key. The app is read-only. It does not redeem resets, change your account, or send analytics. It calls two internal HTTPS endpoints on `chatgpt.com` with your saved bearer token and active account ID when present. Local snapshots omit tokens, raw auth files, and cookies. Because Codex omits the former 5-hour window, the menu bar title tracks weekly capacity only.
 
 This unofficial tool is not affiliated with OpenAI, and its internal endpoints may change without notice. Release builds are ad-hoc signed rather than notarized. You may need to right-click the app and choose Open on first launch.

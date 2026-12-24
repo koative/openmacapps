@@ -31,7 +31,7 @@ assets:
     license: "GPL-3.0; upstream app icon, trademarks retained"
 ---
 
-Check incoming user reviews for your iPhone apps right from the Mac status bar. The app watches for new reviews and alerts you as they arrive. You can resize the review window to fit your screen and move through entries with keyboard shortcuts. The latest update also added a new icon and fixed a resizing bug inside review cells.
+Check incoming user reviews for your iPhone apps right from the Mac status bar. The app watches for new reviews and alerts you as they arrive. You can resize the review window to fit your screen and move through entries with keyboard shortcuts. The project's README links to its website for the latest signed binary.
 
 The release is a zip archive signed with a Developer ID but not notarized, so macOS may block first launch, and its source tree still includes Crashlytics and Fabric. Written in Swift, the app is open source under the GPL-3.0 license.
 

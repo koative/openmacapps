@@ -33,7 +33,7 @@ assets:
 
 Before an AI coding client sends a prompt to a relay or model provider, you can route it through ThinkWatch Lite on your Mac. You connect clients such as Claude Code, Codex, Zed, or Aider once, with the original config backed up and restorable, and switch upstreams or models inside the gateway.
 
-The Mac release runs only on Apple silicon Macs with macOS 12 or later. The binary is not signed by Apple. Your first launch requires an extra step to open it. There is no Intel Mac build.
+The Mac release runs only on Apple silicon Macs with macOS 12 or later. The binary is not signed by Apple, so your first launch requires an extra step to open it.
 
 Routing rules match on model, tools, images, or extended thinking, with automatic failover before a reply starts and session stickiness for prompt caching. Every request is logged with its route, API format conversion, and calculated cost, and you can replay a request against another upstream to compare outputs.
 

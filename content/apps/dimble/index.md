@@ -35,7 +35,7 @@ When a crowded menu bar pushes app icons out of reach, Dimble tucks the extras a
 
 Dimble targets macOS 27 and drives its built-in hiding mechanism so macOS itself reflows the bar. It keeps Live Activity pills next to the chevron while other icons stay hidden, and can display hidden items in a searchable tile panel below the bar. Compared with Bartender, Dimble is free and open source under GPL-3.0.
 
-- Search with Option-Command-K opens any icon's real menu by name or short alias, even while hidden.
+- Searching with Option-Command-K opens any icon's real menu by name or short alias, even while hidden.
 - Reveal and auto-rehide delays are configurable, alongside shortcuts and optional middle-click triggers.
 - Shortcuts actions and `dimble://` links let scripts toggle visibility, search, or move icons.
 - Per-display rules let one screen stay expanded while another collapses. Icon spacing is adjustable, and separator dividers can be added.

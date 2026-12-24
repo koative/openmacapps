@@ -33,8 +33,7 @@ Before starting a practice paper, enter the total time, question count, and mark
 
 - Track both the current question and the overall exam with live timers.
 - Hear a soft ascending chime when time runs out.
-- See over-time questions highlighted in the exported PDF report.
-- Export a styled PDF report through the macOS save panel.
+- Export a styled PDF report through the macOS save panel, with over-time questions highlighted.
 
 ZenTime is not signed with an Apple Developer ID and is not notarized, so macOS Gatekeeper blocks the first launch as from an unidentified developer. The build is ad-hoc signed with Hardened Runtime enabled. You can bypass the prompt once by right-clicking the app and choosing Open, clicking Open Anyway in Privacy & Security, or clearing quarantine with `xattr -cr /Applications/ZenTime.app`.
 

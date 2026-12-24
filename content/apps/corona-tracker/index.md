@@ -42,4 +42,4 @@ Corona Tracker fetches updated figures automatically and runs on Intel Macs, dis
 - Search for specific countries or cities and share stats or charts as images.
 - Check worldwide totals from a Today widget.
 
-Data comes from Johns Hopkins University CSSE, the Robert Koch Institute, Austria's BMSGPK, and Bing COVID-19 Tracker, plus state-level data for Germany and Austria. The most recent release is v1.7.2 from August 2020, and the repository received its last push in March 2023.
+Data comes from Johns Hopkins University CSSE, the Robert Koch Institute, Austria's BMSGPK, and Bing COVID-19 Tracker, plus state-level data for Germany and Austria. The most recent release is v1.7.2 from August 2020, and the repository received its last push in March 2023. The build is notarized, so macOS opens it normally.

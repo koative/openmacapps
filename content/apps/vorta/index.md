@@ -40,4 +40,4 @@ Vorta is a desktop client for BorgBackup, so your archives use Borg's format. Th
 
 On macOS, GitHub releases provide separate disk images for Apple silicon and Intel Macs, and the README also links to a Homebrew cask. Developers can run the latest version directly with `uvx` instead of cloning the repository.
 
-Vorta is licensed under GPL-3.0. Backups go wherever you point the repository: a local or external drive, your own server, or BorgBase, a hosting service for Borg backups.
+Vorta is licensed under GPL-3.0. Backups go wherever you point the repository: a local or external drive, your own server, or BorgBase, a paid hosting service for Borg backups.

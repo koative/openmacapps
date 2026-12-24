@@ -39,4 +39,4 @@ Keep Apple's `container` runtime reachable from the menu bar, then open a full w
 
 ContainerUtility requires macOS 26.2 or later and Apple's `container` CLI 1.0.0 or newer in the 1.x line on `PATH`. Confirm that `container --version` and `container system version --format json` work in Terminal before launching. Custom kernel and nested virtualization controls appear only when your installed CLI advertises support.
 
-Release builds install as a ZIP or via Homebrew (after tapping and trusting `erdaltoprak/tap`) and update through Sparkle. Update status stays visible in the main toolbar, menu bar dashboard, and Settings > About. It ships as a menu bar utility, so the Dock icon can hide when you return to menu-bar-only mode.
+Release builds install as a ZIP or via Homebrew (after tapping and trusting `erdaltoprak/tap`) and update through Sparkle. Update status stays visible in the main toolbar, menu bar dashboard, and Settings > About. It ships as a menu bar utility, so the Dock icon can hide when you return to menu-bar-only mode. The build is notarized, so macOS opens it normally.
