@@ -2623,9 +2623,10 @@ dialog[open] {
     display: flex;
     padding: 6px;
     border-radius: 999px;
-    background: var(--ink);
-    color: var(--ground);
-    box-shadow: 0 14px 40px -8px var(--shadow);
+    background: var(--raised);
+    box-shadow:
+      0 0 0 1px var(--line),
+      0 14px 40px -8px var(--shadow);
   }
   .tabbar a,
   .tabbar button {
@@ -2647,7 +2648,7 @@ dialog[open] {
   }
   .tabbar [aria-current],
   .tabbar [data-active] {
-    background: color-mix(in srgb, var(--ground) 20%, transparent);
+    background: var(--hover);
   }
   .tabbar .count-badge {
     position: absolute;
