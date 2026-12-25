@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import CompareTable from '../../components/CompareTable.astro';
-import Stack from '../../components/Stack.astro';
+import AlternativeLinks from '../../components/AlternativeLinks.astro';
 import { githubStats } from '../../lib/github';
 import { ArrowRight, ArrowUpRight, ChevronLeft } from '@lucide/astro';
 import {
@@ -11,31 +11,21 @@ import {
   describeApps,
   getAlternatives,
   picksFirst,
+  relatedAlternatives,
   sourceCount,
-  type Alternative,
 } from '../../lib/guides';
 import { renderMarkdown } from '../../lib/markdown';
 import { site } from '../../lib/site';
 export function getStaticPaths() {
-  return getAlternatives().map((entry) => ({
+  const entries = getAlternatives();
+  const related = relatedAlternatives(entries);
+  return entries.map((entry) => ({
     params: { slug: entry.slug },
-    props: { entry },
+    props: { entry, related: related.get(entry.slug)! },
   }));
 }
-const { entry } = Astro.props;
+const { entry, related } = Astro.props;
 const apps = picksFirst(entry.apps);
-// Products the same apps replace come first, then the category's largest groups.
-const shared = (other: Alternative) =>
-  other.apps.filter((app) => entry.apps.some(({ slug }) => slug === app.slug))
-    .length;
-const related = getAlternatives()
-  .filter(
-    (other) =>
-      other.slug !== entry.slug &&
-      (other.category === entry.category || shared(other) > 0),
-  )
-  .sort((a, b) => shared(b) - shared(a) || b.apps.length - a.apps.length)
-  .slice(0, 12);
 const base = import.meta.env.BASE_URL;
 const top = [...apps]
   .sort(
@@ -152,19 +142,7 @@ const full = `${title} — ${site.name}`;
             All products <ArrowRight size={17} />
           </a>
         </header>
-        <ul class="links">
-          {related.map((other) => (
-            <li>
-              <a href={`${base}alternatives/${other.slug}/`}>
-                <Stack apps={picksFirst(other.apps)} />
-                <span>
-                  <b>{other.name}</b>
-                  <small>{other.apps.length} open apps</small>
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <AlternativeLinks entries={related} />
       </section>
     )}
   </div>

@@ -1,16 +1,19 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import CompareTable from '../../components/CompareTable.astro';
+import AlternativeLinks from '../../components/AlternativeLinks.astro';
 import Stack from '../../components/Stack.astro';
-import { ChevronLeft } from '@lucide/astro';
+import { ArrowRight, ChevronLeft } from '@lucide/astro';
 import {
   allFree,
   appItemList,
   breadcrumbList,
+  getAlternatives,
   getTopics,
   lowerTitle,
   picksFirst,
   sourceCount,
+  topicAlternatives,
   topicCategory,
 } from '../../lib/guides';
 import { renderMarkdown } from '../../lib/markdown';
@@ -29,6 +32,7 @@ const related = category
       (other) => other.slug !== topic.slug && topicCategory(other) === category,
     )
   : [];
+const products = topicAlternatives(topic, getAlternatives());
 const base = import.meta.env.BASE_URL;
 // "Free" only when every listed app's official download was checked and costs nothing.
 const free =
@@ -65,6 +69,17 @@ const free =
       <div class="prose" set:html={renderMarkdown(topic.body)} />
     </header>
     <CompareTable apps={apps} caption={sourceCount(apps, 'apps')} />
+    {products.length > 0 && (
+      <section class="section" aria-labelledby="products-title">
+        <header class="section-head">
+          <h2 id="products-title">Products they replace</h2>
+          <a class="more" href={`${base}alternatives/`}>
+            All products <ArrowRight size={17} />
+          </a>
+        </header>
+        <AlternativeLinks entries={products} />
+      </section>
+    )}
     {related.length > 0 && (
       <section class="section" aria-labelledby="related-title">
         <header class="section-head">

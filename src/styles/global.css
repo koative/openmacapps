@@ -1558,6 +1558,12 @@ dialog[open] {
   text-wrap: balance;
 }
 
+.links-rest summary {
+  width: fit-content;
+  padding-block: 10px;
+  font-weight: 560;
+}
+
 /* App page ------------------------------------------------------------ */
 .app-hero {
   padding-block: 20px clamp(36px, 5vw, 64px);

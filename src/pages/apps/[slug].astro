@@ -541,11 +541,19 @@ const badges = [
           </div>
         </dl>
         <div class="chips" style="margin-top:18px">
-          {app.tags.map((tag) => (
-            <a class="chip" href={tagHref(tag)}>
-              {tag.replaceAll('-', ' ')}
-            </a>
-          ))}
+          {app.tags.map((tag) => {
+            const href = tagHref(tag);
+            // A filtered search is a copy of Browse to a crawler; topic pages are not.
+            return (
+              <a
+                class="chip"
+                href={href}
+                rel={href.includes('?') ? 'nofollow' : undefined}
+              >
+                {tag.replaceAll('-', ' ')}
+              </a>
+            );
+          })}
         </div>
       </section>
     </aside>

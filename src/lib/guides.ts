@@ -162,6 +162,66 @@ export function getTopics(): Topic[] {
   return (topicsCache ??= loadTopics(getApps()));
 }
 
+const sharedApps = (list: { slug: string }[], entry: Alternative) =>
+  entry.apps.filter((app) => list.some(({ slug }) => slug === app.slug)).length;
+
+/**
+ * The alternatives pages each one links to: first those that share its apps, then
+ * the ones in its category that the fewest pages link to so far. That gives every
+ * page at least three such links, unless its category has fewer than four products.
+ */
+export function relatedAlternatives(
+  entries: Alternative[],
+  limit = 12,
+): Map<string, Alternative[]> {
+  const links = new Map(entries.map(({ slug }) => [slug, 0]));
+  const add = (list: Alternative[], other: Alternative) => {
+    list.push(other);
+    links.set(other.slug, links.get(other.slug)! + 1);
+  };
+  const related = new Map<string, Alternative[]>();
+  for (const entry of entries) {
+    const list: Alternative[] = [];
+    entries
+      .map((other) => ({ other, shared: sharedApps(entry.apps, other) }))
+      .filter(({ other, shared }) => other !== entry && shared > 0)
+      .sort(
+        (a, b) =>
+          b.shared - a.shared || b.other.apps.length - a.other.apps.length,
+      )
+      .slice(0, limit)
+      .forEach(({ other }) => add(list, other));
+    related.set(entry.slug, list);
+  }
+  for (const entry of entries) {
+    const list = related.get(entry.slug)!;
+    entries
+      .filter(
+        (other) =>
+          other !== entry &&
+          other.category === entry.category &&
+          !list.includes(other),
+      )
+      .sort((a, b) => links.get(a.slug)! - links.get(b.slug)!)
+      .slice(0, limit - list.length)
+      .forEach((other) => add(list, other));
+  }
+  return related;
+}
+
+/** The products most apps of a topic replace. One app in common says little about the topic. */
+export const topicAlternatives = (
+  topic: Topic,
+  entries: Alternative[],
+  limit = 8,
+) =>
+  entries
+    .map((entry) => ({ entry, shared: sharedApps(topic.apps, entry) }))
+    .filter(({ shared }) => shared > 1)
+    .sort((a, b) => b.shared - a.shared)
+    .slice(0, limit)
+    .map(({ entry }) => entry);
+
 /**
  * The topic page that lists every `category` app carrying `tag`: one with that
  * tag and either no category or this one. Unrestricted topics win, then title order.
