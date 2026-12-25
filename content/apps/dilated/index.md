@@ -45,7 +45,7 @@ Triggers start holds on their own. A rule can watch for things such as:
 
 The `dilated` command line tool starts and stops holds from scripts. Dilated can also install hooks for coding agents such as Claude Code and Codex, so a long task is not cut off by sleep.
 
-Closed-lid mode is optional and needs an administrator account. You install a narrow sudo rule once, which lets the app run two `pmset` commands. A reboot without relaunching Dilated can leave sleep disabled until it next opens.
+Closed-lid mode is optional and needs an administrator account. You install a narrow sudo rule once, which lets the app run two `pmset` commands. If your Mac restarts during a closed-lid session, a login item restores normal sleep the next time you log in. With that item turned off, open Dilated to check.
 
 A battery floor and a Low Power Mode guard can end holds early. History and statistics stay on your Mac.
 
