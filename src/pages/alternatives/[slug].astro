@@ -10,21 +10,34 @@ import {
   breadcrumbList,
   describeApps,
   getAlternatives,
+  getTopics,
   picksFirst,
   relatedAlternatives,
   sourceCount,
+  topicAlternatives,
 } from '../../lib/guides';
+import { categorySlug } from '../../lib/collections';
 import { renderMarkdown } from '../../lib/markdown';
 import { site } from '../../lib/site';
 export function getStaticPaths() {
   const entries = getAlternatives();
   const related = relatedAlternatives(entries);
+  const topics = getTopics().map((topic) => ({
+    topic,
+    products: topicAlternatives(topic, entries),
+  }));
   return entries.map((entry) => ({
     params: { slug: entry.slug },
-    props: { entry, related: related.get(entry.slug)! },
+    props: {
+      entry,
+      related: related.get(entry.slug)!,
+      topics: topics
+        .filter(({ products }) => products.includes(entry))
+        .map(({ topic }) => topic),
+    },
   }));
 }
-const { entry, related } = Astro.props;
+const { entry, related, topics } = Astro.props;
 const apps = picksFirst(entry.apps);
 const base = import.meta.env.BASE_URL;
 const top = [...apps]
@@ -105,6 +118,19 @@ const full = `${title} — ${site.name}`;
       />
     </section>
     <div style="padding-top:24px">
+      <div class="chips" style="margin-bottom:14px">
+        <a
+          class="chip"
+          href={`${base}categories/${categorySlug(entry.category)}/`}
+        >
+          {entry.category}
+        </a>
+        {topics.map((topic) => (
+          <a class="chip" href={`${base}topics/${topic.slug}/`}>
+            {topic.title}
+          </a>
+        ))}
+      </div>
       {top.length > 1 && (
         <p>
           <a class="more" href={`${base}compare/#${top.join('+')}`}>

@@ -17,11 +17,12 @@ import {
   archLabels,
   brewCommand as brewInstall,
   categorySlug,
+  collections,
 } from '../../lib/collections';
 import { formatStars, githubStats } from '../../lib/github';
 import { appImage, imageSize } from '../../lib/images';
 import { renderMarkdown } from '../../lib/markdown';
-import { relatedApps } from '../../lib/related';
+import { relatedShelves } from '../../lib/related';
 import { absoluteUrl, site } from '../../lib/site';
 import { field, toneOf } from '../../lib/tone';
 import {
@@ -35,12 +36,14 @@ import {
   X,
 } from '@lucide/astro';
 export function getStaticPaths() {
-  return getApps().map((app) => ({
+  const apps = getApps();
+  const shelves = relatedShelves(apps);
+  return apps.map((app) => ({
     params: { slug: app.slug },
-    props: { app },
+    props: { app, related: shelves.get(app.slug)! },
   }));
 }
-const { app } = Astro.props;
+const { app, related } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const categoryHref = `categories/${categorySlug(app.category)}/`;
 const unmaintained = app.maintenance === 'unmaintained';
@@ -62,7 +65,7 @@ const tagHref = (tag: string) => {
     ? `${base}topics/${topic.slug}/`
     : `${base}search/?tag=${encodeURIComponent(tag)}`;
 };
-const related = relatedApps(app, getApps(), 9);
+const kits = collections.filter((kit) => app.slug in kit.apps);
 const descriptionHtml = renderMarkdown(app.body);
 const verifiedDate = new Date(`${app.verified}T00:00:00Z`);
 const verified = verifiedDate.toLocaleDateString('en-US', {
@@ -528,6 +531,19 @@ const badges = [
                   <>
                     {index > 0 && ', '}
                     <a href={`${base}topics/${topic.slug}/`}>{topic.title}</a>
+                  </>
+                ))}
+              </dd>
+            </div>
+          )}
+          {kits.length > 0 && (
+            <div>
+              <dt>Starter kits</dt>
+              <dd>
+                {kits.map((kit, index) => (
+                  <>
+                    {index > 0 && ', '}
+                    <a href={`${base}collections/${kit.id}/`}>{kit.name}</a>
                   </>
                 ))}
               </dd>

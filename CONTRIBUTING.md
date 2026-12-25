@@ -12,7 +12,7 @@ Search existing app folders and repositories to avoid duplicates. If a license i
 
 ## Folder format
 
-Use a lowercase, hyphen-separated folder name. Keep each app's metadata, prose, and images together:
+Use a lowercase, hyphen-separated folder name. It is part of the page's address, so when you rename a folder, add the old name to `renamed` in `astro.config.mjs`. Keep each app's metadata, prose, and images together:
 
 ```text
 content/apps/example-app/

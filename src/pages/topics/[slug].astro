@@ -16,6 +16,7 @@ import {
   topicAlternatives,
   topicCategory,
 } from '../../lib/guides';
+import { categorySlug } from '../../lib/collections';
 import { renderMarkdown } from '../../lib/markdown';
 import { site } from '../../lib/site';
 export function getStaticPaths() {
@@ -84,6 +85,12 @@ const free =
       <section class="section" aria-labelledby="related-title">
         <header class="section-head">
           <h2 id="related-title">More in {category}</h2>
+          <a
+            class="more"
+            href={`${base}categories/${categorySlug(category!)}/`}
+          >
+            All apps <ArrowRight size={17} />
+          </a>
         </header>
         <ul class="links">
           {related.map((other) => (

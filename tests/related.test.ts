@@ -1,6 +1,7 @@
 import { test } from 'bun:test';
 import assert from 'node:assert/strict';
-import { relatedApps } from '../src/lib/related.ts';
+import { getApps } from '../src/lib/catalog.ts';
+import { relatedApps, relatedShelves } from '../src/lib/related.ts';
 
 const app = (slug: string, tags: string[] = [], category = 'Utilities') => ({
   slug,
@@ -39,3 +40,23 @@ test('ties break the same way on every build, not alphabetically', () => {
     shelf,
   );
 });
+
+test('every app page is linked from at least three other app pages', () => {
+  const apps = getApps();
+  const shelves = relatedShelves(apps);
+  const links = new Map(apps.map(({ slug }) => [slug, 0]));
+  for (const app of apps) {
+    const shelf = shelves.get(app.slug)!;
+    assert.ok(shelf.length <= 9 && !shelf.includes(app), app.slug);
+    assert.equal(new Set(shelf).size, shelf.length, `${app.slug} repeats`);
+    for (const { slug } of shelf) links.set(slug, links.get(slug)! + 1);
+  }
+  for (const [slug, count] of links) assert.ok(count >= 3, `${slug}: ${count}`);
+  // Nearly every place still goes to the closest apps; every 25th page shows it.
+  const sample = apps.filter((_, index) => index % 25 === 0);
+  const kept = sample.flatMap((app) => {
+    const closest = relatedApps(app, apps, 9);
+    return shelves.get(app.slug)!.filter((other) => closest.includes(other));
+  });
+  assert.ok(kept.length / (sample.length * 9) > 0.9, `${kept.length} kept`);
+}, 20_000);
