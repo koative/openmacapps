@@ -41,7 +41,9 @@ async function scan() {
   const lines = readList(area.value);
   if (!lines.length) {
     result.hidden = true;
-    status.textContent = '';
+    status.textContent = area.value.trim()
+      ? 'No app names in there. Put one on each line, like IINA.app.'
+      : '';
     return;
   }
   status.textContent = 'Comparing…';
@@ -246,7 +248,9 @@ drop.addEventListener('drop', async (event) => {
     .filter((entry) => !!entry);
   const names: string[] = [];
   for (const entry of entries) {
-    if (entry.isDirectory && !/\.app$/i.test(entry.name)) {
+    // Safari hands over an app as a folder called "Zed.app.zip".
+    const name = entry.name.replace(/\.app\.zip$/i, '.app');
+    if (entry.isDirectory && !/\.app$/i.test(name)) {
       const reader = (entry as FileSystemDirectoryEntry).createReader();
       // readEntries hands out at most 100 at a time.
       for (;;) {
@@ -256,7 +260,7 @@ drop.addEventListener('drop', async (event) => {
         if (!batch.length) break;
         names.push(...batch.map((item) => item.name));
       }
-    } else names.push(entry.name);
+    } else names.push(name);
   }
   if (!names.length && !text) return;
   area.value = names.length ? names.join('\n') : text!;
