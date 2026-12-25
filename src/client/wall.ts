@@ -44,7 +44,6 @@ export class Wall {
   private lens = { x: 0, y: 0, toX: 0, toY: 0, power: 0, toPower: 0 };
   private frame = 0;
   private started = 0;
-  private lap = 0;
   private order: Order = 'colour';
   private flying = 0;
   private middle = { x: 0, y: 0 };
@@ -120,7 +119,6 @@ export class Wall {
   arrange(order: Order) {
     if (order === this.order) return;
     this.order = order;
-    this.lap = 0;
     this.lens.toPower = 0;
     this.setHover(null);
     const before = new Map(this.tiles.map((tile) => [tile.index, tile]));
@@ -161,7 +159,6 @@ export class Wall {
     const pool = known.length ? known : this.tiles;
     const tile = pool[Math.floor(Math.random() * pool.length)];
     if (!tile) return Promise.resolve(null);
-    this.lap = 0;
     const { lens } = this;
     if (lens.power < 0.05)
       [lens.x, lens.y] = [this.width / 2, this.height * 0.06];
@@ -198,7 +195,8 @@ export class Wall {
     this.canvas.width = Math.round(width * ratio);
     this.canvas.height = Math.round(height * ratio);
     this.context.setTransform(ratio, 0, 0, ratio, 0, 0);
-    this.context.imageSmoothingQuality = 'high';
+    // Safari resamples the whole sheet for every icon at 'high', which drops it to 7 fps.
+    this.context.imageSmoothingQuality = 'medium';
 
     const box = this.core.getBoundingClientRect();
     const own = this.canvas.getBoundingClientRect();
@@ -262,33 +260,7 @@ export class Wall {
     const age = time - this.started;
     let busy = false;
 
-    // Until someone points at the wall, one slow lap shows what pointing does.
-    const lapping = this.lap > 0 && !this.highlighted && !document.hidden;
-    if (lapping) {
-      const lapTime = 15_000;
-      const part = (time - this.lap) / lapTime;
-      if (part >= 1) {
-        this.lap = 0;
-        lens.toPower = 0;
-        this.setHover(null);
-      } else {
-        const angle = part * Math.PI * 2 - Math.PI / 4;
-        const box = this.core.getBoundingClientRect();
-        const own = this.canvas.getBoundingClientRect();
-        const cx = box.left - own.left + box.width / 2;
-        const cy = box.top - own.top + box.height / 2;
-        // Halfway between the opening and the edge, following a rounded rectangle.
-        const rx = (box.width / 2 + this.width / 2) / 2 + 20;
-        const ry = (box.height / 2 + this.height / 2) / 2 + 24;
-        const bend = (v: number) => Math.sign(v) * Math.abs(v) ** 0.6;
-        lens.toX = cx + rx * bend(Math.cos(angle));
-        lens.toY = cy + ry * bend(Math.sin(angle));
-        lens.toPower = 0.85;
-        busy = true;
-      }
-    }
-
-    const follow = ease(lapping || this.touring ? 6 : 24);
+    const follow = ease(this.touring ? 6 : 24);
     lens.x += (lens.toX - lens.x) * follow;
     lens.y += (lens.toY - lens.y) * follow;
     lens.power += (lens.toPower - lens.power) * ease(9);
@@ -377,14 +349,6 @@ export class Wall {
       this.setHover(this.at(lens.x, lens.y));
     context.globalAlpha = 1;
 
-    if (
-      !reduced.matches &&
-      !this.lap &&
-      age > 1700 &&
-      age < 1900 &&
-      !lens.toPower
-    )
-      this.lap = time;
     if (busy) this.wake();
     else this.last = 0;
   }
@@ -478,7 +442,6 @@ export class Wall {
   private listen() {
     const point = (event: PointerEvent) => {
       const own = this.canvas.getBoundingClientRect();
-      this.lap = 0;
       const { lens } = this;
       lens.toX = event.clientX - own.left;
       lens.toY = event.clientY - own.top;
@@ -503,13 +466,6 @@ export class Wall {
       if (!tile) return;
       leave();
       this.onOpen(this.data!.apps[tile.index][0], event);
-    });
-    // Moving onto the finder ends the tour as well.
-    this.core.addEventListener('pointerenter', () => {
-      if (this.lap) {
-        this.lap = 0;
-        leave();
-      }
     });
   }
 }
