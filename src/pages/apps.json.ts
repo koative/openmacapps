@@ -62,6 +62,7 @@ export async function GET() {
               shot.alt,
             ]
           : 0,
+        app.bundles ?? 0,
       ];
     }),
   );

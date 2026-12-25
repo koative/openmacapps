@@ -16,6 +16,7 @@ macos: "11"
 arch: both
 freeDownload: true
 homebrew: "clash-verge-rev"
+bundles: ['Clash Verge']
 featured: false
 added: '2026-10-17'
 verified: '2026-12-24'

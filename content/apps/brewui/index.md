@@ -15,6 +15,7 @@ arch: both
 notarized: true
 freeDownload: true
 homebrew: "homebrew-app"
+bundles: ['Homebrew']
 featured: false
 added: '2026-10-17'
 verified: "2026-11-08"

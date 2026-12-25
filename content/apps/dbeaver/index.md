@@ -16,6 +16,7 @@ macos: "11"
 arch: both
 freeDownload: true
 homebrew: "dbeaver-community"
+bundles: ['DBeaver']
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"

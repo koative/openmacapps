@@ -18,6 +18,7 @@ download: https://github.com/jupyterlab/jupyterlab-desktop/releases
 macos: "12"
 arch: both
 homebrew: "jupyterlab-app"
+bundles: ['JupyterLab']
 freeDownload: true
 featured: false
 added: "2026-11-02"

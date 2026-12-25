@@ -12,6 +12,7 @@ arch: both
 notarized: true
 freeDownload: true
 homebrew: "ppsspp-emulator"
+bundles: ['PPSSPPSDL']
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"

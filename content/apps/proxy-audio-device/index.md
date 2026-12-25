@@ -12,6 +12,7 @@ license: "Unlicense"
 licenseUrl: https://github.com/briankendall/proxy-audio-device/blob/master/LICENSE
 download: https://github.com/briankendall/proxy-audio-device/releases
 homebrew: "proxy-audio-device"
+bundles: ['Proxy Audio Device Settings']
 freeDownload: true
 featured: false
 added: '2026-11-02'

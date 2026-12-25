@@ -17,6 +17,7 @@ download: "https://zen-browser.app/download"
 arch: both
 freeDownload: true
 homebrew: "zen"
+bundles: ['Zen']
 featured: false
 added: "2026-10-17"
 verified: "2026-11-08"
