@@ -1876,7 +1876,7 @@ dialog[open] {
   font-weight: 540;
   text-decoration: none;
 }
-.chip:hover {
+:is(a, button).chip:hover {
   background: color-mix(in srgb, var(--ink) 18%, var(--ground));
 }
 .evidence {

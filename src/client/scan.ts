@@ -98,11 +98,9 @@ async function scan() {
   $('#open-list').innerHTML = open.map((app) => appRow(app)).join('');
   $('#unknown').hidden = !other.length;
   $('#unknown-title').textContent = `${other.length} we don’t know`;
+  // No links: an address with the name in it would reach the visit counter.
   $('#unknown-list').innerHTML = other
-    .map(
-      (name) =>
-        `<a class="chip" href="${base}search/?q=${encodeURIComponent(name)}">${esc(name)}</a>`,
-    )
+    .map((name) => `<span class="chip">${esc(name)}</span>`)
     .join('');
   result.hidden = false;
 }

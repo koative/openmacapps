@@ -20,7 +20,6 @@ const most = 4;
 const input = $<HTMLInputElement>('#compare-input');
 const results = $('#compare-results');
 const title = $('#compare-title').textContent!;
-const pageTitle = document.title;
 let catalog: Catalog | undefined;
 let apps: App[] = [];
 
@@ -91,9 +90,6 @@ function render() {
     .slice(0, most);
   const names = apps.map((app) => app.name).join(' vs ');
   $('#compare-title').textContent = names || title;
-  document.title = names
-    ? `${names}: open-source Mac apps compared`
-    : pageTitle;
   $('#compare-lede').hidden = apps.length > 0;
   $('#compare-ideas').hidden = apps.length > 0;
   $('#compare-link').hidden = $('#compare-kit').hidden = apps.length < 2;
@@ -116,7 +112,8 @@ function render() {
 }
 function show(slugs: string[]) {
   const hash = slugs.length ? `#${slugs.join('+')}` : location.pathname;
-  history.replaceState(null, '', hash);
+  // The prototype's own, because Google Analytics counts a view for each history.replaceState.
+  History.prototype.replaceState.call(history, null, '', hash);
   render();
 }
 
