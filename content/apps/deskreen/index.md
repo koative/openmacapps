@@ -16,6 +16,7 @@ licenseUrl: https://github.com/pavlobu/deskreen/blob/master/LICENSE
 download: https://github.com/pavlobu/deskreen/releases
 arch: both
 homebrew: "deskreen"
+bundles: ['Deskreen CE']
 freeDownload: true
 featured: false
 added: "2026-11-02"

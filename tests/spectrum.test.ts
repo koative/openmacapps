@@ -14,6 +14,7 @@ const app = (over: Partial<App>): App =>
     replaces: [],
     stars: 0,
     brew: '',
+    bundles: [],
     ...over,
   }) as App;
 
@@ -46,6 +47,28 @@ test('a folder listing becomes product names', () => {
   expect(readList('.DS_Store\nIINA.app\r\nIINA.app\n\n/Applications:')).toEqual(
     ['IINA.app'],
   );
+  // eza, a common stand-in for ls, quotes names with spaces.
+  expect(
+    readList(
+      `'Brave Browser.app'\n"Bob's App.app"\nStats.app\n'Pasted 2026-12-01.textClipping'`,
+    ),
+  ).toEqual(['Brave Browser.app', "Bob's App.app", 'Stats.app']);
+  expect(normalize('Keynote Creator Studio.app')).toBe('keynote');
+  expect(normalize('scilab-2027.0.0.app')).toBe('scilab');
+});
+
+test('an app is recognized by its bundle name, the better known one first', () => {
+  const catalog = {
+    alternatives: [],
+    apps: [
+      app({ name: 'Zen', stars: 1 }),
+      app({ name: 'Zen Browser', bundles: ['Zen'], stars: 2 }),
+    ],
+  } as unknown as Catalog;
+  expect(match(['Zen.app'], catalog)).toMatchObject([
+    { name: 'Zen', kind: 'open', app: { name: 'Zen Browser' } },
+  ]);
+  expect(match(['Developer.app'], catalog)).toEqual([]);
 });
 
 test('scanned names are sorted into open, closed and unknown', () => {

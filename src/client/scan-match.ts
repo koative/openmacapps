@@ -6,7 +6,7 @@ export type Found =
   | { name: string; kind: 'closed'; product: number; apps: App[] }
   | { name: string; kind: 'unknown' };
 
-/** Bundle names that differ from the product's name. */
+/** Closed products whose bundle name differs from their name; open apps record theirs in `bundles`. */
 const aliases: Record<string, string> = {
   'zoom.us': 'zoom',
   iterm: 'iterm2',
@@ -19,10 +19,16 @@ const aliases: Record<string, string> = {
   'clean shot x': 'cleanshot x',
   parallels: 'parallels desktop',
   code: 'visual studio code',
+  '4k video downloader': '4k video downloader plus',
+  'clockify desktop': 'clockify',
+  'cyberghost vpn': 'cyberghost',
+  gitkraken: 'gitkraken desktop',
+  herd: 'laravel herd',
+  messenger: 'facebook messenger',
 };
 /** Ships with macOS or comes free from Apple, so it is not a choice to judge. */
 const apple = new Set(
-  'safari,garageband,imovie,keynote,numbers,pages,utilities,xcode,testflight,app store,automator,books,calculator,calendar,chess,clock,contacts,dictionary,facetime,find my,font book,freeform,home,image capture,launchpad,apps,mail,maps,messages,mission control,music,news,notes,passwords,phone,photo booth,photos,podcasts,preview,quicktime player,reminders,shortcuts,siri,stickies,stocks,system settings,system preferences,textedit,time machine,tips,tv,voice memos,weather,iphone mirroring,games,journal,magnifier'.split(
+  'apple configurator,developer,safari,garageband,imovie,keynote,numbers,pages,utilities,xcode,testflight,app store,automator,books,calculator,calendar,chess,clock,contacts,dictionary,facetime,find my,font book,freeform,home,image capture,launchpad,apps,mail,maps,messages,mission control,music,news,notes,passwords,phone,photo booth,photos,podcasts,preview,quicktime player,reminders,shortcuts,siri,stickies,stocks,system settings,system preferences,textedit,time machine,tips,tv,voice memos,weather,iphone mirroring,games,journal,magnifier'.split(
     ',',
   ),
 );
@@ -45,19 +51,28 @@ export function normalize(line: string): string {
   if (known) return known;
   const plain = name
     .replace(/\s*\((?:beta|setapp|trial)\)$/, '')
-    .replace(/[\s-]+(?:setapp|beta|classic|cc|dc)$/, '')
-    .replace(/(?:[\s-]+|(?<=[a-z]))v?(?:20\d\d|\d{1,2}(?:\.\d+)*)$/, '')
+    .replace(/[\s-]+(?:setapp|beta|classic|cc|dc|creator studio)$/, '')
+    .replace(/(?:[\s-]+|(?<=[a-z]))v?(?:20\d\d|\d{1,2})(?:\.\d+)*$/, '')
     .trim();
   return aliases[plain] ?? (plain || name);
 }
 
-/** Folder listings carry more than apps: headings, hidden files and `ls -l` noise are dropped. */
+/**
+ * Folder listings carry more than apps: headings, hidden files and loose documents are
+ * dropped. Tools that stand in for `ls`, such as eza, put names with spaces in quotes.
+ */
 export const readList = (text: string) => [
   ...new Set(
     text
       .split(/[\r\n]+/)
-      .map((line) => line.trim())
-      .filter((line) => line && !line.startsWith('.') && !line.endsWith(':')),
+      .map((line) => line.trim().replace(/^(['"])(.*)\1$/, '$2'))
+      .filter(
+        (line) =>
+          line &&
+          !/^\.|:$|\.(?:textclipping|webloc|dmg|pkg|zip|pdf|txt|png|jpe?g)$/i.test(
+            line,
+          ),
+      ),
   ),
 ];
 
@@ -76,7 +91,8 @@ export function match(lines: string[], catalog: Catalog): Found[] {
     if (app.brew) add(key(app.brew.replace(/^.*\//, '')), app);
   const casks = new Map(open);
   open.clear();
-  for (const app of catalog.apps) add(key(app.name), app);
+  for (const app of catalog.apps)
+    for (const name of [app.name, ...app.bundles]) add(key(name), app);
   for (const [name, app] of casks) if (!open.has(name)) open.set(name, app);
   const products = new Map<string, number>();
   catalog.alternatives.forEach(({ name }, index) => {

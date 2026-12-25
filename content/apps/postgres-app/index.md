@@ -18,6 +18,7 @@ arch: both
 notarized: true
 freeDownload: true
 homebrew: "postgres-app"
+bundles: ['Postgres']
 featured: false
 added: '2026-10-17'
 verified: "2026-11-08"

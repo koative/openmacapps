@@ -174,6 +174,8 @@ export const appSchema = z
         'Use a Homebrew cask token (iina) or a tap cask (owner/tap/token)',
       )
       .optional(),
+    // Names of the app in Applications, without ".app", when they differ from `name`. Scan reads them.
+    bundles: z.array(z.string().trim().min(1).max(60)).min(1).optional(),
     featured: z.boolean().default(false),
     added: isoDate,
     verified: isoDate,

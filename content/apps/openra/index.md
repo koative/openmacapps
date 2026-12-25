@@ -15,6 +15,7 @@ licenseUrl: https://github.com/OpenRA/OpenRA/blob/bleed/COPYING
 download: https://www.openra.net/download/
 macos: "10.11"
 homebrew: "openra"
+bundles: ['OpenRA - Dune 2000', 'OpenRA - Red Alert', 'OpenRA - Tiberian Dawn']
 freeDownload: true
 featured: false
 added: "2026-11-02"

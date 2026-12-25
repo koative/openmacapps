@@ -26,6 +26,8 @@ export type App = {
   /** Bit 1: Apple silicon, bit 2: Intel. 0 when unknown. */
   arch: number;
   brew: string;
+  /** Names in Applications that differ from `name`. */
+  bundles: string[];
   stars: number;
   release: [tag: string, date: string] | null;
   pushed: string;
@@ -100,6 +102,7 @@ function read(data: any): Catalog {
       repository: row[17],
       download: row[18] || `${row[17]}/releases/latest`,
       shot: row[19] || null,
+      bundles: row[20] || [],
       nameKey: row[1].toLowerCase(),
       text: '',
     };
