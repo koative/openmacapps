@@ -26,11 +26,17 @@ const aliases: Record<string, string> = {
   herd: 'laravel herd',
   messenger: 'facebook messenger',
 };
-/** Ships with macOS or comes free from Apple, so it is not a choice to judge. */
+const key = (name: string) =>
+  name.toLowerCase().replace(/[^\p{L}\p{N}+]/gu, '');
+
+/**
+ * Ships with macOS or comes free from Apple, so it is not a choice to judge. Finder lists
+ * these next to your own apps; compared by key, because the file is called FindMy.app.
+ */
 const apple = new Set(
-  'apple configurator,developer,safari,garageband,imovie,keynote,numbers,pages,utilities,xcode,testflight,app store,automator,books,calculator,calendar,chess,clock,contacts,dictionary,facetime,find my,font book,freeform,home,image capture,launchpad,apps,mail,maps,messages,mission control,music,news,notes,passwords,phone,photo booth,photos,podcasts,preview,quicktime player,reminders,shortcuts,siri,stickies,stocks,system settings,system preferences,textedit,time machine,tips,tv,voice memos,weather,iphone mirroring,games,journal,magnifier'.split(
-    ',',
-  ),
+  'apple configurator,developer,safari,garageband,imovie,keynote,numbers,pages,utilities,xcode,testflight,app store,automator,books,calculator,calendar,chess,clock,contacts,dictionary,facetime,find my,font book,freeform,home,image capture,launchpad,apps,mail,maps,messages,mission control,music,news,notes,passwords,phone,photo booth,photos,podcasts,preview,quicktime player,reminders,shortcuts,siri,stickies,stocks,system settings,system preferences,textedit,time machine,tips,tv,voice memos,weather,iphone mirroring,games,journal,magnifier,image playground,siri ai,activity monitor,airport utility,audio midi setup,bluetooth file exchange,boot camp assistant,colorsync utility,console,digital color meter,disk utility,feedback assistant,grapher,keychain access,migration assistant,print center,screen sharing,screenshot,script editor,system information,terminal,voiceover utility'
+    .split(',')
+    .map(key),
 );
 
 /** "/Applications/Bartender 5.app/" → "Bartender 5". */
@@ -76,9 +82,6 @@ export const readList = (text: string) => [
   ),
 ];
 
-const key = (name: string) =>
-  name.toLowerCase().replace(/[^\p{L}\p{N}+]/gu, '');
-
 export function match(lines: string[], catalog: Catalog): Found[] {
   const open = new Map<string, App>();
   const add = (name: string, app: App) => {
@@ -103,7 +106,7 @@ export function match(lines: string[], catalog: Catalog): Found[] {
   });
   return lines.flatMap((line): Found[] => {
     const plain = normalize(line);
-    if (!plain || apple.has(plain)) return [];
+    if (!plain || apple.has(key(plain))) return [];
     const name = bundleName(line);
     const exact = key(name);
     const loose = key(plain);
