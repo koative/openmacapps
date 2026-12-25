@@ -68,7 +68,13 @@ test('an app is recognized by its bundle name, the better known one first', () =
   expect(match(['Zen.app'], catalog)).toMatchObject([
     { name: 'Zen', kind: 'open', app: { name: 'Zen Browser' } },
   ]);
-  expect(match(['Developer.app'], catalog)).toEqual([]);
+  // Finder shows macOS's own apps in the same folder, some under a joined-up file name.
+  expect(
+    match(
+      ['Developer.app', 'FindMy.app', 'VoiceMemos.app', 'Siri AI.app'],
+      catalog,
+    ),
+  ).toEqual([]);
 });
 
 test('scanned names are sorted into open, closed and unknown', () => {
