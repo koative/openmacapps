@@ -195,8 +195,9 @@ export class Wall {
     this.canvas.width = Math.round(width * ratio);
     this.canvas.height = Math.round(height * ratio);
     this.context.setTransform(ratio, 0, 0, ratio, 0, 0);
-    // Safari resamples the whole sheet for every icon at 'high', which drops it to 7 fps.
-    this.context.imageSmoothingQuality = 'medium';
+    // Safari pays for quality on every icon: 'high' drops it to 7 fps and 'medium' to 52 in a
+    // large window. 'low' looks the same at 2x; at 1x the icons shrink too far for it.
+    this.context.imageSmoothingQuality = ratio > 1 ? 'low' : 'medium';
 
     const box = this.core.getBoundingClientRect();
     const own = this.canvas.getBoundingClientRect();
