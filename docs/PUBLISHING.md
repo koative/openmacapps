@@ -14,10 +14,12 @@ Links to listed apps (website, repository, download, license and sources) are or
 
 `src/layouts/Layout.astro` counts visits with Google Analytics (`G-STMPK8XQY6`) on every page, only when the host is `openmacapps.com`, so local previews and forks send nothing. Google's script is added after `load`, when the browser is idle. Advertising features are off, and in the EEA, the UK and Switzerland it sets no cookies. The privacy section of the About page describes this, so change the two together.
 
-Scan links an app it does not know to `/search/?q=<name>`, and Add an app puts the draft into the address of its GitHub link. Google Analytics reads both, so the data stream must keep them out. In the web stream's settings under Admin → Data streams:
+Google Analytics reads the address and title of every page, every history change and the address of every outside link that is clicked. Words typed into the site's search may reach it. A visitor's own list may not, so:
 
-- **Redact data:** URL query parameters on, with `q,title,name,repository,license,download,why`.
-- **Enhanced measurement:** site search and form interactions off.
+- Scan shows the apps it does not know as text, not as search links.
+- Kit and Compare keep the chosen apps after the `#`, which Google Analytics drops, and out of the page title, which it reads.
+- The "Suggest it on GitHub" control on Add an app is a button, because its address holds the draft.
+- Code that rewrites the address calls `History.prototype.replaceState`, so typing in the search does not count as page views.
 
 ## Installable app and offline support
 

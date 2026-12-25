@@ -84,6 +84,10 @@ async function check(name: string) {
   draft();
 }
 
+// A button, not a link: Google Analytics records the address of every outside link that is clicked.
+let suggestion = '';
+$('#send').addEventListener('click', () => location.assign(suggestion));
+
 function draft() {
   if (!found) return;
   const { repo } = found;
@@ -109,7 +113,7 @@ function draft() {
       : (repo.homepage ?? ''),
     why: values.summary && `${values.summary}\n\nCategory: ${values.category}`,
   });
-  $<HTMLAnchorElement>('#send').href = `${site.repository}/issues/new?${query}`;
+  suggestion = `${site.repository}/issues/new?${query}`;
 }
 fields.addEventListener('input', draft);
 fields.addEventListener('submit', (event) => event.preventDefault());

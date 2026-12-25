@@ -259,7 +259,8 @@ function update(history_: 'push' | 'replace' | false = 'replace') {
   for (const name of by.must) url.searchParams.append('must', name);
   if (history_ === 'push' && url.href !== location.href)
     history.pushState(null, '', url);
-  else history.replaceState(history.state, '', url);
+  // Google Analytics counts a view for each history.replaceState; the prototype's own is not watched.
+  else History.prototype.replaceState.call(history, history.state, '', url);
 }
 
 function fromUrl() {
