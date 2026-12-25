@@ -110,6 +110,20 @@ test('the wall places every icon once and keeps the opening clear', () => {
   expect(
     places.some(({ x, y }) => x > 480 && x < 720 && y > 260 && y < 440),
   ).toBe(false);
+  // Whatever room is left over, the four corners hold an icon.
+  for (const [width, height] of [
+    [1200, 700],
+    [1230, 760],
+    [1700, 900],
+  ]) {
+    const wall = arrange(rows, width, height, hole);
+    const xs = wall.places.map(({ x }) => x);
+    const ys = wall.places.map(({ y }) => y);
+    const at = new Set(wall.places.map(({ x, y }) => `${x}:${y}`));
+    for (const x of [Math.min(...xs), Math.max(...xs)])
+      for (const y of [Math.min(...ys), Math.max(...ys)])
+        expect(at.has(`${x}:${y}`)).toBe(true);
+  }
   // Ranked orders start at the opening: most stars, then latest added.
   expect(arrange(rows, 1200, 700, hole, 'stars').places[0].index).toBe(899);
   expect(arrange(rows, 1200, 700, hole, 'newest').places[0].index).toBe(0);

@@ -43,7 +43,7 @@ export function arrange(
     const lines = Math.floor(height / size);
     const offsetX = (width - columns * size) / 2;
     const offsetY = (height - lines * size) / 2;
-    const cells: { x: number; y: number }[] = [];
+    const cells: { x: number; y: number; rim: number }[] = [];
     for (let line = 0; line < lines; line++)
       for (let column = 0; column < columns; column++) {
         const x = offsetX + (column + 0.5) * size;
@@ -51,7 +51,8 @@ export function arrange(
         // A superellipse, the shape of an app icon, keeps the middle open.
         const u = Math.abs(x - cx) / ((hole.right - hole.left) / 2 + size / 2);
         const v = Math.abs(y - cy) / ((hole.bottom - hole.top) / 2 + size / 2);
-        if (u ** 5 + v ** 5 > 1) cells.push({ x, y });
+        const rim = u ** 5 + v ** 5;
+        if (rim > 1) cells.push({ x, y, rim });
       }
     return cells;
   };
@@ -69,22 +70,21 @@ export function arrange(
     chosen = chosen.sort((a, b) => rank(b) - rank(a)).slice(0, cells.length);
 
   // Polar position of each cell; angles start at the top right, where the mark is open.
-  const polar = cells.map(({ x, y }) => {
+  const polar = cells.map(({ x, y, rim }) => {
     const dx = (x - cx) / (width / 2);
     const dy = (y - cy) / (height / 2);
     return {
       x,
       y,
+      rim,
       turn:
         ((Math.atan2(dy, dx) + Math.PI / 4 + Math.PI * 2) % (Math.PI * 2)) /
         (Math.PI * 2),
       radius: Math.hypot(dx, dy),
     };
   });
-  // Spare cells go from the far corners, which rounds the wheel.
-  const kept = polar
-    .sort((a, b) => a.radius - b.radius)
-    .slice(0, chosen.length);
+  // Spare cells go from around the opening, so the corners are full at every window size.
+  const kept = polar.sort((a, b) => b.rim - a.rim).slice(0, chosen.length);
   if (order !== 'colour') {
     // Nearness to the opening's edge, so the first apps ring the finder evenly.
     const near = ({ x, y }: { x: number; y: number }) =>
