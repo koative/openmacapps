@@ -83,6 +83,6 @@ Sharing makes a link that expires after 15 minutes to 7 days. Storage Overview d
 
 Transmit covers many kinds of servers, while Bucketdeck speaks only S3. It has no two-way sync and does not mount buckets in Finder.
 
-Four extras belong to Bucketdeck Pro, a one-time purchase with a trial: Cost Insights, Quick Share, copying between providers, and scheduled backups. The official download includes the Pro code, which is not open source. A build from the public source is the complete free app without it.
+Four extras belong to [Bucketdeck Pro](https://bucketdeck.com/pro/), a one-time purchase with a trial: Cost Insights, Quick Share, copying between providers, and scheduled backups. The official download includes the Pro code, which is not open source. A build from the public source is the complete free app without it.
 
 It needs macOS 26 or later, runs on Apple silicon and Intel Macs, and is notarized. Releases up to v0.2.3 were under the MIT license; later ones use the GPL-3.0. It is made by koative, the team behind this catalog.

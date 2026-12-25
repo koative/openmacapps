@@ -59,14 +59,15 @@ const verified = new Date(`${entry.verified}T00:00:00Z`).toLocaleDateString(
   'en-US',
   { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' },
 );
+const title = entry.onMac
+  ? `${lead} ${product} alternatives for Mac`
+  : `${entry.name} for Mac: ${lead.toLowerCase()} alternatives`;
+const full = `${title} — ${site.name}`;
 ---
 
 <Layout
-  title={
-    entry.onMac
-      ? `${lead} ${product} alternatives for Mac — ${site.name}`
-      : `${entry.name} for Mac: ${lead.toLowerCase()} alternatives — ${site.name}`
-  }
+  // Search results cut a title near 60 characters; the product matters more than our name.
+  title={full.length > 60 ? title : full}
   description={describeApps(
     entry.onMac
       ? `${apps.length} ${kind} that replace ${entry.name}: `
