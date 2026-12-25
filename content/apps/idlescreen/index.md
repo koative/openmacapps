@@ -41,7 +41,7 @@ There is plenty to choose from:
 - a 3D planted aquarium with a tank editor
 - your live camera
 
-You can span one image across several displays, run one per display or focus on a single screen. Saved Looks keep your colour, scale and motion settings.
+You can span one image across several displays, run one per display or focus on a single screen. Saved Looks keep your color, scale and motion settings.
 
 Camera access is requested only when you choose a camera effect. A separate helper captures the frames, and they are never sent over the network. Optional overlays show whether Codex or Claude is working, without reading prompts or responses.
 
