@@ -208,12 +208,46 @@ const macosVersions = ['27', '26', '15', '14', '13', '12', '11', '10.15'];
           document.documentElement.dataset.theme = saved;
       } catch {}
     </script>
-    <!-- 100% privacy-first analytics -->
-    <script
-      is:inline
-      async
-      src="https://scripts.simpleanalyticscdn.com/latest.js"
-    ></script>
+    {/* Google Analytics, on the live site only. docs/PUBLISHING.md names the settings that keep searches and form text out. */}
+    <script is:inline>
+      if (location.hostname === 'openmacapps.com') {
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          dataLayer.push(arguments);
+        }
+        gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'granted',
+        });
+        // No consent banner, so no cookies where the law asks for one: EEA, UK, Switzerland.
+        gtag('consent', 'default', {
+          analytics_storage: 'denied',
+          region:
+            'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(
+              ' ',
+            ),
+        });
+        gtag('js', new Date());
+        gtag('config', 'G-STMPK8XQY6', {
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+        });
+        // After the page is done, so that it costs the first view nothing.
+        addEventListener('load', () => {
+          const add = () => {
+            const script = document.createElement('script');
+            script.src =
+              'https://www.googletagmanager.com/gtag/js?id=G-STMPK8XQY6';
+            document.head.append(script);
+          };
+          'requestIdleCallback' in window
+            ? requestIdleCallback(add, { timeout: 4000 })
+            : setTimeout(add, 1000);
+        });
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">
@@ -280,6 +314,7 @@ const macosVersions = ['27', '26', '15', '14', '13', '12', '11', '10.15'];
             <a href={`${base}alternatives/`}>Alternatives</a>
             <a href={`${base}new/`}>What’s new</a>
             <a href={`${base}about/`}>About</a>
+            <a href={`${base}about/#privacy`}>Privacy</a>
             <a href={`${base}how-we-verify/`}>How we verify</a>
             <a href={contributeUrl}>Contribute</a>
             <a href={`${base}compare/`}>Compare</a>
@@ -296,22 +331,6 @@ const macosVersions = ['27', '26', '15', '14', '13', '12', '11', '10.15'];
             {site.name} is not affiliated with Apple.
           </p>
         </div>
-        <a
-          href="https://www.simpleanalytics.com?referral=ragug&utm_source=openmacapps.com&utm_content=badge"
-          referrerpolicy="origin"
-          target="_blank"
-          rel="sponsored noopener"
-        >
-          <img
-            src="https://simpleanalyticsbadges.com/openmacapps.com?background=ff4f64&text=ffffff&logo=ffffff&radius=10"
-            width="168"
-            height="40"
-            alt="Simple Analytics"
-            loading="lazy"
-            referrerpolicy="no-referrer"
-            crossorigin="anonymous"
-          />
-        </a>
       </div>
     </footer>
     <nav class="tabbar" aria-label="Tabs">

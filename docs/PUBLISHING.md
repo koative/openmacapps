@@ -12,7 +12,12 @@ Links to listed apps (website, repository, download, license and sources) are or
 
 `public/social-card.png` is the 1200 × 630 default sharing image; app and alternatives pages have their own `card.jpg`, drawn at build time. The default shows the wall of icons around the headline. `bun run brand` draws it from the catalog, so run it again after a large batch of new apps.
 
-`src/layouts/Layout.astro` loads [Simple Analytics](https://www.simpleanalytics.com/) on every page with the script from `scripts.simpleanalyticscdn.com`. Page views are stored only for hostnames added to the Simple Analytics account, so `openmacapps.com` must be listed there; local previews send hits that the service does not record.
+`src/layouts/Layout.astro` counts visits with Google Analytics (`G-STMPK8XQY6`) on every page, only when the host is `openmacapps.com`, so local previews and forks send nothing. Google's script is added after `load`, when the browser is idle. Advertising features are off, and in the EEA, the UK and Switzerland it sets no cookies. The privacy section of the About page describes this, so change the two together.
+
+Scan links an app it does not know to `/search/?q=<name>`, and Add an app puts the draft into the address of its GitHub link. Google Analytics reads both, so the data stream must keep them out. In the web stream's settings under Admin → Data streams:
+
+- **Redact data:** URL query parameters on, with `q,title,name,repository,license,download,why`.
+- **Enhanced measurement:** site search and form interactions off.
 
 ## Installable app and offline support
 
@@ -20,7 +25,7 @@ Links to listed apps (website, repository, download, license and sources) are or
 
 `bun run brand` (`scripts/brand.ts`) draws the icons in `public/` and everything in `public/brand/` from one description of the mark (see [BRAND.md](BRAND.md)). `icon-maskable-512.png` keeps the mark inside the 80% safe zone, and `apple-touch-icon.png` is a full square because iOS applies its own mask. After a change, bump `CACHE` in `public/sw.js` so the precached icons refresh. The brand board `docs/brand.png` is a 1440 × 1080 screenshot of `design/brand-board.html`, and `docs/preview*.webp` are 1440 × 900 screenshots of the home page at device scale 2.
 
-`public/sw.js` is registered only in production builds. It precaches `/offline/` and the icons. Page navigations go to the network first and fall back to the last cached copy of that page, then to the offline page. Hashed `/_astro/` assets are served cache-first. Other origins (Simple Analytics, Homebrew, GitHub) and non-GET requests bypass it. Bump `CACHE` in `sw.js` when the precache list, a precached file or the strategy changes; activation deletes older caches. The offline page is `noindex` and stays out of the sitemap.
+`public/sw.js` is registered only in production builds. It precaches `/offline/` and the icons. Page navigations go to the network first and fall back to the last cached copy of that page, then to the offline page. Hashed `/_astro/` assets are served cache-first. Other origins (Google Analytics, Homebrew, GitHub) and non-GET requests bypass it. Bump `CACHE` in `sw.js` when the precache list, a precached file or the strategy changes; activation deletes older caches. The offline page is `noindex` and stays out of the sitemap.
 
 ## RSS feed
 
