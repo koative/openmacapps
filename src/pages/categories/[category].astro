@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import AlternativeLinks from '../../components/AlternativeLinks.astro';
 import AppIcon from '../../components/AppIcon.astro';
 import AppRow from '../../components/AppRow.astro';
 import { ArrowRight, ChevronLeft } from '@lucide/astro';
@@ -9,6 +10,7 @@ import { githubStats } from '../../lib/github';
 import {
   appItemList,
   breadcrumbList,
+  getAlternatives,
   getTopics,
   topicCategory,
 } from '../../lib/guides';
@@ -28,6 +30,11 @@ const apps = getApps()
   .sort((a, b) => stars(b.slug) - stars(a.slug));
 const band = apps.filter((app) => app.icon).slice(0, 16);
 const topics = getTopics().filter((topic) => topicCategory(topic) === category);
+// The products with the most replacements first; the rest wait behind a disclosure.
+const products = getAlternatives()
+  .filter((entry) => entry.category === category)
+  .sort((a, b) => b.apps.length - a.apps.length);
+const rest = products.slice(12);
 const path = `categories/${categorySlug(category)}/`;
 // Each category reads as a plural noun phrase: "games", not "games apps".
 const nouns: Record<(typeof categories)[number], string> = {
@@ -103,5 +110,24 @@ const base = import.meta.env.BASE_URL;
         <AppRow app={app} />
       ))}
     </div>
+    {products.length > 0 && (
+      <section class="section" aria-labelledby="products-title">
+        <header class="section-head">
+          <h2 id="products-title">Products with an open replacement</h2>
+          <a class="more" href={`${base}alternatives/`}>
+            All products <ArrowRight size={17} />
+          </a>
+        </header>
+        <AlternativeLinks entries={products.slice(0, 12)} />
+        {rest.length > 0 && (
+          <details class="links-rest">
+            <summary>
+              {rest.length} more in {category}
+            </summary>
+            <AlternativeLinks entries={rest} />
+          </details>
+        )}
+      </section>
+    )}
   </div>
 </Layout>

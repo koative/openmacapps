@@ -7,8 +7,11 @@ import { stringify as stringifyYaml } from 'yaml';
 import { loadCatalog } from '../src/lib/catalog.ts';
 import {
   loadAlternatives,
+  getAlternatives,
   loadTopics,
+  relatedAlternatives,
   sourceCount,
+  topicAlternatives,
   topicForTag,
 } from '../src/lib/guides.ts';
 import { namesReplacedProduct } from '../src/lib/writing.ts';
@@ -133,6 +136,46 @@ test('a topic gathers apps with any of its tags within its category, and needs t
     tags: ['nobody-has-this'],
   });
   assert.throws(() => loadTopics(catalog, topics), /no app has the tag/);
+});
+
+test('every alternatives page is linked from at least three others, where its category allows', () => {
+  const entries = getAlternatives();
+  const related = relatedAlternatives(entries);
+  const links = new Map(entries.map(({ slug }) => [slug, 0]));
+  for (const [slug, list] of related) {
+    const slugs = list.map((other) => other.slug);
+    assert.ok(slugs.length <= 12, `${slug} links to ${slugs.length} pages`);
+    assert.ok(!slugs.includes(slug), `${slug} links to itself`);
+    assert.equal(new Set(slugs).size, slugs.length, `${slug} repeats a link`);
+    for (const other of slugs) links.set(other, links.get(other)! + 1);
+  }
+  for (const { slug, category } of entries)
+    if (entries.filter((entry) => entry.category === category).length > 3)
+      assert.ok(links.get(slug)! >= 3, `${slug} has ${links.get(slug)} links`);
+  assert.deepEqual(relatedAlternatives(getAlternatives()), related);
+});
+
+test('products that share apps come before the rest of the category', () => {
+  const entry = (slug: string, category: string, ...slugs: string[]) =>
+    ({ slug, category, apps: slugs.map((app) => ({ slug: app })) }) as never;
+  const entries = [
+    entry('one', 'Media', 'a', 'b'),
+    entry('two', 'Media', 'c', 'd'),
+    entry('three', 'Design', 'a', 'e'),
+    entry('four', 'Design', 'f', 'g'),
+  ];
+  const slugs = (slug: string) =>
+    relatedAlternatives(entries)
+      .get(slug)!
+      .map((other) => other.slug);
+  assert.deepEqual(slugs('one'), ['three', 'two']);
+  assert.deepEqual(slugs('two'), ['one']);
+  // One app in common is not enough for a topic.
+  const topic = { apps: [{ slug: 'a' }, { slug: 'b' }, { slug: 'c' }] };
+  assert.deepEqual(
+    topicAlternatives(topic as never, entries).map((other) => other.slug),
+    ['one'],
+  );
 });
 
 test('lists are called free only when every app has a verified free download', () => {

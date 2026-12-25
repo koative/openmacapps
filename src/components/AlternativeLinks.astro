@@ -1,0 +1,23 @@
+---
+import Stack from './Stack.astro';
+import { picksFirst, type Alternative } from '../lib/guides';
+interface Props {
+  entries: Alternative[];
+}
+const { entries } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<ul class="links">
+  {entries.map((entry) => (
+    <li>
+      <a href={`${base}alternatives/${entry.slug}/`}>
+        <Stack apps={picksFirst(entry.apps)} />
+        <span>
+          <b>{entry.name}</b>
+          <small>{entry.apps.length} open apps</small>
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>
