@@ -15,6 +15,7 @@ website: "https://omlx.ai"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/jundot/omlx/blob/main/LICENSE"
 download: "https://github.com/jundot/omlx/releases/latest"
+homebrew: "omlx"
 freeDownload: true
 macos: "15"
 arch: "apple-silicon"

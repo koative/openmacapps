@@ -23,7 +23,7 @@ added: '2026-12-24'
 verified: '2026-12-24'
 sources:
   - https://github.com/CodesWhat/dilated
-  - https://github.com/CodesWhat/dilated/blob/v2.4.0/README.md
+  - https://github.com/CodesWhat/dilated/blob/v2.4.1/README.md
   - https://github.com/CodesWhat/dilated/blob/v2.4.0/LICENSE
   - https://github.com/CodesWhat/dilated/releases/tag/v2.4.0
   - https://apps.apple.com/us/app/amphetamine/id937984704
