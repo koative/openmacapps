@@ -1,0 +1,85 @@
+---
+import { ChevronLeft } from '@lucide/astro';
+import Layout from '../layouts/Layout.astro';
+import AppRow from '../components/AppRow.astro';
+import { categories, getApps } from '../lib/catalog';
+import { categorySlug } from '../lib/collections';
+import { releasedThisWeek } from '../lib/github';
+import { appItemList, breadcrumbList } from '../lib/guides';
+import { site } from '../lib/site';
+/** Rows per category: the page is the week in one read, and /new/ has every release. */
+const perCategory = 6;
+const all = releasedThisWeek(getApps());
+const groups = categories
+  .map((category) => ({
+    category,
+    apps: all
+      .filter(({ app }) => app.category === category)
+      .sort((a, b) => b.stars - a.stars)
+      .slice(0, perCategory),
+  }))
+  .filter(({ apps }) => apps.length);
+const shown = groups.flatMap(({ apps }) => apps);
+const day = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
+    day: 'numeric',
+    month: 'long',
+    timeZone: 'UTC',
+  });
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout
+  title={`Open-source Mac app releases this week — ${site.name}`}
+  description="New versions of open-source Mac apps from the last seven days: the best-known apps in each category, with version, date, license and official download."
+  section="new/"
+  structuredData={[
+    appItemList(shown.map(({ app }) => app)),
+    breadcrumbList([
+      ['What’s new', 'new/'],
+      ['This week’s releases', 'releases/'],
+    ]),
+  ]}
+>
+  <div class="wrap">
+    <header class="page-head">
+      <nav aria-label="Breadcrumb">
+        <a class="crumb" href={`${base}new/`}>
+          <ChevronLeft size={17} />
+          What’s new
+        </a>
+      </nav>
+      <h1>This week’s releases</h1>
+      <p>
+        {all.length
+          ? `${all.length} apps got a new version in the last seven days. These are the best known in each category, by GitHub stars.`
+          : 'Release dates come from GitHub and are missing right now.'}{' '}
+        <a href={`${base}new/`}>
+          {all.length ? 'See every release' : 'See the newest apps'}
+        </a>
+        .
+      </p>
+    </header>
+    {groups.map(({ category, apps }) => (
+      <section
+        style="margin-bottom:44px"
+        aria-labelledby={`releases-${categorySlug(category)}`}
+      >
+        <h2
+          id={`releases-${categorySlug(category)}`}
+          style="margin-bottom:12px"
+        >
+          {category}
+        </h2>
+        <div class="app-grid" data-apps>
+          {apps.map(({ app, release }) => (
+            <AppRow
+              app={app}
+              why={`${release.tag}, ${day(release.date)}. ${app.summary}`}
+            />
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Layout>
