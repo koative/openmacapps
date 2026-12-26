@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import AppIcon from '../components/AppIcon.astro';
 import AppRow from '../components/AppRow.astro';
 import { getApps, newestFirst } from '../lib/catalog';
-import { githubFetched, githubStats } from '../lib/github';
+import { releasedThisWeek } from '../lib/github';
 import { appItemList, breadcrumbList } from '../lib/guides';
 import { site } from '../lib/site';
 const all = getApps();
@@ -21,21 +21,8 @@ const formatDate = (iso: string) =>
   });
 const base = import.meta.env.BASE_URL;
 // Releases of the last seven days, day by day, best known first.
-const fetched = githubFetched();
-const weekAgo =
-  fetched &&
-  new Date(Date.parse(fetched) - 6 * 86_400_000).toISOString().slice(0, 10);
-const releaseOf = (slug: string) => githubStats(slug)?.release;
-const shipped = weekAgo
-  ? all
-      .filter((app) => (releaseOf(app.slug)?.date ?? '') >= weekAgo)
-      .sort(
-        (a, b) =>
-          releaseOf(b.slug)!.date.localeCompare(releaseOf(a.slug)!.date) ||
-          githubStats(b.slug)!.stars - githubStats(a.slug)!.stars,
-      )
-  : [];
-const releaseDays = Map.groupBy(shipped, (app) => releaseOf(app.slug)!.date);
+const shipped = releasedThisWeek(all);
+const releaseDays = Map.groupBy(shipped, ({ release }) => release.date);
 ---
 
 <Layout
@@ -81,13 +68,13 @@ const releaseDays = Map.groupBy(shipped, (app) => releaseOf(app.slug)!.date);
               <span class="muted num">{group.length} apps</span>
             </summary>
             <ul class="releases" data-apps>
-              {group.map((app) => (
+              {group.map(({ app, release }) => (
                 <li data-app={app.slug}>
                   <a href={`${base}apps/${app.slug}/`}>
                     <AppIcon app={app} size={44} />
                     <span style="min-width:0">
                       <b>{app.name}</b>
-                      <span class="version">{releaseOf(app.slug)!.tag}</span>
+                      <span class="version">{release.tag}</span>
                     </span>
                   </a>
                 </li>
@@ -95,6 +82,9 @@ const releaseDays = Map.groupBy(shipped, (app) => releaseOf(app.slug)!.date);
             </ul>
           </details>
         ))}
+        <a class="more" href={`${base}releases/`}>
+          The best known of them, by category
+        </a>
       </section>
     )}
     <section

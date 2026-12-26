@@ -17,6 +17,7 @@ export function GET() {
 ${link('Home', '', 'search, open-source alternatives, recent releases, starter kits and categories.')}
 ${link('Browse', 'search/', `all ${apps.length.toLocaleString('en-US')} apps, filterable by name, category, tag, license, macOS version, chip and the proprietary app they replace.`)}
 ${link('What’s new', 'new/', 'releases of the last seven days and the newest listings.')}
+${link('This week’s releases', 'releases/', 'the best-known apps with a new version in the last seven days, by category.')}
 ${link('Scan', 'scan/', 'compares the names in an Applications folder with the catalog, in the browser, and suggests open replacements.')}
 ${link('Kit', 'kit/', 'collects apps into one Homebrew command, a Brewfile or a link to share.')}
 ${link('Compare', 'compare/', 'up to four apps side by side.')}

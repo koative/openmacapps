@@ -28,6 +28,29 @@ export const githubFetched = () => load()?.fetched;
 export const githubStats = (slug: string): GithubStats | undefined =>
   load()?.apps[slug];
 
+/** Apps whose latest release came out in the last seven days: newest day first, best known first within a day. */
+export function releasedThisWeek<T extends { slug: string }>(
+  apps: T[],
+  fetched = githubFetched(),
+  statsOf: (slug: string) => GithubStats | undefined = githubStats,
+) {
+  if (!fetched) return [];
+  const since = new Date(Date.parse(fetched) - 6 * 86_400_000)
+    .toISOString()
+    .slice(0, 10);
+  return apps
+    .flatMap((app) => {
+      const stats = statsOf(app.slug);
+      return stats?.release && stats.release.date >= since
+        ? [{ app, stars: stats.stars, release: stats.release }]
+        : [];
+    })
+    .sort(
+      (a, b) =>
+        b.release.date.localeCompare(a.release.date) || b.stars - a.stars,
+    );
+}
+
 /** "12,345" below 10,000 and "12.3k" above, as GitHub shows it. */
 export const formatStars = (stars: number) =>
   stars < 10_000

@@ -1,6 +1,7 @@
 import { categories, getApps, newestFirst } from '../lib/catalog';
 import { collections, categorySlug } from '../lib/collections';
 import { getAlternatives, getTopics } from '../lib/guides';
+import { githubFetched } from '../lib/github';
 import { site } from '../lib/site';
 export function GET() {
   const base = site.url;
@@ -8,6 +9,7 @@ export function GET() {
   const entries: [string, string?][] = [
     [''],
     ['new/', newestFirst(getApps())[0]?.added],
+    ['releases/', githubFetched()],
     ['search/'],
     ['scan/'],
     ['kit/'],
