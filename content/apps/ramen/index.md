@@ -21,6 +21,7 @@ freeDownload: true
 macos: "14"
 arch: "apple-silicon"
 notarized: true
+homebrew: "reyzai/ramen/ramen"
 featured: false
 added: "2026-12-23"
 verified: "2026-12-27"
