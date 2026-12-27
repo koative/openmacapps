@@ -14,6 +14,7 @@ website: https://getfanbar.com
 license: "GPL-3.0"
 licenseUrl: https://github.com/helson-lin/FanBar/blob/main/LICENSE
 download: https://github.com/helson-lin/FanBar/releases
+homebrew: "fanbar"
 macos: "11"
 arch: both
 notarized: true

@@ -8,6 +8,7 @@ const renamed = {
   'mechvibes-dx': 'mechvibes',
   mframes: 'mreview',
   openbucket: 'bucketdeck',
+  tusk: 'ramen',
 };
 
 export default defineConfig({
