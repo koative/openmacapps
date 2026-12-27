@@ -17,6 +17,7 @@ website: "https://githalo.dev/"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/chobitsX/githalo/blob/main/LICENSE"
 download: "https://github.com/chobitsX/githalo/releases/latest"
+homebrew: "githalo"
 freeDownload: true
 macos: "13"
 arch: "both"
