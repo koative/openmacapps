@@ -17,6 +17,7 @@ sourceAvailability: "source-available"
 licenseNotes: "PolyForm Noncommercial 1.0.0: personal use, study, research, hobby projects and nonprofit organisations may use, change and share OpenBot. Commercial use needs a separate licence from Synthetify Labs. This is not an open-source licence."
 licenseUrl: "https://github.com/openbot-hub/openbot/blob/main/LICENSE"
 download: "https://github.com/openbot-hub/openbot/releases/latest"
+homebrew: "openbot"
 freeDownload: true
 macos: "13"
 arch: both
