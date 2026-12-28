@@ -1,6 +1,6 @@
 ---
 name: "Kubedog"
-summary: "Shows failing Kubernetes workloads and compares logs from up to four pods across a shared timeline."
+summary: "A lightning-fast Kubernetes client with Superpowers."
 category: "Developer tools"
 tags: ["kubernetes", "containers", "monitoring", "logs", "cross-platform"]
 repository: "https://github.com/pezzking/kubedog"
