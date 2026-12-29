@@ -3,11 +3,11 @@ name: "Kubedog"
 summary: "A lightning-fast Kubernetes client with Superpowers."
 category: "Developer tools"
 tags: ["kubernetes", "containers", "monitoring", "logs", "cross-platform"]
-repository: "https://github.com/pezzking/kubedog"
+repository: "https://github.com/EagletLabs/kubedog"
 website: "https://kubedog.eaglet.nl/"
 license: "Apache-2.0"
-licenseUrl: "https://github.com/pezzking/kubedog/blob/main/LICENSE"
-download: "https://github.com/pezzking/kubedog/releases/latest"
+licenseUrl: "https://github.com/EagletLabs/kubedog/blob/main/LICENSE"
+download: "https://github.com/EagletLabs/kubedog/releases/latest"
 freeDownload: true
 macos: "11"
 arch: "apple-silicon"
@@ -20,29 +20,29 @@ icon: ./assets/icon.png
 screenshots:
   - src: ./assets/overview.png
     alt: "The Workloads overview shows a failing deployment and a warning about a container restart."
-    source: https://github.com/pezzking/kubedog/blob/main/docs/images/overview.png
+    source: https://github.com/EagletLabs/kubedog/blob/main/docs/images/overview.png
     credit: Kubedog contributors
   - src: ./assets/logs.png
     alt: "A pod log stream with timestamps, a text filter and counts by severity."
-    source: https://github.com/pezzking/kubedog/blob/main/docs/images/logs.png
+    source: https://github.com/EagletLabs/kubedog/blob/main/docs/images/logs.png
     credit: Kubedog contributors
 sources:
-  - https://github.com/pezzking/kubedog
-  - https://github.com/pezzking/kubedog/blob/main/LICENSE
-  - https://github.com/pezzking/kubedog/releases/tag/v0.26.1
-  - https://github.com/pezzking/kubedog/blob/main/docs/FEATURES.md
+  - https://github.com/EagletLabs/kubedog
+  - https://github.com/EagletLabs/kubedog/blob/main/LICENSE
+  - https://github.com/EagletLabs/kubedog/releases/tag/v0.26.1
+  - https://github.com/EagletLabs/kubedog/blob/main/docs/FEATURES.md
   - https://github.com/EagletLabs/homebrew-tap/blob/main/Casks/kubedog-app.rb
 assets:
   - path: ./assets/icon.png
-    source: https://github.com/pezzking/kubedog/blob/main/assets/icons/kubedog-256.png
+    source: https://github.com/EagletLabs/kubedog/blob/main/assets/icons/kubedog-256.png
     credit: Kubedog contributors
     license: "Apache-2.0; upstream app icon, trademarks retained"
   - path: ./assets/overview.png
-    source: https://github.com/pezzking/kubedog/blob/main/docs/images/overview.png
+    source: https://github.com/EagletLabs/kubedog/blob/main/docs/images/overview.png
     credit: Kubedog contributors
     license: Apache-2.0
   - path: ./assets/logs.png
-    source: https://github.com/pezzking/kubedog/blob/main/docs/images/logs.png
+    source: https://github.com/EagletLabs/kubedog/blob/main/docs/images/logs.png
     credit: Kubedog contributors
     license: Apache-2.0
 ---
