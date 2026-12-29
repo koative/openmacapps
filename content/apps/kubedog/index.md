@@ -4,7 +4,7 @@ summary: "A lightning-fast Kubernetes client with Superpowers."
 category: "Developer tools"
 tags: ["kubernetes", "containers", "monitoring", "logs", "cross-platform"]
 repository: "https://github.com/pezzking/kubedog"
-website: "https://pezzking.github.io/kubedog/"
+website: "https://kubedog.eaglet.nl/"
 license: "Apache-2.0"
 licenseUrl: "https://github.com/pezzking/kubedog/blob/main/LICENSE"
 download: "https://github.com/pezzking/kubedog/releases/latest"
@@ -12,10 +12,10 @@ freeDownload: true
 macos: "11"
 arch: "apple-silicon"
 notarized: true
-homebrew: "pezzking/tap/kubedog-app"
+homebrew: "eagletlabs/tap/kubedog-app"
 featured: false
 added: "2026-12-27"
-verified: "2026-12-27"
+verified: "2026-12-29"
 icon: ./assets/icon.png
 screenshots:
   - src: ./assets/overview.png
@@ -29,9 +29,9 @@ screenshots:
 sources:
   - https://github.com/pezzking/kubedog
   - https://github.com/pezzking/kubedog/blob/main/LICENSE
-  - https://github.com/pezzking/kubedog/releases/tag/v0.24.1
+  - https://github.com/pezzking/kubedog/releases/tag/v0.26.1
   - https://github.com/pezzking/kubedog/blob/main/docs/FEATURES.md
-  - https://github.com/pezzking/homebrew-tap/blob/main/Casks/kubedog-app.rb
+  - https://github.com/EagletLabs/homebrew-tap/blob/main/Casks/kubedog-app.rb
 assets:
   - path: ./assets/icon.png
     source: https://github.com/pezzking/kubedog/blob/main/assets/icons/kubedog-256.png
