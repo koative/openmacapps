@@ -56,6 +56,7 @@ const sourceAvailableLicenses = new Set([
   'CC-BY-NC-ND-4.0',
   'LicenseRef-PasteBar',
   'LicenseRef-NotchPrompter',
+  'LicenseRef-momo-Personal-Use-1.0',
   'PolyForm-Shield-1.0.0',
   // 2026-11-06: standard published licenses that allow personal use.
   'FSL-1.1-ALv2',

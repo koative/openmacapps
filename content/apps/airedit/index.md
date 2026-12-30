@@ -14,21 +14,23 @@ license: MIT
 licenseUrl: https://github.com/Astricx-Technologies/AirEdit/blob/main/LICENSE
 download: https://github.com/Astricx-Technologies/AirEdit/releases/latest
 freeDownload: true
+macos: '11'
 arch: apple-silicon
 notarized: false
 alternativeTo:
   - notepad-plus-plus
 featured: false
 added: '2026-12-28'
-verified: '2026-12-28'
+verified: '2026-12-30'
 sources:
   - https://github.com/Astricx-Technologies/AirEdit
   - https://github.com/Astricx-Technologies/AirEdit/blob/05275775a9e97c4cc6934285ea79a20a6ddee6cd/README.md
   - https://github.com/Astricx-Technologies/AirEdit/blob/05275775a9e97c4cc6934285ea79a20a6ddee6cd/docs/guide.md
   - https://github.com/Astricx-Technologies/AirEdit/blob/05275775a9e97c4cc6934285ea79a20a6ddee6cd/SECURITY.md
   - https://github.com/Astricx-Technologies/AirEdit/blob/main/LICENSE
-  - https://github.com/Astricx-Technologies/AirEdit/releases/tag/v1.0.4
+  - https://github.com/Astricx-Technologies/AirEdit/releases/tag/v1.0.6
   - https://astricx.com/airedit/
+  - https://github.com/koative/openmacapps/issues/201
 assets:
   - path: ./assets/compare.webp
     source: https://github.com/Astricx-Technologies/AirEdit/blob/05275775a9e97c4cc6934285ea79a20a6ddee6cd/docs/images/compare-white.png
@@ -62,4 +64,4 @@ Notepad++ has a long list of plugins but only runs on Windows. AirEdit is a Mac 
 
 Unsaved drafts, scratchpads and earlier versions of files are kept on your Mac as readable text. For something sensitive, open a private tab, which skips recovery and search. AirEdit works offline without an account. Its only regular connection is a daily update check that you can turn off, and updates are installed by hand.
 
-The Mac download is for Apple silicon. It is ad-hoc signed and not notarized, so macOS may warn you the first time you open it. The project doesn't say which macOS version is the oldest that works.
+The Mac download is for Apple silicon. It is ad-hoc signed and not notarized, so macOS may warn you the first time you open it. It is built for macOS 11 or later, though the developers haven't tested it on macOS 11 itself.
