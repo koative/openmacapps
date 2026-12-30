@@ -7,6 +7,8 @@ tags:
 - git
 - terminal
 - agents
+alternativeTo:
+- conductor
 repository: https://github.com/stablyai/orca
 website: https://orca.dev
 license: MIT
@@ -50,7 +52,7 @@ Open a repository in Orca, type a task, and hand it to Claude Code, Codex, OpenC
 - GitHub, Linear and Jira tasks appear in one list, and each can start its own workspace.
 - One agent can split a large job among worker agents and collect their results.
 - Agents can run on an SSH host, a paired Orca server or a cloud VM from your own provider.
-- A companion app for iOS and Android tells you when an agent needs a reply.
+- A companion app for iOS and Android tells you when an agent needs a reply. Conductor's phone app is for iOS only.
 
 Bots are named assistants that take jobs from a chat or a schedule, using your own agent sign-in. Reaching one from Slack, GitHub or Linear requires an Orca account, and those requests pass through Orca Cloud.
 

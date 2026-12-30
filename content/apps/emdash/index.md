@@ -8,6 +8,8 @@ tags:
   - worktrees
   - code-review
   - cross-platform
+alternativeTo:
+  - conductor
 repository: https://github.com/generalaction/emdash
 website: https://emdash.com
 license: "Apache-2.0"
@@ -36,4 +38,4 @@ Emdash runs command-line coding agents such as Claude Code, Codex, OpenCode, Amp
 
 It works on local projects or on remote machines over SSH, and it can pull issues from GitHub, Linear, Jira and other trackers into a task. Emdash does not include any model: it drives the agent CLIs you already have installed, and those agents send your code and prompts to their own providers. For agents that support lifecycle hooks, it adds tagged entries to the agent's user-level configuration.
 
-Separate builds are available for Apple silicon and Intel Macs. Anonymous usage telemetry is on by default in release builds and can be switched off in Settings → General → Privacy & Telemetry; signing in to an account is optional.
+Separate builds are available for Apple silicon and Intel Macs, and there are Windows and Linux versions. Conductor's desktop app is for Macs only. Anonymous usage telemetry is on by default in release builds and can be switched off in Settings → General → Privacy & Telemetry; signing in to an account is optional.
