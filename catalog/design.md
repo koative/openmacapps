@@ -6,6 +6,7 @@ Mac apps in Design, also on [openmacapps.com](https://openmacapps.com/categories
 
 | App | What it does | License |
 | --- | --- | --- |
+| [#HEX](https://openmacapps.com/apps/hex/) · [Source](https://github.com/geragarazagh/hex) | Copies the HEX code of any pixel on the screen with a shortcut and one click. | [MIT](https://github.com/geragarazagh/hex/blob/main/LICENSE) |
 | [AniCraft](https://openmacapps.com/apps/anicraft/) · [Source](https://github.com/storytold/anicraft) | Animates vector drawings on a timeline with keyframes, classic and shape tweens, symbols and onion skinning, and opens .fla files. | [MIT OR Apache-2.0](https://github.com/storytold/anicraft/blob/main/LICENSE-MIT) |
 | [Arras](https://openmacapps.com/apps/arras/) · [Source](https://github.com/yashashwi-s/Arras) | Photo widgets, slideshows and editable collages for the Mac desktop, with layers and saved desktop setups. | [MIT](https://github.com/yashashwi-s/Arras/blob/main/LICENSE) |
 | [Bambu Studio](https://openmacapps.com/apps/bambu-studio/) · [Source](https://github.com/bambulab/BambuStudio) | Slices 3D models into printer files, with multi-plate projects, paint tools for multi-material prints and a G-code preview. | [AGPL-3.0](https://github.com/bambulab/BambuStudio/blob/master/LICENSE) |
