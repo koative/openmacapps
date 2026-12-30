@@ -3,6 +3,7 @@ name: "Kubedog"
 summary: "A lightning-fast Kubernetes client with Superpowers."
 category: "Developer tools"
 tags: ["kubernetes", "containers", "monitoring", "logs", "cross-platform"]
+alternativeTo: ["lens"]
 repository: "https://github.com/EagletLabs/kubedog"
 website: "https://kubedog.eaglet.nl/"
 license: "Apache-2.0"
@@ -15,7 +16,7 @@ notarized: true
 homebrew: "eagletlabs/tap/kubedog-app"
 featured: false
 added: "2026-12-27"
-verified: "2026-12-29"
+verified: "2026-12-30"
 icon: ./assets/icon.png
 screenshots:
   - src: ./assets/overview.png
@@ -47,10 +48,12 @@ assets:
     license: Apache-2.0
 ---
 
-Open a Kubernetes cluster in Kubedog and select Workloads to see which deployments are failing and what warnings appeared before the last restart. Select a pod to inspect its containers, network connections and logs.
+Kubedog is an open-source alternative to Lens for managing Kubernetes clusters. You can connect with your existing kubeconfig without creating a Kubedog account.
+
+Open a cluster and select Workloads to see which deployments are failing and what warnings appeared before the last restart. Select a pod to inspect its containers, network connections and logs.
 
 When several replicas fail around the same time, select up to four pods and open Logs. Scroll through their output side by side or merge the streams by timestamp. The merged view helps you tell which pod reported an error first. Looking for a request ID? Press Command-F, enter the ID and choose Highlight only to keep the surrounding lines visible.
 
-Kubedog reads your kubeconfig and uses `kubectl` or OpenShift’s `oc` to reach live clusters. The free, notarized Mac download runs on Apple silicon with macOS 11 or later. A sample cluster lets you explore the controls before connecting to your own infrastructure.
+Kubedog uses `kubectl` or OpenShift’s `oc` to reach live clusters. The free, notarized Mac download runs on Apple silicon with macOS 11 or later. A sample cluster lets you explore the controls before connecting to your own infrastructure.
 
 With several clusters open, press Command-K and type a resource name to find it across contexts. Lock production for the session. Your test cluster stays editable. Before applying a change, Kubedog asks you to confirm the target cluster and affected resources.
