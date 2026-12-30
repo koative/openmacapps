@@ -9,6 +9,8 @@ tags:
   - worktrees
   - terminal
   - code-review
+alternativeTo:
+  - conductor
 repository: "https://github.com/ParadevAI/Paradev"
 website: "https://paradev.com"
 license: "MIT"
@@ -58,7 +60,7 @@ icon: ./assets/icon.png
 
 Paradev is a desktop app for running several coding agents at once. Each task gets its own workspace: a Git worktree on its own branch, with its own terminal. Agents edit separate copies of the files, so one cannot overwrite another, though their branches can still conflict when merged.
 
-It runs Claude Code, Codex, OpenCode, Gemini CLI, Cursor Agent, Amp and any other command-line agent on the plans and API keys you already have. Claude Code, Codex, OpenCode and Pi can also run as a chat where you approve each action with a click.
+It runs Claude Code, Codex, OpenCode, Gemini CLI, Cursor Agent, Amp and any other command-line agent on the plans and API keys you already have. Conductor supports a set list of agents instead. Claude Code, Codex, OpenCode and Pi can also run as a chat where you approve each action with a click.
 
 - The sidebar groups sessions by project and shows which agents are working or waiting for you, with a chime and a Dock badge.
 - A diff viewer lets you comment on lines and send them back to an agent, then commit, open a pull request and watch its checks.

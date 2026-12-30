@@ -8,6 +8,8 @@ tags:
   - worktrees
   - code-review
   - cross-platform
+alternativeTo:
+  - conductor
 repository: "https://github.com/ensemblr-hq/ensemblr"
 website: "https://www.ensemblr.dev/"
 license: "Apache-2.0"
@@ -56,6 +58,6 @@ Three controls limit what an agent does:
 - A workspace set to Read only refuses changes.
 - AFK, for when you step away, has the agent settle questions itself and open a pull request, which it never merges.
 
-Changes appear in a diff where you can comment on a line, send the comment to the agent and mark files as viewed. Pull requests on GitHub and merge requests on GitLab go through the `gh` and `glab` command-line tools, so sign in to the one you use. You can also start a workspace from a Linear, Kaneo, GitHub or GitLab issue.
+Changes appear in a diff where you can comment on a line, send the comment to the agent and mark files as viewed. Pull requests on GitHub and merge requests on GitLab go through the `gh` and `glab` command-line tools, so sign in to the one you use. Conductor needs a GitHub login either way. You can also start a workspace from a Linear, Kaneo, GitHub or GitLab issue.
 
 Separate notarized downloads cover Apple silicon and Intel Macs on macOS 14 or later. There is a Linux build too.
