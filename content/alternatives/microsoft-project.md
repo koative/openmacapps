@@ -10,12 +10,13 @@ sources:
   - https://techcommunity.microsoft.com/blog/plannerblog/microsoft-project-online-is-retiring-what-you-need-to-know/4450558
   - https://github.com/ramos1053/MPP-Viewer-Mac
   - https://github.com/bardsoftware/ganttproject/releases
-verified: '2026-12-23'
+  - https://github.com/SamandSain/sam-scheduler
+verified: '2027-01-02'
 onMac: false
 ---
 
 Project managers use Microsoft Project to schedule linked tasks on a Gantt chart, assign people and watch the critical path. The desktop program is for Windows PCs. Microsoft closed the separate Project Online service on September 30, 2026, and the desktop program continues.
 
-Your choice on a Mac depends on whether you plan from scratch or receive `.mpp` files. GanttProject is the fuller planner: dependencies, milestones, baselines, resource and PERT charts, and exchange with Microsoft Project. Its newest Mac build is 3.3, since 3.4 came out without one. MPP Viewer opens `.mpp` files directly, shows Gantt, network, calendar and resource views, and lets you edit. It needs macOS 26 and ignores holidays when it schedules.
+Your choice on a Mac depends on whether you plan from scratch or receive `.mpp` files. GanttProject is the fuller planner: dependencies, milestones, baselines, resource and PERT charts, and exchange with Microsoft Project. Its newest Mac build is 3.3, since 3.4 came out without one. MPP Viewer opens `.mpp` files directly, shows Gantt, network, calendar and resource views, and lets you edit. It needs macOS 26 and ignores holidays when it schedules. SAM Scheduler is made for construction planning and both opens and saves `.mpp` files.
 
-Going back the other way is the weak spot. MPP Viewer saves Project XML instead of `.mpp`, and its dates can drift from Microsoft's own schedule. If your team passes live `.mpp` files around every day, someone still needs Project on Windows for the final version.
+Going back the other way takes more care. MPP Viewer saves Project XML instead of `.mpp`, and its dates can drift from Microsoft's own schedule. SAM Scheduler lists cases where its results differ from other planning software. If your team passes live `.mpp` files around every day, have someone check the final version in Project on Windows.
