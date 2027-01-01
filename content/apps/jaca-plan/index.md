@@ -23,8 +23,16 @@ sources:
   - https://github.com/Ryan6338/JacaPlan/blob/main/docs/desktop-releases.md
   - https://ryan6338.github.io/JacaPlan/files.html
   - https://ryan6338.github.io/JacaPlan/procurement.html
-screenshots: []
+screenshots:
+  - src: ./assets/tracking-gantt.webp
+    alt: The Tracking Gantt view of JacaPlan with the Orchard rover project, shown in the Windows version.
+    source: https://github.com/Ryan6338/JacaPlan/blob/e7a940d65d2fc9f3f6edc777eda1758832a949a0/docs/screenshots/orchard-rover-gantt.png
+    credit: Ryan6338, Windows version
 assets:
+  - path: ./assets/tracking-gantt.webp
+    source: https://github.com/Ryan6338/JacaPlan/blob/e7a940d65d2fc9f3f6edc777eda1758832a949a0/docs/screenshots/orchard-rover-gantt.png
+    credit: Ryan6338
+    license: MIT OR Apache-2.0
   - path: ./assets/icon.png
     source: https://github.com/Ryan6338/JacaPlan/blob/b319ade5211f2d32d6883fe072675ecebcbe4480/assets/jacaplan.png
     credit: Ryan6338

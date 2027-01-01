@@ -11,28 +11,28 @@ tags:
   - menu-bar
 alternativeTo:
   - rainmeter
-repository: "https://github.com/monsterminister/gklets"
-website: "https://monsterminister.github.io/gklets/"
+repository: "https://github.com/pixelziege/gklets"
+website: "https://pixelziege.github.io/gklets/"
 license: "MIT"
-licenseUrl: "https://github.com/monsterminister/gklets/blob/main/LICENSE"
-download: "https://github.com/monsterminister/gklets/releases/latest"
+licenseUrl: "https://github.com/pixelziege/gklets/blob/main/LICENSE"
+download: "https://github.com/pixelziege/gklets/releases/latest"
 freeDownload: true
 macos: "14"
 arch: apple-silicon
 notarized: true
-homebrew: "monsterminister/tap/gklets"
+homebrew: "pixelziege/tap/gklets"
 featured: false
 added: "2026-12-23"
-verified: "2026-12-23"
+verified: "2027-01-02"
 sources:
-  - "https://github.com/monsterminister/gklets"
-  - "https://github.com/monsterminister/gklets/blob/main/LICENSE"
-  - "https://github.com/monsterminister/gklets/releases/tag/v1.0.1"
-  - "https://monsterminister.github.io/gklets/"
+  - "https://github.com/pixelziege/gklets"
+  - "https://github.com/pixelziege/gklets/blob/main/LICENSE"
+  - "https://github.com/pixelziege/gklets/releases/tag/v1.0.1"
+  - "https://pixelziege.github.io/gklets/"
 screenshots: []
 assets:
   - path: ./assets/icon.png
-    source: "https://github.com/monsterminister/gklets/releases/download/v1.0.1/Gklets-1.0.1.dmg"
+    source: "https://github.com/pixelziege/gklets/releases/download/v1.0.1/Gklets-1.0.1.dmg"
     credit: "Martin Schenk"
     license: "MIT; upstream app icon, trademarks retained"
 icon: ./assets/icon.png
