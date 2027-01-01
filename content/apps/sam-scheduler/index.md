@@ -1,6 +1,6 @@
 ---
 name: SAM Scheduler
-summary: Builds critical path schedules with Gantt charts, resources and costs, and reads and writes XER files.
+summary: Builds critical path schedules with Gantt charts, resources and costs, and reads and writes MPP and XER files.
 category: Productivity
 tags:
   - project-management
@@ -39,7 +39,7 @@ assets:
 
 SAM Scheduler plans projects the way construction planners do. You enter activities, link them and press F9, and it works out the dates, the float and the critical path. The result appears as a table beside a Gantt chart.
 
-Many people will come to it with an existing schedule. It imports XER and XML files, keeps the original untouched and writes every export as a new file. Microsoft Project's own .mpp files do not open, so save those as XML or MPX first. Unlike Microsoft Project, it runs on a Mac.
+Many people will come to it with an existing schedule. It imports MPP, XER and XML files, keeps the original untouched and writes every export as a new file. Unlike Microsoft Project, it runs on a Mac.
 
 Beyond the dates, it covers:
 
