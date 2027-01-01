@@ -32,8 +32,8 @@ assets:
     source: https://github.com/wiltodelta/watch-me-sleep/blob/1ab4c8eeb1917cafc56646c7cc1e5ae59dfbf089/screenshots/manual-timer.png
     credit: Victor Kuznetsov
     license: Apache-2.0
-  - path: ./assets/settings.webp
-    source: https://github.com/wiltodelta/watch-me-sleep/blob/1ab4c8eeb1917cafc56646c7cc1e5ae59dfbf089/screenshots/settings.png
+  - path: ./assets/warning.webp
+    source: https://github.com/wiltodelta/watch-me-sleep/blob/2a0b5c8aab8411e6ee63245978907141461d2623/screenshots/sleep-warning.png
     credit: Victor Kuznetsov
     license: Apache-2.0
   - path: ./assets/icon.png
@@ -45,9 +45,9 @@ screenshots:
     alt: The Watch Me Sleep panel with the night watch at the top and timer presets from 15 minutes to 6 hours.
     source: https://github.com/wiltodelta/watch-me-sleep/blob/1ab4c8eeb1917cafc56646c7cc1e5ae59dfbf089/screenshots/manual-timer.png
     credit: Victor Kuznetsov
-  - src: ./assets/settings.webp
-    alt: The settings of Watch Me Sleep with bedtime hours and the camera switched off.
-    source: https://github.com/wiltodelta/watch-me-sleep/blob/1ab4c8eeb1917cafc56646c7cc1e5ae59dfbf089/screenshots/settings.png
+  - src: ./assets/warning.webp
+    alt: The final countdown with buttons to add 30 minutes or put the Mac to sleep now.
+    source: https://github.com/wiltodelta/watch-me-sleep/blob/2a0b5c8aab8411e6ee63245978907141461d2623/screenshots/sleep-warning.png
     credit: Victor Kuznetsov
 icon: ./assets/icon.png
 ---
@@ -58,6 +58,8 @@ The night watch does it without a timer. You choose your bedtime hours, and a Ma
 
 With the camera turned on, it can look for closed eyes instead. This is optional and off until you enable it. The pictures are analyzed on the Mac, and nothing is recorded or uploaded. It can be wrong: a dark room or a hidden face also starts the five-minute countdown. If your eyes are open at the last check, the countdown stops.
 
-A warning appears on every display in the final minute, over full-screen video too, while the volume fades. Touching the mouse or keyboard cancels a night watch timer, and gives one you set yourself another 30 minutes. If a task is keeping the Mac awake, only the display turns off.
+A warning appears on every display in the final minute, over full-screen video too, while the volume fades. Touching the mouse or keyboard cancels a night watch timer, and gives one you set yourself another 30 minutes.
+
+If an app keeps your Mac awake for a download, only the display turns off. If the same app plays audio, your Mac can go to sleep and interrupt the download.
 
 There is no account and no analytics. The only connection is the update check. Watch Me Sleep needs macOS 15 or later on Apple silicon, and the developer says it is signed and notarized.
