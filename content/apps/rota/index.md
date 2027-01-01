@@ -1,6 +1,6 @@
 ---
 name: Rota
-summary: Runs shell commands and coding agents on a schedule and keeps every result in one inbox.
+summary: Runs shell commands and AI agents on a schedule and keeps every result in one inbox.
 category: Developer tools
 tags:
   - scheduler
@@ -22,18 +22,18 @@ added: '2026-12-30'
 verified: '2026-12-30'
 sources:
   - https://github.com/wiltodelta/rota
-  - https://github.com/wiltodelta/rota/blob/4b5fac6ed0f6698b62e3410846793a53bbbf5bca/README.md
-  - https://github.com/wiltodelta/rota/blob/4b5fac6ed0f6698b62e3410846793a53bbbf5bca/docs/user-guide.md
+  - https://github.com/wiltodelta/rota/blob/6027bc54c75be651ef3f47f6af573fd8d0ab22ef/README.md
+  - https://github.com/wiltodelta/rota/blob/6027bc54c75be651ef3f47f6af573fd8d0ab22ef/docs/user-guide.md
   - https://github.com/wiltodelta/rota/blob/main/LICENSE
-  - https://github.com/wiltodelta/rota/releases/tag/v0.2.67
+  - https://github.com/wiltodelta/rota/releases/tag/v0.2.71
   - https://wiltodelta.com/projects/rota/
 assets:
   - path: ./assets/sessions.webp
-    source: https://github.com/wiltodelta/rota/blob/4b5fac6ed0f6698b62e3410846793a53bbbf5bca/docs/screenshots/sessions-light.png
+    source: https://github.com/wiltodelta/rota/blob/6027bc54c75be651ef3f47f6af573fd8d0ab22ef/docs/screenshots/sessions-light.png
     credit: Victor Kuznetsov
     license: Apache-2.0
   - path: ./assets/schedule.webp
-    source: https://github.com/wiltodelta/rota/blob/4b5fac6ed0f6698b62e3410846793a53bbbf5bca/docs/screenshots/schedule-light.png
+    source: https://github.com/wiltodelta/rota/blob/6027bc54c75be651ef3f47f6af573fd8d0ab22ef/docs/screenshots/schedule-light.png
     credit: Victor Kuznetsov
     license: Apache-2.0
   - path: ./assets/icon.png
@@ -43,11 +43,11 @@ assets:
 screenshots:
   - src: ./assets/sessions.webp
     alt: Rota with a list of routines and sessions on the left and the result of a daily code review on the right.
-    source: https://github.com/wiltodelta/rota/blob/4b5fac6ed0f6698b62e3410846793a53bbbf5bca/docs/screenshots/sessions-light.png
+    source: https://github.com/wiltodelta/rota/blob/6027bc54c75be651ef3f47f6af573fd8d0ab22ef/docs/screenshots/sessions-light.png
     credit: Victor Kuznetsov
   - src: ./assets/schedule.webp
     alt: A weekly report routine in Rota with its schedule switch, Run Now and Edit buttons.
-    source: https://github.com/wiltodelta/rota/blob/4b5fac6ed0f6698b62e3410846793a53bbbf5bca/docs/screenshots/schedule-light.png
+    source: https://github.com/wiltodelta/rota/blob/6027bc54c75be651ef3f47f6af573fd8d0ab22ef/docs/screenshots/schedule-light.png
     credit: Victor Kuznetsov
 icon: ./assets/icon.png
 ---
