@@ -42,6 +42,6 @@ Repositories, toolchains, and CLI credentials stay on your Mac. The desktop app 
 - Filter outgoing messages, files, and images locally for API keys, emails, phone numbers, and custom patterns before anything leaves your computer.
 - Run a solo local server on SQLite with `npx @alook/app onboard`, or deploy the Apache-2.0 stack to your own Cloudflare account for multi-user self-hosting.
 
-Alook does not bundle language models or charge token markup. You bring existing CLI plans or API keys, so model usage is billed by your provider. Hosted workspaces on alook.ai include unlimited servers and human members, with three active agents on one machine at no cost.
+The ready-made app works with the hosted service at alook.ai, so the messages, files and images you send pass through Alook's servers. Alook does not bundle language models or charge token markup. You bring existing CLI plans or API keys, so model usage is billed by your provider. Hosted workspaces on alook.ai include unlimited servers and human members, with three active agents on one machine at no cost.
 
 Separate notarized DMG downloads support Apple silicon and Intel Macs running macOS 13.3 or later. Windows, Linux, web, and mobile clients connect to the same rooms.
